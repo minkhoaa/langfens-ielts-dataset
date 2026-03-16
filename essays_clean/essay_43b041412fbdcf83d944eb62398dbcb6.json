@@ -1,0 +1,21 @@
+{
+  "id": "8247e974-49df-4bf2-9852-3e18bae6698d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11581 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph demonstrates the expenditures on three categories, namely food and drink, restaurants and hotels, and entertainment, by various age groups of UK residents in 2004.\nOverall, the data indicates that food and drink expenditures increase with age. Also, food and drink expenses were the highest for the majority of age groups, followed by restaurant and hotel expenses and entertainment.\nRegarding the specific category of food and drink, those aged 76 and older incurred the highest expenditures, approximately 23% of the total amount. The age group under 30 had the lowest expenditures, accounting for only 6% of total expenditures.\nOn the other hand, the age group under 30 had the highest restaurant and hotel expenditures, at 14% of the total, while the age group 61-75 had the lowest, at 2% of the total. In contrast, the percentage of total spending allocated to entertainment was highest for those aged 61 to 75 and lowest for those aged under 30, at 23% and 7% respectively.",
+  "word_count": 163,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by summarizing the main features and making relevant comparisons. Some minor inaccuracies and omissions are present, such as missing specific percentage values and not fully comparing all age groups for each category.",
+    "coherence": "The report is coherent and cohesive, with ideas logically organized and connected. Paragraphing is well-managed. Some minor lapses in coherence and cohesion are present, such as the lack of comparison for all age groups in each category.",
+    "lexical": "There is a good range of vocabulary used accurately and appropriately. The report demonstrates flexibility and control in lexical features. Some improvements can be made by incorporating more specific and varied vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are mostly correct. Some minor errors are present, such as inconsistencies in verb tense."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

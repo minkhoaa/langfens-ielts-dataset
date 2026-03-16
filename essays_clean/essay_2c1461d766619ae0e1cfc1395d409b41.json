@@ -1,0 +1,21 @@
+{
+  "id": "d0b25bfc-e175-4665-ab16-1c0347d517c4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The two pie charts below show the marital status of the populations of Canada and Australia. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The two pie charts illustrate the marital status distribution of the populations of Canada and Australia. Overall, the largest proportion of people in both countries are married, though Canada has a significantly higher percentage than Australia. Meanwhile, the proportions of divorced and widowed individuals are fairly similar in both nations.\nIn Canada, the majority (53%) of the population is married, whereas in Australia, this figure is lower at 46%. Conversely, the percentage of single individuals is noticeably higher in Australia (46%) compared to those who have never married in Canada (29%).\nThe proportion of divorced individuals is nearly identical in both countries, standing at 7%. Additionally, the percentage of widowed people is slightly higher in Canada (7%) compared to Australia (5%). Meanwhile, the share of those separated but not divorced is relatively small, at 3% in Canada and 2% in Australia.\nAn interesting difference is the inclusion of same-sex marriage in Canada’s data, though it accounts for just 1% of the population. Australia’s data does not specify this category.\nOverall, while marriage remains the most common status in both nations, Australia has a larger proportion of single individuals, whereas Canada has a higher percentage of married people.",
+  "word_count": 197,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main features and comparisons between the two charts. All key information is accurately presented and discussed.",
+    "coherence": "The report flows smoothly and logically. Paragraphing is well-managed, and the comparisons are clearly presented.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is natural and precise.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

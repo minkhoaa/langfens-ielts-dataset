@@ -1,0 +1,21 @@
+{
+  "id": "34c8621f-3209-4722-8904-d2596d521b37",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10877 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This line graph compares the income earned by the top one percent of the population in seven different countries from 1975 to 2015. The data is presented in terms of percentiles. Overall, while there were fluctuations over the years, all countries experienced an upward trend, albeit with varying degrees of growth. Notably, the income share in the USA was the largest among the listed countries, while France had the smallest share.\nIn 1975, nearly 7% of the total income earned by the US population was attributed to the top one percent. This figure rose significantly, eventually surpassing Germany, and reached 18% by the end of the period. Meanwhile, Germany, the UK, and Canada followed a similar trend, starting off at levels between 8% and 10%. These trends saw a slight decline initially, but then rebounded, peaking at just under 15%.\nIn terms of other countries, France, Italy, and Japan displayed a similar upward trajectory. Although there was an initial decline from 7% to 5%, by 1990 these countries had recovered to their original income levels. There was a minimal increase in income share in these countries until they reached a peak of around 8% by 2010.",
+  "word_count": 196,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by including more specific details about the trends in each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its language.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bbfa7f77-f73f-4da2-b808-b1a769ed8802",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The graph illustrates the global pineapple exports by the top three nations in the year 2009 and 2019, while the pie chart displays the breakdown of the cost of each pineapple in 2019 to the consumer.\nOverall, the graph shows that the export of pineapples by Country A has been the highest among all, and for Country C, the export has always been least. The pie chart shows that the cost for distribution and retail in the highest in 2019.\nCountry A progressed significantly from around 1 million tones of pineapples in 2009 to just above 10 million tones in 2019. However, Country B has depicted a decline in exports from just above 4 million tones to below 2 million tones in a decade. Furthermore, exports by Country C have been just below 2 million tones in both years.\nThe pie chart shows that the cost for distributing and retailing is more that is 35% than the rest of all the categories. It’s followed by paying taxes at 16% and 18% goes into the profit. Additionally, Export-import costs, global transport, and the producer only add up to around 30%",
+  "word_count": 189,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the charts are adequately covered, but there are some inaccuracies and omissions in the report. The comparisons between the countries and the breakdown of costs are mentioned, but there are some errors in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and linking ideas. Some sentences are repetitive, affecting the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and repetitions. Some terms could be more precisely used to describe the data presented.",
+    "grammar": "There is a mix of simple and complex sentence structures used, but there are errors in subject-verb agreement, prepositions, and word choice. Punctuation is generally correct, but there are some issues with sentence structure."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

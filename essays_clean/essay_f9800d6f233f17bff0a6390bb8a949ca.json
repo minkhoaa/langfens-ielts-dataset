@@ -1,0 +1,21 @@
+{
+  "id": "e8b415da-6661-4ef1-b87b-b89ed7bf5b1b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #415 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph gives information about amount of extracted petroleum, coal and natural gas in the UK from 1981 to 2000, measured in energy units.\nIt is noticeable that petroleum and natural gas have upward trend, as opposed to coal. Also, fuel with less production level at the beggining was natural gas, but coal overtooked it at the end.\nThe most valuable fuel group for the UK are petroleum and natural gas. In 1981 the former was stood at about 90 units, the latter at 39 units. After smooth increase from 1981 to 1983 petrolium was at 140 units. It is level remained constant until in 1987 it started to drop steadly. In the next 9 years production normalized to 140 units and generally remained on that level not to mention some fluctuations at the 1999.\nNatural gas was stable at 40 units from 1981 to 1990. Then until 2000 year, it is production level rose gradually to about 100 units.\nThe least significant fuel int the UK appeared to be coal. It was stood at 80 and in from 1983 to 1984 dropped dramatically to about 35 units. In the next 2 years level increased to 60 units and unchaned until 1989. From that time it decreased steadly to about 30 units in 2000.",
+  "word_count": 214,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph, but there are some inaccuracies and omissions in the details. The trends of petroleum, natural gas, and coal are mentioned, but there are inconsistencies in the data presented.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat unclear, and there are inconsistencies in the use of verb tenses. Additionally, there are some awkward phrasings that affect the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions present. Some technical terms related to fuel production are used, but there is room for improvement in the precision and appropriateness of vocabulary choices.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. Verb tense consistency and subject-verb agreement need improvement. More attention to grammatical accuracy is necessary for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

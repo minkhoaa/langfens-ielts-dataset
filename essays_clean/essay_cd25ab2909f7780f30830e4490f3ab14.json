@@ -1,0 +1,21 @@
+{
+  "id": "95b013e4-6396-4a13-8abf-db91e1fe4ae3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The pie charts illustrate the average percentage distribution of three types of nutrients—Sodium, Saturated fat, and Added sugar—across typical meals in the American diet, namely breakfast, lunch, dinner, and snacks. Overconsumption of these nutrients can be unhealthy.\nOverall, it is evident that dinner is the meal where Americans consume the highest proportions of Sodium and Saturated fat, accounting for 43% and 37% of their daily intake, respectively. Lunch ranks second for both Sodium and Saturated fat intake, contributing 29% and 26%, respectively. In contrast, Added sugar is most prevalent in snacks, comprising 42% of the daily intake, followed by dinner at 23%.\nAdditionally, breakfast consistently contributes the least to the intake of all three nutrients, with 14% for Sodium and 16% for both Saturated fat and Added sugar. Notably, the intake of Added sugar during snacks is approximately double that of Saturated fat, highlighting a significant disparity between these two nutrients in that meal category.",
+  "word_count": 155,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the charts, highlighting key comparisons and trends. It effectively addresses all aspects of the task.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences. The use of cohesive devices is seamless and contributes to the overall clarity of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The choice of words is appropriate and effective, enhancing the clarity and impact of the report.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. The use of a variety of grammatical structures is impressive, and the sentences are well-constructed and error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

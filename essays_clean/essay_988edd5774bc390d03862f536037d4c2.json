@@ -1,0 +1,21 @@
+{
+  "id": "c430bb79-5f01-4a4c-a1b7-d29d863bfb0b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5799 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables provide data on the temperatures and daylight hours in London and Sydney for the same weekend in December 2018.\nOverall, in London, daylight temperatures fluctuated slightly, while in Sydney, temperatures increased consistently. Moreover, on specific days, sunrise and sunset times were identical in both London and Sydney.\nIn London, the maximum and minimum daylight temperatures reached their highest and lowest points, at 13°C and 3°C respectively, on Saturday, 29th. On the other hand, in Sydney, the highest temperature (31°C) was recorded on Sunday, 30th, while the lowest temperature (17°C) occurred on Friday, 28th.\nSunrise and sunset times were comparatively different between the two cities. In London, the sun rose at 08:05 on Friday, 28th, and at 08:06 on both Saturday, 29th, and Sunday, 30th. Similarly, sunset times ranged from 15:57 to 15:59. In contrast, in Sydney, sunrise times varied from 05:45 to 05:46, and sunset occurred at 20:06 on Friday, 28th, and at 20:07 on both Saturday, 29th, and Sunday, 30th.",
+  "word_count": 163,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the data, accurately highlighting the main features and making relevant comparisons between London and Sydney.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately, demonstrating excellent control of lexical features.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While the grammar is mostly accurate and demonstrates a wide range of structures, a few minor errors were present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

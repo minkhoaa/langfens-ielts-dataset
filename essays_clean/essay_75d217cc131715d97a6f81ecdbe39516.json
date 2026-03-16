@@ -1,0 +1,21 @@
+{
+  "id": "242887b0-fd08-4079-b79e-12f9f792615c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how to produce olive oil.\nThe process consists of eight main steps, starting with harvesting the olives and concluding with delivery to the shops.\nInitially, the olives are gathered by raking them from the trees and then stored in a large vat for 2 to 3 days. Following this, they undergo a cleaning process using cool water to eliminate soil and dirt. Subsequently, the olives are placed on a conveyor belt to be crushed into olive paste by three hammers, with the stones being separated and transferred to a container.\nThe fifth step involves pressing and sorting. During this stage, the olive paste is transported through a lengthy pipe before reaching a specialized machine that is utilized to extract the oil. The oil is then filtered to remove impurities. Once the sorting is finished, the resulting oil is directed into a centrifuge, where it is spun at a sufficient speed to separate into water and oil before being transferred into bottles. The process concludes with the transportation of these oil bottles to shops via trucks, where they are then sold and consumed.",
+  "word_count": 185,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "A well-structured and informative summary that accurately describes the process. Minor details are omitted, but the overall understanding of the process is clear.",
+    "coherence": "The report flows smoothly and logically, with clear transitions between steps. Paragraphing is well-managed, enhancing readability.",
+    "lexical": "A good range of vocabulary is used accurately and appropriately. Some terms could be more precise, but the overall lexical choice is effective.",
+    "grammar": "Virtually error-free grammar and punctuation. The report demonstrates a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

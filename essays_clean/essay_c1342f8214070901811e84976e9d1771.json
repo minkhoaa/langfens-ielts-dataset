@@ -1,0 +1,21 @@
+{
+  "id": "9151cce5-309c-4690-9c19-aaf7e20abc4f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10938 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Bar chart illustrates the percentage of renewable power with the total energy production in four countries in 2000, 2004 and 2007. Overall, across the years, renewable resources in Norway experienced a significant increase, while Australia saw the lowest proportion of it.\nIn 2000, the renewable sources in Norway stood at 60%, before rising to around 64% after 4 years and reached the 2007 peak of 80%. Similarly, Iceland was the second country, having highest energy supplement with around 50% in 2000. Having gone up to just under the 60% by 2004, it started to decrease by approximately 5%.\nIn contrast, Australia and Germany had the lower levels of renewable resources throughout the period. Renewable power of Australia was roughly 9%. After 7 years, it returned to the same proportion with reaching 10% in 2004. Renewable sources in Germany saw very small increase between around 10% and 17% throughout the given period.",
+  "word_count": 151,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the figures. The report also misses some key details about the trends in Germany and Australia.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of information and the use of transitions. The grammar errors also affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language and repetition.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

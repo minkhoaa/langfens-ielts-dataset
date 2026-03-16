@@ -1,0 +1,16 @@
+{
+  "id": "0006d68e-c97f-48be-a0e9-1047c08b47dc",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1065 from karanzrk/ielts",
+  "essay_text": "The given graph shows the level of acidity in the mouth from consuming food that contains fruit or cane sugar and honey.\nTo start with, if we take a look at honey-consistent food, we will notice that the acid level increases within the first 5 minutes. After that, the level of acidity remains at the rate of less than 5 pH, and, then goes down to a normal level. So, it is unlikely tooth decay to occur within such a short period of time.\nRegarding fruit and cane sugar-consistent food, it is quite noticeable that the acidity level increases dramatically at a level of less than 5.5 pH and 4.5 pH, respectively. However, the main difference between fruit and cane sugar is that the acid level of fruit sugar decreases within a bit more than 15 minutes. In contrast to it, the acid level of cane sugar goes down to a normal level within more than 25 minutes, which is more likely to get tooth decay.",
+  "word_count": 166,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

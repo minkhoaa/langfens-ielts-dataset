@@ -1,0 +1,21 @@
+{
+  "id": "2c17d65b-26fb-494f-a251-f3046bffbfb7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #799 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares how much carbon dioxide was emitted per capita among four countries (United Kingdom, Sweden, Italy, and Portugal) over 40 years. Overall, half of the countries depict an increasing trend while the other half demonstrate the opposite.\nFirstly, a rise in carbon dioxide emissions was seen in Italy and Portugal, with a higher degree of increment was evident in the latter nation. From 1967, the carbon dioxide emissions in Portugal started to rise linearly from 1 metric tonne person to 3.5 metric tonnes per head in 1987, then steeply to 4.5 metric tonnes per person in 1997, a figure that was quadrupled of the beginning of the period. There was only marginal changes in 2007. In comparison, emissions in Italy climbed rapidly from 4 metric tonnes to slightly over 6 metric tonnes during the first ten year. After that, it increased slowly to 7.5 metric tonnes in 1997 and remained the same until 2007.\nConversely, United Kingdom had consistently oversaw a slow decline in the emission of this greenhouse gas, from 11 metric tonnes in 1967 to 9 metric tonnes per capita in 2007. However, it remained as the country which emitted highest amount of this gas at the end of the studied period. Meanwhile, in Sweden, although there was rapid rise from 9 metric tonnes to more than 10 metric tonnes during the initial ten years, it then declined steeply to 7 metric tonnes in the next decade and took up a slower declination until 5.5 metric tonnes in 2007, making it the country with lowest emissions in 2007 alongside Portugal.",
+  "word_count": 265,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the description of the trends, and the comparison of the countries' emissions could be more concise.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are some instances of awkward phrasing and repetition that affect the overall cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary and generally accurate word choices. However, there are some instances of awkward or inaccurate language use that detract from the overall lexical resource.",
+    "grammar": "The report exhibits a variety of sentence structures and generally accurate grammar usage. However, there are some errors in verb tense consistency and awkward phrasing that affect the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

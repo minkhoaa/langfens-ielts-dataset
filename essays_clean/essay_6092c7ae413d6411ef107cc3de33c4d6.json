@@ -1,0 +1,21 @@
+{
+  "id": "9b5ab3fd-307d-4d06-866d-a22cddd2ac72",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5785 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of books read by males and females at Burnaby Public Library over a 4-year period ending in 2014.\nOverall, both men and women showed an upward trend in the number of books read throughout the period. Although women read more books than men at the beginning of the period, their numbers fell to below the level of men by the end of the period.\nAs the graph shows, the number of books read by men started at approximately 20,000 in 2011, followed by a small increase to around 24,000 in 2012. The figure then rose rapidly to about 30,000 in 2013 and continued to increase steadily until the end of the period, reaching approximately 33,000 in 2014.\nOn the other hand, the number of books read by women was just under 60,000 at the beginning of the period and experienced a slight increase to around 68,000 in 2012. This figure continued to rise until it reached around 70,000 in 2013. Finally, it fell gradually until it reached approximately 68,000 by the end of the period",
+  "word_count": 181,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the numbers. The report also misses some key details about the trends.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

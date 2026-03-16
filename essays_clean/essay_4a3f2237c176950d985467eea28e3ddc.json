@@ -1,0 +1,21 @@
+{
+  "id": "7b8860ee-bd05-436c-95a6-e731a9e396b8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4508 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provided depicts the information regarding of the relative contributions of the agricultural, industrial, and service sector to India’s gross domestic product (GDP) between 1960 and 2000.\nIn general, the significance of the agriculture declined steadily throughout the period, while the industry, on the other hand, saw a stable increase. Despite this, a different pattern emerged for the services, which experienced a modest climb from 1960 to 1980 but then plateaued for the subsequent 20 years.\nThe agricultural sector accounted for the largest proportion of the India’s economy in 1960, which underwent a dramatic decrease, nosediving from over 60% to just more than one-tenth during the observed 5 decades. In comparison, the service one rocketed from below 20% in 1960 to around 23% in 1970 and approximately 45% in 1990. Eventually, it matched the high point that the agriculture reached at the beginning, reflecting the reversal of the dominant trend in 2000.\nLooking at the Industry in more detail, it sustained its share of India’s wealth from 1960 onwards. After the slight rise from about 16% to roughly 28%, the industrial sector remained stable for the following 20 years, maintaining a constant proportion of the overall GDP.",
+  "word_count": 199,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed analysis of the sector contributions to India's GDP from 1960 to 2000, addressing the main trends observed in the bar chart. However, there are some inaccuracies and omissions in the data presented, such as the specific percentage values for each sector in the different years.",
+    "coherence": "The report is well-structured with clear paragraphs discussing each sector's contribution over time. The ideas are logically connected, and transitions between sentences and paragraphs are smooth. However, there are a few instances where the information could be more cohesive and accurate.",
+    "lexical": "The report demonstrates a good range of vocabulary, and the use of academic language is mostly appropriate. There is evidence of varied vocabulary and some attempt at less common terms. However, there are a few inaccuracies and awkward phrases that slightly affect the overall lexical resource.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly accurate, with only minor errors in punctuation and word choice. Some complex structures are used to convey the analysis effectively."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

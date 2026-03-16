@@ -1,0 +1,21 @@
+{
+  "id": "8492c346-960a-40ea-b2ec-7f78ddf10afa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6686 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about the proportion of GDP that the government spends on health, education, and road and railway infrastructure between 2000 and 2025 in a specific country.\nOverall, in 2000, education had the highest expenditure rate among these sectors, while health and road and railway spending were the lowest. By 2025, health had become the main sector for GDP spending, while both education and road infrastructure experienced a significant decrease in their proportions.\nRegarding education, the proportion of government spending witnessed a slight decline, falling from around 5% in 2000 to just above 4% in 2025, despite a gradual increase at the beginning of the period.\nIn contrast, health saw the highest investment from the government, with a gradual increase in spending from around 4% to 7% over the 25 years.\nAs for road and railway spending, there was a minimal decline, fluctuating from around 4% in 2000 to approximately 3.5% in 2025.",
+  "word_count": 156,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, it misses some key details and makes a few inaccuracies.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

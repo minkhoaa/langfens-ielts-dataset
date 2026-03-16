@@ -1,0 +1,21 @@
+{
+  "id": "01cb795c-7546-4671-a462-543c5005aca2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4836 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the population data for four different countries in 2003, along with projections for 2025 and 2050. Overall, we can see that Indonesia had the largest population in 2003 and is also predicted to have the largest population in 2025 and 2050.\nIn 2003, the country with the smallest population was Argentina, with only 34 million people, while Italy and the Republic of Korea had populations of 48 million and 54 million, respectively. However, by 2025, all countries are expected to see an increase in population, except for Italy, which is predicted to decrease to 47 million. The populations of Argentina, Indonesia, and the Republic of Korea are projected to rise to 48 million, 274 million, and 52 million, respectively.\nBy 2050, both Argentina and Indonesia are predicted to reach populations of 62 million and 312 million, respectively. In contrast, Italy’s population is forecasted to decrease to 45 million, while the population of the Republic of Korea is expected to remain stable.",
+  "word_count": 164,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the data, accurately highlighting the main trends and making relevant comparisons. All aspects of the task are fulfilled.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and the use of cohesive devices create a seamless reading experience.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the report.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is grammatically impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

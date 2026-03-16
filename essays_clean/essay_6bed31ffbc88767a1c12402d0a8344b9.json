@@ -1,0 +1,21 @@
+{
+  "id": "af65efe1-1000-4f9a-bf0d-e270a4fa4daf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of how to pu’erh tea is made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram demonstrates the process of preparing Pu-erh ripe and raw tea.\nOverall, it is a liner process consists of 5 main stages: frying, drying, fermenting, aging and compression.\nThe first step is to fry the harvested tea leaves in a pot which inactivates the enzymes of the tea leaves. After frying, it is rolled to put it under the sun for drying. Dried leaves then either become ripe tea or vintage raw tea. Preparation of ripe Pu-erh tea involves fermenting in a hollow container the raw tea, while raw tea preparation involves aging by sorage.\nTo achieve high quality Pu-erh ripe tea, dried leaves set free. Then go through fermentation process by mold to make them ripe. The ripe tea set free again which then compressed. However, to make vintage raw tea the loose raw tea undergoes compression and stored to age so that vintage Pu-erh raw tea is ready to drink.",
+  "word_count": 154,
+  "band_overall": 5.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the process of making Pu-erh raw tea and ripe tea. However, there are some inaccuracies and omissions in the description of the stages.",
+    "coherence": "The report is generally coherent and easy to follow. However, there are some issues with paragraphing and some ideas are not logically connected.",
+    "lexical": "There is a good range of vocabulary used, but there are inaccuracies and awkward phrasings throughout the report.",
+    "grammar": "While a variety of grammatical structures are attempted, there are several errors in sentence structure, verb tense, and agreement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

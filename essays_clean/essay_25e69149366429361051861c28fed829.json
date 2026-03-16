@@ -1,0 +1,21 @@
+{
+  "id": "107ee47b-7077-4caf-9fcf-35e17a34fd1a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1706 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the changes in the recycling rates of paper & cardboard, glass containers, aluminum cans, and plastics in a specific country from 1982 to 2010.\nOverall, paper & cardboard consistently had the highest recycling rate throughout the period, followed by glass containers, aluminum cans, and plastics, which had the lowest rate.\nPaper & cardboard exhibited a relatively stable upward trend over the years, starting at around 60% in 1982 and reaching nearly 80% by 2010. Glass containers, on the other hand, saw a substantial increase from slightly above 40% in 1982 to approximately 70% in 2010.\nIn contrast, the recycling rates of aluminum cans and plastics showed distinct patterns. Aluminum cans experienced a steady rise from 5% in 1982 to 55% in 2010, marking a significant increase. On the contrary, plastics had the lowest rate among the materials, fluctuating between 0-10% over the period with no clear upward trend.",
+  "word_count": 152,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the graph, making relevant comparisons between the recycling rates of different materials over the specified period.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are effectively used to guide the reader through the comparisons and trends in recycling rates.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the trends in recycling rates. The report demonstrates precise vocabulary and sophisticated control of lexical features.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. Punctuation and grammar are consistently correct, enhancing the overall clarity of the response."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

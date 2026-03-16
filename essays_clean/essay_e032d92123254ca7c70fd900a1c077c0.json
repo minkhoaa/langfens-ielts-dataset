@@ -1,0 +1,21 @@
+{
+  "id": "cac8e22e-512d-4435-89d9-0a34c5a77ea8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10411 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of car ownership among households in a European country from 1971 to 2001, showing trends for households with no car, one car, and two cars.\nOverall, the percentage of households with no car was the highest in 1971 but steadily declined over the period. In contrast, households with one car saw a consistent upward trend, while those with two cars, though initially lower, surpassed households with no car by the end of the period.\nIn 1971, approximately 49% of households owned no car, while 35% owned one car, and only 18% owned two cars. By 1981, the percentage of households with no car had decreased by 7% to around 42%, while those with one car also saw a slight decline to 32%. However, households with two cars saw an increase to 29%.\nBy 1991, households with no car continued to decline, reaching around 30%, while one-car households rose to 45%. By the end of the period, in 2001, households with two cars had surpassed those with no car, reaching 31%, while the percentage of households with one car grew significantly to 42%.\nIn summary, the trend shows a decline in car-less households, while single and two-car households increased, with two-car households eventually exceeding those without a vehicle.",
+  "word_count": 213,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by clearly describing the main trends shown in the bar chart. Minor inaccuracies in data interpretation do not detract from the overall strong response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical progression of ideas and the use of cohesive devices create a seamless flow of information.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. While sophisticated, a few more precise terms could elevate the lexical range further.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar and punctuation are impeccable throughout the report. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

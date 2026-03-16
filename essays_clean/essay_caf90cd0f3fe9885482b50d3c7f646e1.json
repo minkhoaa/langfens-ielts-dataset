@@ -1,0 +1,21 @@
+{
+  "id": "8a847fec-f9a4-457f-9eae-f87d81f00d63",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11115 from hai2131/IELTS-essays-task-1",
+  "essay_text": "“The line chart illustrates the percentages of four different materials: paper & cardboard, glass containers, aluminum cans, and plastics that were recycled between 1982 and 2010 in a certain nation.\nIn general, there was a marked upward trend in the figure of aluminum cans, while the percentages of paper & cardboard and glass containers fluctuated unstably. The number of plastics showed a slight increasing trend.\nAs for the period from 1982 to 1986, the figure of paper & cardboard rose sharply from 65% to 70%. On the other hand, the number fell from 50% to 45% in glass containers. From 1986 to 1990, glass containers then decreased again, from 45% to 40%. In the same way, the percentage of paper & cardboard also declined accordingly. From 1990 to 1994, the figures for paper & cardboard and glass containers both increased sequentially from 65% to 80% and from 40% to 50%, respectively. Similarly, there was a climb from 1994 to 2010 in glass containers, from 50% to 60%. In contrast, there was a drop in paper & cardboard from 80% to 70%.\nRegarding other materials, the number of aluminum cans grew over 16 years, from 5% to 25%. From 2002 to 2010, there was growth again and had reached a peak of approximately 45% by 2010. In plastics, there was a fluctuation from 3% to 9% between 1990 and 2010.”",
+  "word_count": 229,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the graph, highlighting the trends of the four materials over time. However, there are some inaccuracies and omissions in the data reported, affecting the overall accuracy.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, and the information is presented in a structured manner. However, there are some instances where the information could be more cohesive, and there are minor issues with paragraphing.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in word choice, and some terms could be more precisely used in the context of the data presented.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. However, there are some errors in verb tense consistency, subject-verb agreement, and sentence construction that impact the overall clarity and accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

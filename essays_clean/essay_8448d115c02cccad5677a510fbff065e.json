@@ -1,0 +1,21 @@
+{
+  "id": "673b5200-956d-4c03-a129-8b2ef92356df",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The illustration depicts the production of electricity through the utilization of geothermal energy.\nThe 5 steps process of generating electricity in a geothermal power plant begins with pumping cool water down to the injection well and ends with electricity being supplied to transmission lines.\nFirst, water at a cold temperature is pumped under the ground up to 4.5 kilometres to the injection well. The well, then, injects water into the geothermal region consisting of hot boulders resulting in heated water due to the process of heat transfer. The hot water is further passed to the well of production.\nAt stage four(4), heated water is taken from the production well and placed into the condenser. The condenser condenses the water heated via the rocks and the steam remaining enters the turbine. The propeller of the turbine rotates due to the steam, which in turn rotates the shaft of the generator, producing current. Finally, produced current is supplied to households and industries.",
+  "word_count": 160,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of generating electricity using geothermal energy. However, there are some inaccuracies and omissions in the report, such as not mentioning the water being pumped back down to complete the cycle.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. Paragraphing is appropriately used to separate different stages of the process. Some minor issues with cohesion could be improved by using more linking devices.",
+    "lexical": "There is a good range of vocabulary used to describe the process, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence construction is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

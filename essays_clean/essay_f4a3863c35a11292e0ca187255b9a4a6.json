@@ -1,0 +1,21 @@
+{
+  "id": "9f8c7e6e-1e56-4912-b492-6a8e9fdaf61d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #433 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph delineates the production levels of the main fuels in the UK between 1981 to 2000.\nOverall, it can be noted that majority of the fuel production was of petroleum over two decades. Coal was at a decent production rate at the starting, but plummeted over the period. On the other hand, natural gas commenced at a lower pace but reflected a constant and positive growth.\nIn 1981, petroleum production was highest ranging at just below 100 million tonnes, followed by coal at 80 million tonnes and natural gas at lowest around 40 million tonnes. Moving forward, in 1986, petroleum increased and reached 140 million tonnes of production, similarly as small bump can be noticed in natural gas production taking it just over 40 million tonnes.\nWhereas, an eccentric dearth can be seen in coal production just before 1986, where it dropped below 40 million tonnes and revived back to 60 million tonnes in 1986. In 1991, a major dump can be seen in petroleum production as it went to 100 million tonnes.\nIn 2000, petroleum and natural gas were on a positive growth trend, while coal showed a continuous decline.",
+  "word_count": 194,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the trends in fuel production over the specified period. However, some specific data points could have been included to enhance the summary further.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. The use of transition words could be improved to enhance the overall cohesion.",
+    "lexical": "The vocabulary used is fairly varied and attempts to describe the trends in fuel production. However, there is room for improvement in terms of more precise and sophisticated word choices.",
+    "grammar": "There is a mix of simple and complex sentence structures used throughout the report. Some grammatical errors and awkward phrasings are present, affecting the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

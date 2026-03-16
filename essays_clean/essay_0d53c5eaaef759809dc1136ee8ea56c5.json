@@ -1,0 +1,21 @@
+{
+  "id": "4f56d559-1ead-4cbf-89d6-317d7df254e1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The pie chart displays two kinds of information about Australian households, the first shows energy usage in various forms, and the second points out the greenhouse emissions.\nOverall, among the 6 items, heating contributes the most to energy use, and water heating releases more gas emissions in comparison to others. However, cooling shares almost the same percentage in both charts.\nThe first chart illustrates a difference of 12% in between water heating and heating usage at 30 % and 42%. Other applications uses only 15%. Among the other three, refrigeration holds 7%, whereas cooling and lighting energy use are below 5%.\nThe greenhouse gas emissions by heating and refrigeration are between 15% to 14%. The result from water heating emissions is the close to highest at 32% and second is the other appliances at 28%. Though the lighting usage is only 4% but the emissions is almost double at 8%.",
+  "word_count": 150,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the charts. However, there are a few minor inaccuracies and omissions.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing. Some improvements can be made in linking ideas more smoothly.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

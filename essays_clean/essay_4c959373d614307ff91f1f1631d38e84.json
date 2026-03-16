@@ -1,0 +1,21 @@
+{
+  "id": "f0e0763c-5d65-498a-9df1-71f7fed848ff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1554 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables present data on sales of bananas and coffee by a company labeled Fairtrade in five European countries between 1999 and 2004.\nOverall, it can be seen that the number of coffee sales increased dramatically, while the number of banana sales dropped significantly in some countries.\nMoving on to a more detailed analysis, the number of coffees sold in the UK in 2004 was approximately ten times higher than its respective sales number in 1999, while the same trend was witnessed in Switzerland, where sales rose from 3 to 6. Next, the sales rate for Denmark and Sweden increased by 0.2 million euros between 1999 and 2004.\nThe income from selling bananas dropped to half in Denmark it fell from 2 to 0.9 in 2004 in comparison to 1999. Switzerland had a high sales number, which accounted for 47 in 2004. The UK also had significant growth in their figures, which went from 1 to 5.5. In contrast, Denmark experienced a dramatic fall from 2 to 0.9.",
+  "word_count": 168,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by including more specific details about the changes in sales for each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be improved by using more precise and sophisticated language.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

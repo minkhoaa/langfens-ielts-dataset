@@ -1,0 +1,21 @@
+{
+  "id": "f3c7fdde-eb77-4e47-96fd-a9e480b4dfe6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The maps compare two tunnel construction projects in terms of time, money spent, and their depth, length, and capacity.\nOverall, both tunnels were constructed over a long period, with the second tunnel taking less time despite its complexity. It is also noteworthy that there is a significant price disparity between the two.\nThe first tunnel was constructed between 1986 and 1998, located below sea level, beneath a bridge. It took 12 years to build and cost 555 million dollars. Other significant figures include a depth of 1.5 meters, a length of 2.2 kilometers, and a capacity for 2 cars.\nIn contrast, the second tunnel is considerably more complex than the first. It was constructed in just 4 years, from 2002 to 2006, at a staggering cost of 1.1 billion dollars, which is twice the expense of the first tunnel. Located beneath a busy road, this tunnel reaches a depth of 2.5 meters and a length of 3.6 kilometers. It is designed to accommodate 3 car lanes, with one lane facing backward and the other two facing forward.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The comparison is clear and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately.",
+    "grammar": "The grammar is flawless and a wide range of structures are used with complete accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

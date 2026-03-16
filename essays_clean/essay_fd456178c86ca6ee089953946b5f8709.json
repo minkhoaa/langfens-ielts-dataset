@@ -1,0 +1,21 @@
+{
+  "id": "0222e1da-5ace-4d9d-8742-97141fd47124",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the way in which plastic bottles are recycled.\nOverall, the mechanism comprises a total of nine distinct phases as depicted in the picture, commencing with the collection of bottles and ending with the production of end products.\nAt the first stage of this process, plastic bottles are collected by lorries, after people throw them in garbage cans. Then, in the recycling center, they are sorted by workers, and the good ones are separated. After this step has been completed, all the bottles are compressed into grand cube blocks, which subsequently pass through a crushing machine to transform into small pieces. During the next stage, the crushed material is washed and cleaned well.\nThe process continues with using clean crushed plastic to produce plastic pellets using a certain machine. After this, these pellets are heated and melted at a high temperature. Following this, raw material is formed and molded. Finally, the process ends with utilizing recycled plastic to manufacture new products.",
+  "word_count": 163,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the recycling process, covering the collection, sorting, processing, and manufacturing stages. However, there is a minor inaccuracy regarding the number of phases, as the report mentions nine distinct phases instead of the eight steps depicted in the diagram. Additionally, the comparison of relevant features is lacking.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some instances of repetition and wordiness that could be improved. Additionally, the use of cohesive devices to make comparisons where relevant is limited.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, with some attempt at less common words and phrases. However, there are instances of imprecise word choices and awkward expressions that affect the overall lexical resource. More sophisticated and precise vocabulary could be used to enhance the description of the recycling process.",
+    "grammar": "There is evidence of a variety of sentence structures and a good level of grammatical control throughout the report. However, there are some errors in sentence construction, verb tense consistency, and word form that impact the overall accuracy. Additionally, the punctuation could be more effectively used to enhance the clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cac37196-4eba-4c4e-94c5-ee459d8664bb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The diagram provided illustrates how bricks are produced for building purposes.\nFrom an overall perspective, it is evident that this process consists of seven consecutive steps, from the excavation of clay to the delivery of finished products.\nThe brick manufacturing process begins when the initial material, clay, is collected from clay-rich areas located just beneath the soil surface by a digger. Then loads of clay are sifted through a metal grid onto a roller to break down large chunks into smaller parts. Sand and water are introduced to create a homogeneous mixture. This mixture is then either shaped in molds or cut into brick-shaped pieces using a wire cutter. The freshly formed bricks are then subjected to a drying process in a drying oven, where they remain for a duration of 24 to 48 hours.\nSubsequently, the dried bricks proceed to the kiln where they undergo a controlled heating process. Initially, the temperature is raised to a moderate range between 200 and 980 degrees Celsius, followed by a high-temperature phase ranging from 870 to 1300 degrees Celsius. These temperature-treated bricks are allowed to cool gradually in a chamber for at least 48 hours and up to a maximum of 72 hours. Once the bricks have sufficiently cooled, they are ready for packaging and transportation to their designated destinations.",
+  "word_count": 218,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately and thoroughly addresses the task, providing a clear and comprehensive description of the brick manufacturing process.",
+    "coherence": "The report is extremely well-organized and easy to follow, with cohesive linking between sentences and paragraphs, and skillful use of transitional phrases.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the process, with accurate and natural control of lexical features.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with full flexibility and control, with accurate and appropriate use of punctuation throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0bab3601-3e30-4398-9420-3c8c4023ea25",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1870 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the number of people in five distinct activities at a social centre located in Melbourne, Australia over a period of 20 years.\nOverall, it is clear that the number of participants in film club and martial arts fluctuated throughout the years. Also, individuals that joined table tennis and musical performances increased, whilst amateur dramatics decreased.\nIn 2000, the number of people in amateur dramatics and table tennis were around 25 and 15 people, respectively. The people in amateur dramatics rose to a peak of 30 participants in 2005 before witnessing a dramatic decline to around 5 people in 2020. Conversely, in 2010, table tennis experienced a massive jump to approximately 55 people in the final period. Interestingly, both of the activities had the same figure of people in 2010, which was 20.\nSubsequently, musical performances started to have participants from 2005 onwards, rising to roughly 15 of them in the next 15-year period. Martial arts had minor fluctuation for the whole 20-year period, at between 30 to 35 participants. Similarly, film club was the most popular choice for people to join. It remained relatively stable at 65 participants for two decades, with just a slight drop to 60 people in 2010.",
+  "word_count": 205,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate or omitted. The report could be improved by including more specific data points and avoiding generalizations.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information difficult to follow.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

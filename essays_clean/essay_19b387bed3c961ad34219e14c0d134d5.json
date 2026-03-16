@@ -1,0 +1,21 @@
+{
+  "id": "df43f49f-7ec0-4b61-b0a7-b19723327e5c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8516 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the cost of bananas in four different countries for a period from 1994 to 2004. The countries include Japan, France, Germany and the USA.\nOverall, the price of bananas has a noticeable fluctuations in Japan, France and Germany whereas the cost in the USA remains approximately constant throughout the years except for a few deviations.\nTo begin with, the cost in Japan experienced a sudden increase in 1995 with a increment of 1 US dollar/kg followed by decline of 0.5 US dollars/kg in 2001, which got increased in the upcoming years. Meanwhile, the price in the USA followed a period of stability except for the initial increase in 1995.\nIn case of France and Germany, the price of banana followed a similar trend in fluctuations. There was a sudden downfall in price in 2000 and 2003 with 0.5 US dollars/kg and 1 US dollar/kg respectively in France, remaining constant for the rest of the period.",
+  "word_count": 159,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features are identified and reported, but there are some inaccuracies and omissions in the comparison of prices between the countries. The overview could be more detailed and accurate.",
+    "coherence": "The report is generally coherent and easy to follow. However, there are some issues with paragraphing and the flow of information. Some sentences are unclear or repetitive.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency and word choice. More attention to grammar accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dcc1c8b7-412c-4634-b93b-0e2cd5e1e227",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams depict a wind turbine for generating electricity power from wind strengths and its locations it is placed.\nLooking from an overall perspective, it readily appears that this wind turbine is a simple method to exploit harnessing renewable energy. However, the areas where wind turbines are installed, are related to its output energy.\nThe wind turbines can be divided into lower parts and upper parts. The lower parts are represented by a pole that is made of hard steel. On the top of the wind turbine, there are three blades connected to a generator, which is made of fiberglass or wood. When the wind blows through, it moves wind turbine blades and the generator linked to the blades produces 1.5 megawatts of electricity power. The wind sensor connecting to three blades alters the directions, and angle of the wind turbine and changes the rotation speed of its. The wind sensor is controlled by a computer that receives information from wind sensor adjustment blades.\nAccording to the diagrams, there are three potential locations where wind turbines can be installed. The wind turbine, on the top of the hill, where maximum wind strength blows through it. Meanwhile, the other wind turbine is placed near the coastline. However, it cannot generate electricity power as much as the one on the top of the hill. Owing to the fact that wind turbines are twisted by weaker wind strengths. Alternatively, the domestic wind turbine is located on the hill and can only produce 100 kilowatts of exploiting energy.",
+  "word_count": 254,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by describing the wind turbine and its optimal locations. However, it contains some inaccuracies and omissions regarding the details of the diagrams.",
+    "coherence": "The report demonstrates some coherence, but the flow of ideas could be improved. The organization and transitions between paragraphs could be more effective. Grammatical errors affect the overall coherence.",
+    "lexical": "The report uses a sufficient range of vocabulary, but some terms are not used with complete accuracy or precision. More precise and sophisticated vocabulary could enhance the report.",
+    "grammar": "The report contains grammatical errors that affect the clarity and fluency. Improving grammatical accuracy would significantly enhance the overall quality."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

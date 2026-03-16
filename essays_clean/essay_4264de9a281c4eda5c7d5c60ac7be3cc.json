@@ -1,0 +1,21 @@
+{
+  "id": "ab10fb5e-89f3-439d-b433-23ba8e44c54c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6301 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided chart illustrates the data on the proportion of residents in England giving money to volunteering in different age groups between 1990 and 2010.\nIt is obvious that the investment in charity in the age group from 26 to older than 65 witnessed a slight change during the period, except for the significant decrease in that statistic of people from 18 to 25 years old.\nIn 1990, over 15% of individuals in the age bracket of 18-25 gave their money for giving others a favor, while the proportion for the age range over 36 and lower than 50 years old reached a peak at 42%. These statistics of people in demographic cohort aged from 26 to 35 and over 65 were on par with over 30%, compared to that 35% for people who over 51 years old.\nFrom that time to 2010, both proportions of citizens in age range from 26 to 35 and 36 to 50 experienced a slight drop to lower than 25% and 35%, respectively. Moreover, this percentage for people those who invested in charity and younger than 25 declined marginally to around 6%. However, the opposite was true for those figures of demographic cohort aged from 51 to 65 and over than 65, which witnessed a slight rise to 40% and 35%, respectively.",
+  "word_count": 218,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the chart but there are some inaccuracies and deviations from the task description. The focus should have been on the percentage of British people giving money to charity by age range for the years 1990 and 2010.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas could be improved for better clarity and flow. Additionally, there are some awkward sentence structures that affect the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are grammatical errors throughout the report. More attention to grammar accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

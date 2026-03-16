@@ -1,0 +1,21 @@
+{
+  "id": "42d7b6c0-fd67-4216-a080-912eecffa8a7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9960 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The above-given bar graph depicts the oil production capacity estimation for different Gulf countries namely Iran, Iraq, Kuwait, Qatar, Saudi Arabia, and the UAE from 1990 to 2010.\nAll the Gulf countries except Qatar show an upward trend. Saudi Arabia’s oil production has always remained at the highest while Qatar’s oil production has remained at the lowest for two decades.\nSaudi Arabia shows exponential growth from 8 million barrels of oil produced per day in 1990 to almost 15 million in 2010 while countries like Iran, Iraq, and Kuwait show a gradual increase over the period from 3, 2, and 0.9 million respectively in 1990 to almost 4 million in 2010. It can be seen that the oil produced in the UAE has remained the same for a decade but rose to nearly 4 million by 2010.\nQatar as a country has always produced the least oil and has never exceeded 1 million barrels of oil production per day for two decades.",
+  "word_count": 162,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. However, there are a few grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few errors that affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

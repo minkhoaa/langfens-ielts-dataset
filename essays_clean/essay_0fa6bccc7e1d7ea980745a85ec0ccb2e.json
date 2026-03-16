@@ -1,0 +1,21 @@
+{
+  "id": "71cd22f3-3e22-4ab0-83d6-fdd8f79d4e9c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10267 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the proportions of teenagers using various communication methods among each other in a particular state in the US, from November 2006 to September 2009.\nOverall, communication preferences for text messages and phone calls showed an upward trend, while the usage of email declined. Face-to-face interactions experienced fluctuations over the three-year period.\nIn November 2006, just under 30% of teenagers communicated through text messaging. This figure rose by about 10% by November 2007, remaining below 40%. However, by the end of the observed period, the proportion surged to approximately 55%. In contrast, around 15% of teenagers used email at the beginning, and although this figure continued to rise through the following year, it dramatically declined, ultimately becoming the least popular communication method.\nThroughout the period, phone calls and face-to-face conversations remained relatively close in popularity. However, phone calls consistently increased, while face-to-face communication fluctuated by around 10%. By September 2009, both methods of communication had reached approximately 40%.",
+  "word_count": 161,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph, but there are some inaccuracies in the data. The report should be more precise in its description of the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4cf5f664-7da0-46de-bdd2-678f94af068d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided illustration depicts how sugar is produced from sugar canes.\nOverall, there is seven stages in the process, commencing with the cultivation of sugar canes and culminating with the drying and cooling of produced sugar.\nTo begin with, along 12-18 months, cultivated sugar canes are harvested both by individuals or by machineries. Afterwards, they move to special machine for crushing. Following this, it is placed in the machine and it is extracted juice from the sugar canes there. And then, produced juice progresses to limestone filter for purification phase.\nDelving into the details portrayed in the diagram, the purified juice goes to the evaporator and is heated up there for converting juice to syrup. In the subsequent stage, the centrifuge transaction is applied and sugar crystals are separated from the syrup. Finally, sugar is dried and cooled in a box and become ready to consuming directly by people or for using in foods.",
+  "word_count": 154,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the sugar production process are adequately covered, but there are some inaccuracies and omissions in the report. The comparisons between the stages could be more explicit.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Transition words could be used more effectively to improve the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the lexical resource score.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in sentence construction, verb tense consistency, and word choice. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

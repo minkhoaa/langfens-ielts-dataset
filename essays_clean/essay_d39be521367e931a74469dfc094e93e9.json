@@ -1,0 +1,21 @@
+{
+  "id": "0b10bf0f-d5a1-4cf0-a06f-2c955f0ec4ab",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the various stages involved in the preparation and distribution of processed fish.\nOverall, the process begins with the fish being caught and ends with the fish being sold at a shop after undergoing several procedures, including freezing, smoking, and distribution.\nThe first step of the process is when the fish are caught in a fishing net and transported to a port by boat. Upon arrival at the port, the fish are immediately frozen to preserve their freshness. After freezing, the fish are thawed in fresh water, preparing them for the next stage, which involves cutting them open.\nOnce the fish are cut, they are soaked in salt water mixed with yellow coloring to enhance their flavor and appearance. The next step is smoking, where the fish are placed in a smoker, which further processes and preserves them. After smoking, the fish are frozen again, this time at 0°C, and stored in a cold facility.\nIn the final stages, the fish are distributed to different locations using refrigerated trucks. Once the distribution is completed, the fish reach the fish shops, where they are sold to customers.",
+  "word_count": 188,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes all stages of the process. Minor inaccuracies are present but do not detract from the overall understanding of the process.",
+    "coherence": "The report is well-structured and easy to follow. The logical flow of information is excellent, and the use of cohesive devices is seamless.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. Minor repetitions are present, but the overall lexical range is impressive.",
+    "grammar": "The report demonstrates a good command of grammar, with minor errors that do not impede understanding. The range of grammatical structures could be further expanded."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e1660927-d12c-4cd2-8f94-b09fd2511f1e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6365 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The 3 pie charts illustrate the average consumption percentages of 3 potentially unhealthy nutrients, specifically in the USA. Overall, the 3 nutrients are sodium, saturated fat and added sugar. It is clear that, in the provided graphs, we can observe that both sodium and saturated fat are mostly consumed at dinner, while added sugar- as a snack.\nFirstly, in the first 2 pie diagrams, is shown that at dinner, sodium and saturated fat are mainly eaten by fellow USA citizens, the percentage levels being of 43% and 37%, respectively. However, as for added sugar, the percentages of meals at dinner consist half the ones for sodium(23%).\nRegarding the other meals of the day, breakfast shows a fairly similar percentage for all 3 of the nutrients, being under 20. For lunch, we have quite similar results in the cases of sodium and saturated fat, being just over one-fourth of the total percentage, whereas for added sugar it is slightly lower. The snack percentage is at peak for added sugar, with 42%, and, in contrast, really low for sodium and saturated fat.",
+  "word_count": 180,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the visual information and provides an overview of the data. However, there are some inaccuracies in the specific details, such as the mention of the USA and the interpretation of the snack percentage.",
+    "coherence": "The report is generally well-organized and coherent. There is a good use of paragraphing and the progression of ideas is clear. However, there are some issues with word choice and sentence structure that affect the overall cohesion.",
+    "lexical": "There is a range of vocabulary used, but some imprecise word choices and awkward phrasing affect the overall lexical resource. More precise and varied vocabulary could be used to better describe the data.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are some errors in grammar and punctuation. More accurate and varied use of grammar and punctuation would enhance the overall quality of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

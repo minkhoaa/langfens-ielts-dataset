@@ -1,0 +1,21 @@
+{
+  "id": "40083ffa-c532-482d-bc74-a8386b53988f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10762 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table depicts how many kilometers adults traveled by different modes of transport between 1977 and 2007. Overall, there was an increase in the total distance that people commuted by cars, trains, and taxis, with automobiles witnessing the most dramatic change, while the inverse trend was true for the remaining figures. In addition, cars were consistently the most commonly used vehicle, while bicycles and motorbikes were less popular.\nThe number of kilometers that people traveled by automobiles started at 3500 in 1977, followed by a considerable growth to 7100 by 2007, which made it the most favorable type of transport throughout the period. Similar changes, but to a lesser extent, can be seen in the figures for railways and taxis, which saw an increase from 900 and 200 to 1000 and 800 respectively.\nThe total distance that adults walked and traveled by buses was at 400 and 800 kilometers in 1977, after which it declined to 300 and 500. The figures for bikes and motorcycles were lower, at exactly 100, before slightly dropping to around 85 in the last year.",
+  "word_count": 180,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and comparisons. It accurately identifies the trends in car, train, and taxi usage, and the decline in walking, bus, bicycle, and motorcycle travel. However, it could be improved by explicitly stating the overall increase in total distance traveled.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. The use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a good range of vocabulary, including appropriate synonyms and collocations. The language is generally accurate and precise.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with accuracy and fluency. The punctuation is correct and contributes to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

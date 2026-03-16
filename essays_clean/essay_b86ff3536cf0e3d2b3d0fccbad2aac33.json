@@ -1,0 +1,21 @@
+{
+  "id": "782f7a27-9492-490b-a5f9-f0b4d158b1bb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the percentages of Australian exports with four different countries – Japan, the US, China and India – between 1990 and 2012.\nOverall, the export rate between Australia and China rose steadily, contrary to that between Australia and the other countries. Also, it is clear from the graph that India and the USA were the countries with which Australia exported the least.\nExports with China were the only percentage that improved over the years and never decreased. It was the second country for exports in 1990, with a rate of about 2%. The market with that country grew slowly until 2000, when it reached 5%, and then rose steadily to slightly more than 10% in 2005, before climbing to 25% in 2010. Finally, the figure shows an upward trend until 2012, when it exceeded 25%, becoming the first country for Australian exports. Japan was the first country in the early years. Indeed, the export rate was roughly 25% in 1990, but then it followed a downward trend in the following years. In 1995, the percentage fell to exactly 20%. Then, there was a slow decrease until 2000, when it was less than 20%. Between 2000 and 2005, there was a plateau before the figure slightly decreased again to a little more than 15%. Finally, the rate remained unchanged until 2012.\nRegarding the export rate with India, it was the country with which Australia traded the least. As a confirmation, the figure remained unchanged at about 0% until 2000. After that period, it climbed to 5% in 2005 and peaked at roughly 7% in 2010, before decreasing to 5% in 2012. Concerning the market between Australia and the USA, the percentage was slightly more than 10% in 1990; then decreased to about 7% in 1995 and grew again to exceed 10% in 2000. Finally, this rate decreased steadily and reached 5% in 2010, and grew to less than 10% in 2012.",
+  "word_count": 323,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the data presented in the line graph, covering the percentages of Australian exports to Japan, the US, China, and India from 1990 to 2012. However, there are some inaccuracies and omissions in the data interpretation, such as incorrectly stating that India and the USA were the countries with which Australia exported the least, which is not supported by the graph.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs discussing each country's export percentages, and a conclusion summarizing the trends. There is a logical progression of ideas within and between paragraphs. However, there are some instances of repetition and awkward phrasing that slightly affect coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to exports and percentages. There is an attempt to use varied vocabulary throughout the report. However, there are some inaccuracies in word choice and a few awkward expressions that impact the overall lexical resource.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, contributing to a moderate range of grammatical structures. The majority of the sentences are grammatically correct, but there are instances of subject-verb agreement errors and awkward phrasing that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

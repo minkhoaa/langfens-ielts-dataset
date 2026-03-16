@@ -1,0 +1,21 @@
+{
+  "id": "d1dbd642-ad8e-424b-8846-606b42e99a65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4791 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The information below summarises the 5 proportions of fruit and vegetables consumed daily in the UK between 2001 and 2008.\nTo overview, there were 3 main groups targeted that include: Men, Women and Children. Throughout the period, the Men have shown a consistently grater consumption whereas, the Children having the least.\nGenerally, there was an increase in fruit and vegetable intake for Children, with an exception between 2001 to 2003 where it was the lowest overall and also seemed to remain a constant at just above 10%. The highest known value was around 25% reported in 2007.\nSimilarly, there was an almost steady consumption at above 15% for Females from the early stages till 2003. A gradual increase can be seen till 2006, where it was the recorded highest hovering below 30%, and then a slow decrease in 2008.\nThe same trend is followed by Men, however at a higher overall percentage where the lowest intake was 20% and the highest value exceeded 30%.",
+  "word_count": 164,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report generally addresses the task, but there are some minor inaccuracies and omissions. For example, the report states that the highest value for men was in 2007, but the chart shows it was in 2006. Additionally, the report could provide more detailed comparisons between the three groups.",
+    "coherence": "The report is generally easy to follow, but there are some minor issues with cohesion. For example, the transitions between paragraphs could be smoother, and some sentences could be more clearly linked to each other. Additionally, some sentences are a bit wordy and could be simplified.",
+    "lexical": "The report uses a range of vocabulary, but there are some minor errors and inaccuracies. For example, 'grater consumption' should be 'greater consumption', and 'hovering below 30%' is not a common way to express the idea. Additionally, some vocabulary is a bit simplistic, and more precise and nuanced language could be used.",
+    "grammar": "The report uses a range of sentence structures, but there are some minor errors and inaccuracies. For example, 'Throughout the period, the Men have shown a consistently grater consumption' should be 'Throughout the period, men have consistently shown a greater consumption'. Additionally, some sentences could be more concise and clear."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

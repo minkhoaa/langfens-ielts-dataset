@@ -1,0 +1,21 @@
+{
+  "id": "9b3ef219-7383-4f0c-ae31-1bf2110039b0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The diagram illustrates the process of handcrafting a violin.\nThe process consists of three main steps: Cutting, Pasting, and Assembling. The key material needed for making a violin is a fine and thin piece of wood.\nInitially, the thin wood piece is cut into two shapes – the front and back parts – using a saw to give them the shape of a violin. Then, a part of the front section is curved into an f-hole shape with a cutting tool. Subsequently, a bass bar is glued onto the front part of the violin. Meanwhile, unshaped rib strips are heated into a U-shape using a heating tool. The next step involves pasting the ribs, front part, and back part together using glue.\nFinally, the body of the violin, scroll, and neck are assembled. Additional parts are then affixed to the violin, it is varnished meticulously, and the violin is complete.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the main steps and key materials. It also makes some comparisons, such as between the front and back parts and the use of glue and heating tools. However, it could be more detailed in its description of the individual steps.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and the information flows smoothly. The use of cohesive devices is effective, but could be more varied.",
+    "lexical": "The report uses a good range of vocabulary, including some more specific terms related to violin making. The language is generally accurate and appropriate, but could be more sophisticated in places.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

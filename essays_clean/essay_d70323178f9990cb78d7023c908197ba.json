@@ -1,0 +1,21 @@
+{
+  "id": "52c4fe17-60ea-484d-8e61-1f54b18f507b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10342 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table illustrates data on age, average income per capita and population under poverty threshold in three different states in USA.\nOverall, California’s figures for average salary as well as those under poverty threshold are larger than those of Utah and Florida. Meanwhile, the percentage of people under 18 in Utah occupies the highest rate of the total, and the last category exhibits that Florida’s proportion is the greatest.\nRegarding California, its statistics on average payment of each citizen and individuals under poverty line are 23,000 and 16% respectively, while those of Florida are 22,000 and 17%, and Utah is the area with least indexes with 17,000 and under a tenth correspondingly.\nAs for the number of teenagers, Utah’s takes up the most at 28%, whereas others’ are around 17%. The remaining category is the elderly people, with a proportion of over a fifth in Florida, which is a tenth higher than that in California, and 15% larger than Utah’s.",
+  "word_count": 161,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately highlights key trends. There is a minor omission in the report, as it does not mention the percentage of people over 60 in Utah.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved, particularly in the third paragraph.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated choices. There are a few instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. These errors are not major, but they could be improved with careful editing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

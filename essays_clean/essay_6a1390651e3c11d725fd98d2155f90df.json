@@ -1,0 +1,21 @@
+{
+  "id": "41fa1ff1-18a7-4d23-a424-d79623931531",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the steps by which smoked fish is produced. Looking from an overall perspective, it is readily apparent that there are 3 main stages involved in the procedure of smoking fish, which begin with catching and transportation, followed by storage and processing, and finally further storage and distribution. Of particular note is the collaborative involvement of fishermen, boat operators, storage specialists, product processors, and suppliers to fish stores for retail.\nInitially, the process of salmon manufacturing commences with catching fish using nets. The raw fish is then transported by boat to a port where it is frozen for a while. The next stage starts with a thawing process for a not-ready fish in fresh water. From this point, thawed fish is sliced and put in salt water before adding some amount of yellow coloring. After this, the actual smoking takes place.\nFollowing these two stages, smoked fish are packaged in boxes and put into a larger container for freezing at zero degrees. Upon completion of the cooling process, they are grouped into cold storage bins. The final step is to distribute them by truck to shops to sell to consumers.",
+  "word_count": 192,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could benefit from more specific details about the stages involved in smoking the fish.",
+    "coherence": "The report is well-organized and easy to follow. The use of linking words and phrases helps to create a smooth flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and specific language in some areas.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

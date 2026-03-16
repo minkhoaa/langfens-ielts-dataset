@@ -1,0 +1,21 @@
+{
+  "id": "f525ce10-4cac-422b-816d-43cdcfdd8883",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7672 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the proportion of people in the UK consuming the recommended quantity of fruits and vegetables in three different years.\nOverall, women, men, and children showed slight fluctuations throughout the years, with women being in the lead, followed by men, then children.\nThe vegetable and fruit intake of women remains the highest compared to men, as it increased from 25% in 2002 to 32% in 2006 before it fell to 27% four years later. Similarly, men’s consumption was at 22% in the beginning, which rose to reach its peak at 28% in 2006 and then fell by 5% at the end of the period.\nChildren had the lowest proportion of the recommended daily amount of fruits and vegetables in 2002, with only 11%, approximately half the rate of grown-ups in the same year. Later, the rate climbed to 16% in 2006, before a slight decline to 14% in the final year.",
+  "word_count": 153,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately presents the main features of the chart and makes relevant comparisons. Minor details could be more precise.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a range of appropriate vocabulary, demonstrating good control of lexical features. More sophisticated vocabulary could be incorporated.",
+    "grammar": "While the grammar is mostly accurate, minor errors are present. Improving grammatical accuracy will enhance the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

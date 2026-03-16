@@ -1,0 +1,21 @@
+{
+  "id": "fd6d832a-fe7b-4d56-b09e-bd73025ad25b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10797 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The data provides that the information about the percentage share of five industries in Brazil’s economy over a 21-year period, along with a prediction for 2029. Overall, it can be clearly seen that the finance sector presented a steady increase throughout the period and is expected to be the leading industry in the economy in 2029, while the manufacturing industry had a steady decrease and is projected to account for the lowest share in 2029.\nIn 2009, the finance industry, which has the highest percentage throughout the period, made up approximately 32% of the Brazilian economy, and this figure rose up to around 36% in 2019. Finally, the industry likely to reach to roughly 42% of the economy in 2029. By contrast, the manufacturing was just over 20% in 2009, followed by a continue decline to 15% in 2019 and is anticipated to a significant drop in 2029, which is responsible for about 5%.\nThe percentage of food processing and oil, coal and gas experienced a similar fluctuation, which started at 10% and 25% in 2009, after that it grew gradually nearly 20% and 30% in 2019, before being forecasted to end the period at the figure which seem to be the same in 2009. Meanwhile the percentage of tourism have opposite changes, reducing from approximately 25% in 2009 to 20% in 2019 and having an prediction to remain stable in 2029.",
+  "word_count": 232,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a summary of the main features of the bar chart and makes relevant comparisons. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect percentages and inconsistent trends mentioned.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with pronoun reference and word choice that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and preposition usage that impact the accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "048b2fbc-a8d8-4530-8f3b-739afdade92c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10386 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph below illustrates the number of enquiries sent to the Tourist Information Office (TIO) in a single city from January to June in 2011.\nOverall, the number of enquiries in person and by telephone received by the TIO showed an upward trend, while the reverse was true for enquiries by letter or email. Remarkably, the figure for enquiries in person started at the lowest, then ended at the highest.\nLooking at the increasing categories, the number of enquiries in person, and by telephone stood at more than 400, and around 900 in January, respectively. The figure for enquiries in person increased to 800 in March then continued to grow significantly, to over 1300 in April, and ended at 1900. In addition, enquiries by telephone that TIO received stood at the highest in the first month, at 900, then it decreased slightly to 800 before rising to 1000 in February. After remaining stable in the next month, it rose noticeably to 1600 in the last four months.\nRegarding the decreasing category, the figure for enquiries received by letter or email was almost 800 in January, then it decreased slightly in the next two months, to more than 700. The number of enquiries received by this type by the TIO fell considerably to almost 400 in the next two months. Afterward, it remained unchanged in the last month.",
+  "word_count": 227,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main trends shown in the graph. While the description of the trends is largely correct, some minor inaccuracies in the data are present. A more precise representation of the data would improve the score.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sections. Minor improvements in paragraph structure could enhance the flow.",
+    "lexical": "The report uses a range of appropriate vocabulary to describe the data. While the vocabulary is generally accurate, more precise and sophisticated language could be used to enhance the overall impact. Some minor repetitions could be avoided.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, minor grammatical errors are present, as noted by the grammar checker. Improving grammatical accuracy would significantly enhance the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

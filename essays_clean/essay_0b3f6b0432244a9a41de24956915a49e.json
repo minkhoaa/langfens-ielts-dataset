@@ -1,0 +1,21 @@
+{
+  "id": "e9ca619a-884c-499d-a41f-6fac80fb4c20",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram gives information about the breakdown of steps that is taken to turn carbon dioxide into a biofuel-ethanol.\nOverall,the entire process contains three major phases,including the absorbability of energy from plants and trees,the treatment of its in multiple ways ,such as physical,chemical and biological ways and the final production.Ethanol is used as an alternative to fossil fuels to reduce pollution.\nTo begin with,growth of trees and plants neccessitate energy,including absorbing sunlight and carbon dioxide.A process called photosynthesis helps convert these two ingredients into energy.As they become mature,people collect them by using designated machinery before entering the multiple steps that turn it into the final form.The harvested product will undergo a pre-processing process,which breaks them down into strands of cellulose by crushing.After that,the cellulose strands with the help of chemicals are deconstructed into different sugars molecules.\nAfter the aforementioned physical and chemical treatment steps,these sugar molecules are then biologically processed.Microbes are added to convert sugar into ethanol,which in turn is used as a fuel to power vehicles with combustion engines such as cars,trucks ,planes.These vehicles burn up ethanol,releasing carbon dioxide as a waste into the atmosphere.The trees and plants,in turn,consume this as their food,and the cycle restarts",
+  "word_count": 197,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing and transportation.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The use of paragraphs is inconsistent and could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way. The vocabulary is not always precise or sophisticated.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The errors include incorrect verb tenses, articles, and prepositions."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

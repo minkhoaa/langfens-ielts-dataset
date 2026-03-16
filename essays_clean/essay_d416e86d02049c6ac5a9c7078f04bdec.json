@@ -1,0 +1,21 @@
+{
+  "id": "cbe3feaa-81b6-4a5f-9528-0c838fdf7fcb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9679 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram displays data in six different cities about the railway systems. Overall, London had the longest railway route out of all cities, and Tokyo showed the highest number of passengers.\nAccording to the graph, The longest and oldest underground railway route was built in London in 1863 with 775 million passengers per year. Meanwhile, Kyoto, which opened in 1981, had the shortest underground railway route with 11 kilometers thus it had the least amount of passengers, respectively 45 million. Constructed in 1927, the route in Tokyo was about 155 kilometers long, and 1927 million passengers rode it.\nMoving ahead, the underground railway in Paris was built in 1900 with 199 kilometers of route that occupied around 1191 million passengers per year. After 76 years, a 126-kilometer route was constructed in Washington DC with 144 million passengers that rode it per year. Lastly in 2001, 50 million passengers rode the 28 kilometers of railway route per year in Los Angeles.",
+  "word_count": 160,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview and covers the key information presented in the table. However, there are some inaccuracies in the data, such as stating Tokyo opened in 1927 (it opened in 1927) and mentioning Los Angeles as having the shortest route (Kyoto has the shortest route).",
+    "coherence": "The report is generally well-organized with a clear structure. There is a good use of paragraphing to separate information about each city. Some minor issues with cohesion, such as repetitive use of 'route' and 'passengers'.",
+    "lexical": "There is a good range of vocabulary used to describe the data. Some inaccuracies and awkward phrasings are present, such as 'occupied around' instead of 'carried' and 'rode it' which could be improved.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy and sentence structures would enhance the overall quality of writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "faf66aed-32cd-470f-bd65-a2f2cec3e6ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1701 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the recycling rates for four (4) materials: 1) paper and cardboard, 2) glass containers, 3) aluminum cans, and 4) plastics, for years 1982-2010.\nEvidently, the most recycled materials were paper and cardboard, ranging from 65-80%, with the highest rate in 1994. Although the rate was lowered to 70% in 2010, it remained as the highest recycling rate among all the other items.\nThe second most recycled items were glass containers, where there is a 50% recycling rate in 1982. From the graph, it can be a 10% increase can be observed in 2010, in contrast to the recycling rate’s fall to 40% in 1990.\nThere are no recorded data on 1982 for both aluminum cans and plastics. Aluminum cans started to be recycled in 1986, but there is a sharp increase to its recycling rate from 5% when it started to 45% in 2010. Plastics, on the other hand, show an almost 0% recycling rate in 1990, and there seems to be a slower growth in its recyclability over the years. In 2010, the recycling rate for plastics remained under 10%.\nIn conclusion, papers and cardboard were the most recycled materials, and plastics were the least recycled ones. It might be useful to conduct further studies to determine the impacts of such recycling rates.",
+  "word_count": 217,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the recycling rates of paper & cardboard, glass containers, aluminum cans, and plastics from 1982 to 2010 in the given country. The overview provided is clear and covers the main trends observed in the graph. However, there are minor inaccuracies in the data interpretation, such as stating glass containers had a 50% recycling rate in 1982, which is slightly higher than the actual data.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is appropriately managed, aiding the overall organization of the report. However, there are some instances where the flow could be improved for better clarity and smoother transitions between ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of terms related to recycling rates and materials. There is a good attempt at using varied vocabulary to describe the trends shown in the graph. Some minor errors in word choice and expression are present but do not hinder overall understanding.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly accurate and well-structured, contributing to the overall clarity of the response. Some minor errors in grammar and punctuation are noted but do not significantly impact understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

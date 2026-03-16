@@ -1,0 +1,21 @@
+{
+  "id": "73db83bf-391d-4ad2-93e6-9239e4270002",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The plans below show a public park when it first opened in 1920 and the samepark today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The two maps illustrate the changes made to Grange Park between 1920, when it was first opened, and today. Several notable developments have taken place, transforming the park into a more modern and versatile space.\nIn 1920, the park featured a stage for musicians in the center, surrounded by a fountain. Rose gardens were located in the corners of the park, with seating areas distributed around the perimeter. To the right, there was a glasshouse and a pond for water plants.\nIn contrast, today’s park has undergone significant modifications. The stage has been replaced by an amphitheater for concerts, while the fountain in the center has been removed and a large rose garden now occupies this space, surrounded by seating. The glasshouse has been replaced by a café, and the pond has been converted into a children’s play area. Additionally, a new water feature has been introduced in the bottom-right corner, and there is now an entrance to an underground car park near the Eldon Street entrance.\nIn summary, Grange Park has evolved from a traditional layout with a focus on floral displays and seating to a more diverse space with modern amenities such as an amphitheater, café, and play area.",
+  "word_count": 201,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared. The summary is concise and effective.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The comparisons are smoothly integrated, and the flow is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The language is natural and fluent.",
+    "grammar": "The grammar is impeccable. A wide range of structures is used accurately and flexibly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

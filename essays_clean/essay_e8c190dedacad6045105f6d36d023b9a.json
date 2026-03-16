@@ -1,0 +1,21 @@
+{
+  "id": "675c51a7-823d-49f3-90ff-24503af489be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #745 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the area of forests in various parts of the world in three different years. The table depicts this information in terms of millions of hectares.\nOverall, forested land declined over the years, with Europe and Asia being the only exception to this trend. While Africa and South America lost forests relatively quickly, North America and Oceania only lost a small margin of their forests, and in a much slower rate.\nAcross the years, the area of forests experienced a steady and constant decline in a majority of places. However, in Asia, the area of forests fluctuated slightly. In 1990, Asia had 576 million hectares of forests, which fell to 570 million hectares in 2000. It then proceeded to increase again and reach its peak in 2005, at 584 million hectares. Similarly, Europe also did not follow this trend, as it increased in forested land over the years. Europe had 989 million hectares in 1990, which grew to 998 million hectares in 2000, and then rose up 1001 million hectares in 2005.\nAcross this time span, South America experienced the fastest reduction in forests. South America lost 42 million hectares between 1990 and 2000, then decreased by another 22 million hectares from 2000 to 2005. Africa followed closely behind as the second fastest, with 749 million hectares in 1990, which significantly decreased to 709 and 691 million hectares in the years 2000 and 2005, respectively. Conversely, North America and Oceania only experienced a minimal decline, losing 3 and 2 million hectares across the years, respectively.",
+  "word_count": 257,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the data, including comparisons where relevant. It effectively highlights the overall trend of declining forested land, with specific details on the exceptions and the rate of change for each region.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences. The use of cohesive devices is seamless and contributes to the overall clarity of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The language is sophisticated and natural, with a good choice of synonyms and collocations.",
+    "grammar": "The report displays a wide range of grammatical structures, used with accuracy and flexibility. The grammar and punctuation are flawless, contributing to the overall clarity and fluency of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

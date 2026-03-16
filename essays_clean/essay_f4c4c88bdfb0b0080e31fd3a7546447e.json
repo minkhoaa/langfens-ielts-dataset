@@ -1,0 +1,21 @@
+{
+  "id": "8803047c-0ea5-461c-98f4-c325ff922004",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The process chart illustrates about the steps involved in the making of chocolate.\nOverall, there are total 10 steps. The proces starts with the growing of chocolate pods on the cacao tree and ends with the production of chocolate.\nAs per given information the chocolate is obtained from cacao tree, which is group in South America,Africa and Indonesia. Once the pods are ripe and red,after that ,the pods are harvested and white cocoa beans are removed.In the next stage, the beans are fermented.Thereafter, the beans are spread on a large tray so they can dry under the sun.\nDiscussing the remaining data, in the fifth step,the beans are placed in large sacks. Then, they are transported by train or lorry to be delivered at the factory. Further, the beans are roasted at a temperature of 350°C.Nextly, the bears are crushed in a round spinner to remove its outer shell. At last, the inner part of the beans is pressed in a pressing machine to produce the chocolate.",
+  "word_count": 167,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are covered, but some steps are not clearly summarized or omitted, such as the fermentation process and the transportation method to the factory.",
+    "coherence": "The report is somewhat coherent, but there are issues with cohesion. Some ideas are not logically ordered, and there are repetitions in the use of certain words.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and natural vocabulary could be used.",
+    "grammar": "While a range of grammatical structures is attempted, there are several errors in sentence structure, verb tense, and agreement. Punctuation errors are also present."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

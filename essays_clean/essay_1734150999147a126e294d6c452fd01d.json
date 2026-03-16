@@ -1,0 +1,21 @@
+{
+  "id": "c6e6cfd9-3f78-43af-85e4-c897588f01b1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The flowchart illustrates how aluminum is recycled. Overall, it is clear that there are 6 main steps in the process, starting with collecting aluminum cans and ending up with end products for public use.\nRegarding the first three steps, in the beginning, aluminum cans are collected from recycling trash bins. Afterward, gathered items are cleaned and sorted to determine which types can be reprocessed. This is followed by the shredding of recyclable cans into small pieces which are compressed into blocks. In the next stage, the blocks are heated in an industrial furnace at high temperatures to prepare for the next step.\nConcerning the rest of the procedure, after being heated, the metal is processed by a plate roller to produce metal sheets whose thickness ranges from 2.5 mm to 6 mm. Subsequently, these panels are transported to a recycling site for the production of finished products. Next, the whole process culminates in the products being sold in the market. Notably, the proportion of reprocessed aluminum items in the UK is significantly high, at 74%.",
+  "word_count": 175,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the recycling process are well summarized, but there are some minor inaccuracies and omissions. The comparisons are somewhat lacking, and some key details from the description are missing in the report.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. However, there are some instances where the connection between sentences could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a decent level of lexical resource. Some more precise and varied vocabulary could enhance the overall quality of the writing.",
+    "grammar": "A wide range of grammatical structures is used, and the majority of the sentences are grammatically correct. However, there are a few instances of awkward phrasing and minor errors that slightly affect the overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

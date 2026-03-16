@@ -1,0 +1,21 @@
+{
+  "id": "86e0d9ac-fae2-41d0-abda-c8c436e8414e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The given drawing illustrates how frozen fish pies are created in automatic process\nOverall, there are various stages revealed in the diagram, starting with the salmon and potatoes manufacture and finishing with dispatching end products\nAs clearly observed, at the first steps, raw potatoes are monthly transported to a factory before experienced a diverse process such as cleaning, peeling and slicing. These ingredients, then, are stored for next packaging step, after boiled and chilled under a high temperature.\nAccording to the diagram, fresh salmon are transferred every 12 hours through a truck. The second step required workers need to add lemon juice and salt to make sure that fish will taste well (tìm hiểu nguyên liệu tươi ngon). These salmons are put into the steam where they can be heated, which requires an amount of water and temperature. The process continues when their skins and bones are removed and inspected.\nThe next step is that peas and sauces are added to bags which are ready for wrapping and freezing with cooked salmons and potatoes. The diagram ends with the fully-cooled ingredients that are stored in boxes and ready for consumption",
+  "word_count": 190,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details about the final packaging and dispatching stages.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less clear.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

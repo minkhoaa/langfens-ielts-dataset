@@ -1,0 +1,21 @@
+{
+  "id": "286aae39-f6c6-4f4a-82ac-e4d1ea878097",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7755 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the changes in production, measured in million tonnes, of three key products in the forest industry of a European country over a 20-year period, from 1980 to 2000.\nTimber production began at 4 million tonnes in 1980, experiencing fluctuations throughout the years before plateauing at 5 million tonnes in 2000. After an initial decline to 3 million tonnes in 1985, timber production peaked at 6 million tonnes in 1990 before dropping again in 1995, ultimately maintaining a steady output in the following years.\nPulp production exhibited a more dramatic growth trajectory, starting at 2 million tonnes in 1980 and reaching 8 million tonnes in 2000. Despite a temporary dip in 1990, this sector witnessed a substantial increase of 4 million tonnes in just a decade.\nPaper production, meanwhile, remained the highest-output sector throughout the entire period, beginning at 8 million tonnes in 1980 and climbing steadily to 11 million tonnes in 2000. The only exception to this trend was a slight decrease in 1985, though paper production recovered swiftly and continued its ascent in subsequent years.\nIn summary, the European country’s forest industry experienced varying levels of growth and decline across the three product categories between 1980 and 2000. While timber production oscillated before stabilizing, pulp manufacturing demonstrated significant growth, and paper output remained robust and exhibited consistent expansion.",
+  "word_count": 224,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph, making relevant comparisons and highlighting the key trends and patterns in the data.",
+    "coherence": "The report is extremely well-organized and easy to follow, with cohesive linking between sentences and paragraphs that creates a clear and logical flow of information.",
+    "lexical": "The report showcases a wide range of vocabulary, using precise and sophisticated language to describe the data, with accurate and natural control of lexical features.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, used with full flexibility and control, and punctuation and grammar are used correctly and appropriately throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

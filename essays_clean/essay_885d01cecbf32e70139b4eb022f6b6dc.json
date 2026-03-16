@@ -1,0 +1,21 @@
+{
+  "id": "68b52a20-6c65-4fd1-a1c0-9a7fa4ff9c81",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3358 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the proportion of households who owned and rented accommodation in England and Wales from 1918 to 2011\nOverall,during the first half of the period ,the percentage of households in rented accommodation was higher than that of those owning their home .in contrast ,in the second half of the period ,the proportion of household in owned was higher than that of those renting their home\nIn 1918,the percentage of households in rented accommodation accounted for over 75%,triple than that of those in owned accommodation. The figure for rented dropped slightly from 75% to over 70% from 1918 to 1939.Moreover,the proportion of household in rented accommodation remain unchanged at over 70% from 1939 to 1953.In the next 18 years,this figure dropped significantly to 50%.By contrast ,the percentage of household in owned accommodation standing at under 25% at 1918,remaining stable at around 30% from 1939 to 1953 and the next 18 years this figure increased considerably at 50% equal to that of those in rented accommodation\nFrom 1971 to 2011 .the proportion of families owned continued rising and peaked at over 70% before dropping by 5% in 2011.In contrast ,the percentage of household rented accommodation felt quickly from 50% to over 30% before a small rose by 5%",
+  "word_count": 209,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the chart have been appropriately summarized, and relevant comparisons have been made. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "Overall, the report is coherent and cohesive. The information is presented in a structured manner with clear paragraphs. Some improvements can be made in maintaining consistency in tense usage.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates an attempt at using varied vocabulary. However, there are instances of awkward phrasing and inaccuracies.",
+    "grammar": "A wide range of grammatical structures has been attempted, but there are some errors in sentence structure, tense consistency, and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

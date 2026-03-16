@@ -1,0 +1,21 @@
+{
+  "id": "e95e5694-655a-47e8-88a6-42deff5fadf3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The plans below show a public park when it first opened in 1920 and the samepark today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The visual information comprises pictures depicting the Grange park development in the year 1920 compared to nowadays.\nOverall,it can be clearly seen that a park has been changed,the most noticeable being the increase in facilities,the elimination of seats,music podium,fountain and rose gardens.On the contrary,there has been the construction of large stage for concert and playground.\nIn 1920,in the south of the park,where Eldon street is located there was previously the rose garden,between two seats.On the other side of the park by the glasshouse and seats stood,while situated in the north east part of the park was rose cultivation and pond for pumping plants.The main facilities of the park located in the center were stage for music activities and a huge display called fountain.\nTurning to the present day map,it is obvious that the stage and fountain have all gone,being replaced by concert amphitheater and square rose gardens surrounded by seats.The glasshouse has become a decoration with water supply.Having been converted into a playground for children,the pond has now gone,while the rose garden has been removed to make a cafe.Although the two main entrances remain,new one has been built,next to the water feature which consists of vehicles park.",
+  "word_count": 197,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by comparing the Grange Park layout in 1920 to the present day. However, there are some inaccuracies and omissions in the description of the changes.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat confusing, and there are some abrupt shifts between past and present descriptions.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. More attention to sentence structure and accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

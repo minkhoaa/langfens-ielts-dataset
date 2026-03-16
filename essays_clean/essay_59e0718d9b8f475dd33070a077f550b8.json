@@ -1,0 +1,21 @@
+{
+  "id": "d80a062b-0560-4f04-988d-d22f34b5d311",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2850 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table delineates how many temporary employees migrated in four different countries namely Australia, New Zealand, the UK and the US, in 2003 and 2006.\nOverall, there was an ascending trajectory in all datasets, with the most drastic increase witnessed in the number of executives in the UK. In addition, that of the US had by far the highest throughout the period. Moreover, while the figure for New Zealand’s workers over 1,000 people in 2006 commanded the largest shares, that of the US stood at the most modest data.\nThe number of migrant workers in the US started at 577,000 persons in 2003, after which it saw a slight hike to 678,000 persons in the next three years. A similar change, but to a lesser extent, can be seen in that of Australia and the UK, which grew marginally from 152,000 to 219,000 persons and from 137,000 to 266,000 persons respectively. It is clear to note that the data for employees in New Zealand consistently had the most trivial number from 65,000 to 87,000 persons between 2002 and 2006.\nNo other figures were higher than the number of migrant workers over 1,000 people in New Zealand in 2006 with 21.1, which more doubled that in Australia, at 10.7. While 4.4 of migrant employees per 1,000 people worked in the UK, compared to only 2.3 of that in the US.",
+  "word_count": 229,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the table, highlighting the trends and making relevant comparisons. However, there are some inaccuracies in the data presented, such as mentioning 2002 instead of 2003 and some confusion in the comparison of the number of workers per 1,000 people.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and clarity in the comparisons made, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that slightly impact the lexical resource score.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence structure and verb tense consistency that affect the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

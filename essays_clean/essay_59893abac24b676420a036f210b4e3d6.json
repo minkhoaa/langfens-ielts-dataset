@@ -1,0 +1,21 @@
+{
+  "id": "036043c4-c5b3-4338-a4b7-fe0b73f046b4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The provided line graphs illustrate the number of mobile and landline subcriptions that were made across four different countries over a ten-year period, from 2005 to 2015.\nOverall, there are large differences in the number of people who choose these phone services in each country.\nIn the beginning, it is evident that the U.K had the highest amount of mobile phone subscriptions with over 100 subscriptors per hundred of people, then increase their numbers up to 120 people in 2007, before remaining stable throughout the whole period. The country also had the most fixed phone services. However, at the end of the period fell slightly and went approximitely from 58 to 52 people subscribed. The mobile phone services in Uruguay start at around 47 subscriptors per hundred of people, but experienced a significant growth surpassing the U.K in 2009, before finishing the period at around 150. As for the fixed lines in Uruguay stayed level with around 30 per houndred.\nThe number of subscriptions to fixed lines were quite low for India and Eritrea, with a start of 5 and 1 subscriptors, respectively. However, at the end of the period India gradually decreased and Eritrea experienced a slightly increase, finishing at similars levels. By contrast, the mobile phone services in India went up from 5 to around 80, while the figure of Eritrea remained constant.",
+  "word_count": 225,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a summary of the main features of the line graphs and makes relevant comparisons between the countries. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and linking ideas together.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors and inaccuracies that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

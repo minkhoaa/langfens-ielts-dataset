@@ -1,0 +1,21 @@
+{
+  "id": "03f2e579-13e0-4e0a-8bc4-2707701b145e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5617 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph provides data on U.S government’s expenditure on researching into five different categories, namely health, space, energy, general science and other fields over a period of 28 years since 1980. Overall, it is clear that health research received the most funding, and money for space as well as energy seemed to go upwards.\nFrom 1980 to 2004, U.S government spending on health was significantly high, starting with 6 billions and peaking at 22 billions dollars in 2004, leaving other categories far below with spending of less than 10 billions on each. Funding sources for energy research remained stable with 5 billions for a period of 12 years before reaching 7 billions in 1996 and dropped again. Meanwhile, space and general science shared roughly the same pattern with both received about 2 more billions by 2004.\nAfter 2004, despite being on top of funding priority, research on health saw a sharp decline of money by 6 billions dollars by 2008. Similarly, research on other fields also decreased and met up with general science at 5 billions dollars. Space and energy, in contrast, experienced a slight rise of money, recorded at 7 and nearly 10 billions respectively by the end of the period.",
+  "word_count": 203,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, the report should have included specific data from the graph, such as the actual expenditure amounts for each category over the years, to fully address the task.",
+    "coherence": "The report is generally well-organized and coherent, with clear progression of ideas. There is effective use of cohesive devices to link information. However, some minor lapses in coherence and cohesion are present, such as the abrupt transition between the periods before and after 2004.",
+    "lexical": "The vocabulary used is varied and generally accurate, demonstrating a good range of lexical resources. However, there are instances where more precise and sophisticated vocabulary could have been employed to enhance the report's quality.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of sentences are error-free. However, there are a few instances of grammatical errors and awkward phrasing that slightly affect the overall fluency and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

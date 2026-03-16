@@ -1,0 +1,21 @@
+{
+  "id": "7d72be5a-7c49-4b3d-b4f5-83127a32f757",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The table and charts below give information on the police budget for 2017 and 2018 in one area of Britain. The table shows where the money came from and the cgarts show how it was distributed.",
+  "essay_text": "The table and pie charts illustrate the police budget in the year 2017 and 2018 in one area of Britain. The table shows where the money came from while the pie charts display how the money was spent.\nOverall, it is noticeable that the main source of funds in both years (2017 and 2018) was the national government while, in terms of expenditure, salaries for officers and stuff consumed a large amount of money.\nIn 2017, the police had a total budget of £304.7 million which increased significantly to £318.6 million in 2018. The main source of this money was from the national government which rose slightly from £175.5million to £177.8 million. Of all the sources of funding, local taxes escalated from £91.2million to £102.3million while, other sources increased moderately with just half a million more than the previous year.\nMuch money was spent under salaries for officers and stuff although, the proportion dropped from 75% in 2017 to 69% in 2018. Expenditure on technology grew rapidly from 8% to 14% whereas, money spent on buildings and transport stabilized at 17% in both years.",
+  "word_count": 184,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well by summarizing the information provided in the table and pie charts. However, there are minor inaccuracies in the data, such as stating 'just half a million more' for the increase in 'Other sources' in 2018, which was actually 0.5m more. Additionally, the report could have provided more specific details from the charts.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing, as some information could have been better organized within separate paragraphs for each year or category.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some attempts at less common words and phrases. However, there are a few instances of repetition ('officers and stuff') and some inaccuracies in word choice ('escalated' could be replaced with 'increased').",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control. However, there are a few minor errors in punctuation and sentence structure that could be improved for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

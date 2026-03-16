@@ -1,0 +1,21 @@
+{
+  "id": "4d3105b9-84b4-4295-bf4d-aec47c8cc2f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10902 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate the proportion of water usage for three different purposes (industrial use, agricultural use, and domestic use) in six regions of the world: North America, South America, Europe, Africa, Central Asia, and South East Asia.\nOverall, water usage for agricultural purposes dominates in most of the regions, except for North America and Europe, where industrial use takes the lead. Africa and Central Asia have the highest percentages of water used for agriculture, accounting for 84% and 88% respectively. South East Asia also has a significant agricultural water usage at 81%.\nIn contrast, North America and Europe are more industrially inclined, with 48% and 53% of water used for industrial purposes respectively. South America, while primarily agricultural, shows a relatively higher proportion of domestic water use at 19%, compared to other regions.\nDomestic water use constitutes the smallest proportion of water usage across all regions, with percentages ranging from 7% in Central Asia to 19% in South America.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the main features and comparisons in the provided charts. All key aspects are covered accurately and effectively.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately, demonstrating excellent control of lexical features.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor inaccuracies are present but do not detract significantly from the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

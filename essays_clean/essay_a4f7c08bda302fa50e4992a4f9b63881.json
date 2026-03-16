@@ -1,0 +1,21 @@
+{
+  "id": "c0132662-d2ed-4ac7-afc9-ba57b905e7ba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided charts offer an overview in energy consumption and associated greenhouse gas emissions in an average Australian household.\nOverall, the majority of evergy consumed in the household was used for heating, followed by water heating, they are acounted for more than 70% fo the total energy use. In terms of greenhouse gas emissions, water heating and other appliances had a significant proportion, while heating had a much smaller percentage comparing to its share in energy consumption.\nLooking at the chart in energy use, heating is the largest consumer at 42%, followed by water heating at 30%. Other appliances contributed 15% of energy consumption, while refrigeration, lightning and cooling acounted for 7%, 4% and 2% respectively.\nIn greenhouse gas emissions chart, water heating had the largest share at 32%, followed closely by other appliances at 28%. heating and refrigeration had similar proportion in total greenhouse gas emissions, acounted for 15% and 14% respectively. Lightning and cooling had less impact to the emissions, constituted 8% and 3% respectively.",
+  "word_count": 167,
+  "band_overall": 6.5,
+  "band_task_response": 5.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the energy consumption and greenhouse gas emissions in an average Australian household. It effectively summarizes the main features and makes relevant comparisons. However, there are some minor lapses in content, such as inaccuracies in the percentages and a few missing details.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and comparisons are made effectively. Paragraphing is skillfully managed. However, there are a few instances where the use of cohesive devices could be improved for smoother transitions.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of flexibility and control in lexical features. However, there are a few instances where more sophisticated vocabulary could be used to enhance the overall lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally used correctly and appropriately throughout the report. However, there are a few minor errors in sentence structure and agreement that could be addressed for further improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

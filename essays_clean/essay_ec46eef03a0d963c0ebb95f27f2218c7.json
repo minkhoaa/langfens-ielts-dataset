@@ -1,0 +1,21 @@
+{
+  "id": "98346c42-f95a-4d90-a096-a9c5931884c9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The given diagram reveals the process of manufacturing instant noodles. Generally, there are eight steps in the whole process, that begin from storage silos and end up in labelling and sealing the product.\nIn the first stage, flour is taken from the storage silos ang transferred to the noodle facture by track. After that, the flour is going through mixer where the water and oil added. Then, the mixture passes through rollers where dough sheets are formed. As soon as the dough sheets are created, they are going through a machine which cuts it int strips. Following this, dough strips formed into noodles discs, where they are then cooked in oil and dried.\nIn the final steps, the instant noodles are put into cups, where vegetables and spices are added for flavor, then the cups are labelled and sealed. Once the whole process is completed, the product is ready to be delivered to shops and consumed.",
+  "word_count": 156,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details about the expiration dates and the different stages of drying.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, which affects the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

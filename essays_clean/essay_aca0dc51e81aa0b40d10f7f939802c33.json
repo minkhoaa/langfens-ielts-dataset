@@ -1,0 +1,21 @@
+{
+  "id": "f8306e37-7c22-4573-b8e3-98799249c617",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #33 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph displays Australian exports’ percentage with Japan, the US, China, and India, spanning from 1990 to 2012. From a brief observation, exports to Japan stood out among the others, having a drastic rise, and reached its highest percentage in 2012 from its initially low percentage in 1990.\nTo begin with, in 1990, Japan became Australia’s highest exporter with its exports reaching just above 26%. the US came second with 11%, while China and India were left behind with only 3% of exports. Entering 2000, exports to Japan plummeted to 18%, while the US remained at the same percentage after a drop to 8% in 1995. China, on the other hand, had a rise in its percentage to 5% while India’s exports didn’t suffer any fluctuation by stagnating at its low percentage of 3%.\nBut by 2010, exports to China skyrocketed, surpassing that of Japan’s, and kept on rising to its highest point of 28% in 2012. India also had its percentage rising before dropping to 5% in 2012. Japan and the US, on the other hand, had their percentages dropping to their lowest point of 16% and 5% respectively in 2010.\nWith how China’s percentage kept on rising, it won’t be a surprise if it becomes Australia’s highest exporter in the future. Japan, on the other hand, will possibly keep on having its percentage dropping, albeit steadily, in the future.",
+  "word_count": 233,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the data presented in the line graph. However, the report focuses more on the trends of the percentages rather than making comparisons between the countries. Additionally, the word count is below the minimum requirement of 150 words.",
+    "coherence": "The report is somewhat organized but lacks a clear structure for comparing the data between the countries. There are some issues with coherence and cohesion, as the flow of ideas could be improved for better clarity and logical progression.",
+    "lexical": "There is an attempt to use a variety of vocabulary throughout the report. However, some inaccuracies and repetitions are present. More sophisticated and precise vocabulary could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some errors in sentence construction and tense consistency that slightly affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

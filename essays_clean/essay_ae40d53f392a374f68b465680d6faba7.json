@@ -1,0 +1,21 @@
+{
+  "id": "d6a606a1-ff8b-4de5-8fbf-a4cdc41b9ea7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2678 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates data about workforce in silk production, in two countries, England and Wales, over a period of 50 years, starting from 1851.\nOverall, it is clear that during these 50 years the number of total employees in both countries decreased substantially and female workers contributed the highest workforce. Nevertheless, factories did not follow the same trend and despite having some minor fluctuations, between 1861 and 1901, their numbers increased significantly.\nIn 1851, the number of total employees was at its peak, amounting to 130,750, including 53964 men and 76786 women. Even though this year accounted for the largest workforce compared to other years, the number of factories was at the bottom, at 272 to be specific. However, ten years later, the amount of factories almost tripled, reaching 761, while the total employees number experienced a dramatic fall of over 20000 people.\nOver the next 40 years, the workforce was reduced significantly, reaching its bottom in 1901 at 38942 employees. In addition to this, factories witnessed small fluctuations, however they also were at their lowest in 1901, accounting for 623 factories, excluding the year of 1851.",
+  "word_count": 187,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data presented in the table, highlighting the trends in the number of employees and factories over the 50-year period. However, there are some inaccuracies and omissions in the specific data mentioned, such as incorrect figures for the number of employees and factories in certain years.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and relevance of the information provided, which affects the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and imprecise word choices that impact the overall lexical resource score.",
+    "grammar": "The report demonstrates a variety of grammatical structures and is generally accurate in terms of grammar and punctuation. However, there are some errors and awkward phrasings that affect the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9c197e5f-7b61-4e55-a8a0-63d20c06e2ed",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1873 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line chart depicts the number of attendees of various activities at a social center in Melbourne, Australia over a 20-year period, commencing from 2000.\nOverall, it is apparent that the figure for Film Club’s participants was the highest throughout the examined period. Another key feature is that the data for Amateur Dramatics was on the decrease, the opposite was true for Table Tennis and Musical Performances. Moreover,the film club and Martial Arts underwent the fluctuate\nFirstly, the participant numbers of the Film Club started with around 65 members in 2000, and then it experienced a slight decline to 60 participants by 2010 but rebounded to its original number by 2020, taking first place among the other activities. This is also shown in Martial Arts as its participation has remained steady, starting and ending the period with about 35 members, standing in third place. Conversely, Amateur Dramatics have seen a sharp decline. Initially attracting 25 participants, the numbers then plummeted to a mere 5 attendees in 2020, taking the bottom place among 5 activities.\nFurthermore, in terms of Table Tennis, there were roughly 18 participants in 2000, ranking fourth. Its number then increased slightly to 19 before soaring to 55 attendees in 2020 and hitting its peak. Lastly, it can be seen that there were no participants attending Musical Performance activities for the first 5 years. This activity then had its first 10 participants in 2010. Its data then rose considerably to approximately 12 people in 2020.",
+  "word_count": 248,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data. However, there are some minor inaccuracies and omissions in the details.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains some minor grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

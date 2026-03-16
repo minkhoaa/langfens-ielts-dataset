@@ -1,0 +1,21 @@
+{
+  "id": "c03a9b1f-a0be-4861-8dfe-18b9120f8dcf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The chart illustrates how sugar is produced from the sugar canes. There are seven main steps in the process of producing sugar beginning with growing sugar canes and ending with drying and cooling sugar.\nAt the first step, sugar canes are planted on the farm within 12-18 months. Secondly, in the harvesting period sugar canes can be cut by farmers or by a machine with high productivity. At the next stage, sugar canes are pushed into the crushing machine. In this stage, sugar cane juice is collected, while the bagasse in this step is used to make organic fertilisers.\nRaw juice is then to be filtered in a large funnel to eliminate limestones and purifying juice is gotten from this stage. Afterwards, pure juice is evaporated under heat in the boiler to make juice become syrup. The following stage, the above syrup is transferred to the centrifuge machine where sugar crystals are separated from syrup. The final step is finished products such as drying and cooling sugars.",
+  "word_count": 167,
+  "band_overall": 6.5,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the sugar production process from sugar canes, covering the main steps as described in the diagram. However, there are some inaccuracies and omissions in the details provided.",
+    "coherence": "The report is generally well-organized with a clear structure and logical progression of ideas. There is good usage of linking words and cohesive devices, but some areas could be improved for smoother transitions.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic. However, there are instances of repetition and some inaccuracies in word choice that slightly affect the overall lexical resource.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control. The majority of the sentences are accurate, but there are a few errors in sentence structure and word form."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3a886904-c262-4af1-9670-d63357319a79",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #426 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the production levels of three kinds of fossil fuel in the UK from 1981 to 2000.\nOverall, while level of petroleum and natural gas increased remarkably, the opposite was true for coal in the given period. Also, no fuels were producted more than petroleum.\nIn 1981, the number tones of generated petroleum stood at over 90 energy units, in the leading place,. At the same time, the figure for natural gas was just the lowest point, with 40. Between 1981 and 2000, the prodution level of dark oil witnessed a rocket by 50 units in 1986, before declining to the old position ( about 100) and then restoring the level 140 from 1996 to 2000. Meanwhile, a huge amount of producted natural gas increase stably by 60 units.\nFrom that point on, 80 energy units of coal were manufactured in 1981. This number begun reducing a half in the next few years. Although, rising to level 60 by 1986, the figure for coal experienced a significant fall by 20 units.",
+  "word_count": 174,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main features of the graph but lacks some key details and comparisons. The trends of coal, natural gas, and petroleum are mentioned, but the specific production levels and changes over time are not consistently accurate.",
+    "coherence": "The report is somewhat coherent but lacks consistency in presenting information. There are some issues with paragraphing and the flow of ideas, making it slightly challenging to follow the progression of data.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and appropriate word choices could enhance the overall lexical resource.",
+    "grammar": "While a range of grammatical structures is attempted, there are several errors in sentence structure, verb tense, and subject-verb agreement. Punctuation and grammatical accuracy need improvement for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

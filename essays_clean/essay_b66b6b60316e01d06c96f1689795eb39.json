@@ -1,0 +1,21 @@
+{
+  "id": "d9bc55ab-2e9c-4c7e-b6d6-e9f2a57c27aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the cycle of water in areas with forests and cities.\nOverall, the cycle starts and ends with the sky, beginning as precipitation such as rain or snow and ending with transpiration by plants or evaporation of water.\nThe cycle begins with precipitation, which reaches the permeable topsoil. The water then seeps through this layer and reaches the less waterproof subsoil layer which is situated on rocks. This process is known as infiltration. Notably, there is reduced infiltration in urbanised areas compared to the woods. The water then flows down the hill in a process called baseflow, which is also reduced in cities. Moreover, some water runs off the hill into a basin, with the water in the city considerably more polluted than the water in nature. Plants release the water through a process known as transpiration and some water is also evaporated from the soil. Interestingly, there are lower rates of transpiration and evaporation in the metropolis compared to the woodlands.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the water cycle in both forested and urban areas. It accurately identifies the key processes and makes relevant comparisons. The report could be improved by including more specific details about the differences in infiltration, baseflow, and runoff between the two areas.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective. The report could be improved by using more sophisticated linking words and phrases to create a smoother flow.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The vocabulary is used accurately and appropriately. The report could be improved by using more precise and specific vocabulary to describe the processes involved in the water cycle.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. The grammar is error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

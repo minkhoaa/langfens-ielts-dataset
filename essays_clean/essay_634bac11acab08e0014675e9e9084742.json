@@ -1,0 +1,21 @@
+{
+  "id": "782b9bd6-d359-4da2-ba4a-f592ad9eaca3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11534 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart displays the proportion of British men and women, who consumed more than five portions of fruit and vegetables on a daily basis in different age brackets in 2006.\nOverall, the youngest group ate the least amount of fruit and vegetables, whereas among those aged 55 to 64, the consumption rate was highest. In the oldest age group consumption was on the same level for both genders at 25%.\nIn terms of women, 19-24 age bracket consumed only 16% of fruit and vegetables, which is the lowest percentage compared to others. Their consumption rate then went up and reached its peak in the 55-64 age group, at approximately 34%. However, after that, percentage dropped to 25% in the oldest group.\nLooking specifically at men, their consumption as well as women’s was the least in the 19-24 age bracket. According to world health organization standards, those aged 55-64 were the healthiest as their daily consumption was highest at about 32%. Interestingly, males consumption of fruit and vegetables was less than females’ in each age group.\nWord Count: 176",
+  "word_count": 179,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the information presented in the bar chart. However, there are a few inaccuracies and omissions, such as not mentioning the specific recommendation of the World Health Organization regarding fruit and vegetable consumption.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and more sophisticated vocabulary could be utilized to enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are minor errors in sentence structures and word choices, but overall, the report demonstrates a strong command of grammar."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

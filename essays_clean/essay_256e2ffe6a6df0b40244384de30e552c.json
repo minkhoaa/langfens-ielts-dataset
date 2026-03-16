@@ -1,0 +1,21 @@
+{
+  "id": "28569c3c-0a19-4a87-91b8-14915cbdabe2",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "People are becoming dependent on the Internet and phone. Do the benefits of this outweigh the disadvantages.",
+  "essay_text": "The significant number of tourists visiting a Caribbean island is demonstrated by the line graph during 2010 to 2017. Overall, what stands out about the data is that both the number of people whose destinations, which visitors were staying had experienced a sustainable climbing since 2010. From the figures in the line chart, one remarkable thing is that the substantial number of visitors staying on island had witnessed a steadily rising from 2011 to 2015, after which had been exceeded by the number of the visitors staying on cruise ships though. Another interesting thing is that although the number of visitors staying on island had been presented slightly ascend (2010-2012), it began to dramatically rocket during 2012 to 2017, which means tourists more likely to staying on cruise ships gradually.",
+  "word_count": 130,
+  "band_overall": 3.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 2.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It discusses a graph, not the pros/cons of internet/phone dependency. This is a severe penalty. The score must be very low. Band 2 or 3 is appropriate for \"does not address the task\" or \"memorized/irrelevant response.\" Let's go with **2.0**.",
+    "lexical": "There are attempts at complex vocabulary (\"sustainable climbing,\" \"substantial number,\" \"dramatically rocket\"). However, usage is often incorrect (\"sustainable climbing\" -> likely meant \"steady increase\"; \"dramatically rocket\" -> \"rocketed\" or \"rose dramatically\"). Spelling seems okay. The vocabulary is mismatched to the task type (Task 2 requires argumentative vocab, not descriptive). Score: **4.5**."
+  },
+  "level": "A2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"People are becoming dependent on the Internet and phone. Do the benefits of this outweigh the disadvantages.\"\n    *   **Essay Content:** The user has written a response to a *completely different* task. The essay describes a line graph about tourists visiting a Caribbean island between 2010 and 2017.\n    *   **Issue:** This is a \"Task Response\" failure of the highest order. The essay is off-topic. It answers a Writing Task 1 prompt (",
+  "_original_topic": "People are becoming dependent on the Internet and phone. Do the benefits of this outweigh the disadvantages.\n\nThe significant number of tourists visiting a Caribbean island is demonstrated by the line graph during 2010 to 2017. Overall, what stands out about the data is that both the number of people whose destinations, which visitors were staying had experienced a sustainable climbing since 2010. From the figures in the line chart, one remarkable thing is that the substantial number of visitors staying on island had witnessed a steadily rising from 2011 to 2015, after which had been exceeded by the number of the visitors staying on cruise ships though. Another interesting thing is that although the number of visitors staying on island had been presented slightly ascend (2010-2012), it began to dramatically rocket during 2012 to 2017, which means tourists more likely to staying on cruise ships gradually."
+}

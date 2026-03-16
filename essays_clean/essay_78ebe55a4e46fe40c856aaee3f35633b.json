@@ -1,0 +1,21 @@
+{
+  "id": "099a7161-1c82-4add-b5e6-ed75bfd8bb52",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of how to pu’erh tea is made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given figure illustrates the phases of manufacturing of Pu-erh Raw Tea and Ripe Tea.\nOverall, it is cleared from the diagram that three initial stages: Pan frying, Rolling and drying under the sun are same for the formation of both teas. However, further steps for both teas varied significantly with Pu-erh ripe tea having two subsequent stages while raw tea ending with one step only.\nFirst and foremost step commences with the pan-frying to inactivate the enzymes. Then, tea leaves undergo the process of rolling and drying under the sun, respectively. Here, the subsequent stages take the sharp turn by involving different stages for their formation. Firstly, for ripe tea, loose raw tea with green leaves is subjected to fermentation by mold for its conversion into loose ripe tea with brown leaves. Then, at the last stage, this loose tea passes a compression phase before becoming Pu-erh ripe tea.\nLikewise, after compressing the loose tea, Pu-reh raw tea is forced to age by storing it consequently converting dusty green leave into brown ones. Finally, vintage Pu-erh raw tea will be formed and is ready to unpack.",
+  "word_count": 187,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the key differences between the two types of tea. However, there are some minor omissions in the description of the process, particularly regarding the aging of raw tea.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved, particularly in the second paragraph.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

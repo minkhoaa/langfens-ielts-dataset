@@ -1,0 +1,21 @@
+{
+  "id": "3990ed0d-289c-47ff-9b0a-2295b30d8f28",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the percentage of time working adults spent on different activities in a particular country in 1958 and 2008. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The pie charts depict how much time workers spent on distinct activities in a specific nation in 1958 and 2008.\nOverall, there was a general increase in the amount of time spared for work and pastimes, but a reduction was seen in time for sleeping and for friends and family gatherings. Meanwhile, working always seemed to hold the largest figures throughout 50 years.\nIn 1958, residents spent one-third of their day at work, followed by approximately the same amount for shuteye. Just under 20% of the day was spared for their mates and relatives. Relaxation and leisure activities were of less importance with around 6%. Traveling to workplaces took up the least proportion, which only accounted for 2% of the day.\n5 decades later, there was an increase of nearly 10% to about three-fifths of the day for working while a significant drop to only 25% was witnessed for sleeping. Remarkably less time was seen for acquaintances (6%) but more time was allocated for pastimes and relaxing at home (around 13%). Besides, commuting accelerated 4 times to 8% over the period.",
+  "word_count": 181,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the data are well summarized, and relevant comparisons are made. However, some specific details from the charts could have been included for a more comprehensive overview.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall progression. Some minor issues with paragraphing and linking ideas could be improved for better flow.",
+    "lexical": "A wide range of vocabulary is used effectively to describe the data. Some more varied and sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "There is a good mix of sentence structures used accurately throughout the report. Minor errors in punctuation and grammar are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

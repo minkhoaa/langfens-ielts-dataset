@@ -1,0 +1,21 @@
+{
+  "id": "330be641-eb57-4233-af7c-a8222e535c3c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6460 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables represent the distribution of word population into six regions from 1950 to 2000 and with predictions for 2050. Overall, it appears that asia will remain containing the highest percentage of the population while the reverse is true for Australia. Additionally, while Africa and Latin America are expected to see an upward trend in population, other countries will decrease.\nIn terms of entire population in 1950 it recorded 2.5 billion people, within the next 5 decades it almost tripled to an exact 6 billion, and it is estimated to reach 9 billion by 2050. Starting at a mere 9%, Africa forecasted to contain 1/5 of all population by 2050. By contrast, the percentage for Latin America is estimated to remain steady after reaching 9% in 2000 up from 6% in 1950.\nIn 1950 the share of the population in Asia was a massive 56%, and it followed by a further rise to 60% in 2000 with a relatively same prediction to 2050. Europe and North America are expected to experience a gradual fall in the population share albeit at varying degrees, staring from 22 and 7 percent to 7 and 4 percent by 2050 accordingly. Out of the whole world population Australia contained an insignificant somewhere around 1% and recorded an exact 1% in 2000 and estimated to remain steady by 2050.",
+  "word_count": 223,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some details and makes a few minor inaccuracies.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow that make it slightly difficult to follow.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances of imprecise or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

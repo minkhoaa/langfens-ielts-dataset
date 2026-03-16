@@ -1,0 +1,21 @@
+{
+  "id": "9d2d4a17-a6f0-47d5-a197-08e447ed8076",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The four pie charts illustrate the percentages of electricity generation from all categories and renewables in Germany and France in 2009.\nOverall, Germany generated more total electricity compared to France.\nLooking at the all types of electricity in both countries, the dominated electricity category in Germany was conventional thermal with 59.6%, while this type only accounted for 10.3% in France. Moreover, France generated 76% of nuclear electricity, but Germany only produced 23% of electricity in this sector.\nAs for renewables, Germany and France generated 17.4% and 13.7% respectively. Furthermore, biomass (39.3%) and wind (36.9%) electricity generation in Germany had similar level in the year. In contrast, biomass and wind only accounted for 8.1% and 10.5% in France, respectively. As for Hydroelectric generation, Germany held 17.7%, while France occupied 80.5% in this sector, which was the major one of total renewable electricity generation. Additionally, electricity generated from solar only contained less proportion in both countries, with 6.1% in Germany and 0.9% in France. Notably, there was no electricity generated from geothermal in Germany and France.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the pie charts, highlighting key comparisons between Germany and France. All relevant information is included and presented in a clear and logical manner.",
+    "coherence": "The report is well-structured and flows smoothly. Paragraphs are used effectively to organize the information, and transitions between ideas are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The choice of words is appropriate and effective.",
+    "grammar": "The report displays a good command of grammar and punctuation. While there are a few minor errors, they do not significantly detract from the overall clarity and accuracy of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

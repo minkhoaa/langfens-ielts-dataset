@@ -1,0 +1,21 @@
+{
+  "id": "5127e824-52c5-4090-838f-9a9fa2c10a2a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The two charts represent jwhat percentage of energy is used in one typical Australian family along with the proportion of GHG emissions produced by the use of this energy.\nOverall,it is clear that while heating accounts for the highest energy use,the largest percentage of greenhouse gases yielded belongs to water heating.\nTo start with, energy in one typical Australian family was mostly used in heating at 42%. Followed by heating is water heating, consuming up to nearly one-third of the energy at 30%. By contrast, the figure for other appliances is just 15%, and the rest, including refrigeration, lighting and cooling, at 7% , 4% and 2% respectively.\nSubsequently, water heating is responsible for the formation of 32% of carbon dioxide emissions, while the energy consumption of other appliances is 28%. In comparison, the figures for heating, refrigeration and lighting assemble for 15% , 14% and 8% correspondingly. Meanwhile, cooling hits the lowest button at 3%.",
+  "word_count": 156,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the charts. It accurately describes the main trends and provides relevant comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

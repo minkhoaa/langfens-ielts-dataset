@@ -1,0 +1,21 @@
+{
+  "id": "c8590a7f-13c7-41dc-9074-e09a8880f368",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13186 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates how many people visited three different museums in London from June to September in 2013. Overall, all the mentioned museums witnessed an upward trend in the number of visitors over the period shown. Notably, the British Museum was by far the most visited museum in London.\nIn June, approximately 600 thousand people visited the British museum, which was higher than the number of visitors to the Natural History Museum and the Science Museum, at about 550 thousand and 400 thousand people, respectively. In the following month, the number of visitors to the British museum soared to a peak of nearly 750 thousand people while the figures for other two museums dropped to same point, at around 450 thousand people.\nFrom July onwards, there was a dramatic fall of 250 thousand people in the number of visitors to the British Museum, followed by a recovery to 650 thousand people at the end of the period. Similarly, the figure for the Science museum hit the lowest point at around 300 thousand people before rising to 450 thousand people in September. Meanwhile, that of the Natural History museum remained stable at above 350 until August, then climbed by nearly 100 thousand people.",
+  "word_count": 204,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the line graph, mentioning the trend of increasing visitors to the museums. However, there are some inaccuracies in the specific visitor numbers and trends for each museum.",
+    "coherence": "The report is generally well-organized with clear paragraphing. There is an attempt at using cohesive devices, but some inconsistencies and inaccuracies affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions that impact the lexical resource score.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings that affect the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

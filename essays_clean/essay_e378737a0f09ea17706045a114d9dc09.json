@@ -1,0 +1,21 @@
+{
+  "id": "9e850655-8ad2-430b-bdb9-53b82801f2b0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided illustration outlines the process of generating a biofuel. This process involves nine distinct stages, commencing with the absorption of natural energy including sunlight and carbon dioxide by plants and culminating in the supply of fuel for vehicles.\nOverall, the process can be characterized as cyclical. It begins with the growth of plants and trees by the sun rays and the greenhouse gas. Subsequently, there are several steps to create ethanol related to agriculture and formulation methods. The process concludes with emissions released by transportation units.\nThe primary stage of the diagram entails natural energy including sunlight and carbon dioxide absorbed by plants and trees for the growth. After, the vegetation of the previous step is harvested to prepare for the processing. Once these steps are completed, the cellulose is collected, being important for the rest of the process.\nFollowing this, the cellulose is acquired from the previous phase and goes into the processing phase. During this stage, sugars are formed due to several scientific phenomena. Thereafter, the addition of microbes to sugars produces ethanol. This step is crucial because the ethanol created can be regarded as the biofuel. As a result, several sources of fuel for vehicles are established. Finally, transportation units burn up the ethanol, releasing carbon gasses as waste into the atmosphere and the cycle restarts.",
+  "word_count": 220,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more concise and focus on the key stages and comparisons.",
+    "coherence": "The report is generally well-organized, but some sentences are not smoothly connected and the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some terms could be more precise and sophisticated.",
+    "grammar": "The report contains some grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

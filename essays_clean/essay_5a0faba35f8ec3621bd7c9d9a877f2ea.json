@@ -1,0 +1,21 @@
+{
+  "id": "98da53f1-3941-42c4-9868-6b099585490b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the different stages involved in the life of a frog. Overall, frogs have to go through several life phases, starting from eggs, turning into tadpoles and then adult frogs.\nThe former stage begins with a number of frog eggs called frogspawns which were laid by mating frogs. Afterwards, the frogspawns hatch and become a small tadpole which emerges. This stage ends with these small tadpoles grow bigger and their limbs begin to form. All above steps are under the water.\nBy the latter stage, including 3 steps, the tadpoles start to grow into young frogs. Although they still live in the water, their tails are shorter than before and their limbs develop significantly. When this young frog becomes mature, it has no tail and its four limbs are fully developed. It is then ready to leave the water and it continues to grow in size. This stage ends with the frog is fully adult and is ready to mate to create a lot of eggs.",
+  "word_count": 168,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the frog life cycle are identified and compared where relevant. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect the overall clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

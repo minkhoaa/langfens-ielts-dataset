@@ -1,0 +1,21 @@
+{
+  "id": "5808f673-27fb-49e5-9c61-302551051120",
+  "source_url": "https://huggingface.co/datasets/lijinyang0226/IELTS_dataset_5000_v2",
+  "task_type": "TASK_2",
+  "topic": "Based on the IELTS writing scoring criteria, please evaluate the following essay on four aspects:\n\n1. Task Achievement (scored on 9-point scale)\n- How well the essay addresses the task\n- Relevance and completeness of ideas\n\n2. Coherence and Cohesion (scored on 9-point scale)\n- Logical organization and flow\n- Use of linking words and transitions\n\n3. Lexical Resource (scored on 9-point scale)\n- Vocabulary range and accuracy\n- Word choice and expression\n\n4. Grammatical Range and Accuracy (scored on 9-point scale)\n- Grammar structure variety\n- Grammar accuracy and control\n\nPlease provide:\n- Detailed feedback for each criterion with specific deficiencies and suggestions\n- Individual scores for each criterion\n- Summary comments based on these four aspects of the scoring criteria\n- Calculate and display the Overall Band Score:\n* First calculate the average of the four scores\n* Then round the average to nearest 0.5\n* Display this final rounded score without showing calculation steps\n* The Overall Band Score must be in [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0]\n- Feedback and Additional Comments",
+  "essay_text": "### Task Achievement: (7.5)\nThe essay effectively addresses the given task by presenting clear arguments and supporting evidence. The candidate has adequately covered all aspects of the task and fulfilled the requirements.\n\n### Coherence and Cohesion: (7.0)\nThe essay is well-organized and easy to follow. Transitions between sentences and paragraphs are generally smooth, but there could be some improvements in connecting certain ideas.\n\n### Lexical Resource: (7.5)\nThe candidate demonstrates a good range of vocabulary. However, there are a few inaccuracies in vocabulary usage, such as \"do not create as many benefits\" (should be \"do not offer as many benefits\").\n\n### Grammatical Range and Accuracy: (7.5)\nThe essay exhibits a good variety of sentence structures. However, there are some grammatical errors, such as \"it assists people to alleviate stress\" (should be \"it helps alleviate stress\") and \"make individuals relax\" (should be \"makes individuals relax\").\n\n### Overall Band Score: 7.5\nThe essay effectively addresses the task, presents clear arguments, and demonstrates good language skills. However, there are some areas for improvement in terms of coherence, vocabulary accuracy, and grammatical precision.\n\n### Feedback and Additional Comments:\n**Strengths:**\n- Clear and concise introduction\n- Well-supported arguments\n- Good use of examples\n\n**Areas for Improvement:**\n- Improve transitions between ideas for better coherence\n- Enhance vocabulary accuracy by using more precise words\n- Correct grammatical errors to improve sentence structure",
+  "word_count": 226,
+  "band_overall": 7.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "(7.5)\nThe essay effectively addresses the given task by presenting clear arguments and supporting evidence. The candidate has adequately covered all aspects of the task and fulfilled the requirements.\n\n###",
+    "coherence": "(7.0)\nThe essay is well-organized and easy to follow. Transitions between sentences and paragraphs are generally smooth, but there could be some improvements in connecting certain ideas.\n\n###",
+    "lexical": "(7.5)\nThe candidate demonstrates a good range of vocabulary. However, there are a few inaccuracies in vocabulary usage, such as \"do not create as many benefits\" (should be \"do not offer as many benefits\").\n\n###",
+    "grammar": "(7.5)\nThe essay exhibits a good variety of sentence structures. However, there are some grammatical errors, such as \"it assists people to alleviate stress\" (should be \"it helps alleviate stress\") and \"make individuals relax\" (should be \"makes individuals relax\").\n\n###"
+  },
+  "level": "C1",
+  "quality_tier": "scored"
+}

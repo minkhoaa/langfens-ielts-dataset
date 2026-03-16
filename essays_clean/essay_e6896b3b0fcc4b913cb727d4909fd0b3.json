@@ -1,0 +1,21 @@
+{
+  "id": "375ed03e-29a0-4668-9a75-a25042cc7e84",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3355 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates the proportion of households residing in owned and rented accomodation. The data recorded in England and Wales from 1918 to 2011.\nOverall, the household living in owned accomodation showed an inclining pattern throughout the period, while an opposite trend was seen in the household in rented place. Whereas, an identical figure of households in owned and rented accomodation was observed in 1971.\nIn 1981, household staying in owned house stood at slightly over 20% and exhibited a minimal increment by 10% in 1939, and remained the same after 14 years. After that, a gradual rise by 10% was documented until 1971, and then continued to grow, reaching its peak to approximately over 60% in 2001. Conversely, it marginally dropped to about 62% in 2011.\nOn the other hand, household residing in rented accomodation witnessed a highest rate of 78% in 1981, but it declined to below 70% in 1939 and remained steady in 1953. Following that, it proceeded to sink until reaching its lowest point at 30% in 2001. However, it slightly recovered to increase by 10% in 2011.",
+  "word_count": 184,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features presented in the chart, highlighting the trends in owned and rented accommodation over the years. However, there are some inaccuracies in the data interpretation, such as mentioning 20% in 1981 for owned accommodation instead of the correct 60%. Additionally, the comparison in 1971 is not entirely accurate as it states an identical figure for both owned and rented accommodation, which is not the case.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs, and conclusion. There is a logical progression of ideas, and the use of transition words helps in connecting the information. However, there are some minor coherence issues, such as the abrupt shift in discussing the data for rented accommodation in 1981 without a smooth transition.",
+    "lexical": "The report demonstrates a good range of vocabulary, and there is an attempt to use varied expressions to describe the trends. Some sophisticated vocabulary is used, but there are instances of repetition ('accommodation' is repeated multiple times). Additionally, there are a few errors in word choice and collocations that slightly affect the overall lexical resource.",
+    "grammar": "The report showcases a mix of simple and complex sentence structures, contributing to a decent range of grammar. The majority of the sentences are grammatically correct, but there are some errors in subject-verb agreement ('household living' should be 'households living') and tense consistency ('exhibited' should be 'exhibit'). Punctuation is generally used correctly, but there are a few instances where commas could enhance clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

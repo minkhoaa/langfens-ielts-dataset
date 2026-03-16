@@ -1,0 +1,21 @@
+{
+  "id": "ef7e1b8c-995e-403a-a20b-dee9e46944a0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The given process chart elucidates the information about the making a violin by hand as well as it contain nine steps.\nOverview,all the steps are necessary to making a violin by hand, if any steps is missed it may halt the whole process.\nAccording to the process chart, the first step is,the thin piece of wood collected and wood cutted into the violin shape with saw.The second step is,back part and front part cutted.The third step is, on the front part maked f-hole with the cutting tool as well as bass bar attached with the help of glue.Nextly, the unshaped rib strips cutted into the shaped rib and pasted into the heating tool.\nMoving towards next data,the front part and back part attached with the glue. subsequently,scroll and neck attached on the body of violin.After that, the assembled violin is ready and additional parts are varnished.finally ,the violin is completeled.",
+  "word_count": 150,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are covered, but there are inaccuracies in the number of steps mentioned. The comparison of steps is missing.",
+    "coherence": "The report lacks paragraphing and has some issues with coherence and cohesion. Some sentences are unclear or repetitive.",
+    "lexical": "There is a range of vocabulary attempted, but there are inaccuracies and awkward phrasings throughout the report.",
+    "grammar": "While a variety of sentence structures are used, there are several grammatical errors and issues with verb tense consistency."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d21e4474-8f87-413d-804b-8fb42a1443b0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "Theese illustrations depict the middle numbers of swim wear sales per tempurature in New York for the first half of of 2012. Temperature parameters are shown by Fahrenheit scale, incomes from bathing suit are measured by US dollars.\nOverall, sales seem to be stabilly growing till the spring alongside with temperature in New York and its rapid sky rocketing in April. However, this parallel tendency noticeably changes from the last month of spring, when sales of sales of swimsuits falls despite of the growth of temperature.\nAt the beginning of the year average sales for sswim wear are equal to hundred dollars and slightly increasing to 150 dollars in March untill it almost doubles in just one month. Nonetheless. in May theese quatity falls dramatically almost for three times less.\nThe temperature remains the same in winter, and starts steadily rising from spring till the last month of the chart.",
+  "word_count": 150,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the charts but lacks specific details and accurate descriptions. Some key information such as the highest sales month and the overall trend could be more clearly addressed.",
+    "coherence": "The report has some coherence and cohesion issues due to inconsistent paragraphing and some awkward phrasing. The flow of ideas could be improved for better clarity and organization.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions present. More precise and varied word choices would enhance the lexical resource score.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More attention to grammar and sentence construction is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ff6883d1-18c3-4a3f-970e-00835e5eb5f4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12008 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar charts compares and contrasts data on the changes in the proportion of students who were managed to finish in their highschool competency exams, by subject and gender, in the period between 2010 and 2011.\nIn general, during the time from 2010 to 2011, girls performed better in most subject in competency exams than boys.\nAs can be seen that students in both sexes performed best in some subjects including Foreign Languages, Mathematics and Computer Science. The number of boys passing Foreign Languages and Mathematics was the same as that of girls managing to finish these tests.\nIn other subjects, however, there were some significant differences. The percentage of girls passing Computer Science was higher than that of boys, at 56.3% and 42.1% respectively. The difference was greater in Chemistry, where 16% more girls pass in comparison with boys. Surprisingly, a striking feature is that Geography was the only subject which boys’ results were better than girls, at 30.4% and 20.1% respectively.",
+  "word_count": 164,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more specific in its comparisons. For example, it could mention the subjects where girls performed significantly better than boys, and vice versa.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of commas and conjunctions could be improved for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its language. For example, instead of 'managed to finish,' the report could use 'passed' or 'succeeded' to be more specific.",
+    "grammar": "The report demonstrates a good understanding of grammar, but there are a few minor errors that affect the overall clarity and flow. The use of articles and prepositions could be improved."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

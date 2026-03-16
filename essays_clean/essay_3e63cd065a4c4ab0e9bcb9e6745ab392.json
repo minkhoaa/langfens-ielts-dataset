@@ -1,0 +1,21 @@
+{
+  "id": "8f807091-322c-4509-a58d-cf331ff2ea05",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9710 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts depict the proportion of individuals employed in three different sectors across four countries in two years, 1980 and 2010.\nOverall, there was a decline in the percentage of employment in agriculture and services, while industry in all countries generally experienced an upward trend except for China. In both years, agriculture held the highest percentage of employment in China, while industry dominated in the other nations.\nIn 1980, the workforce distribution in Germany showed that 60% of individuals were employed in industry, with services and agriculture accounting for 50% and 5% respectively. Similarly, the USA and India had comparable distribution patterns, with roughly half of the workforce employed in industry and a small minority in agriculture. Conversely, China had a predominant agricultural workforce, at 70%, surpassing services and industry by 20% and 30% respectively.\nThirty years later, there was a notable increase in industry in Germany, the US, and Japan, ranging from 70% to 80%, while China’s industry sector remained relatively stable at 40%. There was a significant decrease of 30% in services in China, compared to a less significant drop of approximately 10% in the other countries. This trend also applied to agriculture, with China experiencing a decline of 20%, while the figures for the other three countries remained negligible, accounting for less than 10%.",
+  "word_count": 218,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well by providing an overview of the data and comparing the workforce distribution across sectors and countries in 1980 and 2010. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency in presenting the data, which affects the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and imprecise word choices that impact the overall lexical resource.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence structure and tense consistency that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

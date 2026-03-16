@@ -1,0 +1,21 @@
+{
+  "id": "056e7628-f44b-41c9-9d81-def113153fbd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12547 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph illusttrates the UK production extents of the prior kinds of fuel, measured by one energy unit over a approximately 20 years period.\nOverall, a petroleum remained as the source of the most high levels of energy both in 1981 and in 2000.\nFirst, in 1981 natural gas was on the low point compared with other types of fuel. It has shown a stability, demonstrating slightly altered results close to 40 energy units untill 1990. Starting from this time it started increasing step by step and reached its peak 100 energy units. When it comes to a coal, in 1981 it showed doubled energy units of natural gas, but time passing by near to 1984 it experienced dramatical shift, decreasing twice in level. Then it increased by 20 energy units in 1986. In 2000 it became the most less productive fuel, experiencing slowly going down.\nFurthermore, a petroleum has experienced a couple of rises in this period. It itcreased in 1984 and 1992 right after rapid fall.",
+  "word_count": 169,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in fuel production, but it misses some key details and comparisons. For example, it doesn't mention the peak production of petroleum in 1985 or the overall decline in coal production.",
+    "coherence": "The report is generally coherent, but the flow of information could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the argument.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way. The report could benefit from using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

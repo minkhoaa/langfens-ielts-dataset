@@ -1,0 +1,21 @@
+{
+  "id": "319defcf-aeed-4feb-ac49-da1266e903ff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10815 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average amount of money spent annually on mobile phone, national and international landline services in the US over a period of 9 years from 2001.\nIt is clear that while there was a significant increase of Cell phone services expenditure, the opposite was true for National fixed-line services spending. Also, the figure for International fixed-line services remained stable during the period.\nIn 2001, National fixed-line services was the most money spent telecommunication by US residents, while they spent only around 200$ each on International fixed-line and Cell phone services. Over the next 5 years, National fixed-line services witnessed a significant fall by around 200$. By contrast, yearly spending on Cell phone services experienced an increase of approximately $300. At the same time, the figure for International fixed-line services varied slightly below 300$.\nIn 2006, Cell phone services was as popular as National fixed-line services, spent the same at $500. From the year 2006 onwards, annual expenditure for National fixed-line services decreased dramatically to around $400 in comparison with sharply growth of Cell phone services to over $700. During the same period, there was a stability in the figure for International fixed-line services.",
+  "word_count": 197,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the graph about consumers' average annual expenditure on cell phone, national, and international fixed-line services in America between 2001 and 2010. However, there are a few minor inaccuracies and omissions.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized and connected. Paragraphing is generally well-managed. Some improvements could be made to enhance the overall flow and coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in expenditure. However, some inaccuracies and repetitions are present. More varied and precise vocabulary could be used to improve the lexical resource.",
+    "grammar": "A wide range of grammatical structures is attempted with mostly accurate and appropriate use of punctuation and grammar. Some errors are present, but they do not impede understanding significantly."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

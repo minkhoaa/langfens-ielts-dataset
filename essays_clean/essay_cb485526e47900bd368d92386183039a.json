@@ -1,0 +1,21 @@
+{
+  "id": "5c7d59c9-4037-47c6-8de5-3f8e8f913e98",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10880 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line chart illustrates the percentage of income share received by the top 1 percent, including 7 countries, over 40 years starting in 1975.\nGenerally speaking, the initial rates of the countries were relatively similar to others; however, throughout the period, the data seemed to increase drastically, especially for the United States, and the final rates of some countries remained comparably close, with examples of Canada, Germany, and the United Kingdom.\nInitially, the United States’ income share was approximately 8%. Its growth rate increased slowly throughout the first ten years, reaching a high of 13% in 1985. After the acceleration, the United States increased its percentage significantly, reaching a peak of 19% in 2012 before concluding with a 1% decrease in 2015, making it the highest of the seven nations.\nWhen the initial values of the other six nations in 1975 are examined, it is easy to see that Germany’s starting point was different from the other countries’ figures at a considerable 10%, whereas the other countries’ starting points range from 6% to 8%. The UK’s share was simply measured in 1990, and it was 9%. Germany reached its highest point at a startling 15% in 2008, while the UK and Canada remained at the same 14%. Two years later, these three nations appeared to have reached about 13%.\nFrance, which is comparable to Canada at 8%, has by far the greatest start out of the three remaining nations. These rates fluctuated slightly before Italy and Japan both ended their lines at 9% in 2010. After falling by more than 1% as a result, France eventually rose to the same level after a year.",
+  "word_count": 275,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed analysis of the share of income earned by the top 1 percent in seven countries from 1975 to 2015. The trends and changes over the 40-year period are well-described, with a focus on the initial rates, growth patterns, and final percentages of each country. However, there are a few minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical flow of information. Transition words and cohesive devices are used effectively to connect ideas. However, there are some instances of repetition and slightly awkward phrasing that could be improved for better cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of terms related to income share, percentages, trends, and comparisons. The language used is formal and appropriate for an academic task. Some minor improvements could be made in terms of variety in sentence structures.",
+    "grammar": "A variety of grammatical structures is used throughout the report with good control. The majority of sentences are grammatically correct, and punctuation is generally accurate. Some minor errors in verb tense consistency and word choice can be found."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

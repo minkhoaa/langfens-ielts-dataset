@@ -1,0 +1,21 @@
+{
+  "id": "e9026800-c933-4777-98e2-bf069ee75366",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7531 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about how the average time that sort of car production namely General Motors, Ford, Toyota, and Honda spent on manufacturing vehicles at their US factories between 1998 and 2005.\nOverall, there was a significant decrease in the amount of time consumed car production in all four sectors. However, General Motors had the highest figure throughout the year.\nGeneral Motors spent the highest amount of time creating cars, starting at 32 hours per vehicle in 1998, after which it witnessed a progressive fall to 22 hours per vehicle in 2005. Similar changes can be seen in the figure for Ford, it surpassed General Motors in the following year, it saw a significant increase to 31 hours per vehicle in 2001, before decreasing to 22 hours per vehicle in 2005.\nTurning to the two remaining brands, Toyota and Honda share similar beginning from 22 hours per car. Meanwhile, Honda and Tokyo experienced an upward trend until 2001, after increasing to 24 hours per car in both Tokyo and Honda in 2002. Finally, there was a continued decrease to 2005 in both categories.",
+  "word_count": 185,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the information presented in the graph about the average time spent by four car manufacturers to produce vehicles at their US factories between 1998 and 2005. However, there are some inaccuracies and omissions in the report, such as incorrect data points and missing details.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some inconsistencies in the flow of information. The report could be improved by organizing the information more effectively and ensuring smoother transitions between ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and appropriate word choices could enhance the lexical resource score.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense consistency, and word form. Improvements in grammar accuracy and sentence construction are needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

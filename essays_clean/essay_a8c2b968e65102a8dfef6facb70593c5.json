@@ -1,0 +1,21 @@
+{
+  "id": "de7e803e-74d2-49ab-bfdc-89ebba00656b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The bar graphs present the consumption of three sorts of nutrients during meals in USA, which become ineffective if taken in higher limit.\nOverall, it is apparent from the charts that, the proportion of sodium and saturated fats were consumed significantly during dinner, whereas added sugar during snacks.\nLooking into more details, during dinner, Americans consumed significant amount of sodium and saturated fat 43% and 37% respectively. However, only 23% of added sugar during dinner. The proportion of sodium, saturated fat and added sugar in snacks constituted of 14%, 21% and 42% respectively, where added sugar is significantly higher at this time.\nMoreover, sodium consumed during breakfast resided same as in lunch with 14%, whereas saturated fat and added sugar are at 16%. Besides that, sodium and saturated eaten in lunch time are just higher than a quarter with 29% and 26% respectively. However, added sugar resided at 19% during lunch.",
+  "word_count": 151,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part by discussing the consumption of three types of nutrients during meals. However, there are some inaccuracies and omissions in the report, such as referring to bar graphs instead of pie charts and missing specific percentages for some nutrients in certain meals.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that slightly affect the flow of the report.",
+    "lexical": "The report demonstrates an attempt at using a range of vocabulary, but there are inaccuracies and imprecise word choices throughout. More sophisticated and accurate vocabulary could enhance the lexical resource score.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. However, there are several grammatical errors, especially in subject-verb agreement and word form, which impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d261d239-f645-4f64-ba65-bbe6dc97ebdd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph shows visits to and from the UK from 1979 to 1999, and the bar graph shows the most popular countries visited by UK residents in 1999.",
+  "essay_text": "The two graphs illustrate UK travel trends between 1979 and 1999 and highlight the most popular countries visited by UK residents in 1999. The first graph tracks visits abroad by UK residents and visits to the UK by overseas residents over two decades, while the second graph shows the top five destinations for UK travelers in 1999.\nFrom 1979 to 1999, the number of UK residents traveling abroad saw a significant rise, increasing from about 12 million to nearly 55 million. In contrast, visits to the UK by overseas residents also grew, but at a slower pace, rising from approximately 10 million to 28 million during the same period.\nIn 1999, France was the most popular destination for UK residents, attracting around 12 million visitors. Spain followed with about 9 million, while the USA, Greece, and Turkey were less popular, each drawing between 2 and 4 million visitors.\nOverall, international travel by UK residents increased substantially, with France and Spain being the top destinations in 1999.",
+  "word_count": 166,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the information presented in both graphs.",
+    "coherence": "The report is well-structured and flows smoothly, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

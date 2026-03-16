@@ -1,0 +1,21 @@
+{
+  "id": "4004b232-4129-485d-98aa-5708627d78e9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11359 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph depicts the refuse unrecycled and reprocessing market measured in million tons and percents respectively in the United States for the time interval from 1960 to 2011.\nOverall, it’s clearly observed, that the total waste recovery started to increase sharply in 1985 and was at it’s peak in 2011 having a numerical value of 86.9 million tons and only 34.7% was recycled at the same time.\nLooking into more details, we can see that the quantity of rubbish produced was comparatively less, especially from 1960 to 1975, when the total amount of litter was under the 10 million tons. Then utilization started rising and grew dramatically after 1985. Compared to it, the recycling percentage followed the similar pattern, but rose more slowly for the period from 1960 to 1985, when the maximum number was 10.1%. Since 1990 reuse rate had a gradually upswing and reached 28.5% in 10 years and the highest level for the entire time period in 11 years.",
+  "word_count": 164,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is generally well-organized, but there are some instances where the flow of ideas could be improved. The use of some phrases could be more precise.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some instances where more precise and sophisticated language could be used.",
+    "grammar": "The report contains some grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a1d317da-061f-4d6b-9a54-befe304dc40f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams depict the design of wind turbines and their optimal location. Large industrial turbines are placed on hillsides where the wind is strongest, and each turbine can produce 1.5 megawatts of power.\nIn the first stage of the process, when the wind turbine and the wind sensor pick up information about the speed and direction of the wind,this information is then sent to the computer to make adjustments to the blades,direction, and angle. At the same time, the blades rotate with the wind and increase the power.\nThe wind turbines should be installed near a water source.There should be a maximum wind strength,and the landscape should not be spoiled.Conversely, smaller turbines for domestic use are installed on rooftops.\nIn conclusion, wind turbines should be installed in areas with the maximum wind strengths rather than in areas with less wind strength. A wind turbine has a domestic turbine output of 100 kilowatts.The installation area should have a landscape that is not spoiled.",
+  "word_count": 162,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the diagrams, but it lacks some key details and makes some inaccurate statements. The report should focus more on the information presented in the diagrams and avoid making assumptions or adding information that is not explicitly shown.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are not logically connected, and the report could benefit from more cohesive transitions between paragraphs.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The report could benefit from more precise and accurate language.",
+    "grammar": "The report contains several grammatical errors, including incorrect verb tenses, subject-verb agreement issues, and punctuation errors. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

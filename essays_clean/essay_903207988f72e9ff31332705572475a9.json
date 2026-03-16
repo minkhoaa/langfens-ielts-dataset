@@ -1,0 +1,21 @@
+{
+  "id": "c35374ff-9a4b-4d64-8fbe-4ac51f889d2c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9578 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given tabular data represents the changes that took place in the preference of modes of transportation in England from 1985 to 2000.\nOverall, it is quite evident from the graph that taxis were the least preferred modes of transport for the British citizens, while cars were the most preferred mode for travelling.\nIn both the years, there was a minor change in the preference of bicycle and walking as a way to transport in the 15 year period where the distance covered by these modes decreased by 10 and 18 miles respectively. According to the data, car was the way of commuting that remained highest in both the years by a large margin with covering 3199 miles in 1985 and 4806 miles in 2000.\nObserving the trend of using public transport, long distance bus and train were two modes of public transport that showed an increase of 70 and 77 in miles travelled in the 15 years gap,whereas the local bus was observed to have a decline of 155 in miles commuted. Although taxi was the least preferred way to use for commuting in 1985 at only 13 miles,it inclined and reached 42 miles of average distance travel in 2000. Combining the total of all average distance miles covered by a person over a year reveals that overall miles covered by an individual rose over the 15 year period.",
+  "word_count": 230,
+  "band_overall": 5.0,
+  "band_task_response": 5.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the changes in modes of transportation but lacks specific details and accurate data comparison between 1985 and 2000. The focus on miles covered instead of the modes of travel is a deviation from the task.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and the use of irrelevant information, affecting the overall cohesion.",
+    "lexical": "The report demonstrates an attempt at using a range of vocabulary, but there are inaccuracies and imprecise word choices. Some sentences are overly complex, impacting clarity.",
+    "grammar": "There is a mix of simple and complex sentence structures used, but there are errors in verb tense consistency, prepositions, and word forms. Punctuation errors also occur throughout the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

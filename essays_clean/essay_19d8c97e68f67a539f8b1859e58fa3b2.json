@@ -1,0 +1,21 @@
+{
+  "id": "79d11727-6822-4937-9ce6-daf786a152aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graph and chart illustrate the number of crimes and its type in the UK, and which age group accounts for most of them. violent, property, drug, and public order crimes are the types to be considered.\nOverall, nearly half the assaults are violent, opposite to the public order crimes that only account for small percentages. Regarding age, the number of criminals who are aged just 20 is significantly high.\nIn detail, violent crimes account for 46%, followed by property crimes and drug crimes with little variation in percentage between both, accounting for 23% and 22% respectively. public order crime is considered to be the least constituting only 9% of all types.\nIn terms of age, the crime rate at age 0-8 years is zero, however, shows a slight increase at the age of 9-11 years. A significant peak is recorded at 20 years, reaching 80 thousand crimes. abrupt decline is noticed for the following years, until a total number of below 10 thousand at the age of 60.",
+  "word_count": 169,
+  "band_overall": 5.5,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the main features of the graphs, but there are some inaccuracies and omissions in the details. The comparison between different crime types is not clearly presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the organization of information, leading to some confusion.",
+    "lexical": "There is a range of vocabulary used, but it lacks precision and accuracy in some instances. The report would benefit from a wider range of vocabulary and more precise word choices.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are some grammatical errors and inaccuracies that affect the overall clarity and precision of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

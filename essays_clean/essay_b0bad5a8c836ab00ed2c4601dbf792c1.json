@@ -1,0 +1,21 @@
+{
+  "id": "3f70d799-c64e-42eb-a18c-1baae36b1c1b",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Many university graduates cannot find a job in their chosen profession. What factors may have caused this situation and what, in your opinion, should be done about it?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "essay_text": "During the course ,selection many students will get suggestions from their friends and parents however finally they will choose the best option as they feel confident about their ability levels and academics records.\r\n\r\nHere the main key problems are the way student is gaining the power and understanding the content of the topic is not up to the mark and ,moreover most of the students are going by book wisdom only but not by any practical skills and projects.\r\n\r\non another ,side we have few challenges from curriculum and time table of the course in the universities as the course curriculum are not up to date and pushing the students to do more assignments in the form of writings which may cause stop thinking of a logical way, students entering into the market without any familiarity for their stable position.",
+  "word_count": 140,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issues:* Major issue is word count (well under 250). This usually caps the score at Band 5 or lower. Also, the \"Solutions\" part of the prompt is completely missing. The \"Causes\" part is touched upon but not developed well.\n        *   *Score:* 4.0 (Underlength, incomplete response).",
+    "lexical": "*   *Issues:* \"Book wisdom\" is unnatural. \"Course ,selection\" punctuation error. \"Cause stop thinking\" is grammatically wrong and awkward. Range is limited.\n        *   *Score:* 4.5 (Limited range, noticeable errors in word formation/choice)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input Essay:** A short text (approx. 100 words) addressing the topic of university graduates failing to find jobs in their chosen profession.\n    *   **Scoring:** Strict adherence to official criteria (TR, CC, LR, GRA), 0.5 increments, average for final score.\n    *   **Output Format:** Specific Markdown structure ",
+  "_original_topic": "Many university graduates cannot find a job in their chosen profession. What factors may have caused this situation and what, in your opinion, should be done about it?\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nDuring the course ,selection many students will get suggestions from their friends and parents however finally they will choose the best option as they feel confident about their ability levels and academics records.\r\n\r\nHere the main key problems are the way student is gaining the power and understanding the content of the topic is not up to the mark and ,moreover most of the students are going by book wisdom only but not by any practical skills and projects.\r\n\r\non another ,side we have few challenges from curriculum and time table of the course in the universities as the course curriculum are not up to date and pushing the students to do more assignments in the form of writings which may cause stop thinking of a logical way, students entering into the market without any familiarity for their stable position."
+}

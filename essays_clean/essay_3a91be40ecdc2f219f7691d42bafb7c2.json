@@ -1,0 +1,21 @@
+{
+  "id": "ffa2c392-aa3e-43ec-881b-8add55163304",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #209 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrations depict three types of spreads (margarine, low-fat & reduced spreads, and butter) over a period of 26 years from 1981 to 2007. The units are measured in grams.\nOverall, at the start of the period, butter was the most popular spread, but its consumption has sharply decreased over the years. However, low-fat and reduced-fat spreads has increased significantly. Margarine, on the other hand, saw a modest increase in innovation.\nAs for the amount of butter used, it started at 140 grams and peaked at 160 grams in 1986 before falling dramatically to about 50 grams in the last years. Similarly, approximately 90 grams of margarine were consumed in the first year, and this figure slightly changed and dropped to a low of 40 grams in 2007.\nOn the other hand,low-fat and reduced-fat spreads only started at 10 grams in 1996. This figure reached a peak of just over 80 grams five years later, fell slightly in the last few years, approximating 70 grams in 2007.",
+  "word_count": 169,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the consumption of three spreads from 1981 to 2007. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with accuracy and consistency in the data presented.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence construction is needed for improvement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

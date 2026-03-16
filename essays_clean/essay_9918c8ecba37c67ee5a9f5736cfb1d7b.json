@@ -1,0 +1,21 @@
+{
+  "id": "eb070560-5a59-47fb-9837-dfa81b98e683",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1927 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph based on a 2008 report gives the knowledge about the energy usage in USA since the year 1980 till today and also predicts the future consumption till 2030. The total energy supply is expected to significantly increase in number. Petrol and oil remain the major supplier of energy since 1980 and their usage has just increased in number. The energy supply through renewable source although less, is expected to rise in numbers.\nIn year 1980 petrol and oil supplied 35 Quadrillion units of energy and this supply is expected to rise upto 50 quadrillion units in 2050. These was an initial dip in the energy supply but a steady rise is seen after 1995 which is expected to continue in future. Coal and natural gas has been another major supplier of fuel. Although the units of energy supplied by coal is supposed to rise, the number of natural gas is predicted to remain almost the same baring minor fluctuations.\nThe renewable source of energy namely nuclear, solar/wind and hydropower contributed less than 5 quadrillion unit of energy in 1980. It is predicted that fuel supply through nuclear and solar/wind will increase marginally although that through hydropower is expected to decrease.",
+  "word_count": 203,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the information presented in the graph, but there are some inaccuracies and omissions. The report should focus more on summarizing the main features and making relevant comparisons as per the task requirements.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive language use. The overall flow could be improved for better clarity and organization.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More attention to grammar and sentence construction is needed for better accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

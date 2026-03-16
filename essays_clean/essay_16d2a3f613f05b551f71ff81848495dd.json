@@ -1,0 +1,21 @@
+{
+  "id": "db08272f-2039-424a-8fc5-04a8e13cbdc4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram depicts the layout of a modern landfill designed for household waste. Overall, we can observe the three stages used for managing the waste which includes construction, use and closure.\nTo begin with, first the deep man made hole is constructed until it reaches the layer of rocks. Second, the synthetic substances and a lining of clay is added along with drainage pipes and tank which are installed over the layer of clay. This is done to secure the pipes and tank firmly.\nNext, the household waste is collected and dumped into the hole. We can observe from the third picture that during the decompostion process, the rubbish generates liquid and is drained in the drainage tank. Any gas released from it will be vented out through the pipes.The final process is covering the rubbish with another layer of clay to prevent contamination.\nThe diagram so far is well designed and shows how effectivelt waste can be handled.",
+  "word_count": 159,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the landfill design, but some details are not accurately reported, and some comparisons are not made. The writer could have made more explicit comparisons between the stages.",
+    "coherence": "The report is easy to follow, and the writer uses cohesive devices to link the ideas. However, the paragraphs could be more clearly defined, and some sentences are a bit unclear.",
+    "lexical": "The writer uses a range of vocabulary, but some words are not used accurately (e.g., 'decompostion'). There is also some repetition of vocabulary.",
+    "grammar": "The writer uses a range of sentence structures, but there are some errors in grammar and punctuation (e.g., missing articles, incorrect verb tenses)."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

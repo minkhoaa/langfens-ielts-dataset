@@ -1,0 +1,21 @@
+{
+  "id": "7c236934-c5cf-40e9-9908-2766d2df5e98",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6697 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the spending of a country’s government as a portion of its GDP on health, education and railroads between 2000 and 2025.\nIn general, it is noticeable that by 2025, the expenditure for health will have grown while the figures for education and road infrastructure are expected to be plummeted. In addition, healthcare spending appear to be the most significant item.\nIn 2000, the spending for education was the highest, accounting for 5%, whereas the statistic for health and road were both around 4.3%. The figure for education then reached a peak at 7% in 2010 before declining to 6% in 2015. Nevertheless, healthcare expenditure steadily rose during this period, catching education in 2015. Besides, the figure for road and railways increased to nearly 5% in the end after a slight drop to 3.5% in 2005.\nAfter the year 2015, all figures experienced consistent trajectories. While health expenditure continued to rise and forecasted to reached over 7% in 2025, overtaking that of education in the progress, both the figures for education and road infrastructure fell. The spending for education, along with on roads and railways, meanwhile, are expected to drop to 4.2% and 3.9%, respectively.",
+  "word_count": 198,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the graph and highlighting the main trends and changes. However, there are some minor inaccuracies and omissions, such as the incorrect percentage for education in 2000 and the lack of detail on the fluctuations in road and railway spending.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, there are some minor issues with sentence structure and word choice, which affect the overall coherence.",
+    "lexical": "The report uses a range of vocabulary, but there is some repetition and limited precision in word choice. Additionally, some phrases, such as 'plummeted' and 'overtaking', are not entirely accurate in this context.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors in verb tense and subject-verb agreement. However, there are some issues with punctuation, particularly with commas and sentence boundaries."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c9b21498-e761-4c3d-bfe5-0970ceb96cbf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10365 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph describes the changing preferences in percentage of visitors to four different attractions Scotlands over the span from 1980 to 2010.\nAs can be obviously observed, the percentage of visitors who went to zoo and castle tend to increase whereas the proportion of those visiting Aquarium and Festival witnessed a downward trend over given period.\nOut of four locations, Castle emerged as the most favoured attractions during the period. Starting at 23% in 1980, the visiting rate considerably ascend and reached the peak of 45% in 1995. Later, it significantly reduced to 35% in the next 5 years and was 33% in the last year. Similarly, the proportion of travelers to the Zoo fluctuated from 10% to around 15% in the first 20 years then increased to over 20% by 2010.\nA stark contrast could be seen in the two remaining attractions with a significant decline over the period shown. In 1980, the percentage of people sightseeing Aquarium is 20%, at this point it exponentially grow up to 35% in 1985. Following this, it dropped to under 20% in 1990 before marginally decrease to under 10% during the next 20 years. Likewise, the figure for visits to Festival observed a gradual fall from 30% in 1980 to 20% in 2010.",
+  "word_count": 212,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the graph, but there are some inaccuracies and omissions. For example, the report states that the proportion of visitors to the Aquarium and Festival witnessed a downward trend, but the graph shows that the Aquarium's percentage remained relatively stable. Additionally, the report does not mention the peak of the Festival's percentage in 2000.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some cohesion issues. For example, the transitions between paragraphs could be smoother, and some sentences are a bit hard to understand due to grammatical errors or awkward phrasing.",
+    "lexical": "The report uses a range of vocabulary, but there are some errors and inaccuracies. For example, 'exponentially grow' is not the correct phrase to use in this context, and 'sightseeing' is not the best choice of word to describe visiting an attraction.",
+    "grammar": "The report demonstrates a range of grammatical structures, but there are some errors and inaccuracies. For example, subject-verb agreement errors, incorrect use of tenses, and punctuation errors are present throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

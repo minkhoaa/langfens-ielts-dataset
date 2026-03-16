@@ -1,0 +1,21 @@
+{
+  "id": "b1e22a62-be58-4c12-a51b-da3d60dc07de",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages involved in publishing a book.",
+  "essay_text": "The provided diagram illustrates the sequential stages involved in the process of publishing a book.\nOverall, the book publishing process consists of nine distinct stages, spanning over a period of 18-24 months. These stages include writing the book, sending it to publishing houses, reviewing by editors, making a contract with the publishing house, designing the layout, making the final decision on the layout, printing, binding, and finally distributing the books to various bookshops.\nBeginning with the initial stage of writing, the author crafts the script of the book, which is then sent to publishing houses. Subsequently, the manuscript undergoes evaluation by editors, followed by the negotiation and finalization of a contract with the publishing house. Moreover, the design of the book’s layout is meticulously created and reviewed, culminating in the ultimate decision on the layout. Thereafter, the completed layout is utilized in the printing process to produce the book.\nFollowing this, the printed pages are bound to form the final product, which is then distributed to various bookshops for sale. The entire process encompasses a range of sophisticated techniques such as layout design and advanced printing methods to bring the book to its final commercial stage.",
+  "word_count": 196,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response appropriately addresses the task, covering all the stages mentioned in the visual information. However, the report incorrectly states that there are nine stages instead of the eight stages shown in the diagram.",
+    "coherence": "The report is generally well-organized and coherent, with a clear progression of ideas. Paragraphing is effectively managed, and the information is presented logically. However, there are a few instances where the report could benefit from more varied cohesive devices to improve overall cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. There is a good control of lexical features, and the language used is natural and sophisticated. However, there is room for even more flexibility and precision in the use of vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally used correctly and appropriately throughout the report. However, there are a few minor errors and awkward phrasings that slightly affect the overall fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

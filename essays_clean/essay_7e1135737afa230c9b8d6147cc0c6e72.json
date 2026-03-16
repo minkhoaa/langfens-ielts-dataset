@@ -1,0 +1,21 @@
+{
+  "id": "24468ded-0f81-452d-97ba-23e35cf84a09",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4760 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of households with cars in the mentioned nation over a period of 30 years, starting from 1971.\nLooking from an overall perspective , it is readily apparent that the proportion of households with one car and two cars witnessed upward trajectories, but the opposite was true for figures for no car trend over the period shown. Additionally, the most common rate of one car per family .\nIn 1971, the rate of families without a car was highest, accounting for 50%,followed by approximately 30% with one car per household. Moreover, the percentage of two cars had lower figures than the previous 2 issues just mentioned, recording 18%.\nOver the next 30 years, the proportion of families with a car increased significantly, reaching 50% at the top. Additionally, households with two cars increased slowly, to 30%.In contrast, the period shown experienced a small percentage of families without a car at 29%.",
+  "word_count": 156,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes a few minor inaccuracies. For example, it doesn't mention the specific percentage figures for 1981 and 2001, and it incorrectly states that the percentage of families with two cars reached 30% in 2001.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved. For example, the sentence 'Additionally, the most common rate of one car per family' is a bit awkward and doesn't quite fit in with the rest of the paragraph.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used. For example, the phrase 'upward trajectories' could be replaced with something like 'a steady increase' or 'a rising trend'.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency. For example, the sentence 'Additionally, the most common rate of one car per family' is grammatically incorrect."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

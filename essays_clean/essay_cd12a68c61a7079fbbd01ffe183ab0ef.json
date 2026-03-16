@@ -1,0 +1,21 @@
+{
+  "id": "e53790da-7ba8-426d-9dfd-00b9db4ae815",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8857 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how fish and other kinds of meat were consumed in Europe from 1979 to 2004.\nAlthough there were fluctuations, overall, lamb and beef experienced a declining trend, while chicken rose considerably overtaking beef to become by far the most consumed of these foods by the end of this period; fish declined somewhat though remained the lowest in terms of consumption throughout.\nEven though, beef was the most popular type of meat in 1979, it had experienced a huge decline by the end of the period, falling from around 200 grams per week to just over 100 grams. Similarly, there was a decrease in the consumption of lamb, dropping by almost 100 grams (from 150 to about 50 grams a week). Both kinds of meat experienced a sharp decrease in late 1980s, from initial number to approximately 180 and 120 grams, respectively, before rising and falling again.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main trends in meat and fish consumption. Minor inaccuracies in data points are acceptable given the overall strong response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could elevate the lexical sophistication further.",
+    "grammar": "While the grammar is largely accurate, minor errors are present. Improving grammatical accuracy will enhance the overall quality of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

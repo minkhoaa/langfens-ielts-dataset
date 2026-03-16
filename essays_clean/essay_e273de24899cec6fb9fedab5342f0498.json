@@ -1,0 +1,21 @@
+{
+  "id": "4c0cf096-a80e-4305-b661-84bc34b8ef94",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #935 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The Graph illustrates the production levels of the main fuels like petroleum, coal and natural gas in UK from 1981 to 2000.\nThe production levels in fuel messures in energy units, 1 energy unit is equal to energy from one million tonnes of oil. In the year 1981 coal is in 80 units and petroleum is slightly high approximately 90 to 95 units. In the middle of the year between 1981 to 1986 the coal and petroleum decreased below 40 units and increased to 140 units. Upto 2000 the coal is decreasing and petroleum is increasing and decreasing and the natural gas production levels also increased by the end of the year 2000.\nIn the graph the natural gas production levels begins with 39 units in the year 1981 and continuously maintain 40 units up to the year between 1981 to 1991,by the end of year 2000 its 100 units.",
+  "word_count": 150,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive language use that affect the overall flow.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and awkward phrasings throughout the report.",
+    "grammar": "While a range of structures is attempted, there are several grammatical errors and issues with punctuation that impact the clarity of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

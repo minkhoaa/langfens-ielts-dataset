@@ -1,0 +1,21 @@
+{
+  "id": "41a44773-b8ac-4d1c-a72f-80e532a19164",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10416 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart demonstrates how the percentage of households with cars changed in one European country from 1971 to 2001. Overall, it is clear that the percentage of people with no car decreased gradually over a given period,while the most preferable option was owning one car.\nIn 1971,about 47% of people did not own a car and 35% of them had one. In 1981,the percentage of people with one car showed a small decrease to 33%.Regarding the percentage the percentage of people with no car,it had considerable decline from 43% to 30% by 1991. At the same period,the percentage of people with one car went up dramatically and peaked at 47%. Finally,in 2001,there was a slight decrease in the percentage of people with one car by 3% and the percentage of people with no car levelled off at 28%.\nNext,the number of people who owned two cars was around 16% in 1971. The proportion experienced significant growth,reaching 27% in the next decade. Despite the slight decline to 21% in 1991, there was a rise to 27% in the final decade.",
+  "word_count": 180,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and specific details about the changes in the percentage of households with cars. However, there are some minor inaccuracies and omissions, such as the incorrect percentage of people with no car in 1971 and the lack of a clear comparison between the three categories in 2001.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some cohesion issues, such as abrupt transitions between paragraphs and a lack of clear linking between sentences. Additionally, some sentences are wordy and could be simplified for better clarity.",
+    "lexical": "The report uses a range of vocabulary, but there are some instances of repetition and simplicity. More precise and nuanced vocabulary could be used to describe the changes in the chart, and some phrases, such as 'the most preferable option', could be rephrased for better clarity.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some grammatical errors, such as subject-verb agreement issues and incorrect use of verb tenses. Additionally, some sentences are awkwardly phrased and could be reworded for better clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

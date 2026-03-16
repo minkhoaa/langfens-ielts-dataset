@@ -1,0 +1,21 @@
+{
+  "id": "2dbd3e62-52e0-47e2-a5b8-55c0cf75732b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6359 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided charts depict the average distribution of three types of nutrients in various meals, which could pose health risks if consumed excessively.\nIn general, dinner stands out as the meal with the highest proportions of both sodium and saturated fat, whereas snacks have the highest percentage of added sugar. Breakfast shows relatively similar shares of all three nutrients.\nDinner and lunch have the highest percentages of sodium and saturated fat, at approximately 43% and 37% for dinner and around 29% and 26% for lunch, respectively. However, snacks lead in added sugar with a substantial 42%, while breakfast and lunch only have 23% and 19% of added sugar respectively.\nWhen comparing breakfast and snacks, both contain 14% of sodium, yet saturated fat varies, with 16% in breakfast and 21% in snacks. Notably, snacks contain a significantly higher proportion of added sugar at 42% compared to breakfast, which has similar percentages across all three nutrients.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the charts. There are minor inaccuracies and omissions, such as not mentioning the sodium percentage in the lunch meal. However, these do not significantly impact the overall response.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made in transitioning between comparisons for better coherence.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the data. The report demonstrates a precise choice of words to convey meaning effectively. Some more sophisticated vocabulary could be incorporated to enhance lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used with overall accuracy. Complex sentences are effectively employed to present information. Some minor errors in punctuation and sentence structure could be addressed for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

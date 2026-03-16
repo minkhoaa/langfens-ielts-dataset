@@ -1,0 +1,21 @@
+{
+  "id": "6b3a2f41-8f23-4f20-bb3f-d30fe8d4d035",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11005 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart gives data concerning the percentage of international graduates in 8 different Canadian universities in 2001 and 2006.\nOverall, the proportion of international graduates increased significantly. New Brunswick had by far the highest number of students in both years while the reverse was true to Ontario.\nIn 2001, the figures for graduates in New Brunswick, Nova Scotia and Quebec reached beyond 5% with aproximately 7%, 6.5% and 6% respectively. Shares of Alberta and British Columbia was just under 5% in comparison with Manitoba, Newfoundland and Labrador and Ontario which showed a mere percentage about 3.5%.\nRegardless 2006, on New Brunswick, the proportion of graduates was about twice as much (12%) than the Ontario (6%) Nova Scotia and Columbia demonstrate figures of just above 10% compared to Quebec and Alberta that reached a rough 8% and 7%. Manitoba and Newfoundland and Labrador had the same numbers at nearly 6% similarly to the previous year",
+  "word_count": 155,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it misses some important details and comparisons. For example, it doesn't mention the specific percentage changes for each province, which is a key aspect of the task.",
+    "coherence": "The report is generally coherent, but the flow of information is sometimes disrupted by grammatical errors and unclear sentence structure. This makes it difficult to follow the main points and comparisons.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language and repetition. The use of synonyms and more specific vocabulary would improve the overall clarity and sophistication of the report.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

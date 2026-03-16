@@ -1,0 +1,21 @@
+{
+  "id": "d465c149-c1dc-42b0-a1dc-e91a8804e774",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4792 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the the percentage of women, men and children comsuming five servings of fruit and vegetables each day during the period of eight years from 2001 to 2008.\nOverally, it can be clearly seen that the highest percentage of all people eating fruits and vegetables was women, and the lowest proportion was children. In addition, there was a gradual upward trend from 2001 to 2006 before a slight decline in the last two years.\nThe percentage of women rose steadily during the first five years from the lowest point of 20% to reach the peak of approximately 35 % in 2006. After that, it decreased by a small margin to less than 30% in 2008.\nIn terms of men and children, the proportion of people who ate these food items remained static from 2001 to 2003 (relatively 17% for men and 12% for children). Following that, the ratio of men soared and hit the highest, 27% in 2007 and minimally dipped by a small percentage of about 2%. A similar improvement in the figure for children was obvious reaching the peak of 26% in 2007 and 25% in 2008.",
+  "word_count": 192,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the percentage of people consuming five portions of fruits and vegetables per day in the UK from 2001 to 2008. There are minor inaccuracies in the data, such as the mention of the lowest point for women and some discrepancies in the specific percentages mentioned.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that slightly affect the flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some attempt at less common vocabulary. However, there are instances of inaccuracies and awkward word choices that slightly impact the lexical resource score.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate and appropriate punctuation and grammar. Some errors are present, but they do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

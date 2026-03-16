@@ -1,0 +1,21 @@
+{
+  "id": "1be4acd8-641a-47a4-831f-e80a723f97bd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7486 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares five different transport means taken by the number of 5-12 year-old children (in millions) to commute between home and school from 1990 to 2010.\nOverall, it can be clearly seen that the choice of walking obtained the most significant decrease over two decades, while being a car passenger became more preferable compared to the other four methods.\nIn 1990, the decision of walking made by children (around 12 millions) acquired the higgest figures; in contrast, only about 4 million kids chose to be taken a car. Additionally, other three travel ways, such as cycling, the combination of walking and bus, bus, showcased the similar popularity with the number of nearly 6 to 7 millions.\n20 years later in 2010, the most dramatic decline in taking a walk can be viewed with more than half children shifting towards other transports although the proportion of car passenger as the first priority climbed up to approximately 11 millions. On the other hand, other three choices considered by children experienced a relatively moderate decrease, but merely 2 million kids took a bike by a 4-million reduction.",
+  "word_count": 186,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the chart. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow that make it difficult to follow at times.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

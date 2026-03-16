@@ -1,0 +1,21 @@
+{
+  "id": "fcf4ad55-7ca5-4015-8c9a-13df61447f1a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8774 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two pie-charts illustrate the major energy sources in the USA in the 1980s and the 1990s. The five sources of energy presented are oil, natural gas, coal, hydroelectric power and nuclear power.\nOverall, oil remains the biggest source of energy. Natural gas, coal, and nuclear power show a slight rise, while hydroelectric power remains the smallest contributor of energy, exhibiting no change.\nIn 1980s, oil was the largest share holder, followed by natural gas and coal with a contribution of 42%, 26%, and 22%, respectively. Hydroelectric and nuclear energy had a minimal contribution of 5% each.\nIn 1990s, the percentage of oil dropped to 33%, yet its position as the top most share holder was sustained. Natural gas and coal showed a slight rise at 25% and 27% respectively. But the biggest growth was observed for nuclear energy which doubled from 5% in the 1980s to 10% in 1990s.",
+  "word_count": 150,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the changes in the main sources of energy in the USA in the 1980s and the 1990s. The overview provided is clear and covers the key trends. Some minor inaccuracies in data are present, such as stating that hydroelectric power showed no change, which is not entirely accurate.",
+    "coherence": "The report is well-structured with clear paragraphing. The information is logically organized, making it easy to follow. Cohesive devices are used effectively to connect ideas. Some improvements can be made in maintaining accuracy in data representation.",
+    "lexical": "There is a good range of vocabulary used throughout the report. The language is precise and mostly accurate. Some minor errors and inaccuracies are present, but they do not impede understanding. More varied vocabulary could enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used effectively. The report demonstrates control over grammar and punctuation. Some minor errors are present, such as in subject-verb agreement and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

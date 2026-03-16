@@ -1,0 +1,21 @@
+{
+  "id": "f5a3f99d-705b-4fc3-a778-6c0c51ce75dc",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that children should not watch television, because it has negative effects, while others believe it helps children.  Discuss both views and give your opinion",
+  "essay_text": "There is ongoing debate regarding impact Tv for childerns. Some human beings belive that it has rejection to young generation other belive that it get posotive impact for them. In this essay i will introduce both views and my own opinion.\r\n\r\nOn the one hand , it is clear that excessively watching TV can negetivly affect for human health. For example, childern can get some problems with eyes.",
+  "word_count": 68,
+  "band_overall": 3.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks to discuss *both* views and give an opinion.\n        *   The essay introduces the topic but barely starts the first body paragraph. It stops abruptly.\n        *   It does not discuss the \"helpful\" view at all.\n        *   It does not give a clear opinion (just says \"I will introduce...\").\n        *   It is severely underlength.\n        *   *Score:* 3.0 (Fails to address the task, very underlength).",
+    "lexical": "*   Vocabulary is very basic and often incorrect (\"rejection\" instead of negative effects, \"human beings\" instead of people).\n        *   Spelling errors are frequent (\"childerns\", \"belive\", \"posotive\", \"negetivly\").\n        *   *Score:* 4.0 (Limited range, frequent errors cause strain)."
+  },
+  "level": "A2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay (approx. 60 words) on the topic of children watching TV.\n    *   **Scoring:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific sections (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocati",
+  "_original_topic": "Some people think that children should not watch television, because it has negative effects, while others believe it helps children.  Discuss both views and give your opinion\n\nThere is ongoing debate regarding impact Tv for childerns. Some human beings belive that it has rejection to young generation other belive that it get posotive impact for them. In this essay i will introduce both views and my own opinion.\r\n\r\nOn the one hand , it is clear that excessively watching TV can negetivly affect for human health. For example, childern can get some problems with eyes."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1c466e0a-05fb-4c49-8ece-99da603cf14d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #477 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph displays total call duration in the UK by category from 1995 to 2002.\nOverall, while local calls made over landlines remained the most common calls during the 7-year period, it was mobile calls that showed the greatest increase.\nNearly 75 billion minutes were spent on fixed-line local calls in 1995. This number then climbed to a maximum of 90 billion minutes in 1999 before returning to its original level by 2002. Despite the decrease, this type of call was more common than the other two types throughout the entire period.\nNational and international calls made from landlines were the second biggest category. Their figure rose steadily from roughly 35 to 60 billion minutes over the period. In comparison, only a total of about 5 billion minutes of calls were made on mobiles in 1995. This number first rose slowly to 10 billion minutes in 1998 and then soared to 45 billion minutes in 2002. Even though mobile calls were the least common calls over the period, the gap between these and the other two types of calls had narrowed by the end of the period.",
+  "word_count": 188,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the total number of minutes of telephone calls in the UK by category from 1995 to 2002. Minor inaccuracies include mentioning 'total call duration' instead of 'total number of minutes' and missing specific numbers mentioned in the description.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made in transitioning between paragraphs for even smoother coherence.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the trends in the bar graph. The report demonstrates a good command of lexical resources, but there is room for even more sophisticated vocabulary to enhance the analysis further.",
+    "grammar": "A variety of grammatical structures are used correctly throughout the report. The sentences are mostly error-free, showcasing a strong command of grammar. Some minor errors exist, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

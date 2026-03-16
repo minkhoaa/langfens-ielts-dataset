@@ -1,0 +1,16 @@
+{
+  "id": "9a19ccc8-d018-4db9-b2d7-4cf1a0de1f7b",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #845 from karanzrk/ielts",
+  "essay_text": "The flow chart sheds light on how circuit boards are produced.\nOverall, the chart presents a multi-phase process that starts with the delivery of raw materials and ends with final products being delivered to factories.\nWhen the raw materials are delivered to circuit-board producers, they will be cut and sprayed with fire retardant, and experience the cleaning process. Subsequently, the product will undergo the automatic IC attachment and soldering. Following the IC attachment and soldering, there will be two stages of quality oversight, including visual inspection and quality control testing and final testing. If each of the inspection stages identifies any substandard products, the chips from such rejected products will be discarded. On the contrary, the products that pass the inspection process will be packaged and then sent to relevant users.\nTo draw a conclusion, the production of circuit boards consists of a few stages, such as cutting and spraying, IC attachment and soldering, quality supervision, etc.",
+  "word_count": 157,
+  "band_overall": 2.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

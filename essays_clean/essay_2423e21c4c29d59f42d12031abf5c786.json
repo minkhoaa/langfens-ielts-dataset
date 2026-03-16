@@ -1,0 +1,21 @@
+{
+  "id": "e49113b3-6c34-4738-93b3-19900f7e9769",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The bar and line graph bellow illustrates average temperatures in Fahrenheit and how many bathing suit were bought by New Yorkers from January to June of 2012.\nOverall, the bathing sales increased in the first 4 months and decreased in may and june. The month from 2012 with the most sales of bathing suits is April and the temperature grew steadily from the second month of 2012 to June.\nThe revenues from selling bathing suit rose significantly from 100$ in January to 150 hundread thousands dollars and reach a peak of slightly bellow 290 hundread thousands dollars in April. The sales fell drastically to approximatively 75 hundread thousands dollars in May, succeeded by a new decrease in June, only 15 hundread thousands dollars.\nOn the other hand, the temperature remained constantly at an average of 30 fahrenheit degrees in the first two months of 2012. Between March and June, the temperature climbed gradually from an average temperature of 38 fahrenheit degrees in March to an average of 65 fahrenheit degrees in June.",
+  "word_count": 172,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report partially addresses the task by summarizing the main features of the chart. However, it contains inaccuracies and omissions in the data, and it does not make sufficient comparisons between the two datasets.",
+    "coherence": "The report's message is mostly understandable, but the flow is disrupted by some organizational issues and grammatical errors. Paragraphing could be improved for better clarity.",
+    "lexical": "The report uses a sufficient range of vocabulary, but some imprecise word choices and repetitions affect the overall clarity and precision. More sophisticated vocabulary could enhance the report.",
+    "grammar": "The report contains several grammatical errors that affect the overall coherence and accuracy. Improving grammatical accuracy and range would significantly enhance the report's quality."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

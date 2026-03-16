@@ -1,0 +1,21 @@
+{
+  "id": "37258266-c49d-441b-9272-fafbee828b21",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2814 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table displays the date opened, number of kilometers and passengers each year in millions for subway systems in various cities. Looking from an overall perspective, it is readily apparent that the earlier underground railways tend to be longer and now serve more passengers per year relative to the more recent ones. Tokyo stands out for serving by far the most passengers and London for being both the oldest and largest.\nLondon opened first (1863) and is nearly twice as expansive (394 kilometers) as the second largest subway, in Paris, which opened in 1900 and is 199 kilometers long. However, Paris now has more passengers compared to London (1,191,000,000 to 775,000,000). Tokyo was the next oldest having been constructed in 1927 with routes measuring a total of 155 kilometers and being made use of by 1,928,000,000 passengers annually.\nThe more modern subways are Washington D.C. (1976), Kyoto (1981), and Los Angeles (2001). Washington is the largest of the 3 at 126 kilometers with 144,000,000 yearly passengers. Kyoto is by far the smallest (11 kilometers) and serves relatively few individuals (45 million). Similarly, the Los Angeles subway is 18 kilometers in cumulative length and only 50,000,000 people travel on it each year.",
+  "word_count": 201,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the table. All key features are discussed and compared effectively.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly and effortlessly, with clear transitions between paragraphs and ideas.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately, demonstrating a sophisticated command of language.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. However, there are a few minor errors that do not significantly detract from the overall clarity and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

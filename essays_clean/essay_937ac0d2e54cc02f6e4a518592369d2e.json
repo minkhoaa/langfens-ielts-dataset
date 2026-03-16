@@ -1,0 +1,21 @@
+{
+  "id": "71d41356-4033-47b3-be9e-c3cd98cb062a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The diagram illustrates the 9-stage process of crafting a handmade violin. From sawing the wood to applying a coat of varnish, every step is crucial in creating this intricate instrument.\nThe process begins with sawing a sheet of wood to obtain the front and back pieces of the violin. Next, a cutting tool is used to carve out the f-hole on the front piece, and a brass bar is attached to it using glue.\nHeat is then applied to reshape formless rib strips to fit the outline of the violin body. This allows the two wood pieces to be glued together, forming the main body of the instrument.\nAssembly is completed by attaching the scroll and neck, as well as additional elements, including the individual strings.\nFinally, the violin is treated with a coat of varnish to give it a characteristic matte finish, marking the completion of this intricate handmade instrument.",
+  "word_count": 151,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the diagram, selecting and reporting the key stages in the process of making a violin by hand. The writer makes relevant comparisons and provides a clear overview of the process.",
+    "coherence": "The report is extremely well-organized and easy to follow, with each sentence logically building on the previous one. Cohesive devices are used effectively to link ideas, and paragraphing is skillfully managed.",
+    "lexical": "The writer demonstrates a wide range of vocabulary, using precise and accurate terms such as 'intricate instrument', 'formless rib strips', and 'characteristic matte finish'. The language is sophisticated and natural, with no noticeable errors.",
+    "grammar": "The report showcases a wide range of grammatical structures, including complex sentences and precise use of verb tenses. Punctuation and grammar are used correctly and appropriately throughout, with no noticeable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

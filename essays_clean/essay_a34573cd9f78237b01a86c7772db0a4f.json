@@ -1,0 +1,21 @@
+{
+  "id": "f80deb75-79ca-45e4-a090-cd6cf4eacee3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The provided diagram illustrates the various steps involved in the process of making a violin manually.\nOverall, it is a multiple step task to build a violin by hand from cutting the wood with a saw to assembling the different parts and varnishing it to complete the process.\nTo begin with, two equal pieces are carved out of a thin piece of wood with the help of a saw to obtain the front and back parts. It is then followed by cutting two f-holes in the front part using a cutting tool. A base bar is glued to the front part of the violin. A heating tool is applied to shape the rib strips.\nThe rib strips are attached to the frontal and rear sides of the musical instrument using glue. Then, the neck portion, along with a scroll, is attached to the body of the instrument. To conclude, additional parts, such as the strings are attached to the constructed violin and varnished to produce a completed violin.",
+  "word_count": 168,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and concise summary of the main features of the process of making a violin by hand. The comparisons are made where relevant, but some minor details could have been included to enhance the completeness of the report.",
+    "coherence": "The report is well-organized with a logical flow of information. Paragraphing is effectively used to separate different stages of the process. Cohesive devices are appropriately utilized, although some areas could benefit from smoother transitions.",
+    "lexical": "There is a good range of vocabulary used to describe the different stages of making a violin. The terminology is mostly accurate and suitable for the task, but some more varied and precise vocabulary could further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is employed with overall accuracy. The report demonstrates control over punctuation and grammar, contributing to the clarity of the message. Some minor errors are present but do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

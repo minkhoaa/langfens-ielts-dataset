@@ -1,0 +1,21 @@
+{
+  "id": "3f22aefb-aa88-4284-bdf0-8e5003cdabe9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar chart shows information about the rate of marriages and divorces in the USA over 30 years from 1970 to 2000 and the marital status of America’s adults in 1970 and 2000.\nAs can be seen at table 1, the marriage rate took the highest position and slightly decreased over 30 years. The table 2 shows us more information about marital status of adult Americans, and at a first glance, married adults still were in the highest position.\nIn 1970 and 1980, marriage rate stayed the same at 2.5 millions over 10 years. However, in 1990, it started dropping a little bit, form 2.5 millions to about 2.3 millions. And in 2000, it fell into 2 millions marriages in the USA. Similarly, the divorce rate almost stayed the same at 1 millions. In 1980, it increased a little to approximately 1.5 millions but in 1990 and 2000, it dropped to the same as the year 1970.\nIn 1970 and 2000, the married adults took the highest place, 70% of total in 1970 and 60% in 2000, it dropped a little bit from 70% to 60% over 30 years. By contrast, the divorced people were in the lowest position in two of the years but it slightly increased from approximately 0% in 1970 to nearly 10% 2000. The two other groups were also at low places but did not increase or decrease much over years.",
+  "word_count": 235,
+  "band_overall": 6.0,
+  "band_task_response": 5.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the visual information, including the changes in marriage and divorce rates over the 30-year period and the marital status of adult Americans in 1970 and 2000. However, there are some inaccuracies and omissions in the reporting of specific data, such as the exact numbers of marriages and divorces, and the percentages of never married and widowed adults.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. Paragraphing is mostly well managed. However, there are some instances of repetition and the use of imprecise language, which slightly affect the overall cohesion.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices, leading to some lack of clarity. There is also a need for more varied and sophisticated vocabulary to describe the trends and make comparisons effectively.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are noticeable errors in subject-verb agreement, verb tense consistency, and word form. Punctuation is generally accurate, but there are some issues with sentence construction and word usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

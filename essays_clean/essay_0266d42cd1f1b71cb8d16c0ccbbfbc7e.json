@@ -1,0 +1,21 @@
+{
+  "id": "f5d2e258-536c-4cf8-9853-dc064aa23183",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10655 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the daily internet usage rates among adults across different age groups in the United Kingdom over a four-year period, from 2003 to 2006.\nOverall, the data reveals a generalized decline in internet usage across all age categories during the specified timeframe, with the 16-24 age group consistently reporting the highest engagement, while the 65 and older demographic exhibited the least.\nIn the younger cohort of 16-24 years, the percentage of internet users started at approximately 110% in 2003, peaked at 115% in 2004, before experiencing a minor decline to 105% in 2005, ultimately dropping to 100% in 2006. This group demonstrated the highest levels of engagement throughout the period. The 25-44 age bracket showed a different trajectory, beginning at 80% in 2003, increasing to 85% in 2004, before returning to 80% in 2005, and finally declining to 75% in 2006. Similarly, the 45-54 age group exhibited a decreasing trend, starting at 70% in 2003 and reducing steadily to 50% by the end of the observed period.\nFor the older demographics, the 55-64 age group initiated internet use at 40% in 2003, experienced a slight uptick to 45% in 2004, followed by a reduction to 40% in 2005, and culminated at 27% in 2006. The 65 and older category reported the lowest usage rates, starting at 20% in 2003 and witnessing a modest increase to 25% in 2004. However, this figure fluctuated, ultimately decreasing to 20% in 2006. Collectively, these trends indicate that while younger adults increasingly engaged with the internet, the older populations showed a consistent decline in engagement over the specified period.",
+  "word_count": 267,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the graph are accurately described and analyzed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

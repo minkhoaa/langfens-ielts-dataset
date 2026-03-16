@@ -1,0 +1,21 @@
+{
+  "id": "9f640c7d-218f-4478-ad69-f7a7aa980541",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6379 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the unemployment rates in the US and Japan from March 1993 to March 1999. The workforce is measured in percentage.\nOverall, the rates of unemployment decreased over the years in the US. But in Japan, proportion of nonemployed citizen increased rapidly.\nIn March 1993, US had 7% of unemployment rate. Which gradually declined over the year. In March 1994, it fell to nearly 6%, and in 1995, it went below 5.5%. After 1995, the percentage of nonemployed citizen had risen slightly, which is around 6%, but then again it had shown a decline. Finally, in March 1999, the unemployment rate fell to approximately 4%.\nOn the other hand, in Japan unemployment rate had a huge growth. In March 1993, the proportion was below 2.5%, which significantly started to increase over the years. In 1994, 1995, and 1996 the rate of unemployment was nearly 3%, above 3%, and nearly 3.5%, respectively. The percentage was constant after March 1997. But from March 1998, it increased rapidly. In 1998 around 4% of citizens were unemployed. In March 1999, it was all-time high unemployment rate. That was more than 4.5 in percentage.",
+  "word_count": 191,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. The report could be improved by providing more specific details about the fluctuations in unemployment rates.",
+    "coherence": "The report is generally well-organized, but there are some grammatical errors that affect the flow of the text. The report could be improved by using more cohesive devices to connect the ideas.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and imprecise language. The report could be improved by using more sophisticated vocabulary.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

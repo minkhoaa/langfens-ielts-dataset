@@ -1,0 +1,21 @@
+{
+  "id": "4f01c56a-6e4c-40fb-b1d7-092bb425ff84",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12556 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The meticulously prepared graph that has been provided captures a detailed overview of production of main fuel in the United Kingdom in the duration of 19 years. This representation delineates quantitative measures in energy units meticulously tracked from 1981 through to 2000, across a range of fuels including petroleum, coal, and natural gas. It is particularly noteworthy that the initial analysis reveals an increase in production of natural gas, which surpassed with the amount energy coal. Simultaneously, petroleum has been a dominant fuel throught period.\nDiving deeper into the specifics of the data, a pivotal observation is the graudally increase in the manufacturing og natural gas. From 1981 to 1990, getting the natural gas was constant; However, from the aforementioned period production level of natural gas rised in 6 energy units anually. Further analysis reveals another crucial point concerning the petroleum being in the top of production in the UK. In the beggining, petroleum manufaturing was a slight higher than coal production, but after years this distance has became bigger and bigger.\nRegarding coal production, gradually down in the production occured in the around 1989 from 60 energy units to less than 40 units. However, two times the production was constant, which are between 1981 and 1983, and between 1986 and 1989. Throughout period, production of natural gas surpasses production of coal two times: in 1984 and 1991.",
+  "word_count": 228,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a summary of the main features of the graph, including the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect details about the production levels of natural gas and coal. The report meets the word count requirement and makes relevant comparisons.",
+    "coherence": "The report is somewhat coherent and cohesive, with some attempt at paragraphing. However, there are issues with clarity and organization, as some ideas are not logically connected. Transition words could be used more effectively to improve the flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the lexical resource. Additionally, there are some grammatical errors that affect the overall lexical quality.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are several grammatical errors throughout the report. Subject-verb agreement, verb tense consistency, and article usage need improvement to achieve a higher score in grammatical range and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

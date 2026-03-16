@@ -1,0 +1,21 @@
+{
+  "id": "da5bc4f2-43c3-453d-8f55-e648f0a7810b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12617 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates how global enrollments varied across four different countries’ universities from 2004 to 2008.\nOverall, there were two out of four surveyed nations experienced an upward trend, namely America and Japan, the former standing out as the primary destination in the final year. On the other hand, the remainder saw an opposite trend, except for Russia, which fluctuated over the period.\nIn 2004, a noticeable gap was seen between China and the USA, the former ranked first with 27500 students, almost double the latter. This pattern changed in 2006 when both countries had similar statistics of 17500 enrollments. After that, America overtook China and continued to rise, then registered the highest point at 27500 applicants in 2008, while its counterpart plummeted to over 15000 students.\nThere were not any considerable changes seen in the figures for Japan and Russia, these nations constituted 7000 and 3000 enrollments, respectively, at the starting point. Japan experienced a sustained increase, reaching around 10000 students in the final year. Regarding Russia, the figure witnessed a moderate fluctuation from 2500 to 3000 applicants throughout the surveyed period.",
+  "word_count": 184,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but there are some minor inaccuracies in the data. The report also misses some opportunities to make comparisons between the countries.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of information and the use of transitions. The grammar errors also affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report demonstrates a good range of grammatical structures, but there are a number of errors that affect the clarity and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "927399c3-417c-440e-af96-714e7d44b5ca",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1714 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart presents the percentage of household materials which were reused in a specific country between the year 1982 to 2010.\nOverall, an upward trend was noticeable in the proportion of three materials except paper and cardboard. Although paper and cardboard was the highest in the beginning, it experienced a downward trend by the end of the period. However, the percentage of plastics were stable during the period.\nTo begin with paper and cardboard, overwhelmingly it had the highest percentage, about 65% in 1982, and it fluctuated until 1990 before reaching its peak (80%) in 1994. After that year the percentage gradually decreased to 70%. Glass containers were the second highest, it started with 50%, and slightly reduced by 10% in 1990. The proportion of glass containers rose moderately by the end of the period.\nAluminum cans, on the other hand, started off with just under 10% in 1986. From 1990 to 2002 its percentage had a gradual increase, after that year the proportion significantly rose its highest point, approximately 45%. Meanwhile, plastics were always lowest among the four materials, in 1990 it was just 1% and it remained its stability until the end (under 10% in 2010).",
+  "word_count": 199,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the description of the trends, particularly regarding the materials' percentages over time.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are some minor issues with cohesion, particularly in the transition between some sentences.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of words and phrases to describe the trends. However, there are a few instances of imprecise word choices and some repetition.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of sentences are well-constructed with accurate use of punctuation and grammar. However, there are a few errors in verb tense consistency and subject-verb agreement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

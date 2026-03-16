@@ -1,0 +1,21 @@
+{
+  "id": "fbd6f7d9-93c1-44f6-ab38-5113164269e8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The picture illustrates the process in which water moves from ocean to air and then to land through a natural process called the water cycle.\nOverall, the cycle has four main stages. Water evaporates, forms clouds, returns back on earth’s surface, and eventually runs back into the oceans.\nDuring the first three stages, Surface water evaporates due to the heat from the sun. Approximately 80% of this water vapor comes from the oceans, also known as saltwater. Next, this vapor is condensed in the sky and forms clouds, which may travel to different locations. At the third stage, water in clouds falls down on Earth as rain or snow (the phenomenon known as precipitation) and creates Lakes as well as snow caps on mountains.\nFollowing precipitation, some of the water reaches the impervious layer of the ground, and some run on the surface. Eventually, this water finds its way back into the ocean to complete the cycle. However, just before entering the ocean, the surface runoff mixes with saltwater, which has already moved into land, and pushes it back into the ocean.",
+  "word_count": 182,
+  "band_overall": 7.5,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the water cycle and its main stages, but it lacks specific details and comparisons as requested by the task. The report should include more specific information about the components labeled in the diagram and make relevant comparisons between them.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and paragraphing is effectively managed. Cohesive devices are used appropriately, contributing to the overall coherence of the report. However, there are a few instances where the information could be more tightly connected, especially in relating the stages of the water cycle to the components in the diagram.",
+    "lexical": "The report demonstrates a good range of vocabulary, and the terminology related to the water cycle is used accurately. However, there is room for improvement in the use of more precise and sophisticated vocabulary to describe the specific components and processes of the water cycle depicted in the diagram.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. The report exhibits a variety of sentence structures, and punctuation and grammar are mostly accurate. However, there are a few instances of awkward phrasing and minor grammatical errors that could be revised for greater accuracy and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

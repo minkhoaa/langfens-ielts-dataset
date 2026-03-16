@@ -1,0 +1,21 @@
+{
+  "id": "97c22b24-36c7-4d56-a286-2c2baff95ec1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #735 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the amounts of commodities transported in the United Kingdom by four types of transportation from 1974 to 2000. And it is measured by million tones .\noverall, it can be seen that three transportation mode such as road, water and pipeline showed an upward trend, while transportation by rail went through a number of fluctuations.\nTo begin with, in 1974, road delivery started at about 70 tons. Then it increased gradually over the period and reached at almost 98 tons.Road transportation was the highest over the whole period. however, transportation by water was nearly 40 tons in 1974. After 1978 it rose significantly and stood at approximately 58 tons. From 1982 to 1994 water transportation was almost the same. By 2002 it reached at 62 tons.\n0n the other hand, rail delivery experienced a significant fluctuations. It began with 40 tons in 1974 and remained the same by 2000 after some ups and downs. In addition to this, pipeline transportation followed a dramatic increased from 1974 to 1982. But from 1990 it slowly decreased over the rest of the period.",
+  "word_count": 184,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report generally addresses the task by describing the quantities of goods transported in the UK from 1974 to 2000 by four different modes of transport. However, there are some inaccuracies in the years mentioned, and the overview is not clearly presented.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive language. The overview lacks clarity, and the organization of ideas could be improved for better coherence.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied vocabulary to enhance the description of the data.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including subject-verb agreement, tense consistency, and preposition usage. Punctuation is also inconsistent."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

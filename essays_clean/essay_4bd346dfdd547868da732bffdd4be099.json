@@ -1,0 +1,21 @@
+{
+  "id": "b4c3cff9-8b2c-4dde-bce3-6325d2003fa6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2662 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents information about the workforce involved in silk production across two countries, England and Wales, over a span of 50 years beginning in 1851.\nIt is evident that the total number of silk workers in both countries declined during this period, with a significantly greater number of women employed compared to men in the industry. Furthermore, the number of silk manufacturing factories increased over the 50 years, despite experiencing some fluctuations.\nIn 1851, the silk workforce reached its peak, comprising 130,750 employees, including 76,786 females and approximately 54,000 males. Conversely, the number of silk factories was at its lowest in the same year, totaling only 272. However, by 1861, this number had nearly tripled to 761, while the total number of employees witnessed a substantial decline of over 20,000 individuals.\nThroughout the following 40 years, both the number of female and male workers gradually decreased, ultimately falling to 25,567 and 13,375, respectively. This decline contributed to a total workforce of 38,942 employees by 1901. During the same period, the count of silk factories also experienced a gradual decrease, dropping from 761 in 1861 to 623 in 1901.",
+  "word_count": 189,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate and the analysis could be more specific.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow smoothly and the ideas are connected logically.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

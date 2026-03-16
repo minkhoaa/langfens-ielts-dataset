@@ -1,0 +1,21 @@
+{
+  "id": "16d83ef0-33d3-4343-b77b-51cd3679f842",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7721 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The supplied graph provides data on the trends in consumption of three fast food types between 1970 and 1990.\nAs is presented in the graph that these fast food consumption leapt year by year – 1985 years in particular. The sum of these types of food was nearly 450 grams each week in 1970, however, the consumption of those food in 1990 years was 1000 grams/week. This means that the demand of these fast food types escalated abruptly within 20 years.\nIn 1970, pizza was consumed massively, which was just over 300 grams/week. However, this figure deteriorated marginally up to 1990, thereby coming the point of 200 grams per week.\nAs for hamburger, this food consumption in 1970 was the lowest point, nearly 50 grams/week, among three types of fast food. But its trend soared modestly and became the second most consumed food. In 1990, it was eaten almost 300 grams/week.\nIn terms of Fish and Chips, that dish consumed in 1970 was just below 100 grams/week. After that, the figure of this food skyrocketed dramatically and reached 500 grams/week in 1990, which was the highest point among these dishes over the period of 20 years.",
+  "word_count": 196,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the trends in fast food consumption as shown in the graph. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical progression of ideas. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used to describe the trends, but there are instances of inaccurate word choices and some repetitive language.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency and subject-verb agreement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

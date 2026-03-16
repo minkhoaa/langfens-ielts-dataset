@@ -1,0 +1,21 @@
+{
+  "id": "2a80fb6f-3b2a-49d6-8eeb-454f5456035a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #75 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the percentage of internet users across six categories, grouped by age. Overall, email usage is the most popular activity across all age groups, while searching for people is the least common activity. Additionally, there are noticeable differences in preferences for other internet activities based on age.\nIt is evident that email usage is consistently high across all age groups, ranging from 90% among teenagers to 95% for people in their 40s. Similarly, online games are highly favored by younger individuals, with 80% of teenagers and 88% of those in their 20s engaging in this activity. In contrast, the percentage of people playing online games drops significantly among older groups, reaching just 27% for individuals in their 70s.\nDownloading music and videos is predominantly an activity of younger users, with 52% of teenagers participating compared to only 6% of those aged 70 and above. Conversely, travel reservations show an opposite trend, being entirely absent among teenagers but highly popular among individuals in their 30s (74%) and 40s (60%).\nOnline purchases show relatively consistent popularity across most age groups, with figures ranging from 39% for teenagers to 67% for people in their 30s, 40s, and 50s. Lastly, searching for people is the least popular activity across all age groups, with only 3% of teenagers participating and a slightly higher figure of 31% for people in their 70s.\nIn summary, internet usage varies significantly by age and activity type. While email is universally popular, younger people prefer entertainment-related activities like gaming and downloading content, whereas older individuals focus more on practical uses such as travel reservations.",
+  "word_count": 266,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an excellent summary of the main features and comparisons in the data. All key trends are accurately identified and discussed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices enhance the clarity and precision of the writing.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is grammatically impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "21fe49ad-93c4-419a-9c24-4f6e6f0af8c5",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Schools should focus on academic success and passing examinations. Skill such as cookery, dressmaking and woodwork should not be taught at school as it is better to learn these from family and friends. To what extent do you agree or disagree ?",
+  "essay_text": "Nowadays, schools have focus on more subjects than the past such as cooking lesson or learning how to make a dress. Some parents might think that these skills could be able to learned outsite of school. In my opinion, I disagree with it as if the students enjoy to learned about cooking more than math, it would be perfect for them to join cooking class.",
+  "word_count": 65,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks \"To what extent do you agree or disagree?\". The user states \"I disagree with it\".\n        *   However, the response is severely underdeveloped. It gives one very brief reason (enjoyment vs. math). It does not address the \"family and friends\" aspect of the prompt in any depth. It lacks a conclusion.\n        *   Score: The length is a major issue. It's hard to give more than a 4 or 5 because it's so short. It addresses the prompt but fails to develop the argument. Let's go with **4.0** (or maybe 4.5 if being generous, but 4.0 is safer due to severe underlength). *Correction*: The prompt says \"If a criterion falls clearly below an acceptable basic level... label that criterion as '<4.5'\". This is definitely underlength and underdeveloped. Let's stick to **4.0**.",
+    "lexical": "*   Vocabulary is very basic (\"cooking lesson\", \"make a dress\", \"math\", \"perfect\").\n        *   Errors: \"have focus\" (should be 'focused'), \"outsite\" (spelling), \"enjoy to learned\" (grammar/word form).\n        *   Range is extremely limited.\n        *   Score: **4.0**. Basic vocabulary, noticeable errors."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A specific prompt about schools focusing on academics vs. practical skills (cookery, dressmaking, woodwork) and a short user essay response.\n    *   **Scoring:** Strict adherence to official criteria (TR, CC, LR, GRA) using 0.5 increments. Average for overall score.\n    *   **Output Format:** Specific sections re",
+  "_original_topic": "Schools should focus on academic success and passing examinations. Skill such as cookery, dressmaking and woodwork should not be taught at school as it is better to learn these from family and friends. To what extent do you agree or disagree ?\n\nNowadays, schools have focus on more subjects than the past such as cooking lesson or learning how to make a dress. Some parents might think that these skills could be able to learned outsite of school. In my opinion, I disagree with it as if the students enjoy to learned about cooking more than math, it would be perfect for them to join cooking class."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "06e96766-1542-4977-8434-cb0844176d22",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The given diagram illustrates the process when a hydgroelectric power station generates energy.\nOverall, we can see that energy is produced in a day time when water from the river flows down to the generater. At night, water is being pumped back. Hydroelectric power station produces energy by using a generator which has reversible turbines.\nThe process starts when water from the river flows into a high-level reservoir. Intake of the dam open in a day and closed at night. During a day water continues flowing down to a power station, where reversible turbines operate a generator, that produces energy. The energy, which was produced by generator, goes by power lines to the national grid. Water then flows down to a low-level reservoir. At night, reversible turbines pump back water in the low-level reservoir into the high-level reservoir which blocked by dam. So, water`s flow at night is opposed to the one in a day.",
+  "word_count": 155,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of electricity generation in a hydroelectric power station. However, there are some inaccuracies and omissions in the report, such as not mentioning the role of the reversible turbines in the process and missing some key details.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat disjointed, and there are repetitions of information. Additionally, the use of linking devices could be improved to enhance the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices to convey the information more effectively.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors throughout the report. Punctuation and tense consistency issues also affect the overall clarity of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e6d9f300-0ab4-4d98-a635-b6a01fc511ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10408 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart presents an analysis of car ownership rates among households in a European nation from 1971 to 2001.\nOverall, the data reveals a significant shift in car ownership patterns over the three decades, characterized by a dramatic decrease in households without cars and a pronounced increase in both single and multiple car ownership.\nThe percentage of households lacking a car exhibited a consistent decline during the period under review. Beginning at 45% in 1971, the figure diminished steadily to 40% by 1981 and further decreased to 35% in 1991. This declining trend culminated in a mere 10% of households without a car by 2001. Conversely, the rise in single-car ownership was noteworthy; it increased from 35% in 1971 to 43% in 1981. After a slight setback to 38% in 1991, this category saw a remarkable ascent, reaching 40% by the end of the period, thereby establishing itself as the most prevalent form of car ownership.\nIn contrast, the percentage of households owning multiple cars showcased a more variable pattern. Initially recorded at 25% in 1971, it surged to 35% by 1981. Despite a retraction to 25% in 1991, this segment rebounded impressively, achieving 50% by 2001. This signifies a clear trend towards increased multi-car ownership as the decade progressed, illustrating a profound shift in consumer preferences regarding vehicle possession.",
+  "word_count": 221,
+  "band_overall": 9.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features shown in the chart. Minor inaccuracies in the data are present, but these do not detract significantly from the overall quality of the response.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow of information is excellent, and the use of cohesive devices is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices are precise and enhance the overall quality of the writing.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and flexibly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

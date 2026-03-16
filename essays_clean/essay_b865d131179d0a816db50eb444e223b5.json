@@ -1,0 +1,21 @@
+{
+  "id": "c11935f6-1645-47b4-90af-6b5fe5f32466",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The flow of diagrams illustrates the process of building hand-made violins. The process involves designing a blueprint of the violin that is engineered into individual parts. These parts are then assembled into a violin.\nThe method first requires outlining the head of a violin on a thin piece of wood before cutting it into a back part and a front part through a saw. A special hole called “f-hole” is cut through the front part using a cutting tool. These holes lie in the middle and towards the edges of the front part. Moreover, a long bass bar is attached in the middle of this part using glue. Furthermore, a shaped rib is obtained by heating and molding unshaped rib strips using a heating tool. The front and back parts and the ribs are then glued together to form the body of the violin.\nIn the next step, a scroll and a long strip called the neck are joined together, which is then attached to the smaller end of the body. Additional parts such as strings are attached to the assembled violin, which is then varnished, ending the process. Thus, a violin is built skillfully by hand.",
+  "word_count": 197,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the key steps and making some comparisons. It could be improved by including more specific details about the tools and techniques used in each step.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

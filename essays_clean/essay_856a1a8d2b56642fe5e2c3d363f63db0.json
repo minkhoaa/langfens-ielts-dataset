@@ -1,0 +1,16 @@
+{
+  "id": "b25dc933-897c-4259-aecb-62d333b356ef",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1145 from karanzrk/ielts",
+  "essay_text": "The bar chart illustrates the performance of teams A, B and C over four seasons from 2002 to 2005. It shows the number of points each team collected for each year. Overall, team B performed the best throughout the years, while the score of team A and C varied.\nLooking at the first two seasons, team B presented the highest scores with 82 points and 60 points for 2002 and 2003, respectively. They were remotely followed by team C who made only 10 and 15 points during the same years. The least successful team was team A with scores that were close to team C.\nMoving to 2004 and 2005, team B kept their first position for both years as they made 43 and 55 points. In contrast with the two previous years, team A drastically increased their score in 2004 at 35 points, while team C arrived last with only 12 points. In 2005, however, the performance of both teams, C and A, dropped to 8 and 5 points, respectively.",
+  "word_count": 171,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "86a9c2c9-e9e1-4673-bd8e-5bb6e4482039",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The two diagrams illustrate a method of creating electricity from the force of waves using a specifically designed man-made construction.\nThe structure, consisting of a wave chamber and a tall column containing a turbine, is erected on a steeply sloping coastal cliff or sea wall where it is subject to the movement of the ocean waves.\nThe first diagram shows how the incoming wave fills a large chamber and forces the air inside this space up the column and through the turbine. The pressure of the air rotates the turbine which generates a current of electricity. The process does not end there for the structure is able to continue producing power as the sea recedes as can be seen in the second diagram.\nAs the water now flows away from the structure, it draws air back down the column and downwards through the turbine in the same direction as the previous upward flow of air.\nThe turbine continues to turn thus generating even more electricity.",
+  "word_count": 165,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the visual information. There is a minor omission in the description of the second diagram, but overall, the task is well addressed.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow smoothly, and the ideas are presented in a logical order. There is a minor lapse in cohesion in the final paragraph, but overall, the report is very cohesive.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is accurate and appropriate for the task. There are a few minor instances of less precise word choice, but overall, the lexical resource is impressive.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are a few minor errors, but these do not significantly hinder the clarity or fluency of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dfb3a2dc-f231-4ce0-9534-496b56ff9ca6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The pie charts illustrate the sources of energy generation in Germany and France for the year 2009.\nOverall, Germany’s most significant source of electricity is conventional thermal energy, while France prefers nuclear energy.\nGermany produced 560 billion kWh, which is 50 billion kWh more than France’s production. Almost 60 percent of Germany’s electricity came from fossil fuels, surpassing the 23 percent from nuclear energy and the 17 percent from renewable sources. There are 4 main alternative energy sources: biomass, wind, hydroelectric, and solar. The most actively used renewable sources are biomass, accounting for 39.3 percent, and wind, representing for 36.9 percent. Additionally, the least used energy type is solar, which accounts for only around 6 percent, and it is about 11 percent less than hydroelectric energy. Both countries did not use geothermal energy.\nIn France, almost 80 percent of electricity came from nuclear stations, while renewable and conventional thermal energy were used at similar rates, with renewable energy at 13.7 percent and conventional thermal energy at 10.3 percent. Additionally, hydroelectric energy is the most used among alternative energy sources, with a usage rate 60 percent higher than that of other types of renewable energy.",
+  "word_count": 194,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the pie charts.",
+    "coherence": "The report is well-organized and flows smoothly, with clear connections between ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with precision and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

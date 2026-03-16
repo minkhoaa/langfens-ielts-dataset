@@ -1,0 +1,21 @@
+{
+  "id": "8e395f1b-646f-443f-93e5-f486da572e65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9000 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates information about the figures for waste production of three different companies over a 15-year period between 2000 and 2015. Companies A and B moderately drop in waste production. While company C significantly increased and reached the highest waste production by the end of period\nCompany A reached a peak at 12 tons in 2000. The period from 2000 to 2015 witnessed a steady decline to 8 tons in company A. Company B started at 8 tons in 2000, steady increase to 10 tons in 2005. Company B reached a peak at 10 tons in 2005. There was a plummet to 3 tons from 2005 to 2015. Company B marks the lowest point among the three companies\nOn the other hand, company C’ waste production grew relatively stable, starting at 4 tons in 2000,moderately increasing to 6 tons and maintaining this level until 2015. The steady rise company C opposite the decreasing observed in Companies A and B over the period",
+  "word_count": 164,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the waste production of three companies over a 15-year period. However, there are some inaccuracies and omissions in the report, such as incorrect data points and missing details.",
+    "coherence": "The report lacks coherence and cohesion due to the disjointed presentation of information. The ideas are not logically organized, and there are abrupt shifts between the companies being discussed.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions present. The report would benefit from more precise and varied word choices.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are errors in grammar and punctuation throughout the report. More attention to sentence structure and accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

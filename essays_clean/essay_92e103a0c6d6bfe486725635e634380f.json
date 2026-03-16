@@ -1,0 +1,21 @@
+{
+  "id": "018c9e29-8317-4a36-911a-11123aa4d1b7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11371 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph give information about recycling rates in the U.S. between 1960 and 2011.\nFrom the data provided in the graph, we can see that the recycling in the U.S. consistently increased throughout the period. The percent recyling had higher amount than the total waste recorvery from 1960 to 1985, and after 1965, this situation changed the opposite way.\nThe percent recycling experinced a modest increase from 6.4% in 1960 to 10.1% in 1985. In similar way, the total waste recovery consistently rose in those times and reached 16.7 million tons in 1985, and this number nearly equaled the percent recycling in that year.\nAfter 1985, the both groups experienced a sharp surge to the end of the 2011. In 2011, both the total waste recovery and persent recyling peaked at the largest portion throughout the period, which figures stood at 86,9 million tons and 34.7% respectively. Additionaly, the both categories witnessed a dramatic increase between 1990 and 1995 over the 51 years.",
+  "word_count": 163,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the recycling rates in the U.S. from 1960 to 2011, but there are some inaccuracies and omissions in the data interpretation. The trends are not consistently described, and there are some errors in comparing the two categories.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas could be improved for better clarity and flow. Additionally, there are some repetitive phrases that affect the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasing are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More attention to grammar accuracy is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

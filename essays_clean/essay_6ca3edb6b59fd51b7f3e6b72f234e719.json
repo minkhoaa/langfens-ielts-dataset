@@ -1,0 +1,21 @@
+{
+  "id": "0ca5bdc9-d433-46e6-8e31-12c822cc89be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The chart illustrates the procedure through which bricks are produced for construction work.\nOverall, the process of producing bricks is comprised of ten relatively simple stages during which clay, sand, and water are used to produce baked bricks.\nIt commences when raw clay is dug using a digger which is then sifted through a metal grid into finer fragments that then fall onto a conveyor belt. In the next stage, water and sand are added, and the resulting mixture is either pushed through a frame and cut into simple bricks or is molded into specially-formed bricks. These are then placed in a special oven for two to three days in order to minimize their moisture content. The following three stages involve the use of a couple of kilns and a cooling chamber: bricks are first heated moderately in the first kiln to reach a temperature of between 200 and 980 degrees centigrade before being subjected to a higher temperature (870 to 1300 degrees) in the second one. Next, they are allowed to cool down for two to three days in the cooling chamber.\nThe process ends with the bricks being packed on palettes and delivered to end users on trucks.",
+  "word_count": 200,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed summary of the brick production process as described in the diagram. The main features are accurately identified and compared where relevant. However, the report could have included a comparison of the different stages or elements of the process to enhance the analysis further.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. Some minor improvements could be made to enhance the overall coherence and cohesion, such as varying sentence structures for better fluency.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the brick production process. The report demonstrates a good command of technical and descriptive language related to manufacturing. To improve further, more sophisticated vocabulary and terminology specific to the brick production industry could be incorporated.",
+    "grammar": "A variety of grammatical structures are used correctly throughout the report, showcasing a good range of sentence types. Punctuation and grammar are generally accurate, contributing to the overall clarity of the report. To enhance grammatical accuracy, attention to minor errors in verb tense consistency and word choice is recommended."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "db495a0e-1fa0-4109-96af-9d2aed7290ea",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The pie charts show the average consumption of energy for heating, cooling, refrigerating, lighting, and other appliances in Australian households and the proportions of harmful gases emitted from those energy usages.\nOverall, the preponderance of energy is used for general heating, while cooling and lighting emerge as the least energy-consuming sectors with mere shares. It is also clear from the second pie chart that other appliances and heating generate more emissions compared to the remaining categories, with water heating contributing the most significant greenhouse gas.\nIn detail, heating buildings and water requires two-thirds of energy use in total, with the former amounting to 42% as the latter accounts for 30% of energy consumption. Other home appliances can be seen as another main category, using 15% of energy, while refrigeration registers almost half of the energy needed for that category. The energy used for cooling and lighting, in contrast, makes up a mere 2 and 4%, respectively.\nAccording to pollution generators in Australia, using energy for water heating and other appliances causes the most considerable amount of greenhouse gas, with respective figures of 32% and 38%. Although warming houses demand a significant percentage of fuel, it generates 15% of emissions; a similar figure almost applies to refrigeration. Another similarity can be observed in cooling and lighting, polluting the country to the smallest figures of 3 and 8%, respectively.",
+  "word_count": 227,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by providing an overview of the energy consumption and greenhouse gas emissions in Australian households, as well as a detailed comparison of the specific categories in both charts. However, there are a few minor lapses in content accuracy, such as the mention of '38%' for other appliances in the greenhouse gas emissions chart, which is not accurate according to the provided information.",
+    "coherence": "The message is generally easy to follow, and there is a good use of cohesive devices to connect ideas within and between sentences. Paragraphing is well managed, and the report is logically organized. However, there are a few instances where the coherence and cohesion could be further improved, such as the repetition of certain phrases and the use of slightly complex sentence structures that may affect overall coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is a precise use of terminology related to energy consumption and greenhouse gas emissions. The language used is generally natural and sophisticated, contributing to an advanced lexical resource. However, there are a few instances where more varied expressions could be used to enhance lexical diversity.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally accurate throughout the report, contributing to a coherent and well-structured response. However, there are a few minor errors in subject-verb agreement and word choice that slightly affect the overall accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

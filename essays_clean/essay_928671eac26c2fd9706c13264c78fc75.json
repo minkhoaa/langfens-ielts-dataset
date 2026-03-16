@@ -1,0 +1,21 @@
+{
+  "id": "070fce08-9422-44c8-845e-a8ee319c9efc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6960 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram illustrates the layout of a town center has changed since 1990.\nOverall, the town has experienced a significant change, the most prominent being the construction of a large shopping mall and the transform of the housing in the area. Additionally, the place has become more pedestrian friendly.\nIn 1990, the center of a town featured a park, a library, and a town hall bordered by Smith, Green, Oldfield, and Newton Streets. The northern side of Smith Street was lined with small specialized shops, including newsagent, grocery store, bakery, butcher, and café, along with a childcare center. To the south, a row of terraced house lined Green Street, while two bank were located on Oldfield Street, directly to the east and opposite the childcare center and town hall.\nAt present, the line of shops on Smith Street have been replaced by a large shopping mall, while the childcare institution and bank on the corner of Smith and Oldfield Streets remain intact. No changes have been made to the park, library or town hall, yet Smith Street has been closed to vehicles and is now a pedestrian zone. The terraced housing along Green Street has been transformed into apartment blocks, while the bank opposite the town hall has been replaced by a café. Finally, pedestrian crossing has been added to Oldfield Street and Green Street, connecting the town hall to the café and apartment blocks.",
+  "word_count": 235,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but could be more concise and focus on the main features.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, affecting the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

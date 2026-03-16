@@ -1,0 +1,21 @@
+{
+  "id": "b9ddab55-7acb-4ae6-93db-79c569a3a386",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10630 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The presented bar chart illustrates the proportion of unemployed individuals who are between 15 and 24 and the overall unemployment rate in five distinct nations in Europe in the year 2005.\nOverall, it is steadily apparent that the percentage of jobless workers in the 15 to 24 age group was significantly higher than the overall unemployment rate in all European countries. Additionally, the highest unemployment percentages in both categories can be observed in Poland, whereas the data for Denmark was the least notable.\nConcerning jobless young people in the age range of 15 to 24, Poland represented the highest portion at around 37%, followed by Italian and Hungarian figures at about 24% and 17%, respectively. Moreover, the lowest percentage points was documented in the data for Denmark at approximately 8%, which was about half the German rate.\nRegarding the overall unemployment rate, Poland retained the greatest unemployment share at 15%, followed by the German rate at 10%. Furthermore, Italia recorded the third-highest proportion at around 8%, which was negligibly higher than the figure for Hungary. Meanwhile, Denmark maintained the lowest overall unemployment rate at roughly 3%.",
+  "word_count": 186,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the data presented in the chart. There is a minor inaccuracy in the data for Hungary, but this does not detract from the overall quality of the response.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and the information flows smoothly.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated choices. There is a minor repetition of the word 'percentage' but this does not significantly impact the overall lexical quality.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

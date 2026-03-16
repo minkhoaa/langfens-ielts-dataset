@@ -1,0 +1,21 @@
+{
+  "id": "85fb633b-c56b-4234-a945-9e4904921495",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The initial diagram illustrates the breakdown of energy consumption in a typical Australian household. The subsequent chart depicts the corresponding greenhouse gas emissions stemming from this energy usage.\nOverall, the amount of energy used in Australian homes is relatively high and this has led to some home appliances having fluctuating differences in their gas emissions maybe this is a result of excessive use? or just bad home management.\nAs for Australian household energy use, most of the energy is spent on heating, with 42%, followed by water heating, which accounted for 30%. Energy used for refrigeration, lighting and cooling are 7% and 4% and 2% respectively. 15% of energy usage is used for other appliances.\nAs for greenhouse gas emissions, though heating is the most frequent energy use, its greenhouse gas emissions contribution was only 15%, approximately a third of its household use. Heating water produced the highest greenhouse gas emission with 32%. Interestingly, the other insignificant energy usage was responsible for the largest greenhouse gas emissions, with an amount of 53% in total. Taking refrigeration as an example, it created 14%, which was double compared to its household usage rate. The greenhouse gas emissions from cooling, lighting, and other appliances are 3%, 8%, and 28% in turn.",
+  "word_count": 208,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the energy consumption and greenhouse gas emissions in Australian households. However, there are some inaccuracies and the comparisons between energy use and emissions could be more precise.",
+    "coherence": "The report is generally coherent and well-organized with clear paragraphing. Some ideas could be more logically connected for better cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and more precise vocabulary could be utilized.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings that affect the overall fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

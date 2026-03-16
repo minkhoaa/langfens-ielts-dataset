@@ -1,0 +1,21 @@
+{
+  "id": "53395f18-659e-4d83-bd72-026f699c7f85",
+  "source_url": "https://huggingface.co/datasets/lijinyang0226/IELTS_dataset_5000_v2",
+  "task_type": "TASK_2",
+  "topic": "Based on the IELTS writing scoring criteria, please evaluate the following essay on four aspects:\n\n1. Task Achievement (scored on 9-point scale)\n- How well the essay addresses the task\n- Relevance and completeness of ideas\n\n2. Coherence and Cohesion (scored on 9-point scale)\n- Logical organization and flow\n- Use of linking words and transitions\n\n3. Lexical Resource (scored on 9-point scale)\n- Vocabulary range and accuracy\n- Word choice and expression\n\n4. Grammatical Range and Accuracy (scored on 9-point scale)\n- Grammar structure variety\n- Grammar accuracy and control\n\nPlease provide:\n- Detailed feedback for each criterion with specific deficiencies and suggestions\n- Individual scores for each criterion\n- Summary comments based on these four aspects of the scoring criteria\n- Calculate and display the Overall Band Score:\n* First calculate the average of the four scores\n* Then round the average to nearest 0.5\n* Display this final rounded score without showing calculation steps\n* The Overall Band Score must be in [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0]\n- Feedback and Additional Comments",
+  "essay_text": "### Task Achievement:\nThe candidate has adequately addressed the task by discussing both views on the benefits of university education versus getting a job straight after school. However, the essay lacks depth and analysis in exploring the arguments for both sides. The candidate could have provided more specific examples and evidence to support their claims.\n\nSuggested Band Score: 6.0\n\n### Coherence and Cohesion:\nThe essay is generally coherent and cohesive, with clear transitions between paragraphs and a logical sequence of ideas. However, there are some minor issues with sentence structure and the use of connecting words.\n\nSuggested Band Score: 6.5\n\n### Lexical Resource (Vocabulary):\nThe candidate's vocabulary is limited, and they often rely on simple and repetitive language. There are a few instances of incorrect or inaccurate vocabulary usage.\n\nSuggested Band Score: 5.5\n\n### Grammatical Range and Accuracy:\nThe candidate's grammar is generally accurate, but there are a few minor errors in sentence construction and verb tense.\n\nSuggested Band Score: 6.0\n\n### Overall Band Score:\nTaking into account all the criteria mentioned above, the overall band score for this essay is 5.5.\n\n### Feedback and Additional Comments:\n- The essay could benefit from more specific and relevant examples to support the arguments.\n- The candidate should expand their vocabulary and use a wider range of connecting words to enhance the essay's cohesion.\n- Paying attention to grammatical accuracy, particularly in sentence construction and verb tense, would further improve the essay's overall quality.",
+  "word_count": 242,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The candidate has adequately addressed the task by discussing both views on the benefits of university education versus getting a job straight after school. However, the essay lacks depth and analysis in exploring the arguments for both sides. The candidate could have provided more specific examples and evidence to support their claims.",
+    "coherence": "The essay is generally coherent and cohesive, with clear transitions between paragraphs and a logical sequence of ideas. However, there are some minor issues with sentence structure and the use of connecting words.",
+    "lexical": "The candidate's vocabulary is limited, and they often rely on simple and repetitive language. There are a few instances of incorrect or inaccurate vocabulary usage.",
+    "grammar": "The candidate's grammar is generally accurate, but there are a few minor errors in sentence construction and verb tense."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

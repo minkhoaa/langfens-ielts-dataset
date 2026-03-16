@@ -1,0 +1,21 @@
+{
+  "id": "0a1caf45-bad4-40f1-92df-e20e3c5ed52e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram delineates the sequential process involved in the production of olive oil.\nThis intricate procedure encompasses several stages, commencing with the collection of olives and ultimately culminating in the transportation of the bottled oil to retail locations.\nInitially, the harvesting of ripe olives is conducted by workers utilizing a rake, ensuring an effective collection. The gathered olives are subsequently stored in a vat for a duration of two to three days to allow for optimal maturation. Following this, the olives undergo a washing process utilizing cool water to remove any impurities. Subsequently, the cleaned olives are subjected to crushing, where they are transformed into a paste through the application of a hammer. Notably, during this crushing phase, olive stones are separated and collected in containers.\nThe resulting olive paste is then directed to a hydraulic press, where it undergoes pressing and filtering to extract the valuable oil. The extracted mixture, which consists of oil and water, is further processed in a centrifuge, where the final separation of the two components occurs. Finally, the pure olive oil is bottled and is ready for distribution, leading to its transportation to stores for consumer availability.",
+  "word_count": 194,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the process. It also makes relevant comparisons, such as the separation of olive stones during crushing and the separation of oil and water in the centrifuge.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms, such as 'delineates,' 'culminating,' and 'subjected.' The vocabulary is used accurately and appropriately.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly and appropriately throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

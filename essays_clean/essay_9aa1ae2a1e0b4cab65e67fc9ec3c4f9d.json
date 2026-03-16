@@ -1,0 +1,21 @@
+{
+  "id": "9c545e32-3c6d-4454-9738-4e743cf7456f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9863 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart provides information regarding the frequency of eating in a fast-food restaurant in the USA, from 2003 to 2013.\nOverall, it is transparently evident that the consumption of fast foods increases when the frequency decreases.\nWe can see that the number of people eating fast food every day decreased over the period, declining nearly 4% to almost 3% in 2013. There is then a marked increase in eating at fast food restaurant when the frequency decrease. For instance, in ‘Several Times A Week’ group the percentage is approximately 15% in 2003, but it peaked in ‘Once or Twice A month’ category to 30%.\nTurning to comparison between the given period, there is noticeable difference between the amount of fast-food consumption between 2006 and 2013 when individuals consume fast food frequently. There is just one exception, in which there was almost 8% difference, 2013’s data is more than 2006 in ‘Once or Twice a Month’.",
+  "word_count": 157,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the data interpretation. The overall trends are identified, but there are inconsistencies in the specific details mentioned.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with the organization of ideas and the flow of information. Some paragraphs lack clear topic sentences, and the progression of ideas could be smoother.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some words are used incorrectly or inappropriately. More precise and accurate word choices could enhance the lexical resource. Additionally, there are some awkward phrases that affect the overall quality of expression.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. These errors, along with awkward phrasing, impact the clarity and accuracy of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

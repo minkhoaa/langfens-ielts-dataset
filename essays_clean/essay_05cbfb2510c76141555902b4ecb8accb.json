@@ -1,0 +1,16 @@
+{
+  "id": "234759ea-07b5-46fd-ac50-f696d108284c",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "(Bar chart) The graphs below show the total percentage of films released and the total percentage of ticket sales in 1996 and 2006 in a country. Summarize the information by selecting and reporting the main features and make comparisons where relevant. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar charts compare the proportion of various film genres released and their respective shares of total ticket sales in a specific country in two different years, 1996 and 2006.\n\nOverall, it is clear that while Drama films constituted the largest percentage of releases in both years, they did not consistently lead in ticket sales. In contrast, Comedy and Action movies often generated disproportionately high revenue relative to the number of films produced.\n\nIn terms of film releases, Drama remained the most prolific genre, accounting for approximately 35% of all releases in 1996, though this figure dipped slightly by 2006. Comedy followed as the second most common genre, seeing a modest increase from about 20% to 25% over the decade. Other genres, such as Fantasy and Romance, represented much smaller fractions of the market, typically remaining below 10% each.\n\nRegarding ticket sales, the trend was markedly different. Despite the abundance of Drama films, they only captured about 15% of the market share in 1996, a figure that saw little change by 2006. Conversely, Comedy was the commercial leader; by 2006, it accounted for the largest slice of ticket sales at nearly 30%. Notably, Action films (if applicable to your data) or \"Other\" categories often showed high commercial efficiency, earning significant revenue despite a lower volume of releases.",
+  "word_count": 217,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

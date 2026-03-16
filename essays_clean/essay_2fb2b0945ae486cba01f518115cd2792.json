@@ -1,0 +1,21 @@
+{
+  "id": "47fd043d-8ad8-411f-b2a5-d9fea384a149",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The illustration depicts the life cycle of a particular species of butterfly.\nOverall, the life stages of the Monarch butterfly can be divided into four distinct phases: egg, larva, pupa, and adult. It is completed in around a seven-month period.\nTo begin with, after mating, a female butterfly lays eggs on the surface of a specific weed, namely milkweed. The egg hatches in about two weeks and a larva emerges from it. The caterpillar stays and feeds on milkweed before being converted in a pupa.\nTo metamorphose into a pupa, the larva gets attached to a branch of milkweed vertically, with its head attached to the branch and its lower body hanging freely. After sometimes, the larva is housed in a cocoon. This cocoon is specifically referred as chrysalis. The pupal phase lasts for approximately 10 days, until the adult emerges out of the cocoon, rupturing it. Upon emergence, the adult migrates to the south and stays there for nearly half a year. After this, the adult again migrates to the north where it performs mating.The mating process is then followed by egg laying, and the cycle repeats again.",
+  "word_count": 189,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the life cycle, but misses some details about the adult stage, such as the migration south and north.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

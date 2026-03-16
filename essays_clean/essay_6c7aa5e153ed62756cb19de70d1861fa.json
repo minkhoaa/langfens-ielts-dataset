@@ -1,0 +1,21 @@
+{
+  "id": "30b699e2-2951-4d44-9f28-d63724eebad8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1616 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The illustrations demonstrate the downtown of a small city named Islip before and after development.\nFirst, a main road crosses the middle of the map, and the shops are located on both the north and south sides of it. There are two exits: one leads to the park, and the other provides access to the school. There is no path to reach the countryside from the main street, and accessing the housing area is difficult due to the shops on the south side of the main street. Additionally, the two detour routes to the park and school are dead-ends and are not connected.\nIn the developed version of the illustration, the main street has been expanded, and there is accessibility to the entire city downtown. Furthermore, new sections have been added to the map, including additional housing areas in two sections. Additionally, a pedestrian-only area has been created that leads to the bus station and a car parking site, both of which are new additions.\nIn conclusion, the developed map appears to be more advanced compared to the older version, and it can provide wider accessibility while including some necessary new sites.",
+  "word_count": 192,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of both maps and makes relevant comparisons. There is a minor omission in the description of the current map, as the report does not mention the housing areas to the east and west.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, and the comparisons are clear and concise.",
+    "lexical": "The report uses a good range of vocabulary, and the language is generally accurate and appropriate. There are a few instances where more precise vocabulary could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, and the grammar is accurate throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

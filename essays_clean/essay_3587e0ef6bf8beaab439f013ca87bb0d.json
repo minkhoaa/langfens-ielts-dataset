@@ -1,0 +1,21 @@
+{
+  "id": "e3f3bdc0-0e58-4523-836b-2107dd44b706",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #124 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the proportion of the city inhabitants in four countries of Asia (Philipines, Malaysia, Thailand, Indonesia) between 1970 and 2020, along with the projections for the next two decades.\nOverall, it can be seen that most of the people moved to cities during this period in all the countries stated. The country with the most metropolitans is Malaysia, after increasing dramatically.\nIn detail, Malaysia and Indonesia started with exactly 30%, and almost 15% respectively rose steadily in the fifthy-year period. Thailand followed the same path with Malaysia and Indonesia, and rose about 10% (from almost 20% to 30%) from 1970 to 1990. Then, it plateaued for 30 years until 2020. The Philippines, after remaing steady for 10 years, reach a peak of just under 50% from about 35% in 1990. However, it fell to just over 40% in 2010, before starting to grow relatively.\nThe predictions show that the population living in cities will grow gradually from 2020 to 2040. In 2040, Malaysia is forecast to have the most percantage at about 80%, then followed by Indonesia at approximately 60%, the Philippines at roughly 55%, and Thailand at 50%.",
+  "word_count": 192,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph and includes some specific details about the trends in urban population for the four Asian countries. However, there are several inaccuracies and omissions in the report, such as incorrect percentages and missing details for some countries. Additionally, the predictions for 2030 and 2040 are not adequately addressed.",
+    "coherence": "The report is somewhat organized, but there are coherence and cohesion issues that affect the overall clarity. The sequencing of information is not always clear, and there are some abrupt shifts between different countries and time periods. Additionally, there are instances of unclear reference and inconsistent use of verb tenses.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices throughout. Additionally, there is a lack of variety in sentence structures, and some expressions are awkward or unclear.",
+    "grammar": "While the report attempts to use a mix of sentence structures, there are numerous grammatical errors and inaccuracies present. These include issues with subject-verb agreement, verb tense consistency, and preposition usage. Punctuation errors also detract from the overall accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

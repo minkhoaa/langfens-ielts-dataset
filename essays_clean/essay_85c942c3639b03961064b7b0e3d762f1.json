@@ -1,0 +1,21 @@
+{
+  "id": "a7fe9149-8592-4cc9-86dd-f852b9cea61a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8770 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two pie charts illustrate the various sources of electric power in America during the time of the 1980s and 1990s.\nOverall, the charts show that, the majority of americans used to get their electricity from oil and natural gas, but on the following decade the use of coal surpassed that of natural gas. More over, hydroelectric and nuclear power were the least used resources to generate power.\nIn the 1980s, oil attributed to 42% of the energy generated in the US, making it the main source of electricity in the country followed by natural gas. However, in the 1990s, whilest still being the main source its percentage dropped to 33%. Similarly, the rate of natural gas usage declined from 26% to 25%, making it the thired biggest in the category.\nConversely, the percentage of energy generated from coal rose from 22% in the 1980s to 27% in the 1990s overtaking natural gas. furthermore, both hydroelectric and nuclear power used to account for 5% each in the 1980s, making them the smallest contributers, and while nuclear power doubled in rate in the 90s, hydroelectric power remained unchanged, at 5%.",
+  "word_count": 189,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the changes in energy sources between the 1980s and 1990s. However, some minor inaccuracies and omissions are present, such as the incorrect statement about coal surpassing natural gas.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing. However, some cohesion devices could be used more effectively to link ideas between sentences and paragraphs.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'electric power' instead of 'energy sources'). Additionally, there are some minor errors in word form and usage.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some minor errors in grammar, punctuation, and verb tense consistency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

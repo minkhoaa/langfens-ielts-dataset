@@ -1,0 +1,21 @@
+{
+  "id": "5e54e26b-c317-4775-8688-3d731d864f00",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2816 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table chart gives information about the subway systems of 6 large cities: London, Paris, Tokyo, Washington DC, Kyoto and Los Angeles in terms of the opening dates, route length in kilometers, and the annual number of commuters in millions.\nOverall, older subway systems that are in London, Paris and Tokyo are longer and carry more passengers annually than the other three, with the former having the longest route and the latter serving the biggest number of commuters.\nAccording to the chart, London underground, which was opened in 1863 with the longest route of 394 km, is the earliest established and used by 775 million people each year, while those in Paris (1900) and Tokyo (1927) are the most popular ones, serving 1191 million and 1928 million passengers annually in the routes of 199 km and 155 km of lengths respectively.\nWhen it comes to metro systems that were constructed relatively later, Washington DC opened in 1976 carries 144 million commuters through the route of 126 km, whereas Los Angeles (2001) is the newest with much shorter length of 28 km and serves 50 million people per year. Kyoto (1981) has the shortest route among all 6 systems of subway with just 11 km and used by the least number of passengers with 45 million per annum.",
+  "word_count": 217,
+  "band_overall": 8.0,
+  "band_task_response": 9.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the table. All key information is included and presented in a clear and logical manner.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and flow smoothly. There are a few minor grammatical errors that affect the overall flow of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including appropriate synonyms and collocations. The language is precise and accurate.",
+    "grammar": "The report uses a variety of grammatical structures correctly. There are a few minor grammatical errors, but they do not significantly hinder comprehension."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

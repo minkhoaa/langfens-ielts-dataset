@@ -1,0 +1,21 @@
+{
+  "id": "a9985ab5-3356-48fa-91a0-cfe17e0b4822",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The provided bar chart gives an idea about electricity produced with help of renewable and non-renewable energy in the US in 2009 and 2019.\nAfter analysing, It is clearly seen that there was an identical difference in petroleum in the year 2009 and 2019. 10% of higher energy was produced with the help of nuclear in the year 2019. Renewable energy was almost double in 2019 compared with 2009. In the initial year energy generated with the help of national gas was 421 billion kilowatt but in the year 2019 production increased to 1582 billion kilowatt. On the another hand the production Of energy with the help of coal was reduced by almost 50% in the year 2019.\nThe bar chart further collates that there was an sudden increase From 1 billion kilowatt to 73 billion kilowatt energy generated with solar in the year 2019. Whereas change of only 1 billion kilowatt was seen in Geothermal. There was no change in the energy generation from hydrogen both the years. There was an negotiable difference in the energy produced by plant animal matter in the year 2009 and 2019. There was a sudden increase in energy generated from wind in the year 2019.\nOverall, we can see that there was no change in energy produced from hydroelectric.",
+  "word_count": 216,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the visual information are adequately summarized, but there are some inaccuracies and omissions in the report. The comparison between 2009 and 2019 is present, but some key details are missing.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and linking ideas. Some sentences are awkwardly phrased, affecting the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but there are inaccuracies and repetitions present. Some terms could be more precisely used to enhance the report's clarity and sophistication.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in verb tense consistency, subject-verb agreement, and word choice. Punctuation and sentence structure could be improved for better accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

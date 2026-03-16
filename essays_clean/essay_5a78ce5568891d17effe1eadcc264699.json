@@ -1,0 +1,21 @@
+{
+  "id": "7b90a7e1-d72b-4690-8eca-96ac4f2bfdb0",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that competitive sports have a positive effect on the education of teenagers while others argue that the effect is negative.\r\n\r\nDiscuss both these views and give your own opinion.",
+  "essay_text": "Certain individuals ponder that competitive sports have a good effect on the education of teenagers. However, other groups opine that the effect is not good. In my opinion, competitive play has a positive effect on children's lives. In this essay, I will provide my point of view along with some relative examples.\r\n\r\nTo commence with, citizens thought that play was beneficial for children. Firstly, if children play and take part in this type of sport then they become healthy and strong due to this type of competitive sport gives me some extraordinary energy and motivation. Secondly,",
+  "word_count": 96,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses the prompt? Yes, partially.\n        *   Discusses both views? No, only starts the positive view.\n        *   Gives opinion? Yes, in intro.\n        *   Development? Minimal. The argument is weak and grammatically confused.\n        *   *Major Issue:* Under length. It's impossible to fully discuss both views and give an opinion in <100 words.\n        *   *Score:* <4.5 (likely 3.0 or 4.0). Let's go with 4.0 because it attempts the task structure but fails to develop it and is too short.",
+    "lexical": "*   Range? Very limited. \"Good effect\", \"not good\", \"play\", \"healthy and strong\".\n        *   Precision? \"Citizens\" is wrong. \"Ponder\" is slightly unnatural here (usually \"believe\" or \"argue\"). \"Opine\" is okay but a bit formal/awkward in this context.\n        *   Errors? \"Relative examples\" (should be relevant).\n        *   *Score:* 4.5. Limited range, some errors in word choice."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An incomplete essay (it cuts off mid-sentence).\n    *   **Scoring:** Strict adherence to criteria (TR, CC, LR, GRA), 0.5 increments, average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Repla",
+  "_original_topic": "Some people think that competitive sports have a positive effect on the education of teenagers while others argue that the effect is negative.\r\n\r\nDiscuss both these views and give your own opinion.\n\nCertain individuals ponder that competitive sports have a good effect on the education of teenagers. However, other groups opine that the effect is not good. In my opinion, competitive play has a positive effect on children's lives. In this essay, I will provide my point of view along with some relative examples.\r\n\r\nTo commence with, citizens thought that play was beneficial for children. Firstly, if children play and take part in this type of sport then they become healthy and strong due to this type of competitive sport gives me some extraordinary energy and motivation. Secondly,"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5ad1ef48-1e13-49a8-8f6a-deaa725472f7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4967 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart shows us what percentage of people, sorted into three groups: men, women, and children, consume five servings of fruits and vegetables each day. As we can see, the lowest consumption belongs to children, and the highest one belongs to women.\nIt’s easy to figure out from the chart that women were trying to have a better diet from 2001 to 2006, because they were consuming more fruits and vegetables. After 2006, we can see a huge trend decline, which might be due to the financial crisis during those years.\nIt’s somehow surprising that men have a healthier diet than children in the UK, because men tend to eat more junk food than children. Based on the details of the chart, there is a moderate raise in consumption in the children’s and men’s groups from 2001 to 2005, but there is a huge increase rate starting from 2006 in the children’s group.",
+  "word_count": 153,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some minor inaccuracies and omissions. For example, the report states that women's consumption declined after 2006, which is not supported by the data. Additionally, the report makes some unsubstantiated claims, such as the impact of the financial crisis on women's consumption.",
+    "coherence": "The report is generally easy to follow, but there are some cohesion issues. The writer jumps abruptly from discussing women's consumption to making a comparison between men and children. Additionally, some sentences are not clearly linked to the preceding or following sentences.",
+    "lexical": "The writer uses some vocabulary accurately, such as 'consume', 'servings', and 'trend'. However, the range of vocabulary is limited, and there are some errors in word choice, such as using 'huge' to describe a decline.",
+    "grammar": "The writer uses a range of sentence structures, including complex sentences. However, there are some grammatical errors, such as subject-verb agreement errors and incorrect use of tenses."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

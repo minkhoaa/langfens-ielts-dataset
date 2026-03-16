@@ -1,0 +1,21 @@
+{
+  "id": "24e34dee-4fb4-4b66-8453-288ffb5be146",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process depicts an outline of a modern landfill for household waste.\nFrom an overall perspective, it can be seen that it is a man-made process taking place in a natural environment that involves drainage and disposal of different wastes as well as liquids and gases.\nRegarding construction, a rectangular hole is made in a natural rock, whose walls are covered with two layers: the inner one consists of clay, and the external layer represents synthetic material. Several drainage pipes are inctalled at the bottom, where one more hole should be dug for a drainage tank.\nWhen in use, the household waste is stored in the main compartment, while the liquid waste is held in the tank. Then, the landfill ought to be closed and paved out with a single layer of clay. The synthetic pipe pulled from the inside to the outside serves to extract gases from the hole.",
+  "word_count": 150,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the landfill process, identifying the main stages and components. However, some details are not fully accurate or are missing, such as the purpose of the tank and the final stage of closure.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific stage of the process. However, some sentences could be more clearly linked to improve cohesion.",
+    "lexical": "The report uses a range of vocabulary, including some precise terms like 'synthetic material' and 'drainage pipes.' However, some word choices are not entirely accurate, and there is room for more sophisticated vocabulary.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors, such as 'inctalled' instead of 'installed,' and some sentences could be more concise."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

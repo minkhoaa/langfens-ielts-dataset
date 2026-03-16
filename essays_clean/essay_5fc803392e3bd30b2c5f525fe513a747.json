@@ -1,0 +1,21 @@
+{
+  "id": "769d4d3d-ec9a-4669-b033-20e50a0c13b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram below explains the steps involved in the production of a orange juice.\nOverall, it is clear that the process consist 17 steps which can grouped into two main stages: production and transportation to the supermarket and production for further access to the general public.\nThe process first phase commence with delivery fresh oranges to a factory, where oranges carefully washed and extracted. After that solid waste which generated in the process is utilized as animal feed, since it is increases environmental friendliness. Before being delivered delivered to the supermarket its packaged or transported to a further production.\nThis phase includes transportation to evaporation by refrigerated truck, where water extracted from the juice forming highly concentrated product.This concentrated juice is then canned and stored in a warehouse until its delivered to a factory where concentrated juice is mixed with water. Afterwords resulting product packaged and delivered to supermarket, where it is made available for sale to customer.",
+  "word_count": 158,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of orange juice production but lacks specific details and accurate information. Some key stages are mentioned, but there are inaccuracies and omissions in the report.",
+    "coherence": "The report is somewhat coherent and cohesive, with an attempt at organizing the information into two main stages. However, there are issues with paragraphing and some ideas are not logically connected. Transition words could improve the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource. Additionally, there are grammatical errors that affect the overall lexical quality.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. Subject-verb agreement, tense consistency, and word form accuracy need improvement for a higher score in grammatical range and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

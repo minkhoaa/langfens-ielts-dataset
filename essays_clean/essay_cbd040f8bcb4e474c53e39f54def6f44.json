@@ -1,0 +1,21 @@
+{
+  "id": "b87eb8bb-ee55-4458-ac1f-306e6c807315",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how rain water is collected and then treated to be used as drinking water in an Australian town. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The diagram describes how rain water is used as drinking water. It shows how it is being collected and treated for general use in an Australian town.\nOverall, The figure gives us a visual aid on how to collect and store rain water by implementing a complex system which consist of various parts and machines.\nFirstly, The rain water is collected by a drain which is attached to the roof of the house which runs along the side of the house and further travels below ground through a water filter which cleans the water from dust debris and being stored in the storage tank.\nSecondly, the water moves from the storage unit to the water treatment machine which filters it from any chemicals and any other particles which are present in the water.\nLastly, the filtered water which is safe to drink, will travel back to the house in a water pipe which is connected to the water treatment container.",
+  "word_count": 160,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the main features of the diagram, explaining the process of collecting and treating rainwater for drinking water use. However, there are some minor lapses in content, such as missing details about the chemicals used in the treatment process and the specific stages mentioned in the description.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is mostly well-managed, but there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the process of collecting and treating rainwater. However, some inaccuracies and repetitions are present, and a more sophisticated choice of words could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings that affect the overall accuracy. Punctuation is generally correct, but more attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

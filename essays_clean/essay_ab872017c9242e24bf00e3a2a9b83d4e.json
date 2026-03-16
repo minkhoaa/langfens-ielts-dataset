@@ -1,0 +1,16 @@
+{
+  "id": "bdf29f03-dc89-4b3d-ae17-22bfc4f2a3fc",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below shows the percentage of Australian exports to four countries from 1990 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the figures for Australian exports to Japan, the US, China and India between 1990 and 2012.\n\nOverall, the rate of exports to all the four countries witnessed significant fluctuations, with that of Japan remaining the highest during most of the given period, except for the last 5 years when China's dominated the chart. In addition, the proportions of exports to China and India followed an upward trend despite some volatility while those to the US the Japan witnessed the opposite.\n\nSpecifically, recorded at 25% in 1990, the rate of exports to Japan declined gradually to its lowest point in 2002, at about 18%, at which it remained unchanged until 2012 in spite of fluctuating slightly between 2002 and 2008. Meanwhile, the figure for the US started at about 11% in 1990, after which it showed considerable fluctuations between 8% and 12% during the next 14 years. Finally, it saw a steady reduction to 5% in 2010 before rising insignificantly by 1% in the final year.\n\nCompared to the aforementioned countries, the percentages of exports to China and India were much lower. To be more specific, the former was registered at 3% in 1990; thereafter, it recorded a surge to 18% in 2007, surpassing Japan from onwards to become the most important importer of Australia. During the last 5 years, it continued to grow considerably, reaching 28% by 2012. In the meantime, the latter, which grew gradually from 2% to its peak at 9% in 2008, suddenly reduced to 5% 4 years later.",
+  "word_count": 256,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

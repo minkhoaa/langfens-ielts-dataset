@@ -1,0 +1,21 @@
+{
+  "id": "6f13fea4-86ec-4aa3-8de9-75f42d0849d1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12723 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table compares the number of international travelers (in millions) in four different continents: Africa, America, Asia and the Pacific, Europe, and the Middle East, from 1990 to 2005.\nOverall, it is clear that the total number of international travelers experienced a steady increase over the period. While Europe consistently showed the highest number of travelers, the Middle East held the lowest figures throughout the years.\nIn detail, the demand for traveling surged significantly from 448.9 million in 1990 to 693.7 million in 2005. Europe is the highest-demand traveling continent and accounted for more than half of the total number of international travels over the period. It accounted for 280.2 million in 1990 and 400.2 million in 2005.\nAmerica and Asia and the Pacific, closely followed by 80.5 and 60.2 million in 1990, rose to 118.2 and 117.4 million in 2000, respectively. While Asia and the Pacific continued to increase to 135.8 million, America slightly declined to 113.2 million in 2005. The Middle East is the least popular traveling continent, with 9.8 million in 1990 and increasing to 15.8 million in 2005. The demand for traveling in Africa was higher than in the Middle East and exhibited gradual growth, rising from 18.2 million to 28.7 million over the same period.",
+  "word_count": 211,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. The report does not mention the total number of travelers in 2005, and the figures for America and Asia and the Pacific in 2000 are incorrect. The report also does not mention the total number of travelers in 2005.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated words and phrases. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

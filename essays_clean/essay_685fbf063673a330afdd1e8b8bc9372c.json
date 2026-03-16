@@ -1,0 +1,21 @@
+{
+  "id": "a32fc281-1245-47d1-9fcb-5ba0ff8d03d9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The given diagram depicts the process of manufacturing instant noodles.\nOverall, it can be seen that the production consists of eight steps, which begins with flout stored in silos and ends with labeling and sealing cups with noodles.\nThe production process begins with flour stored in large silos, which is then moved to a mixer. In the mixer, the flour is combined with water and oil to make dough. This dough is rolled out into thin sheets and then cut into strips. These strips are shaped into noodle discs and cooked in oil before being dried.\nAfter the noodles are cooked and dried, they are mixed with vegetables and spices for flavor. The noodles are then placed into cups for packaging. In the final stage, the cups are labeled and sealed, making them ready for distribution to stores. This process ensures the noodles are tasty and ready for consumers to enjoy.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the visual information. Minor details about the expiration dates could have been included for a more comprehensive response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth and natural.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate for the task.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy. The sentences are well-constructed and varied, and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

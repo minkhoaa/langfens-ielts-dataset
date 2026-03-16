@@ -1,0 +1,21 @@
+{
+  "id": "55aa8e52-0d55-4a0b-af21-f590497e9d11",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2237 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table outlines the proportions of individuals from various household types experiencing poverty in Australia during the year 1999, alongside the corresponding number of affected individuals.\nOverall, the data indicates a marked disparity in the prevalence of poverty among different household types, with single-parent families and individuals living alone without children showing the highest proportions.\nAmong the elderly demographic, single-aged individuals exhibited a poverty rate of 6%, affecting 54,000 people, whereas aged couples represented the lowest rate at 4%, impacting 48,000 individuals. These statistics underscore a relative resilience to poverty among older couples compared to other household configurations. In contrast, the poverty rate for non-elderly households demonstrated a notable increase, particularly for single individuals without children, who faced a significant rate of 19%, corresponding to 359,000 individuals. Couples without children experienced a lower rate of 7%, which amounted to 211,000 people, indicating that individuals without partners were substantially more vulnerable to poverty.\nWhen considering households with dependents, sole-parent families exhibited the highest poverty incidence among all categories at 21%, affecting 232,000 individuals. Conversely, couples with children experienced a poverty rate of 12%, translating to a substantial population of 933,000 individuals. This indicates that while single-parent households grappled with elevated poverty levels, couples with children nonetheless comprised the largest cohort of individuals living in poverty. Collectively, the aggregate poverty prevalence across all households was recorded at 11%, encompassing approximately 1,837,000 individuals, thereby highlighting critical variations in poverty experiences based on household composition.",
+  "word_count": 242,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the table are described accurately and completely.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1828335a-e5f0-459c-9f39-56c026e7cea4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #109 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides a visual representation of the percentage of urban population in four Asian countries from 1970 to 2040, with projections for 2030 and 2040.\nOverall, the data illustrates a clear trend of urbanization across all four countries over the years. The percentage of urban population has consistently increased in the Philippines, Malaysia, Thailand, and Indonesia, with varying rates of growth.\nThe Philippines and Malaysia experienced notable increases in urban population from 1970 to 2020. In the Philippines, the urban population started at 30% in 1970 and rose to 70% in 2010. The trend is projected to continue, reaching 85% by 2040. Similarly, Malaysia’s urban population increased rapidly from 35% in 1970 to 75% in 2020, with an expected rise to 85% by 2040.\nOn the other hand, Thailand and Indonesia exhibited lower rates of urbanization compared to the Philippines and Malaysia, but still demonstrated steady growth. Thailand’s urban population started at 15% in 1970 and reached 55% in 2020, with a projected increase to 75% by 2040. Meanwhile, Indonesia’s urban population began at 20% in 1970 and grew to 60% in 2020, with an anticipated rise to 80% by 2040.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive overview of the information presented in the graph, addressing the trends and projections for urban population percentages in the four Asian countries over the specified time period. However, there is a minor discrepancy in the specific percentages mentioned, as the report does not fully align with the data provided in the graph and description.",
+    "coherence": "The report is well-structured and coherent, with clear paragraphing and a logical progression of ideas. The information is presented in a cohesive manner, allowing the reader to follow the trends and comparisons effortlessly. However, there could be a more seamless integration of data from the graph and the description to enhance cohesion further.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to urbanization and population trends. The language used is precise and accurate, contributing to a clear and sophisticated presentation of the information. However, there is room for even greater lexical variety and more nuanced expression.",
+    "grammar": "A wide range of grammatical structures is employed with flexibility and control. The report exhibits a high level of grammatical accuracy, with appropriate use of punctuation and sentence structures. Nonetheless, minor errors in tense consistency and sentence construction could be addressed for further enhancement."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

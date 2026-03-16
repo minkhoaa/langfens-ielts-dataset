@@ -1,0 +1,21 @@
+{
+  "id": "5ed3ee82-0175-456b-a476-1578a1e9cd2d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8867 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart displays how many grams of fish, beef, lamb, and chicken were eaten per capita in a European nation between 1979 and 2004.\nOverall, it can be seen that there was a consistent decline trend in all types of meat throughout the period under consideration, one exception to this was chicken, which increased significantly over the years, and ultimately, reached the greatest consumption rates, despite fish, which was the least favorite in all years.\nThe intake figures of beef, despite fluctuations, decreased dramatically from over 200 grams to approximately 100 grams by 2004. The consumption rate of lamb, on the other hand, was at its highest in 1979, at just over 150 grams per capita, and then it dwindled gradually to around 55 grams by the end of the time period.\nChicken was the only type of meat that experienced a significant increase in consumption rates over the years, commencing at 150 grams in 1979, surpassing beef and lamb, and reaching a peak of 250 grams by 2004.",
+  "word_count": 169,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. There is a minor inaccuracy in the description of chicken consumption, which did not reach 250 grams by 2004.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms. There is some repetition of words like 'consumption' and 'grams' which could be varied.",
+    "grammar": "The report demonstrates good grammatical accuracy and a variety of sentence structures. There are a few minor grammatical errors, but they do not significantly affect the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

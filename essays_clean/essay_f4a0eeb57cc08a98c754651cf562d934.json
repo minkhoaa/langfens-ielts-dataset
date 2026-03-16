@@ -1,0 +1,21 @@
+{
+  "id": "9e1d7928-f87a-4635-b07b-0e268e70022e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1057 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two maps illustrate how to get to a city hospital in 2007 and 2010.\nAccording to the first map, the city hospital is surrounded by a ring road, which lies north of Hospital Road, with six bus stops along its sides. A car park for both staff and the public is located near the east of Hospital Road, adjacent to the bus stops. Furthermore, there are two intersections: one between the ring road and Hospital Road, and another between Hospital Road and City Road.\nHowever, in 2010, several changes were made to the area. The car park was reassigned for staff use only, while a new public car park was built east of the city hospital. All bus stops were removed and replaced with a bus station west of Hospital Road. Additionally, both intersections were replaced with roundabouts to improve traffic flow.\nIn summary, the changes implemented in 2010 aimed to make transportation easier and more convenient for the community.",
+  "word_count": 161,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview of the changes between the two maps. However, some minor details, such as the relocation of the bus stop, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the maps. However, some cohesion devices could be used more effectively to link ideas between sentences.",
+    "lexical": "The report uses a range of vocabulary accurately, including some precise words like 'reassigned' and 'adjacent'. However, there is room for more sophisticated vocabulary and idiomatic expressions.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as missing articles, and some sentences could be more concise."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

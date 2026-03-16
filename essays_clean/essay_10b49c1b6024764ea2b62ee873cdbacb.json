@@ -1,0 +1,21 @@
+{
+  "id": "9daba96a-c70d-4102-88a7-d27caaf61b69",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The diagram illustrates the water cycle, showing how water transforms through different stages, including evaporation, condensation, precipitation, and surface runoff, and how it moves through various parts of the environment.\nThe process begins with water evaporating from the surface of oceans, which contributes about 80% of the total water vapor in the atmosphere. As the water vapor rises, it cools and condenses into clouds. When these clouds accumulate enough moisture, precipitation occurs, causing water to fall back to Earth in the form of rain, snow, or hail.\nOnce the water reaches the ground, it is stored in various forms. Some of it is stored as snow in mountainous regions, while other portions collect in lakes or rivers. Water that falls in higher elevations moves downhill as surface runoff, contributing to streams and rivers. A portion of the water seeps into the ground, replenishing groundwater supplies. The water that is not absorbed by the soil flows over the impervious layer beneath the ground and eventually returns to the ocean. Additionally, some groundwater may pass through the process of saltwater intrusion when it mixes with ocean water.\nFinally, the cycle continues as heat from the sun causes more water to evaporate from the ocean, starting the process all over again.",
+  "word_count": 208,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the water cycle diagram. All key stages are clearly explained and the information is presented logically.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The transitions between paragraphs and sentences are smooth and natural.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0b891951-3205-4945-b844-d3f008506b4f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9805 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph compares the information of how much money is paid for books in 4 countries, namely Australia, Italy, Germany and France from 1995 to 2005, which is measured in millions.\nOverall, it can be seen that book expenditure in 4 countries also had an upward trend. Additionally, books were bought in Australia had the most significant increase.\nIn 1995, book consumption in Germany was the highest, which accounted for 80 million. In addition, the data on France and Italy was comparable, at roughly 50-55 million, whereas the figure for Australia was the lowest, at approximately 30%.\nIn the following period to 1999, book assumption in Germany experienced an escalation to roughly 90 million while the data on Australia also climbed 10 million, to 40 million and remained until a sharp climb to 60 million in 2003 and 72 million in 2005. Furthermore, the figure for Germany dipped to 85 million, followed by a consistent growth to 95 million at the end of the time frame. Moreover, there was a moderately grew to 60 million of book expenditure in France, followed by an significant increase to 70 million in 2001 and climbed slightly to 75 million in 2005. For the data on Italy, it fluctuated about 50 to 55 million until 1999; after fluctuating, it escalated to 64 million in 2005.",
+  "word_count": 221,
+  "band_overall": 5.0,
+  "band_task_response": 4.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph but contains inaccuracies such as mentioning Australia instead of Austria. Additionally, the report lacks specific details and comparisons between the countries over the entire period.",
+    "coherence": "The report is somewhat organized with an introduction, body paragraphs, and a conclusion. However, there are some issues with coherence and cohesion due to inaccuracies and inconsistencies in the data presented.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and word form."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

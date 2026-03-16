@@ -1,0 +1,21 @@
+{
+  "id": "c99e9856-4ebb-46df-beac-9eb6a902d46e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of how to pu’erh tea is made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the production of Pu-erh Ripe tea and Vintage Pu-erh Raw tea.\nOverall, both products require five steps to turn the leaves into tea, and they share the first three preparation stages. After the dehydration stage, the dried leaves are separated into different production, resulting in two outcomes.\nFirstly, the leaves collected are heated in a pan to inactivate Enzymes before being rolled up. Secondly, the product is left out in the open to dry using the sun’s high temperature. Resulting in this stage is loose raw tea, which is then kept the same or turned into a compressed state.\nIf the process continues with loose raw tea, mold is added to loose raw tea for it to ferment and ripen. While that happens, compressed raw tea goes through the final storage stage to age the tea. As a result, loose raw tea ends up becoming Pu-erh Ripe tea while compressed raw tea is developed into Vintage Pu-erh Raw tea.",
+  "word_count": 162,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response appropriately summarizes the main features of the process of making Pu-erh tea. It compares the steps involved in producing Pu-erh Ripe tea and Vintage Pu-erh Raw tea. However, there is a minor inaccuracy in the description of the steps, as the ripe tea undergoes fermentation by mold before compression, not after. Additionally, the report could have included more specific details from the visual information.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is effective use of paragraphing. However, there are a few instances where the use of cohesive devices could be improved to enhance the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, and there is an attempt to use a variety of terms related to the tea-making process. However, there are some inaccuracies and imprecise word choices, and the use of more specific and precise terminology would enhance the lexical resource.",
+    "grammar": "There is evidence of a wide range of grammatical structures, and the majority of the sentences are well-constructed. However, there are a few instances of grammatical errors and awkward phrasing that slightly affect the overall accuracy and fluency of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

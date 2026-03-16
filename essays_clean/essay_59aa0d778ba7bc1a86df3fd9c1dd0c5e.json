@@ -1,0 +1,21 @@
+{
+  "id": "2fd34c4d-0b1e-4ba0-922a-9e8bd579adcb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given diagrams illustrate the changes of two underground tunnels in two Australian cities.\nOverall, it can be seen that the more recently built tunnel, which facilitates urban traffic, displays more advanced features at twice the cost of the older, river-spanning one.\nThe construction of the first tunnel, which cost 555 million dollars, began in 1986, and not until the next 12 years was the route utterly finished. It stretches from one end to the other of a bridge over a river, covering a distance of 2.2 kilometres. Additionally, this tunnel, which could accommodate four lanes of vehicle traffic, goes 1.5 meters underneath a surface of sand.\nMeanwhile, the second tunnel was constructed from 2002 to 2006, with a price tag of 1.1 billion dollars. This tunnel has a span of 3.6 kilometres and lies beneath an overground motorway. Besides being longer than the former tunnel, it provides more space for vehicles as well, at 6 lanes. The more modern building technology is further reflected in the fact that this route went 2.5 meters deep in terrain composed of clay and stones.",
+  "word_count": 182,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the key features of both tunnels and fulfills all parts of the task. Minor inaccuracies are present but do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "A wide range of vocabulary is used effectively. While sophisticated, a few instances of slightly less precise word choices are present.",
+    "grammar": "The report demonstrates a good command of grammar, but a few minor errors are present. The range of grammatical structures is good, but could be further expanded for a higher score."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

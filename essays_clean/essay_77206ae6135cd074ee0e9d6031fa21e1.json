@@ -1,0 +1,21 @@
+{
+  "id": "3244f73c-f402-4839-85d8-6c5047631e11",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram outlines the basic steps of producing ethanol, a type of biodiesel.\nIn general, the process involves physical, chemical, and biological treatments to produce ethanol from trees and plants. Ethanol is then used as an alternative to fossil fuels to reduce pollution.\nAt the beginning of the six-staged process, plants and trees absorb carbon dioxide and sunlight from the atmosphere. A process called photosynthesis helps convert these two ingredients into energy, which directly contributes to the growth of these plants and trees. As they reach their maturity, people harvest them using machinery. The harvested products will undergo a pre-processing process, which breaks them down into strands of cellulose by crushing. With the help of chemicals, these cellulose strands are further deconstructed into different sugars in the form of molecules.\nAfter the aforementioned physical and chemical treatment steps, these sugar molecules are then biologically processed. Microbes are added to convert the sugars into ethanol, which in turn is used as a fuel to power vehicles with combustion engines such as cars, trucks, and planes. These vehicles burn up the ethanol, releasing carbon dioxide as waste into the atmosphere. The trees and plants, in turn, consume this as their food, and the cycle restarts.",
+  "word_count": 203,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing and transportation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow logically and the information is presented in a clear and concise manner.",
+    "lexical": "The report uses a good range of vocabulary, but some terms could be more precise and sophisticated.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be improved."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

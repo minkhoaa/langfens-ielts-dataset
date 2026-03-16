@@ -1,0 +1,21 @@
+{
+  "id": "8ab3f697-50ec-4a5e-95b9-0a8f3b4134b0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram illustrates how a Monarch butterfly reaches an adult stage from an egg.\nOverall, there are five phases of the life of a Monarch butterfly. The whole process usually takes up to six months, after that the it flies migrates to the north.\nFirst, the eggs are laid on milkweed by a female. It takes about 14 days before a newly hatched larva is developed into an attachment of larva. In this phase it mostly act as a caterpillar on milkweed. In next ten days, the attachment of larva is converted into chrysalis, which stays in the hanging condition like previous stage.\nAt the fourth stage, the chrysalis is transformed into an adult and migrate towards the south, which takes about six months. On arrival of a favourable season, they travel towards the northern areas. Upon reaching the destination, they are ready to breed and lay new eggs and the cycle continues.",
+  "word_count": 153,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the life cycle of the Monarch butterfly and makes some relevant comparisons. However, there are some inaccuracies and omissions in the content, such as not mentioning the larval stage and inaccurately stating the number of phases. More precise details and comparisons could enhance the response.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and logical progression of ideas. Paragraphing is generally well-managed. However, there are some issues with clarity and accuracy in the content, which slightly affect the overall coherence and cohesion.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More varied and precise vocabulary related to the stages of the butterfly life cycle could improve the lexical resource. Additionally, some awkward phrasing affects the overall lexical quality.",
+    "grammar": "A variety of sentence structures are attempted, but there are instances of grammatical errors and awkward phrasing throughout the report. More accurate use of grammar and better sentence structuring would enhance the grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

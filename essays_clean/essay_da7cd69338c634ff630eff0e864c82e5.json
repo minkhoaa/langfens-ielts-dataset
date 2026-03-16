@@ -1,0 +1,21 @@
+{
+  "id": "ad02db49-5b8e-4512-b3cf-7ff0dc40f8b6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The diagram above shows the different stages through which a violin is made by hand.\nThe whole process is completed in nine steps.\nThe first two steps involve taking a thin piece of wood and cutting out two stencils for the shape of the violin using a saw, one for the back and one for the front. After that, using a cutting tool, a design is created on the front part, that consists of the f-hole. Using glue, the bass bar is then stuck on the front part, which is then followed by shaping the ribs using a heating tool. The next step involves glueing together the front and back of the violin, and the ribs onto it. This step completes the body of the violin, which is subsequently followed by adding the neck, the part of which, is a scroll. All the additional parts are then assembled on the violin, along with the neck and scroll, to form the completed violin.\nThis completes the process of making a violin by hand.",
+  "word_count": 172,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the stages involved in making a violin by hand. However, there are inaccuracies in the number of steps mentioned, as the description provided states there are six steps, not nine.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Minor improvements can be made to enhance coherence further.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the different stages of making a violin. The report demonstrates a good control of lexical resources, but some more sophisticated vocabulary could be included.",
+    "grammar": "The report showcases a variety of grammatical structures that are used accurately. There are minor errors in punctuation and grammar, but overall, the language is clear and precise."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

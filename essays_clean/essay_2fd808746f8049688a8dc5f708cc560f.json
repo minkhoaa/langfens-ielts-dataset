@@ -1,0 +1,21 @@
+{
+  "id": "cf879800-e927-48e7-a4e6-bca0a2b461b0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2077 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line charts compare the number of people living in cities across four Southeast Asian countries between 1970 and 2020, with projections for 2030 and 2040. All countries exhibit a continuous upward trend, with Malaysia projected to have the highest percentage of urban residents by 2040.\nInitially, in 1970, approximately 31% of the population in the Philippines lived in cities, a narrow margin higher than Malaysia at 30%. Thailand and Indonesia had significantly lower percentages, with around 20% and 15% of their populations living in urban areas, respectively.\nThroughout the 30-year period from 1970 to 2000, the number of people living in cities rose significantly across all four countries. By 2000, Malaysia had reached a 60% urbanization rate, while only roughly 45% of Filipinos lived in cities. Thailand and Indonesia saw their urban populations reach approximately 30% by 2000.\nThe trend continued, with the number of urban dwellers continuing to grow. By 2010, around two-fifths of both Filipinos and Indonesians lived in cities. In contrast, Malaysia and Thailand had significantly higher urbanization rates, with 70% and 30% of their populations living in cities, respectively.\nThe projections for 2030 and 2040 indicate that the percentage of people living in cities is expected to keep rising. By 2040, Malaysia is projected to have the highest urbanization rate, with a peak of around 85%. Indonesia is expected to reach 62%, followed by the Philippines at 55%, and Thailand at 49%.",
+  "word_count": 237,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comparison of the urban population in four Southeast Asian countries from 1970 to 2020, with projections for 2030 and 2040. While the overall trend is discussed, the specific focus on the percentage of the population living in cities in the Asian countries as shown in the graph could be more prominent. The report also misses some key details mentioned in the description, such as the starting percentages in 1970 and the projected percentages for 2040.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. However, there are some minor coherence issues where the information could be more closely aligned with the data presented in the graph.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the language is generally precise and accurate. However, there is room for improvement in terms of using more specific and varied vocabulary related to urbanization and population percentages.",
+    "grammar": "A wide range of grammatical structures is used, demonstrating flexibility and control. The report is mostly free from grammatical errors, but there are a few instances where sentence structures could be more varied for added clarity and sophistication."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

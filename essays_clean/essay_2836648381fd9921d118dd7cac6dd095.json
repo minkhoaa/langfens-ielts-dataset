@@ -1,0 +1,21 @@
+{
+  "id": "0795df11-1e9f-488f-a733-bc7c0b7567e0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2658 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides a detailed breakdown of the number of factories and employees in Wales and England over a 50-year period, from 1851 to 1901. In summary, while the employment figures exhibited a significant decline, the number of factories rose significantly, even though their numbers declined considerably in the last two decades.\nIn detail, the number of employees began at 477,100 in 1851. However, the figure dropped significantly throughout the years and plummeted to its lowest point of 61,000 in 1901. It is also noteworthy that the ratio of male to female employees underwent drastic changes. Starting at 287,100 male and 190,000 female employees in 1851, the gap was almost closed by the end of the timeframe in 1901, with 31,000 male and 30,000 female employees. Furthermore, 1861 marks the only year in which female employment surpassed the male figures, with 131,780 male and 160,000 female employees, respectively.\nThe number of factories demonstrated a significant increase. The figure initially started at 225 in 1851, and only saw minor rise in the following decade; however after 1861, the figure increased significantly, peaking at 721 in 1881. In the last two decades, the figure declined substantially, finally dropping to 600 factories in 1901.",
+  "word_count": 201,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main trends. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

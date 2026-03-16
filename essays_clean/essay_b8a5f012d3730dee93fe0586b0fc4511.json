@@ -1,0 +1,21 @@
+{
+  "id": "91ef128b-05ea-4ae7-b3d0-dab806da8d8f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13158 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart given reveals the way in which rainfalls changed each month in Australia in the previous year, whereas the line indicates the average from 40 years ago.\nOverall, January had the highest amount of rainfall, either in the last year and the average. The lowest amount of rainfall in the average, implies September, while in the last year was August.\nIt is evident that the trend of the average rainfall from January started from 80mm, with a gradual decrease to 75 in the next month, and changed dramatically to lower than 35mm, in April. Moreover, it diminished gradually without any ascent, to approximately 10mm in September. However, its trend climbed harshly to roughly 60mm in less than three months.\nOne the other hand, the rainfall of January was lower than the average in the last year, to 70mm. Although it decreased to virtually 58mm in February, it retrieved the trend to 65 in March. Furthermore, a staggering slip is seen for April, to approximately 30mm. Nevertheless, twofold amount of rainfall is seen for May. After that, it starts to decrease by half of the previous month’s rainfall for each month, until august, which is the lowest quantity of rainfall in the last year, to a mere 5mm. Until October, the trend was the same, although it grew dramatically to 45mm in November, and remained in the same quantity for the rest of the year.",
+  "word_count": 235,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some inaccurate statements about the data.",
+    "coherence": "The report is generally well-organized, but the flow of ideas is sometimes disrupted by grammatical errors and unclear phrasing.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2735ce96-2c65-4c64-b74a-ef78b691948d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram describes the production of orange juice. Overall, there are two ways of manufacturing orange juice and a range of equipment facilitates the process. It is also notable that the procedure involves 17 steps, which can be divided into three stages: preparation, packaging, and delivering.\nTo begin with, fresh oranges are loaded into trucks and sent to a factory where they are washed, and the juice is extracted. Once the oranges are peeled, the solid waste can be used to feed animals while the juice is packaged to be sent to a supermarket.\nAlternatively, the extracted juice can also be loaded into a refrigerated truck, which sends it to another factory. That is where concentrated juice is made by evaporating and removing water. After the completion of this stage, the juice is canned and delivered to a warehouse, at which point orange juice is almost ready to be sold in a supermarket. The remaining steps include mixing water and packaging the juice in a factory.",
+  "word_count": 166,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of orange juice production. Minor details are missing, but the overall understanding is excellent.",
+    "coherence": "The report is well-organized and easy to follow. The use of cohesive devices is effective, although some improvements could enhance the flow.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some lexical choices could be more precise and sophisticated.",
+    "grammar": "The grammar is mostly accurate, but minor errors are present. More complex grammatical structures could be used to enhance the report's sophistication."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

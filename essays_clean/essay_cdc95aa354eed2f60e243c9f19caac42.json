@@ -1,0 +1,21 @@
+{
+  "id": "6fa721bd-0970-4881-8fd5-4c1806fbce04",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1137 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graphs provide a comparison of the workforce participation rates for men and women aged 60-64 in four countries over the span of 30 years.\nThe data demonstrates a substantial decrease in employment rates for elderly men in all countries from 1970 to 2000, whereas the employment rates for elderly women remained relatively stable over the same period.\nOverall, in 1970, the employment rate for elderly men was notably high, exceeding 70% in all countries, with Japan recording the highest at 74%. However, by 2000, there was a considerable drop in employment rates for elderly men in Australia, the USA, and Belgium by approximately 25%, while Japan experienced a modest 8% decrease.\nConversely, the employment rates for elderly women in 1970 were considerably lower than those for elderly men, ranging from 7% to 40%. In 2000, the employment rates for elderly women showed minimal changes in Japan and Belgium, whereas Australia and the USA observed an increase in the participation of elderly women in the workforce.",
+  "word_count": 167,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the charts, comparing the employment rates of men and women aged 60-64 in four countries over 30 years. The key trends are accurately identified and compared where relevant. However, there could have been a more detailed comparison of the data points provided in the description.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs, and conclusion. The information is logically presented, and there is a good use of cohesive devices to link ideas within and between sentences. Paragraphing is appropriately used to separate different aspects of the data.",
+    "lexical": "There is a wide range of vocabulary used effectively throughout the report. The language is precise and accurate, with a good mix of general and specific terms related to workforce participation rates. Some more varied vocabulary could have been used to describe the trends observed.",
+    "grammar": "A variety of grammatical structures are used appropriately, demonstrating a good command of grammar. The sentences are mostly error-free, with accurate punctuation and sentence structures. Some minor errors are present, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

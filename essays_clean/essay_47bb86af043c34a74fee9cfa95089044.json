@@ -1,0 +1,21 @@
+{
+  "id": "f5045c28-00f3-44a8-bd56-60b5cd959cc9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The three given pie charts depict a UK school’s yearly money allocation in 1981, 1991, and 2001. At first glance, the school spent the majority of its finances on teachers’ salaries over the years, while distributing the least amount to insurance.\nLooking at the data for payrolls and insurance, it can be seen that they consisted roughly three-quarters of total school spending in all three years analyzed. In 1981, 40% of the school finances was spent on teachers’ salaries, which was 12% higher than that of other workers’. A decade later, tutors’ earnings accounted for half of the school’s budget, doubled that of other staff the same year. In 2001, these figures fluctuated to 45% and 15%, respectively. In contrast, the institute always spent the least amount on insurance, allocating less than 4% in both 1981 and 1991 before increasing that to 8% in 2001.\nTurning to resources and furniture, it is observed that they consumed the remaining one-quarter of the academy’s budget. The school paid in equal amounts of 15% for each category in 1981. However, 20% of its resources was spent on books in 1991, which was four times higher than that of furniture and equipment of the same year. By 2001, the supply for resources dropped to one-tenth, while that of machines and furniture increased to 23% of the institute’s budget.",
+  "word_count": 224,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the information presented in the pie charts. It effectively identifies the main features and makes relevant comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The language is sophisticated and natural.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and flexibly. The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

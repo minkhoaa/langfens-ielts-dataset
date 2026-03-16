@@ -1,0 +1,21 @@
+{
+  "id": "74886a7d-542f-4e69-bb24-bae47c7ae012",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of how to pu’erh tea is made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the details of the steps involved in the process of making Pu-erh Raw Tea and Ripe Tea. Overall, it is readily apparent that although the three initial processing stages: pan-frying, rolling, and sun-drying are identical, the subsequent processes are different for both kinds of tea. Ripe Tea manufacturing involves two stages while Raw Tea has only two steps.\nThe process commences with pan-frying of tea leaves until the inactivation of certain enzymes. Subsequently, these leaves underwent the procedure of rolling and drying in direct sunlight, respectively. Now, the procedure differs for making two separate kinds of tea.\nFor Ripe Tea, the sun-dried loose leaves are fermented by mold, after the completion of this, the leaves turn brown from green. In the final stage, the leaves are compressed to become Pu-erh Ripe tea.\nConversely, for manufacturing of the Pu-erh Raw Tea, the sun-dried leaves are compressed. Furthermore, these are stored for aging until they turn to Vintage Pu-erh Raw Tea by changing from green to brown.",
+  "word_count": 168,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the process, highlighting the key differences between the two types of tea. The report also makes relevant comparisons between the two processes.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, accurately and appropriately.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with full flexibility and control. There are no errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

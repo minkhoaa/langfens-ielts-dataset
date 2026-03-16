@@ -1,0 +1,21 @@
+{
+  "id": "d2677d94-8ec8-4b30-ba67-0fd026ce13db",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram displays the manufacturing process of instant noodles.\nOverall, the noodles requires flour as the main material. It is processed into discs and cooked to dry the noodles and stored it into cups with spices and greeneries are added in the end, and seal the package for transportation.\nTo begin with, flour truck unloads its content to the storage silos. Then, an amount of flour is brought to the manufacturing line, by mixing it with water and oil, and roll it into sheets of dough. These sheets are being moved by a conveyor belt into multiple blades that cut it into strips and turned into noodles discs. To cook the raw materials, noodles are fried and dry to remove excess oil.\nAfter the preparation is done, cooked noodles are then stored in each separate cups where vegetables and spices are added during this process. Lastly, the labels and seals are added to secure the package and ready for transportation.",
+  "word_count": 160,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons.",
+    "coherence": "The report is generally well-organized, but some sentences are awkwardly phrased and lack smooth transitions.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not precise or sophisticated.",
+    "grammar": "The report contains several grammatical errors that affect clarity and fluency."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

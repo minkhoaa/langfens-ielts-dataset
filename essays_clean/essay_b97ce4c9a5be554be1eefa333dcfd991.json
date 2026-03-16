@@ -1,0 +1,21 @@
+{
+  "id": "aafc2e84-0eec-42d7-a2ae-08956f471d81",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The image depicts the process of generating electricity using geothermal energy.\nProducing electricity is a 5-step process. Generally speaking, we can see that cold water is turned into steam which activates a generator that produces electricity. The geothermal energy is used early in the process to change the temperature of the water.\nAt the beginning of the process, cold water is pumped over 4 and a half kilometers underground through a pipe labeled the injection well. There, the water then comes into contact with hot rocks, inside what is named the geothermal zone. In this zone, the water is heated, and is taken to the production well, another pipe which returns the heated water to the surface.\nOnce on the surface, the hot water is sent to a condenser, the steam from which is fed into a turbine. This steam spins the turbine, which in turn powers a generator that produces electricity. Finally, this electricity is sent into pylons for use in the power grid.",
+  "word_count": 165,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the process of generating electricity using geothermal energy as shown in the diagram. However, there are some minor inaccuracies and omissions in the report, such as not mentioning the depth of the injection well, the purpose of the condenser, and the completion of the cycle by pumping the water back down. More specific details and comparisons could enhance the response further.",
+    "coherence": "The report is generally well-organized with a clear introduction, body, and conclusion. The information is presented in a logical sequence, making it easy to follow. Transition words and cohesive devices are used effectively to connect ideas. However, there could be a smoother flow between some sentences and paragraphs for improved cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, with some technical terms related to geothermal energy appropriately included. However, there is room for improvement in terms of more precise and varied vocabulary choices to describe the process in more detail. Additionally, some repetition of words and phrases could be avoided for a higher score.",
+    "grammar": "A variety of sentence structures are used, demonstrating a good level of grammatical range. The majority of the sentences are grammatically correct, with only a few minor errors in punctuation and word choice. To improve, more complex structures and error-free sentences could be incorporated for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

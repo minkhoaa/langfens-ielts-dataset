@@ -1,0 +1,21 @@
+{
+  "id": "5e37481f-1e23-4dd2-85ac-8b8f64a73120",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11654 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph represents the portion of cargo from Australia to four different countries. Overall, the percentage of exports to Japan was the highest within almost 15 years, then the leader position had the number of exports to China. In contrast, two other countries, India and the US had the lowest portion of cargo.\nFirstly, in 1990, the percentage of Australian products to Japan was about 27%, then the indicator went down to almost 16%, while the figure for China had the opposite trend, it rapidly increased from almost 0% to 27% in 22 years.\nSecondly, the proportion of exports to the US had a wavy tendency, it plummeted from almost 10% to 7% within 5 years, and then it jumped to the initial percentage, and dropped to about 7% again. The lowest number of goods from Australia had India, the indicator of that country had not changed in 10 years, but after 2000, the figure went up to almost 8% and went down in 2012, approximately to 4%.",
+  "word_count": 168,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends, but it misses some key details and comparisons. For example, it doesn't mention the US's decline in exports after 2000, or the fact that India's exports remained relatively stable throughout the period.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. Some sentences are a bit awkward and could be improved with more concise language.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language and repetition. For example, the word 'indicator' is used too frequently.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. These errors include incorrect use of tenses, articles, and prepositions."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

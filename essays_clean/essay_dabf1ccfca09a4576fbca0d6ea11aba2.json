@@ -1,0 +1,21 @@
+{
+  "id": "d1e99694-5750-49b0-9d5a-8821cf1f860c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11156 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the data about the worldwide turnover in terms of four digital games from 2000 to 2006.\nOverall, it can be seen from the chart that there was an increasing trend in the global sales of handled games, online games, and mobile games, with handled games witnessing the most dramatic rise. In contrast, this opposite trend was true for console games. In addition, sales of handheld games were the highest of the four digital games.\nIn 2000, the global turnover of handheld games was roughly $12 billion; while console games earned just under $6 billion. By contrast, no figures are given for mobile games or online games at that time. Over the three years, sales of handheld games increased to $15 billion, whereas the figure for console games decreased to $4 billion. Mobile games and online games started to become popular, with sales reaching around $3 billion in 2003.\nIn 2006, worldwide sales of handheld games were at a high of $18 billion, while sales from mobile games and online games were lower, at 7 and 9 billion dollars, respectively. In contrast, turnover from console games dropped to its lowest point, at around $2,5 billion.",
+  "word_count": 198,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the bar graph, highlighting the trends in global sales of different types of digital games between 2000 and 2006. However, there are some inaccuracies in the specific data mentioned, such as the values of sales for each type of game in different years.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs, and conclusion. The information is presented logically, and there is a good use of cohesive devices to connect ideas. However, there are some minor issues with coherence and cohesion, such as inaccuracies in data representation and some awkward phrasing.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of words and phrases to describe the data. However, there are instances of inaccuracies and repetition in vocabulary use. Some sentences could be improved by using more precise and sophisticated language.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are errors in subject-verb agreement, verb tense consistency, and word choice. Punctuation and grammatical structures could be improved for better accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f54af083-6165-450e-b16b-ad00161368a5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how drinking water is made using solar power.",
+  "essay_text": "The given illustration depicts the process of purified water produced using pumps and filters powered by solar energy.\nOverall, this linear process has three main stages: solar power, water conversion, and water purification.\nFirstly, the sun exposes sunlight which directly heats the solar panel. After the panel’s surface is heated, this energy then goes down and follows the small pipe that is connected to a converter. Through this machine, the solar power is transferred to electricity that is continuously transmitted underground via another pipe. There, water is produced by the use of a pump and led through the water pipe out of the ground.\nAfter that, produced water is poured into a big tank with a platform made of wood. Inside that, there is a combination of water filter and pipe where this water is purified. Following that, the next step is the transmission of drinking water in the pipe to a portable container with the use of a tap.",
+  "word_count": 160,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the visual information.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between stages.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms, to describe the process.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c18d1c62-32a6-4a0f-85e5-12fba80c3a5f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #417 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides information about production of Petroleum fuel, Coal fuel and Natural gas in the UK during 19 years period.\nOverall, Petroleum was the most popular main fuel for production in UK 1981 until 2000. However, the Coal fuel production fluctuated depends on year, and Natural gas production increased in the last 4 years.\nTo begin with, the most striking point was Petroleum fuel. It reached a peak in 1984 until 1986 almost 140 energy units production , than it decreased to 100 energy units. In fact, this fuel rose rapidly after 1991, and in the end of the 2000 it was around 140 energy units.\nWhen it comes to Coal fuel which was fluctuated until 2000. Although, in 1984 it was the least popular fuel production in comparison with 2 others. It took less than 40 energy units, but than considerably increased rapidly to 6- energy units in 1986. Moving to Natural gas, this main fuel production in UK was for some energy units higher than Coal in 1984. But after steadily grew. Moreover, after 1991 it was went up to 80 energy units and 100 energy units in 1996 and 2000 respectively.",
+  "word_count": 195,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the production levels of Petroleum, Coal, and Natural gas over the specified period. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with sentence structure and linking words that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in fuel production. However, there are some inaccuracies in word choice and collocations, which slightly impact the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, subject-verb agreement, and prepositions that affect the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

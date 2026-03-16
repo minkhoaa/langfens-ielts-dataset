@@ -1,0 +1,21 @@
+{
+  "id": "d5fca991-8be0-4321-9370-b18447dfcf53",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram gives detailed information about the process in which the orange juice is manufactured.\nOverall, it is clear that there are 17 steps in the production of orange juice, starting with transporting to factory, ending with packaging and then is send to supermarket. It is also worth mentioning that the process involves machine-driven and manual tasks along with advanced technologies.\nLooking at the details , the process starts when the oranges are delivered to the factory by a lorry. It is followed by washing them. Before the rufuse of the orange is sent for animal feed, they are extracted by a special machine. Just after the fresh juice is packaged, they are transported to market.\nHowever there are another main stages. The fresh juice are refrigerated in a special truck and transferred onto a factory, where it does through evaporation with water. The product which is gotten after, concentrated juice, is put in cons at the same time cans with liquid are transported to warehouses. After being delivered, to in a factory currently, the cans liquid are added water. The final step is that the orange juice are packaged. They are then ready to be delivered to supermarket.",
+  "word_count": 199,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a basic overview of the process of orange juice production but lacks specific details and accurate information. Some key stages are mentioned, but there are inaccuracies and omissions in the report.",
+    "coherence": "There are coherence and cohesion issues present in the report. The organization of ideas is somewhat confusing, and the flow of information is disrupted by unclear sentence structures and inaccuracies.",
+    "lexical": "While there is an attempt to use a variety of vocabulary, there are inaccuracies and awkward phrasings throughout the report. The vocabulary choice could be more precise and sophisticated to better convey the information.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. However, there are numerous grammatical errors, including tense inconsistencies, subject-verb agreement problems, and awkward phrasing that affect the overall clarity of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ececbffa-14ea-4db5-bea5-2f77b8ac292a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the percentage of water used for different purposes in six areas of the world",
+  "essay_text": "The given pie charts illustrate the amount of water used for three purposes in six particular areas of the world.\nOverall, the largest amount of water was supplied in all regions for agricultural use, except in Europe, where domestic household needs the least percentage of water.\nHowever, in Africa, Central Asia, and South-East Asia, the share of domestic water supply was the same. The percentage has remained similar to one another. Forty-five percent of water went to agricultural land, where just under 12% of water was used for industrial processes. Moreover, only 7-9% of water was needed for household chores.\nIn North America and Europe, a quarter of the water was used for industrial purposes. While agriculture has taken the second position with approximately 39%. South America also has a parallel pattern to those regions where domestic uses are just under 20% of water supply. 71% is used for agriculture and only 10% for industrial purposes in South America",
+  "word_count": 159,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the percentage of water used for different purposes in six areas of the world. However, there are some inaccuracies and omissions in the report, such as incorrect percentages and missing details.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information, which can make it slightly challenging to follow in some parts.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions, and a few awkward word choices that slightly affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence structure, verb tense, and agreement that impact the overall grammatical range and accuracy score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

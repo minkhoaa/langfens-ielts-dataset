@@ -1,0 +1,21 @@
+{
+  "id": "193c83fa-5bab-4417-8510-27cd0d3e5d61",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13176 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of visitors to three different museums throughout 2013.\nOverall, the visitor numbers for all three museums exhibited significant fluctuations between June and September, with the British Museum displaying the most pronounced variations.\nIn greater detail, the British Museum started with 600,000 visitors in June. This figure surged to 720,000 by July, representing the highest attendance across all museums during the year. Following this peak, visitor numbers declined sharply to 500,000 in August but then partially rebounded to 650,000 by September.\nThe Science Museum and the Natural History Museum demonstrated more comparable trends. The Science Museum commenced with 300,000 visitors in June, while the Natural History Museum began at a higher count of 580,000. Both institutions experienced a downward trajectory over the summer months, with the Science Museum concluding the period with 450,000 visitors and the Natural History Museum finishing slightly lower at 450,000 as well.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it does not focus solely on the summer months as requested in the task. It also includes some inaccuracies in the data, such as the Science Museum's visitor numbers in September.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms, and demonstrates good control of lexical features.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

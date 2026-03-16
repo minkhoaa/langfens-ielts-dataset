@@ -1,0 +1,21 @@
+{
+  "id": "7c1f9c83-2ad2-4344-8023-8619995952af",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2673 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides information about the workforce in silk production, in two countries, England and Wales, over a period of 50 years, starting from 1851.\nIt is clear that the total number of silk workers in the two countries declined over the period, and that significantly more women were employed than men in this industry. Also, the number of silk manufacturing factories increased over the 50 year period, despite some ﬂuctuations.\nIn 1851, the silk workforce was at its peak, with 130,750 employees, including 76,786 females and approximately 54,000 males. In contrast, the number of silk factories was at its lowest in 1851, at only 272. However, ten years later, the number of silk factories had almost tripled, reaching 761, while the total number of employees experienced a significant fall of over 20,000 people.\nOver the following 40 years, the total number of female and male workers gradually decreased throughout the period, to 25,567 and 13,375 respectively, which resulted in a drop in the total number of employees, at 38,942 in 1901. Meanwhile, the number of silk factories experienced a gradual decline over these 40 years, from 761 in 1861 to 623 in 1901.",
+  "word_count": 194,
+  "band_overall": 5.0,
+  "band_task_response": 4.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the table but contains several inaccuracies and omissions. The focus should be on accurately describing the data provided in the table.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with accuracy and consistency in reporting the data.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and imprecise language used throughout the report. More precise and accurate word choices would improve the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors present in the report. More attention to grammar and sentence structure is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

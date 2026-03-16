@@ -1,0 +1,21 @@
+{
+  "id": "5a3b1287-4eac-4e74-8364-0443074d3aaa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11674 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares figures for daily travel by workers in the UK using three different forms of transport over a period of 60 years.\nIt is clear that the car is by far the most popular means of transport for UK commuters throughout the period shown. Also, while the numbers of people who use the car and train increase gradually, the number of bus users falls steadily.\nIn 1970, around 5 million UK commuters travelled by car on a daily basis, while the bus and train were used by about 4 million and 2 million people respectively. In the year 2000, the number of those driving to work rose to 7 million and the number of commuting rail passengers reached 3 million. However, there was a small drop of approximately 0.5 million in the number of bus users.\nBy 2030, the number of people who commute by car is expected to reach almost 9 million, and the number of train users is also predicted to rise, to nearly 5 million. By contrast, buses are predicted to become a less popular choice, with only 3 million daily users.",
+  "word_count": 188,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview of the graph and highlighting the main trends. However, some minor details, such as the exact numbers, are not precisely reported.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph logically building on the previous one. However, some cohesion devices could be used more effectively to link ideas between sentences.",
+    "lexical": "The report uses a range of vocabulary, but some expressions are a bit repetitive (e.g., 'daily basis', 'number of people'). More precise and nuanced vocabulary could be used to describe the trends.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors (e.g., 'the number of commuting rail passengers reached 3 million' could be rephrased for better clarity)."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "542e0568-d6d3-462c-82e2-7a3c480cfd05",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram demonstrates the process of manufacturing recycled paper. Overall, the recycling process involves four primary stages, beginning with the transformation of used paper into pulp. The next steps include filtering and cleaning the pulp to remove contaminants, followed by the process of manufacturing fully recycled paper.\nIn the first stage of the recycling process, used paper is placed on a conveyor belt moving it into a mixture of water and chemical agents, where the paper is broken down into individual fibers, forming a slurry-like pulp as a result. Next, the slurry undergoes a filtration process to assist in the removal of impurities in the cleaning stage, where it is deinked with water and soap in another chamber.\nFollowing that, an air pump is installed, creating bubbles so that the ink is caused to rise to the surface, from where the ink is then removed through another pipe. This step is essential to ensure the pulp is free from residual printing substances. The process then moves to the final stage, during which clean pulp is passed through heated rollers, which squeeze out water and produce rolls of recycled paper.",
+  "word_count": 189,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the recycling process, covering all the main stages and key details. It demonstrates a good understanding of the visual information.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth and coherent.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, which are used accurately and appropriately. The language is clear and concise.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are grammatically correct and varied, and the punctuation is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

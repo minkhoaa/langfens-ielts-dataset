@@ -1,0 +1,21 @@
+{
+  "id": "cba247f5-903a-4f48-a68e-c4e93d822613",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "A lot of old people suffering from loneliness these days. They also lack physical fitness. What are the reasons for these? Can you think of possible solutions?",
+  "essay_text": "Nowdays, abundant of old age people are experiencing desolation. They likewise need phyicsal wellness. Some people claim that folornness can lead to sedentary lifestyle. This essay will elaborate both positive and negative effects of senior people suffering from loneliness and the reasons that can impact thier life and physical fitness.",
+  "word_count": 50,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issues:* The essay is extremely short (under length). It fails to answer the prompt. The prompt asks for *reasons* and *solutions*. The essay states it will discuss \"positive and negative effects\" (which is irrelevant to the prompt) and \"reasons,\" but provides no actual development. It stops after the introduction.\n        *   *Score:* This is a major failure. It's essentially an introduction that is off-topic regarding the structure (positive/negative vs reasons/solutions) and incomplete. It's definitely below Band 4.5. Let's go with **3.0** or **3.5**. It's barely a response.",
+    "lexical": "*   *Issues:* \"abundant of\" (incorrect usage), \"desolation\" (too strong/dramatic contextually), \"phyicsal\" (spelling), \"folornness\" (awkward/non-standard noun form), \"wellness\" (okay but context is slightly off). Vocabulary attempts are there but often incorrect or inappropriate.\n        *   *Score:* Limited range, frequent errors. **4.0**."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input Essay:** A very short paragraph (approx. 50 words) addressing the prompt about old people suffering from loneliness and lack of physical fitness.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria, average for final score.\n    *   **Output Format:** Specific sections (Intro, Topic, O",
+  "_original_topic": "A lot of old people suffering from loneliness these days. They also lack physical fitness. What are the reasons for these? Can you think of possible solutions?\n\nNowdays, abundant of old age people are experiencing desolation. They likewise need phyicsal wellness. Some people claim that folornness can lead to sedentary lifestyle. This essay will elaborate both positive and negative effects of senior people suffering from loneliness and the reasons that can impact thier life and physical fitness."
+}

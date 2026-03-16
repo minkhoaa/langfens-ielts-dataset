@@ -1,0 +1,21 @@
+{
+  "id": "48e19a3c-4317-4cbc-bfa4-1651859c5178",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8616 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart describes spending in five lifestyle categories for residents of four different nations in 2009. Looking from an overall perspective, it is readily apparent that housing, food, and transportation are the biggest expenses in nearly all countries, with those in the United States spending the most on their homes and those in Japan the most on food. Healthcare and clothing are smaller expenses and transportation is a greater expenditure than food in only Canada and the US.\nExpenditure on food ranges from a low of 14% in the United States to a high of 22% for Japan, with Canada (15%) and the UK (21%) in between. Housing costs represented at least a slightly higher percentage in all countries: 26% in the US, 24% in the UK, 21% in Japan, and 20% in Canada. The numbers were more variable for transportation as Canada stood at 20%, just above the USA at 19% while the UK and Japan were lower at 15% and 10%, respectively.\nIn terms of healthcare, by far the most is allocated for medical expenses in the USA (8%) while all other countries are below 5%. For clothing, Canada spends the most of their income (7%), followed by the UK (6%), Japan (4%), and finally the United States (3%).",
+  "word_count": 212,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the spending patterns in the four countries based on the given bar chart. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. Some improvements could be made in linking ideas more effectively throughout the report.",
+    "lexical": "There is a good range of vocabulary used to describe the data, and the report demonstrates a strong command of lexical resources. Some minor errors are present.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. Some minor errors in punctuation and sentence structure are noted."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7053c486-0f3b-40a2-b7bb-ac0ce0290034",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13464 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the average rainfall for Australia by month for the last year and the one for the last 40 years.\nIt is clear that in January, February and March rainfall quantities are much higher than during the rest of the year, with 70 mm, 60 mm and 65 mm respectively. The water levels drop drastically in April (20 mm) an increase in May (40 mm). Front then it decreases slowly until October, where it reaches its lower point at 10 mm. This trap is followed by a rise in the last two months of the year.\nSimilarly, in the last 40 years, the graph begins at its peak in January and gradually decreases until it reaches its lowest point in September (15 mm). This fall is followed by a rapid rise ending in December at 16 mm.\nTo sum up, the average rainfall for Australia has not changed a lot in the last 40 years.",
+  "word_count": 158,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it misses some important details and makes some inaccuracies. The report could be improved by providing more specific data points and by making more precise comparisons between the two datasets.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few places where the flow of ideas could be improved. The report could be improved by using more cohesive devices to connect the different parts of the report.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few places where the language could be more precise and sophisticated. The report could be improved by using more specific and accurate vocabulary to describe the data.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4f9e4c5b-e8eb-4e5d-80a4-d2b8f7893498",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram below explains the process of making sugar from sugarcane. It can clearly be seen that there are total of seven stages in this process, each of which will be described below.\nIn the first step of the process , sugar canes are growed in 12 to 18 months. Afterthat, these sugar canes are harvesting either by argiculture vehicle or by farmer. Next stage, sugar canes are passed into a crusher machine where juice is extracted. Then, juice is passed through the limestone filler to get the pure juice without substances.\nIn the subsequent stage, the workers will use heat to boil the juice with high temperature in an evaporator to make sure that juice become syrup completely. Following this, the syrup is poured into a centrifuge to detach sugar crystals from it. At the final stage, the crystals are dried and cools in a large container to get the finished sugar.\nOverall, the diagram depicts how you can produce sugar from sugar canes in just seven steps.",
+  "word_count": 169,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the process but incorrectly states the number of steps. The overview is not entirely accurate as it mentions seven steps instead of six. The comparisons are minimal.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the organization of ideas. The progression of the process is not clearly presented, and there are some repetitive expressions.",
+    "lexical": "There is a reasonable range of vocabulary used, but there are inaccuracies and some awkward word choices. The report would benefit from more precise and varied vocabulary.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are noticeable grammatical errors, especially in verb tenses and word forms. Punctuation is also inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

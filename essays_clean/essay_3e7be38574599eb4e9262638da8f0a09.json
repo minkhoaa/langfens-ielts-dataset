@@ -1,0 +1,21 @@
+{
+  "id": "8acf7a3d-132c-4594-a0d1-b71aae2ff072",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10384 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the frequency of requests made in person, via letter/email, and by telephone at a UK tourist office during the first six months of a particular year.\nFrom an overall perspective, it is clear that in-person requests increased over the period, becoming the most common form of inquiry, while telephone requests also experienced growth. In contrast, requests made by email and letter declined significantly, making them the least frequent by the end of the survey period.\nIn January, in-person information requests were the lowest among the three categories, at approximately 420. By contrast, written requests and telephone calls were higher, standing at 770 and 900, respectively. By mid-March, in-person queries (1,000) had overtaken the other request types, marking a consistent upward trend that culminated at 1,900 by the end of the period.\nTelephone requests, on the other hand, fluctuated between 800 and 1,000 until early April, after which they increased sharply, ending just behind in-person requests at 1,600. Meanwhile, letter and email requests experienced a slight decline until March (reaching 700), followed by a steep drop, ultimately leveling off at 400 from May to June.",
+  "word_count": 188,
+  "band_overall": 9.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the data presented in the chart. Minor inaccuracies in the data are acceptable given the overall quality of the response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and the use of cohesive devices are excellent.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the report.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The grammar is impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

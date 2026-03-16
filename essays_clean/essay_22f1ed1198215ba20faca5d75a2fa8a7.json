@@ -1,0 +1,21 @@
+{
+  "id": "6a93c2b9-d7fc-40c5-9281-de92ec919b03",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8700 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the changes occurred in three countries in terms of GDP growth between 2007 and 2010.\nOverall, Tunisia’s GDP growth experienced a downward trend throughout the period, initiated with high percentage and ended with low one, while Japan experienced upward trend, started with a low rate and ended with high rate, On the other hand, Ecuador showed a fluctuated manner in rates between 2007 and 2010.\nTunisia initially had the highest rate throughout the period in 2007 at nearly 6% the same as Japan, before the rate showed a dramatic decline reaching nearly 4% in the following year and decreased gradually till year 2009 (3%), then the percentage maintained the same level between 2009 and 2010. On contrary with Japan, its growth rate was 2% in 2007, but it had a rapid rise in 2008 reaching 4%, and increase by 1% in the following year, before reaching its peak growth in 2010 with almost 6.5%.\nOn the other hand, Ecuador, had a series of fall and rose trends during the period, it started at almost 3% in 2007, then increased by around 2% in the following of year, but it had a drop in 2009 reaching 1% scoring the lowest rate of the period. Then it gained a slight rose in 2010 and stood at 2%.",
+  "word_count": 219,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the GDP growth for Tunisia, Japan, and Ecuador between 2007 and 2010. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized with clear paragraphing and logical progression of ideas. Some improvements can be made in linking sentences and ideas more cohesively.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, demonstrating some flexibility. However, there are instances of grammatical errors and awkward phrasing that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

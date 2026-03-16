@@ -1,0 +1,21 @@
+{
+  "id": "88fad658-78ea-44d4-9b37-fe11a6841480",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided picture illustrates the manufacturing procedure of creating sugar from sugar cane.\nFrom an overall perspective, the process includes six main stages, commencing with the growing of sugar canes and culminating with the production of dried and cooled sugar.\nTo begin with, sugar canes are allowed to fully grow in nature in a period from 12 to 18 months before undergoing harvesting process. In this stage, they are either automatically harvested by specialised machines or be cut down by farmers. Subsequently, these collected sugar canes are put into a specilised device to produce juice.\nIn the next phase, this liquid is purified by a limestone filter to eliminate imparities. These filtered product is then heated in appropriate temperature in the evaporator stage, where juice turns into syrup. Following this, sugar crystals are separated from syrup in the centrifuge step before being transferred to the final step. In the end, the syrup is completely dried and cooled in a barrel, hence, sugar is produced.",
+  "word_count": 164,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task for the most part, covering the main stages of the sugar-making process. However, it misses the mention of the 7 steps outlined in the description, and the sequencing of the stages is not entirely accurate.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the sequencing of the stages, which affects the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetition are present. Additionally, there is a need for more precise and sophisticated lexical choices.",
+    "grammar": "The report demonstrates a fairly wide range of grammatical structures, and the majority of the sentences are grammatically correct. However, there are some errors in sentence structure and word usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8239a44a-1bcc-4c44-a4c2-ada139887124",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8728 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph demonstrates the data on the number of participants engaging in different activities at a social center in Melbourne, Australia, over the timespan from 2000 to 2020.\nOverall, it is evident that the Film club consistently had a higher number of participants among all activities throughout all the years. Table tennis and musical performance experienced a significant growth in participation towards the later years, while amateur dramatics saw a decline in popularity.\nThe Film Club maintained a consistently high level of participation, hovering around 65 individuals, over the 20-year period. In contrast, Martial Arts showed some fluctuations in participant numbers till the first 15 years but relatively stayed in the range of 30-40 . Additionally, the number of participants in the Amateur Dramatic Club saw a dramatic decline. It initially rose from 25 to 30 participants in 2005 before dropping to fewer than 10 by 2020.\nThe people participated in Table tennis were around 16 to 20 during the first decade, however a drastic increment has been seen since 2010 reaching around 53 participants in the year 2020. Furthermore, musical performances had minimal engagement in the first decade but experienced consistent growth, reaching around 20 participants by the end of the period.",
+  "word_count": 204,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately identifies the key trends. There are some minor inaccuracies in the data, but these do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the ideas flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

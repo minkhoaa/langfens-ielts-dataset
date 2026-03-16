@@ -1,0 +1,21 @@
+{
+  "id": "65c3c03a-bca6-422b-becc-6df361536d45",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages required to produce coffee products from coffee beans",
+  "essay_text": "The given diagram illustrates the process of manufacturing coffee products from coffee beans through different stages.\nOverall, the process commences with harvesting coffee beans and ends with delivering ready-to-use products to consumers. In total, there are eight main steps, requiring different types of machinery and some human labor.\nInitially, once a year, coffee beans are harvested by humans. Following this, harvested beans are sent to factories, whereupon special machines are used for processing them and removing their husks. After that, seeds are dried in the sun for 24 to 72 hours, which requires human intervention to mix them. After hulling dried beans, they are roasted for 10–20 minutes.\nThe next step is packing the resulting product. This can be done in two ways: packaging with plastic or paper bags. Lastly, the products are transported to special shops and cafes after being loaded onto trucks, delivering them to consumers in different forms.",
+  "word_count": 151,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent coverage of all stages. Well-organized and clearly presented.",
+    "coherence": "Logical flow of information. Excellent use of cohesive devices.",
+    "lexical": "Good range of vocabulary, mostly accurate and precise. Minor improvements in word choice could elevate to Band 9.",
+    "grammar": "Error-free and demonstrates a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

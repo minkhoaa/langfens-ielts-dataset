@@ -1,0 +1,21 @@
+{
+  "id": "c76908b9-b859-4fc3-98d8-ceeb4ee30b65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9763 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graph illustrates the patterns of British emigration to various selected countries over a four-year period from 2004 to 2007.\nOverall, it is evident that while Australia consistently led in the number of emigrants, most other destinations experienced varying trends, either declining or remaining stable throughout the timeframe.\nSpecifically, Australia saw the highest level of British emigration, initiating with approximately 50,000 individuals in 2004, before witnessing a notable decline each subsequent year, culminating in just over 30,000 emigrants by 2007. Similarly, Spain attracted more than 40,000 emigrants at the outset; however, this figure also decreased to around 35,000 by the end of the period. In contrast, New Zealand’s emigration numbers dropped significantly from just over 20,000 in 2004 to around 10,000 by 2007, representing the most substantial decline among the listed countries.\nThe United States displayed a contrasting trend, beginning with 20,000 British emigrants in 2004, which rose to nearly 30,000 in 2006, before reverting back to approximately 20,000 in 2007. France exhibited a relatively stable pattern, starting with just over 10,000 emigrations in 2004, peaking at around 15,000 in 2005, and finally decreasing slightly to just under 10,000 in 2007. This data indicates that while some destinations like the USA temporarily attracted more emigrants, others struggled to maintain their initial numbers.",
+  "word_count": 214,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the graph are accurately described and analyzed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

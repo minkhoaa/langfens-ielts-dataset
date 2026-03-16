@@ -1,0 +1,21 @@
+{
+  "id": "82d74133-ec6d-4b83-a367-f7a11d4996c4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The diagram illustrates the operation of a hydroelectric power station, demonstrating how electricity is generated through the flow of water.\nOverall, there are two primary stages: how electricity is produced during the day with water flowing downwards, and how it is pumped back up at night.\nIn detail, water stored in a high-level reservoir behind a dam, sourced from a river, is released through an intake opening during the day. Once the water is released, it flows downwards through turbines, which direct it to a generator. The movement of water then forces blades located at the bottom of the generator to rotate, converting kinetic energy into electricity. After this, the energy is distributed to the national grid through power lines, supplying people with sustainable power.\nAt night, the turbines are reversed, drawing stored water from the low-level reservoir back up to the high-level reservoir. When the pumped water enters the high-level reservoir, the intake is closed to prevent water from flowing, allowing the process to begin again the next day. This setup is not only efficient but also provides a consistent power supply to residents.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the diagram are accurately described in detail.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically and smoothly.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The language is natural and fluent.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

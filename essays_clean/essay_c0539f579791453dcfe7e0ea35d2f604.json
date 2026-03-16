@@ -1,0 +1,21 @@
+{
+  "id": "8e373808-8ec6-4d44-960d-8e13de8c7721",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #635 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares how many people there were in New Zealand between 2011 and 2012.\nOverall, there was an increase in the total population of New Zealand and people aged over 40, while the figures for those being under 15 to 39 years old declined. In addition, people aged from 15 to 64 made up the highest figures throughout the years.\nThe total population of New Zealand started at 4,381,269 people, after which it was a slight increase by 0.6%, to 4,410,284. The quantity of those aged from 40 to 64 saw a similar allocation, which was 1,331,907 at the beginning and thereby climbing to 1,339,898. Similar changes, but to a greater extent, can be seen in the figures for citizens aged 65+, from 573,946 to 596,903.\nFrom 2011 to 2012, the number of residents aged under 15 years old marginally decreased by 0.2 percent, reaching 896,364 people. Similarly, people who were 15 to 39 years old witnessed a reduction, falling from 1,577,256 to 1,574,102 at the end of the period.",
+  "word_count": 171,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately describes the trends. There is a minor omission in the report, as it does not mention the highest figures for the 15-39 age group.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

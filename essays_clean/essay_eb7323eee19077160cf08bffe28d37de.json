@@ -1,0 +1,21 @@
+{
+  "id": "9a2a205a-437b-411c-a349-9216ea078e1f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #888 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graph illustrates the participation of adults in various major sports in a specific area during the years 1997 and 2017, measured in thousands.\nOverall, there was a notable increase in adult participation in most sports from 1997 to 2017. Football maintained its position as the most popular sport in both years, while basketball and cricket experienced significant changes in participation levels.\nIn 1997, football and swimming garnered the highest participation, with 45,000 and 35,000 adults, respectively. Conversely, tennis had the lowest participation at 10,000 adults. Meanwhile, basketball and rugby stood at 15,000 and 20,000 participants, respectively. However, by 2017, football participation surged to 50,000, maintaining its position as the most popular sport. Basketball saw a significant increase to 25,000 participants, while rugby and tennis experienced more modest growth, reaching 25,000 and 20,000 participants, respectively. In contrast, swimming, cricket, and golf experienced a decline in participation, with swimming showing the most substantial drop to 30,000 participants, followed by cricket at 30,000 and golf at 35,000 participants.\nThe most striking change from 1997 to 2017 was witnessed in basketball and cricket. Basketball participation doubled from 1997 to 2017, showcasing a remarkable increase. At the same time, cricket experienced a significant decrease, plummeting to a quarter of its 1997 participation levels. This indicates a notable shift in adult preferences for these sports over the 20-year period. Furthermore, the consistent popularity of football is evident, as it maintained its position as the most favored sport over the years, with a substantial increase in participation. In contrast, tennis and rugby saw relatively minor changes in participation levels, with tennis doubling its 1997 numbers and rugby experiencing a modest increase to 25,000 participants in 2017.",
+  "word_count": 282,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a thorough and accurate overview of the data presented in the bar graph. It covers all the key points and trends while effectively comparing the participation numbers between 1997 and 2017.",
+    "coherence": "The report is exceptionally well-organized and coherent. The information is presented in a logical sequence with clear and appropriate paragraphing. Cohesive devices are used effectively to guide the reader through the comparisons and trends.",
+    "lexical": "The range of vocabulary used is extensive and precise, demonstrating a high level of lexical resource. The language is sophisticated and natural, and the report effectively conveys the trends and changes in adult participation in major sports.",
+    "grammar": "The report showcases a wide range of grammatical structures used accurately and with full control. There are no errors in punctuation or grammar, and the language is consistently precise and appropriate throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

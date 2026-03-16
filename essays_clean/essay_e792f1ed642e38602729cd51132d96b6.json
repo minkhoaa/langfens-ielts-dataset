@@ -1,0 +1,21 @@
+{
+  "id": "e5d0f2ce-1ee0-4d05-b76d-3256a5125d29",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "the bar and line chart gives informations about the money spent for buying bathing suits and the average temperatures in New York City between January and June 2012. Overall, we can see that April is the month in which most bathing suites are purchased, while June is definitely the hotter month.\nFirst of all, from January to march a slight but constant increase is registered in bathing suites sales, from a 100.000 dollars spent in January to arrive at an 150.000, before growing dramatically in April, with average 290.000 dollars spent. However, after April it significantly plummeted, with a gap of almost 200.00 in may, and arriving at just 10.000 spent in June.\nunlike the bathing suit sales,, The average temperatures , before experiencing a slight fall between January and February, started to rise continuously from February to June, starting from 30 grades farenheight in January to reach almost 66 in June.",
+  "word_count": 152,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features are identified, but there are some inaccuracies and omissions in the report. The comparisons between bathing suit sales and temperatures are somewhat limited.",
+    "coherence": "The report is somewhat organized but lacks consistency in presenting information. There are some issues with paragraphing and linking ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions. Some terms are not precise, affecting the overall lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors and awkward phrasings throughout the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

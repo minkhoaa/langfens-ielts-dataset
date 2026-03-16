@@ -1,0 +1,21 @@
+{
+  "id": "c766df0d-369f-479c-a141-1c9c625db5d3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The following pictures illustrate how sugar canes are made into sugar.\nIt’s clear that there are seven stages in the production of the sugar, beginning with sugar canes growing and ending with drying and cooling.\nThe first step is the growth of sugar canes, which takes about a year to a year and half. After the sugar canes have grown, they can be harvested in two ways: machine or manual. The harvested sugar canes are collected and put into a crusher. When they are mashed, the juice is released.\nAt the forth stages in the process, the juice is purified by the limestone filter, and then the purified juice is heated in a container, waiting for the juice to evaporate and turn into syrup. The next step is to separate the sugar crystals from the syrup by spinning the centrifuge anticlockwise. The last step involves drying and cooling the crystals, which can result in a large jar of sugar.",
+  "word_count": 159,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the seven stages of the sugar making process. However, there are some inaccuracies and omissions in the content, such as the incorrect description of the centrifuge process and the absence of the limestone filter in the report.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas and use of linking words. However, there are some minor issues with paragraphing and a few instances of repetition.",
+    "lexical": "There is a good range of vocabulary used to describe the process, but some inaccuracies and imprecise word choices are present. Additionally, more varied and sophisticated vocabulary could be used to enhance the lexical resource.",
+    "grammar": "The report demonstrates a fairly wide range of grammatical structures, but there are some errors in sentence structure, tense usage, and word forms. Punctuation and grammar are generally used correctly, but there is room for improvement in accuracy and complexity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

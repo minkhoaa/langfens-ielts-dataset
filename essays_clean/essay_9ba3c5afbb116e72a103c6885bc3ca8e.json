@@ -1,0 +1,21 @@
+{
+  "id": "cf2c3792-9439-4f5a-834e-373b105d52b1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates Australia’s university math graduates proportion of getting full-time jobs compared to other graduates in the period of 2004 to 2012. The table shows the average salary of these graduates during the same period. Units are measured in percentage of people who gained jobs.\nOverall, math graduates had a stable record of having employment corresponding to each year, while other graduates had seen a rise. Contrastingly, a reverse trend was followed and they settled around at the same position in the final year. However, all the graduates average salary is increased throughout the period.\nMath students had over 75 percent of jobs in 2004 and it slightly fluctuated every year except they had a gradual rose in 2008 to approximately 80. Graduates from other departments had an increase to around 30 percent from 2004 to 2006, followed by a drop to nearly 60% in 2012 which is similar to first year.\nMoreover, the average salaries of both graduates started at $41000 initially and saw a same amount of rise in next year. Since then math students got an increment of $5000 compared to others in remaining years.",
+  "word_count": 190,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it misses some key details and comparisons. For example, it doesn't mention the specific salary increases for each group of graduates.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the argument.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and coherence of the message."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

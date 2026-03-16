@@ -1,0 +1,21 @@
+{
+  "id": "851adb06-94fe-4b35-91c7-e69d3f873bde",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9660 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares the underground railway systems in six cities in terms of their opening dates, route lengths, and the number of passengers they serve annually.\nOverall, the systems in older and more established cities, such as London, Paris, and Tokyo, tend to have longer routes and handle significantly higher passenger numbers compared to the newer systems in Washington DC, Kyoto, and Los Angeles.\nIn the first group, London has the oldest and longest system, which opened in 1863 and spans 394 kilometers, serving 775 million passengers per year. Similarly, Paris and Tokyo, which opened in 1900 and 1927 respectively, also have extensive systems. Paris’s railway is 199 kilometers long and transports 1191 million passengers annually, while Tokyo, despite a shorter route of 155 kilometers, handles the most passengers, with 1927 million each year.\nIn contrast, the newer systems, particularly in Washington DC, Kyoto, and Los Angeles, are much smaller in scale and usage. Washington DC, which began operations in 1976, has a 126-kilometer network and serves 144 million passengers yearly. Kyoto and Los Angeles have the shortest routes at 11 kilometers and 28 kilometers, respectively. Consequently, their passenger numbers are also the lowest, with Kyoto accommodating only 45 million passengers annually and Los Angeles slightly more at 50 million.",
+  "word_count": 210,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All main features are summarized and comparisons are effectively made.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

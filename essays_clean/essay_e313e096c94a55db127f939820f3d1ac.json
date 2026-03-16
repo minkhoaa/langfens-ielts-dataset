@@ -1,0 +1,21 @@
+{
+  "id": "f0418b24-54fa-497d-bf0e-e2718e845983",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4929 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides detailed information on milk production per year across four countries, namely, Netherlands, Australia, Tanzania, and Guatemala in the years 1990, 2000, and 2010.\nIn general, there is a varying change in the amount of milk produced in all countries. It is also worth noting that the greatest proportion of milk was produced in Netherlands throughout the period, and milk production witnessed a consistent increase in Tanzania and Guatemala.\nNetherlands produced by far the highest amount of milk, at 11,262,000 liters in 1990. Australia was the second biggest milk producer, with a total of 11,246,000 liters of milk. By comparison, the respective figures for Tanzania and Guatemala stood at 87,000 and 26,000, making the latter the least producer of milk among others.\nBy 2000, milk production in the Netherlands had decreased slightly to around 11,155,000 liters, following a modest growth to 11,466,000 at the end of the period. We can see a continual decline in the amount of milk produced in Australia, to 9,165,000 liters of milk by the year 2010. By contrast, the figures for Tanzania and Guatemala, increased significantly, accounting for 1.55.000 and 84.000, respectively, in 2010. Interestingly, despite a graduate increase, all countries maintained their positions in the table",
+  "word_count": 204,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well by summarizing the main features of the table and making relevant comparisons. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is well-managed. Some improvements can be made in linking ideas more effectively.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a fairly precise choice of words. Some minor errors and awkward phrasings are present, but overall, the vocabulary is varied and appropriate.",
+    "grammar": "A wide range of grammatical structures is attempted, and there is evidence of complex sentences. However, there are some errors in sentence structure, tense consistency, and word choice that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

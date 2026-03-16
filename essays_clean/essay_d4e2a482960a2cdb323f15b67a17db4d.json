@@ -1,0 +1,21 @@
+{
+  "id": "60c86273-fa6d-4146-b8a5-92daee385f90",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that parents should tell stories or read to their children. However, others believe that these days this isn’t necessary as children have so many other sources for stories, such as books, films and TV. \r\n\r\nDiscuss both views and give your opinion.",
+  "essay_text": "i think that more parents musT tell the history or read books, WALK WIHT THEM children, THESE ARE INPOTANT FOR CHILDREN. MANY CHILDREN CAN NOT UNDESTSNT THE TV OR FILMS IF TV OR FILMS WILL FOR ELDERS, SUCH US MY PARENYS TELL ME THE STORIS OR READ ME WHEN I WAS CHILD. THE CHILDREN CAN NOT DO THESE WITHOUT PARENTS. PARENTS MUST TEECH US OR HRLP US , BEFORE THEY WERE A 18 YEARS OLD. HOW WE WILL GROW UP WITHOUT  PARENTS. THIS IS VERY DIFFICULT, NO ONE WILL NOT HOW OUR PARENTS. PARENTS HAVE TO BRING UP US. WE CAN NOT DO THIS OURSELF",
+  "word_count": 105,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Address all parts?* The prompt asks to discuss *both* views. The essay focuses almost entirely on why parents *should* read/tell stories. It mentions TV/films only to say children can't understand them if they are for \"elders.\" It does not discuss the view that modern media is sufficient or beneficial. It fails to discuss both views adequately.\n        *   *Clear position?* Yes, the position is that parents should tell stories.\n        *   *Development?* Ideas are repetitive and very basic. The argument is \"parents must help because children can't do it themselves.\" No depth.\n        *   *Score:* The failure to discuss the \"other view\" (that media is sufficient) is a major flaw. The ideas are underdeveloped. It's barely a response to the specific prompt nuances.\n        *   *Estimate:* 4.0 or 4.5. Let's go with 4.0 because the discussion of the second view is non-existent (just a dismissal).",
+    "lexical": "*   *Range?* Very limited. \"History\" used instead of \"stories\". \"Elders\" used instead of \"adults\". \"Bring up us\".\n        *   *Precision?* Low. Frequent spelling errors (\"musT\", \"INPOTANT\", \"UNDESTSNT\", \"PARENYS\", \"STORIS\", \"TEECH\", \"HRLP\").\n        *   *Score:* The spelling errors are frequent and cause strain. Vocabulary is basic and repetitive.\n        *   *Estimate:* 4.0."
+  },
+  "level": "B2",
+  "quality_tier": "essay_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A specific prompt about parents telling stories vs. other sources (TV, films) and a user-written response.\n    *   **Guidelines:** Use 0.5 increments, label low scores <4.5, calculate overall score by averaging.\n    *   **Output Format:** Specific sections (Introduction, Topic, Overall Band, Detailed Bands",
+  "_original_topic": "Some people think that parents should tell stories or read to their children. However, others believe that these days this isn’t necessary as children have so many other sources for stories, such as books, films and TV. \r\n\r\nDiscuss both views and give your opinion.\n\ni think that more parents musT tell the history or read books, WALK WIHT THEM children, THESE ARE INPOTANT FOR CHILDREN. MANY CHILDREN CAN NOT UNDESTSNT THE TV OR FILMS IF TV OR FILMS WILL FOR ELDERS, SUCH US MY PARENYS TELL ME THE STORIS OR READ ME WHEN I WAS CHILD. THE CHILDREN CAN NOT DO THESE WITHOUT PARENTS. PARENTS MUST TEECH US OR HRLP US , BEFORE THEY WERE A 18 YEARS OLD. HOW WE WILL GROW UP WITHOUT  PARENTS. THIS IS VERY DIFFICULT, NO ONE WILL NOT HOW OUR PARENTS. PARENTS HAVE TO BRING UP US. WE CAN NOT DO THIS OURSELF"
+}

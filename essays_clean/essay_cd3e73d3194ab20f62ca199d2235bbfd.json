@@ -1,0 +1,21 @@
+{
+  "id": "96063d98-744c-44d6-a39a-ea1cd203f24a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7533 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph below compares four car manufacturers, named General Motor, Ford, Toyota, Honda in terms of the average hours to produce vehicles at their factories in the US from 1998 to 2005. It is clear that the numbers of cars produced per hour in Ford and General Motor factories are higher than that in Toyota and Honda factories over the period. In addition, while the figure in General Motor’s factories fell significantly, the others witnessed a fluctuation during time recorded.\nRegarding the data of General Motor and Ford, it can be seen that there was an opposite trend between 1998 and 2001. The time to produce a Ford car increased quickly during 3 years and reached the peak in 2001 at about 31 hours, while that in General Motor factories dropped dramatically from 32 hours in 1998 to around 27 hours in 2001. From 2001 onward, both data declined, but the figure for Ford overall was still higher than the figure for General Motor.\nConcerning the data of Toyota and Honda, from 1998 to 2001, the average hours to produce a Toyota and a Honda vehicle fluctuated in an opposite direction. Period from 2001 to 2002 marked the time when Toyota and Honda experienced an equal production time and and all attained their highest point at 24 hours in 2002. From 2002 onward, they decreased until they met again in 2005, at 20 hours.",
+  "word_count": 235,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed comparison of the data presented in the graph, addressing the trends and fluctuations for each car manufacturer over the years. However, there are some inaccuracies in the data interpretation, such as mentioning the number of cars produced per hour, which is not presented in the graph.",
+    "coherence": "The report is well-organized with clear paragraphing to discuss each car manufacturer's data separately. The overall flow of ideas is logical, but there are some instances where the information could be presented more cohesively to improve the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of terms to describe the data. However, there are some inaccuracies and repetitions in the vocabulary used, which slightly affect the lexical resource score.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing the writer's flexibility in sentence construction. However, there are some minor errors in grammar and punctuation that slightly impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

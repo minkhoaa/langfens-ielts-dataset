@@ -1,0 +1,21 @@
+{
+  "id": "d94c9cc7-6842-4868-bee6-7b44abdfbdca",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10557 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the rate of changes in three different types of crimes over a period of nine years, from 2003 to 2012, in the city center of Manchester.\nOverall, it is evident that burglary had the highest crime rate until the middle of 2006. In contrast, car theft and robbery exhibited a fluctuating trend, with robbery consistently reporting the fewest cases throughout the years.\nIn 2003, the rate of burglary crimes reported was just below 3,500, and the following year, it peaked at 3,750 cases. However, it began to decline dramatically until 2008, when it fell to just above 1,000 crimes. For the rest of the years, the number of burglaries remained below 1,500. Meanwhile, car theft experienced variations ranging from 2,000 to 3,000 cases over the years.\nIn the initial year of the report, car theft accounted for approximately 2,700 cases, but it slightly dropped to 2,000 in 2006. During that same year, robbery reported just above 500 incidents. Both car theft and robbery saw increases by 2010, reaching around 2,600 and 750 cases, respectively. By 2012, car theft had risen to nearly 2,800 cases, while robbery reported 600 incidents.",
+  "word_count": 193,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main trends in the graph. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. Paragraphing is logical, and the information flows smoothly. Minor improvements in the linking of ideas could enhance the overall coherence.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. While the language is generally accurate, more precise and sophisticated vocabulary could be used to enhance the description of trends.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, minor grammatical errors and inconsistencies are present, affecting the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

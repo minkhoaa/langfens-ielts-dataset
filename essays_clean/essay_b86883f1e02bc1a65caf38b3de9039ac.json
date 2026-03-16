@@ -1,0 +1,21 @@
+{
+  "id": "c550e234-bed4-4252-afe5-9208e80eeaf4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2670 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides key information about the number of employees and factories in the United Kingdom and Wales between 1851 and 1901. Overall, it is clear from the graph that the number of factories had considerably soared through the years. In addition, male employee numbers in the first year were higher than the remaining years, whereas female employee numbers were less than male numbers over the years.\nAccording to what is shown, male employee numbers dropped from 287,100 to 131,780 in ten years between 1851 and 1861. On the other hand, female employee numbers had declined to around 30, 000 in ten years from 1891 to 1861. Moreover, the factories amount remained constant for these 10 years. From 1861 to 1871, male employees decreased to 80,123, while female employees decreased to 60,000. Hence, the total employee number declined as well.\nIn terms of 1891, male employees plunged to 65, 000. In addition, the factories number was 625. The total number of employees at the end of 1901 dropped to 61,000 since male and female employees in this period were similar.",
+  "word_count": 180,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some minor inaccuracies and omissions. The writer could have provided more detailed comparisons and trends in the data.",
+    "coherence": "The report is generally easy to follow, but some sentences are a bit unclear or wordy. The writer could improve paragraphing and use more cohesive devices to link ideas.",
+    "lexical": "The writer uses some precise vocabulary, but there is limited flexibility and range. Some word choices are not entirely accurate or natural.",
+    "grammar": "The writer demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation. More attention to detail is needed to achieve accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

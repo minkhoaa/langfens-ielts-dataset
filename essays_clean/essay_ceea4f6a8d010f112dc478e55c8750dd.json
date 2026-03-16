@@ -1,0 +1,21 @@
+{
+  "id": "e315fc5b-2c2f-423b-b0fb-b27534c2b54b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the blueprint of a modern landfill for getting rid of household waste.\nOverall, the process can be divided into 4 stages. These stages begin with the construction of the landfill and end with the closure of it.\nAt the beginning of the process, a giant hole is dug beneath the earth’s surface in a shape of a trapezoidal prism above a bed of natural rock. Then, a layer of clay is placed, followed by a cover of the synthetic substance on it to prevent the earth’s mantle from being penetrated into by the toxic waste material. At this point, a set of drainage pipes and drainage bank are also installed, going through two aforementioned layer in order to separate the sewage from the rubbish.\nOnce the landfill’s manufacture is finished, it is filled with household refuse. After being filtered out, the leachate will drift to the bottom and stagnate in the drainage tank, before being removed via the drainage pipes. Following the pulverization of waste into a mud-like compound, the top is sealed with a clay lid, with the funnelling of the gasses emitted from the site.",
+  "word_count": 190,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the landfill design. However, some details are missing, such as the purpose of the drainage pipes and the tank, and the specific type of synthetic substance used. The report also lacks a clear comparison between the stages.",
+    "coherence": "The report is generally well-organized, but the flow of information could be improved. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some terms are not entirely accurate or appropriate. The use of synonyms could be more varied.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency. The use of tenses and articles could be more consistent."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

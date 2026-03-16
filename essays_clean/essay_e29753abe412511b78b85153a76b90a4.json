@@ -1,0 +1,21 @@
+{
+  "id": "7771fab9-5307-4072-b416-553d5fd63322",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The first and second pie charts illustrate a comparison of how an average Australian household uses energy and the resulting gas emissions from that energy consumption.\nFrom the first pie chart, it can be observed that heating accounts for the largest percentage of energy use at 42%. Water heating follows as the second highest category, utilizing 30% of energy. Other household appliances collectively use 15% of energy, while refrigerators, lighting, and cooling account for 7%, 4%, and 2%, respectively.\nIn terms of greenhouse gas emissions, other appliances produce 28% of the total emissions. Water heating contributes slightly more, at 32%, which is 2% above its energy usage proportion. Heating and refrigeration are responsible for 15% and 14% of emissions, respectively, while lighting and cooling account for 8% and 3%.\nOverall, the usage and emissions are mostly similar, but there is a significant difference in heating. Households consume 42% of their energy for heating, yet it only produces 15% of the emissions.",
+  "word_count": 161,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

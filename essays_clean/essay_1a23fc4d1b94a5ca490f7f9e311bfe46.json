@@ -1,0 +1,21 @@
+{
+  "id": "6e672111-0724-4eb5-a88c-5f3b41f38a71",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages required to produce coffee products from coffee beans",
+  "essay_text": "The process represents how coffee products are produced from coffee beans that are harvested from plants until the coffee products arrive at the markets for purchase.\nOverall, the process of coffee manufacturing involves nearly 10 complex steps. One of the basic activities is harvesting the necessary and sufficient coffee beans to produce coffee products and, finally, dispatch the products to the intended destination.\nAs observed from the graph, plucked beans are passed through sorting equipment, and then they are dried outdoors using natural sunshine for 24-72 hours. Subsequently, the dried beans are brought to the hulling process, and the whole part of the products is roasted for 10-20 minutes, with the roaster carefully controlling it.\nThis activity creates ready-made products, after which they are packed in paper and plastic bags. While meticulous packaging, factory employees load them onto a delivery truck and the quality coffee products are brought to the markets across the countries for sale at the end of the period, after sufficient loading to the trucks.",
+  "word_count": 168,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the coffee production process, covering most of the stages mentioned in the diagram. However, there are some minor inaccuracies and omissions in the description of certain stages.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. However, there are some instances where the information could be better connected for smoother transitions.",
+    "lexical": "The report demonstrates a good range of vocabulary related to coffee production. Some terms could be more precisely used, and there is room for improvement in lexical sophistication.",
+    "grammar": "There is a wide range of grammatical structures used accurately throughout the report. Some minor errors in punctuation and sentence structure are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

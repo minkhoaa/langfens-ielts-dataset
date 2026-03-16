@@ -1,0 +1,16 @@
+{
+  "id": "28e1ca0d-5891-4c07-9580-c7de64d0aca5",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "the table below presents the food consumption per a person weekly in European country in 1992, 2002 and 2012 + \"Summarise the information by selecting and reporting the main features, and make comparisons where relevant.\"",
+  "essay_text": "The table illustrates the weekly consumption of five types of food per person in a European country in 1992, 2002 and 2012, measured in grams.\n\nOverall, vegetable consumption increased slightly over the period and remained the highest among all food types. While meat intake fluctuated, wheat and beans showed steady growth, whereas cheese consumption stayed relatively stable and was consistently the lowest.\n\nIn detail, the amount of vegetables consumed rose gradually from 2,140 grams in 1992 to 2,190 grams in 2002, before reaching a peak of 2,220 grams in 2012. Meat consumption ranked second throughout the period. It increased from 1,148 grams in 1992 to 1,211 grams in 2002, then declined slightly to 1,132 grams in 2012.\n\nWheat consumption showed a steady upward trend, rising from 837 grams in 1992 to 920 grams in 2002 and finally to 977 grams in 2012. A similar pattern was observed in bean consumption, which increased moderately from 532 grams to 546 grams and then to 590 grams over the same period. In contrast, cheese consumption remained the lowest, rising slightly from 113 grams in 1992 to 125 grams in 2002, and then staying unchanged in 2012.",
+  "word_count": 193,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

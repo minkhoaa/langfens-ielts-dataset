@@ -1,0 +1,21 @@
+{
+  "id": "5573a88f-1476-4c6b-8d07-aa2925554264",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The provided pie charts offer a comparison of energy production in France between 1995 and 2005.\nThe data from the charts indicate that coal was the leading energy source in both years, with varied percentages for other energy sources.\nIn 1995, coal accounted for 29.80% of the total energy production, followed closely by gas at 29.63% and petroleum at 29.27%. Nuclear energy made up 6.40%, while other sources constituted 4.90% of the energy mix. By 2005, coal had increased to 30.93%, gas to 30.31%, and nuclear energy notably rose to 10.10%. However, petroleum energy experienced a significant decline to 19.55%.\nAdditionally, the proportion of other sources witnessed a slight increase to 9.10% in 2005 from approximately 4% in 1995. Notably, nuclear energy showed a substantial growth from 6.40% in 1995 to over 10% in 2005. Despite fluctuations in the shares of different energy sources, coal consistently maintained a significant portion of the energy production throughout the two years.",
+  "word_count": 158,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the energy production of France in 1995 and 2005 based on the provided pie charts. The key features are covered, but there could have been a more direct comparison of the data presented in the charts.",
+    "coherence": "The report is well-organized and coherent, with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. However, some minor improvements could be made to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the energy production data. The report demonstrates a strong command of lexical resources, with precise and varied vocabulary. To enhance lexical resource further, more sophisticated vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. The sentences are mostly error-free, and there is a good mix of simple and complex structures. To improve further, more complex sentence structures could be included."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

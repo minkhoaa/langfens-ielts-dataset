@@ -1,0 +1,21 @@
+{
+  "id": "d01e8d09-859c-41d2-8bee-9457bd6e977b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The diagram elaborates on the process of generating electricity in a hydroelectric power station.\nOverall, after observing the process thoroughly, it is evident that generating electricity involved different processes during the day and night.\nTo begin with, water is collected into the dam from the river, and it is also displaying the high-level reservoir. The intake of water is opened during the day, and on the other hand, it is closed at night. The next step is sending water to the power station.The flow of water to generate electricity follows a downward trend during the day, while the flow of pumping is opposite during the night..\nThe next step is producing electricity at the power station. The national grid is attached to the power lines at the top of the power station, and the generator is also connected to the power lines. At the bottom, reversible turbines are attached; using this mechanism, water is passed to a low-level reservoir during the day,, and at night, it will pump water into a high-level reservoir.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of generating electricity in a hydroelectric power station. However, there are some inaccuracies and omissions in the report, such as not mentioning the reversible turbines operating the generator during the day and the pumping of water back into the high-level reservoir at night.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear introduction and conclusion. However, there are some issues with paragraphing and repetition of information, which slightly affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied vocabulary related to the process of generating electricity in a hydroelectric power station.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in punctuation, verb tense consistency, and word choice. More attention to grammatical accuracy would enhance the overall quality of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

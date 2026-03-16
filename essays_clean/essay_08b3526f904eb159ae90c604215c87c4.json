@@ -1,0 +1,21 @@
+{
+  "id": "33492b08-5747-4bab-a5f1-50943870510f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6196 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates changes in the percentage of Australian exports to Japan, the United States, China, and India over a 22-year period from 1990 to 2012.\nOverall, the percentage of exports to Japan and the US experienced a downward trend, while exports to China and India showed an upward trajectory during the given time frame. Moreover, China managed to be the country with the highest rate of exports from Australia.\nAccording to the data showing the proportion of exports to Japan and the US, Australia exported / shipped around 25% of its goods to Japan in 1990, making the country the main destination at that time. However, the percentage decreased slightly to under 20% before maintaining the stability until the end of the period. This was similar in trend for the US, where the rate for exports to this state dropped to around 7% by 2012, after witnessing a slight fluctuation of 11% in the first 2 decades.\nTurning on to the figure representing exports rate to China and India, at 6%, the figure for India managed to increase after it had no Australian exports coming at all between 1990 and 2000, although it once reached its highest point at 8% in the last 2 years. China, however, received 0% of Australian exports in the first five years, but it rose significantly to almost 30% by the end of the intervening years, which dominated the share among the rest of the countries.",
+  "word_count": 243,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by summarizing the trends in the percentage of Australian exports to the four countries from 1990 to 2012. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some ideas could be more logically connected.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and awkward phrasings that affect the overall clarity and precision of the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar, verb tense consistency, and word choice that impact the fluency and accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

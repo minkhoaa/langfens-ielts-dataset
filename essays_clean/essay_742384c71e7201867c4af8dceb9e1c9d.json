@@ -1,0 +1,21 @@
+{
+  "id": "876c4fbe-b63c-4492-83d3-7ee8ee399f44",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts provide a comparison of age distribution in Yemen and Italy in the year 2000, along with projections for 2050.\nItaly exhibited an older population in 2000, a trend expected to persist in 2050. Over the fifty-year span, both nations are foreseen to undergo an aging demographic shift.\nIn 2000, Yemen’s population leaned towards youth, with over 50% aged 14 or under. In contrast, Italy had a mature population, with 61.6% falling into the 15 to 59 age group and 24.1% aged 60 or over. Notably, only 14.3% of Italy’s population comprised children under 15, whereas in Yemen, elderly individuals (aged 60 or above) constituted a mere 3.6%.\nProjections for 2050 suggest a decline in the proportion of children under 15 in both countries, notably dropping by 13.1% in Yemen. Conversely, the elderly population is anticipated to rise by 2.1% in Yemen and a substantial 18.2% in Italy. Additionally, the 15 to 59 age group is expected to grow by around 10% in Yemen but contract by approximately 15% in Italy.",
+  "word_count": 173,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses all parts of the task and provides a comprehensive overview of the data presented in the charts. The analysis is accurate and insightful.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. The use of cohesive devices is seamless and enhances the overall readability.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices are precise and enhance the clarity and impact of the writing.",
+    "grammar": "The grammar is largely accurate, with only minor errors that do not detract from the overall quality of the writing. The range of grammatical structures used is impressive, demonstrating a high level of control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

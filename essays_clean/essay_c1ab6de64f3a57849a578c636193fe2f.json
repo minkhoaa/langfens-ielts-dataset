@@ -1,0 +1,21 @@
+{
+  "id": "6dc071b5-4691-481a-8306-a5cd69956d43",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10543 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables illustrate the number of international students that study in Canada and The United States by country of origin.\nIn 2002, a total of 59,870 students studied in canada. This includes 5400 Chinese students , 5000 from the United States and 2100 from India. The United States seemed to be a more popular destination amongst students, hosting nearly 10 times more students, with the grand total being 581,600 in 2002.\nThere was a 17% increase overall in the total students enrolled in universities in canada between 2002 and 2003. The number had gone up to 70,004 in just a year. The strength of Chinese students nearly doubled by 2003.\nHowever, the United States did not exhibit similar signs of exponential growth. The total population of students only increased by 2% over the year. They also witnessed a significant decline in the number of indian students who enrolled in universities in the US in 2003. The number had dropped from 200,000 in 2002 to 182,000 in 2003, showing a 9% decrease.\nAll in all, there is a stark difference between the strength of students studying in the US in comparison to Canada.",
+  "word_count": 192,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details. For example, it doesn't mention the increase in students from the USA in Canada or the increase in students from Canada in the USA.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some minor issues with sentence structure and flow that could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains a number of grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

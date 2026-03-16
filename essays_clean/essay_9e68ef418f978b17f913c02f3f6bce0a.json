@@ -1,0 +1,21 @@
+{
+  "id": "f7efcd05-390e-4553-99ca-6e52ed855b0e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9557 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table illustrates transformations in means of transport based on average distance in miles travelled by individuals in a year in England between 1985 and 2000.\nOverall, it is noticeable that cars were the most preffered type of vehicle, while the opposite was true for taxis and bicyles. In addition, most other types of transports saw an increase, while there was a decrease in using local buses and walking.\nA closer examination of data reveals that starting at the highest standing with 3,199 miles in 1985, car usage for travel remained dominant in England in 2000, with 4,806 miles, making it the highest car-based travel compared to other means of transport. Meanwhile, in 1985, taxis and bicycles were recorded with the lowest travel distance, with 13 and 51 miles, respectively. Still, there was a slight increase among these vehicles in 2000, with 42 miles for taxis and 31 miles for bicycles.\nIn addition, there was a steady increase in using two types of public transport, particularly long-distance buses and trains, with 124 and 366 miles, respectively, in 2000. In contrast, local buses experienced a half-decline, from 429 miles down to 274 miles between 1985 and 2000. Also, walking and others saw a rise in travel, with 237 and 585 miles, respectively.",
+  "word_count": 212,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the main trends and provides a good overview of the changes in transportation modes. Minor details could be more precise.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. Minor improvements in transition words could enhance the flow.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some word choices could be more precise and sophisticated for a higher band score.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is mostly accurate, with a few minor errors. More complex grammatical structures could be used to demonstrate a wider range and enhance the overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

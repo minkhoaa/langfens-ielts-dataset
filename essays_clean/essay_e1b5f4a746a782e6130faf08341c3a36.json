@@ -1,0 +1,21 @@
+{
+  "id": "448f061e-21b9-4e8d-8083-0caab20d53d5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #472 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the trends in telephone call volumes in the United Kingdom, segmented by type, from 1995 to 2002.\nOverall, local fixed-line calls maintained the highest volume throughout the period, while mobile calls experienced a significant increase, markedly altering the telecommunication landscape in the UK.\nIn 1995, local fixed-line calls constituted the majority of telephone call categories, recorded at 72 billion minutes. However, this figure demonstrated a downward trend, culminating in approximately 59 billion minutes by 2002. Conversely, national and international fixed-line calls exhibited relative stability, beginning at 38 billion minutes in 1995 and marginally declining to 37 billion minutes by the end of the reporting period, highlighting a consistent usage pattern in this segment.\nIn stark contrast to the aforementioned categories, mobile calls underwent a remarkable surge, escalating from a mere 2 billion minutes in 1995 to an impressive 45 billion minutes by 2002. This exponential growth was particularly pronounced between 1999 and 2002, indicating a burgeoning preference for mobile communication among UK residents. Consequently, while local fixed-line calls remained predominant in 2002, the increasing popularity of mobile calls signified a notable shift in consumer behavior within the telecommunications sector.",
+  "word_count": 193,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the graph are accurately described and analyzed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

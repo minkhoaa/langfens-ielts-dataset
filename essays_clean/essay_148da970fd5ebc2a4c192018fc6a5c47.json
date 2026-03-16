@@ -1,0 +1,21 @@
+{
+  "id": "1d54987d-83d8-4200-b941-bd16717e623e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2827 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presentation illustrates information about the underground complexes in six cities.\nOverall, the table compares the six complexes in their age, size and the number of people who use them in each year. It is clear that the three oldest underground systems are larger and more significant than the newer underground rail complexes.\nThe London underground is the biggest system, which was opened in 1863. It was also the largest system with 394 km of routes. Then, the paris underground was the second largest system, which was opened in 1900 with 190 km of routes and it serves more passengers per year. The tokyo underground system was most used. It serves 1927 passenger per year.\nof the three newer complexes, the Washington DC underground system was the most extensive, with 126 km of routes and it serves 144 million passengers per year. Then, the kyoto complexes was the smallest system and it serves only 45 million passengers per year, while the Los Angeles complexes which was the newest system and it serves 50 million passenger per year.",
+  "word_count": 178,
+  "band_overall": 5.5,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by providing an overview of the data presented in the table. However, there are some inaccuracies and omissions in the report, such as incorrect data interpretation and missing details.",
+    "coherence": "The report is somewhat coherent and cohesive, with some attempt at organizing the information. However, there are issues with paragraphing and some ideas are not logically connected, affecting the overall flow.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but it is not always accurate or precise. Some inaccuracies and repetition of words hinder the lexical resource score.",
+    "grammar": "While a range of structures is attempted, there are noticeable grammatical errors throughout the report. Issues with verb tense, subject-verb agreement, and sentence structure impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

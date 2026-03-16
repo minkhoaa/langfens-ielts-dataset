@@ -1,0 +1,21 @@
+{
+  "id": "9859fe31-235b-43cb-955a-68ab9b5445b1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9014 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given pie charts illustrate the percentage of energy production from various resources in a particular country between 1985 and 2003.\nOverall, it is apparent that oil was the most widely used resource for energy production over the period shown. However, this figure had seen a downward tendency, making way for other growing non-renewable and renewable resources at the end of the given time frame.\nTo begin with, over a half of the power was generated via oil in 1985. This figure, however, had dropped by 13% in 2003. Meanwhile, there was a substantial increase witnessed in the proportion of energy produced from natural gas and coal. While the former rose by a tenth, the latter increased by 14% in 2003, taking over the figure for nuclear power.\nRegarding the data for nuclear energy, there was a noticeable fall from 22% to less than a tenth at the end of the period, which reflected a twofold decrease. Hydro was the only source to stay unaltered throughout the years, accounting for 4% of the total. Lastly, the other renewable materials had gained more popularity and interest in 2003, constituting 4% whereas it only took up a small fraction in the previous 23 years.",
+  "word_count": 202,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately presents the main features and makes comparisons. Minor inaccuracies do not detract from the overall quality.",
+    "coherence": "The report is well-organized, with clear paragraphing and logical flow of information. The comparisons are smoothly integrated.",
+    "lexical": "A wide range of vocabulary is used effectively. Minor lexical inaccuracies are present but do not impede understanding.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, minor errors are present. These are not frequent enough to significantly lower the score."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

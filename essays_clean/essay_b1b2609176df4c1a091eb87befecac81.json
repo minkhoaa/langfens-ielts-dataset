@@ -1,0 +1,16 @@
+{
+  "id": "f11a401a-5d79-4454-8652-7c4e6c738b8f",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "Summarise the information by selecting and reporting the main features and make comparison where relevant.",
+  "essay_text": "The diagram shows two main routes in the recycling process of plastics: one where waste ends in landfills and another where bottles are collected, processed, and recycled into new products. \n\nOverall, this process has two possible outcomes after plastic-based items are bought and used. These used products, which are considered waste, such as bags and rubbish, are discarded and end up in landfills. In contrast, plastic bottles are collected and go through the recycling process before being turned into new items in shops again. \n\nIn the first route, after purchase, plastic bags and waste are discarded and directly disposed of in landfills without further processing. \n\nIn the second route, recyclable plastic bottles after use are separated from other waste and gathered. After that, they are taken to the sorting house, where reusable items are sorted before being transported by truck to a processing plant. Here, the sorted bottles are processed and manufactured into new products, which are subsequently provided back to the shops and available for sale.",
+  "word_count": 167,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

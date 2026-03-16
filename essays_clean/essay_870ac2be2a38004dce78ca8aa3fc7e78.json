@@ -1,0 +1,21 @@
+{
+  "id": "bf21001b-6e33-497c-a32a-858d3446f2c7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The initial diagram illustrates the breakdown of energy consumption in a typical Australian household. The subsequent chart depicts the corresponding greenhouse gas emissions stemming from this energy usage.\nIn general, while heating and water heating are responsible for a notable portion of energy utilization, the majority of greenhouse gas emissions arise from water heating and other household appliances.\nWater heating and heating systems account for the largest portion of energy usage, comprising 42% and 30% respectively. Other appliances, on the other hand, consume approximately 15% of the total, which is nearly twice as much as the amount of energy used for refrigeration. Cooling and lighting, respectively, account for very small percentages of energy consumption, at 2% and 4%.\nInterestingly, water heating is also a leading cause of greenhouse gas emissions, accounting for almost one-third of total emissions. The second-largest contributor to emissions comes from other household appliances, which account for 28% of the total. Heating, surprisingly, is responsible for only 15% of total emissions, which is approximately the same as that for refrigeration. The remaining 11% of the total Australian households’ greenhouse gas emissions are the result of cooling and lighting.",
+  "word_count": 191,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the two pie charts, highlighting the energy consumption and greenhouse gas emissions in Australian households. Comparisons are made between the two charts where relevant.",
+    "coherence": "The report is well-structured with clear paragraphing. Ideas are logically presented, and there is a smooth flow of information from one point to the next. Cohesive devices are effectively used to connect sentences and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and precisely. The language is sophisticated and natural, enhancing the overall quality of the report.",
+    "grammar": "A variety of grammatical structures are used with full control and accuracy. Punctuation and grammar are consistently correct, contributing to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "896fc4a9-0d5f-4651-ac79-ec049732bb5c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6034 from hai2131/IELTS-essays-task-1",
+  "essay_text": "These two tables present the comparation of highest and lowest temperatures in two different cities located in United Kingdom and Australia, followed by the data of particular sunrise and sunset time in those two cities for 3 days in December, 2018\nOverall, Sydney which located in Australia shows higher temperature both for the maximum and minimum one compared to London that located in United Kingdom. The difference in temperature is related with the time of sunrise and sunset in both of Sydney and London.\nSydney gets more sun shine in those three weeks because the sun rises earlier for about 2 hours than London. Moreover, in Sydney, the sun set 4 hours later than in London. This phenomenon makes Sydney exposed by the sun 6 hour longer than London and become the possible reason why Sydney’s temperature is higher than London.\nLondon reaches its highest maximum temperature and the lowest minimum temperature at Saturday. On the other hand, Sydney experienced the highest maximum temperature in Sunday and the lowest minimum temperature in Friday.\nFrom the data we can clearly see the average temperature in London throughout those 3 days is about 4 to 11 Celsius degree, otherwise the temperature in Sydney reach 18 degree in minimum and 29 degree in maximum.",
+  "word_count": 211,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it could be more precise in its comparisons and analysis.",
+    "coherence": "The report is generally coherent, but the flow of ideas could be improved with clearer transitions and more logical connections between paragraphs.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains numerous grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

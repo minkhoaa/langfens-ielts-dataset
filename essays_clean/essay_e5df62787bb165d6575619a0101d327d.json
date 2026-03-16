@@ -1,0 +1,21 @@
+{
+  "id": "fcefaca0-896b-417d-9fd7-abf94415df5e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11360 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the rates of waste recycing in the USA between 1960 and 2011. The units are measured in percentage. Overall, the quantity of total waste recycling and percent recycling exhibited an increasing trajectory throughout the whole timeframe. However, the figure of percent recycling was dominant intitial year compared to that of total waste recovery, then the latter one surpassed the former with dramatic increase.\nFocusing on percent recycling, in 1960, the percent recycling was 6.4% then it rose steadily until 1975 before increasing slightly to 10.1%. Afterward the amount of recycling experienced upward trend to 25.7% in 1995. At the end of the period it showed a gradual increase, reaching its peak of 34.7%.\nWhen it comes to total waste recovery, it started with 5.6 tonnes, in 1960, it increased slighttly which was 9.3 tonnes in 1975. From this onward 1975, the whole waste recovery overtook the percent recycling and rose noticeably to 86.9.",
+  "word_count": 157,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some minor inaccuracies and omissions in the data.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which affects the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise word choice.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

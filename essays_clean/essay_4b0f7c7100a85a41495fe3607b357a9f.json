@@ -1,0 +1,21 @@
+{
+  "id": "e40c5964-0605-45ec-8a0a-2b6de9cc2388",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2225 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provides a comparative analysis of the top ten countries ranked according to their production and consumption levels of electricity in 2014. Overall, China and the United States were at the forefront, with significant rates of energy generation and consumption at the same time, while in countries from Russia ranked third to the Korea Republic, these figures were relatively smaller. Additionally, almost all countries produced and used the same level of electricity, with the exception of China, Russia, and Korea, as both figures reached parity and electricity consumption was a little higher than generation.\nStanding first, China dominated both electricity production and consumption, with respective figures of staggering 5.398 and 5.322, markedly higher than the figures in the United States, 4.099 billion kWt of production and 3.866 billion kwt of usage. Russia produced and consumed slightly over 1 billion kwt of electricity, followed closely by Japan with 936.2 billion kwt of production and 856.7 billion kwt of consumption.\nThere were considerable variations in the remaining countries. India was in fifth place, with the rate of electricity production accounting for 871 billion kwt, much more than that of using, at 698.8. Next comes Canada, which represents higher production levels (around 6 billion kwt compared to 5 billion kwt). France and Brazil, however, followed similar trajectories, as over 5 billion kwt of electricity production and 4 and a half billion kwt of consumption were recorded in 2014. Notably, Germany emerged as the only country on the list, registering a slightly higher level of consumption as opposed to generation, at 582 and 526 billion kwt, respectively. The country with the country with the least amount of electricity produced as well as consumed was Korea, with relatively lower figures of 485 and 449 billion kwt.",
+  "word_count": 293,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by providing a comparative analysis of the top ten countries for electricity production and consumption in 2014. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing and a logical flow of information. However, there are some issues with accuracy and repetition that affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions that impact the lexical resource score.",
+    "grammar": "A variety of grammatical structures are used, but there are some errors in sentence structure, verb tense, and agreement that affect the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

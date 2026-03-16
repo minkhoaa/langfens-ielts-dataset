@@ -1,0 +1,110 @@
+{
+  "valid": {
+    "total_files": 655,
+    "parse_errors": 0,
+    "timeline_expected": 2592,
+    "gap": 1937,
+    "skill_distribution": {
+      "READING": 2040,
+      "LISTENING": 466
+    },
+    "question_type_distribution": {
+      "TRUE_FALSE_NOT_GIVEN": 944,
+      "SHORT_ANSWER": 530,
+      "NOTE_COMPLETION": 468,
+      "MULTIPLE_CHOICE_SINGLE": 206,
+      "SUMMARY_COMPLETION": 147,
+      "MATCHING_HEADING": 115,
+      "SENTENCE_COMPLETION": 66,
+      "YES_NO_NOT_GIVEN": 27,
+      "DIAGRAM_LABEL": 2,
+      "TABLE_COMPLETION": 1
+    },
+    "covered_question_types": [
+      "DIAGRAM_LABEL",
+      "MATCHING_HEADING",
+      "MULTIPLE_CHOICE_SINGLE",
+      "NOTE_COMPLETION",
+      "SENTENCE_COMPLETION",
+      "SHORT_ANSWER",
+      "SUMMARY_COMPLETION",
+      "TABLE_COMPLETION",
+      "TRUE_FALSE_NOT_GIVEN",
+      "YES_NO_NOT_GIVEN"
+    ],
+    "missing_question_types": [
+      "CLASSIFICATION",
+      "FLOW_CHART",
+      "FORM_COMPLETION",
+      "MAP_LABEL",
+      "MATCHING_ENDINGS",
+      "MATCHING_FEATURES",
+      "MATCHING_INFORMATION",
+      "MULTIPLE_CHOICE_MULTIPLE",
+      "MULTIPLE_CHOICE_SINGLE_IMAGE"
+    ],
+    "category_distribution": {
+      "IELTS": 655
+    },
+    "status_distribution": {
+      "DRAFT": 655
+    },
+    "total_sections": 661,
+    "total_questions": 2506,
+    "avg_questions_per_file": 3.8,
+    "sections_with_audio": 0,
+    "sections_with_transcript": 54
+  },
+  "junk": {
+    "total_files": 1281,
+    "samples": [
+      {
+        "file": "test_a82cd39b38563a866684f4743929f3ab.json",
+        "exam_count": 1,
+        "section_count": 1,
+        "question_count": 2,
+        "has_passage": true,
+        "source_url": "https://www.ielts-exam.net/test-center-search/the-united-states/new-york/cananda"
+      },
+      {
+        "file": "test_8ea36f3d22199aa61e41eb4a269bc406.json",
+        "exam_count": 1,
+        "section_count": 1,
+        "question_count": 7,
+        "has_passage": true,
+        "source_url": "https://www.studytienganh.vn/exam/1001"
+      },
+      {
+        "file": "test_025c4ed525d43688ac5ef8a57bb1884b.json",
+        "exam_count": 1,
+        "section_count": 1,
+        "question_count": 8,
+        "has_passage": true,
+        "source_url": "https://www.cambridgeenglish.org/exams-and-tests/ways-to-take-your-cambridge-eng"
+      },
+      {
+        "file": "test_c8f480f58e91709b181c08dab8047656.json",
+        "exam_count": 1,
+        "section_count": 1,
+        "question_count": 7,
+        "has_passage": true,
+        "source_url": "https://www.studytienganh.vn/exam/1368"
+      },
+      {
+        "file": "test_c2ab0eca2f48eb9155a32815c4378c84.json",
+        "exam_count": 1,
+        "section_count": 1,
+        "question_count": 3,
+        "has_passage": true,
+        "source_url": "https://www.studytienganh.vn/exam/276"
+      }
+    ]
+  },
+  "recrawl": {
+    "total_files": 190,
+    "note": "These tests were flagged for recrawling — may have incomplete passages or missing questions",
+    "partial_pct_from_sample": 0
+  },
+  "total_across_all_dirs": 2126,
+  "explanation_of_discrepancy": "TIMELINE says 2,592 but valid=655, junk=1,281, needs_recrawl=190. Total=2,126. Gap=1,937 tests not yet validated."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c79a3f5f-2eee-4748-bab8-14e7c870b9fb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #732 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph depicts the changes in the amounts of goods (in million tonnes) being tranported in UK from 1974 to 2002 through 4 distinct means of transportation.\nInitially, by road, the amount of items transported is almost stable from 1974 to 1982, reaching 70 million tonnes. After that, there’s a gradual increase in the quantity being transported, approaching 100 million tonnes by 2002. For goods transported by rail, at first, it was approximately 40 million tonnes in 1974, and gradually diminished to 30 million tonnes in 1985 before the fluctuation that took place until the quantity is amounted to approximately 28 million tons in 1995. Then, a substantial increase to 41 million tons occurred in 2002.\nFor goods transported by water, the quantity transported was 39 million tons in 1974, then it suddenly increased to approach 55 million tonnes in 1982, before the plateau stage that occurred till 1994. After that the amount slightly decreased before a dramatice increase, amounting to 65 million tonnes in 2002. On the other hand, the items transported by pipeline is constantly increasing, as it went up from less than 5 million tonnes in 1974 to exceed 20 million tonnes in 1994, and the amount remained almost constant until 2002.\nOverall, statistics proved that the most common way for transporting goods is by road, and the least used method is through pipeline. All of the is dramatically increased through the specified period except the rail way as the quantities is almost equal in 1974 and 2002.",
+  "word_count": 252,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the changes in the quantities of goods transported in the UK between 1974 and 2002 by four different modes of transportation. However, there are some inaccuracies and omissions in the description of the data, such as the misinterpretation of the pipeline transportation trend and the incorrect comparison of quantities for rail transport in 1974 and 2002.",
+    "coherence": "The report is generally coherent and the message is understandable. However, there are some issues with paragraphing and the organization of ideas, leading to some confusion in the presentation of information. Additionally, there are some repetitive expressions and inconsistencies in referencing the years.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices throughout. There is also a lack of variety in sentence structures, and some awkward phrasing and wordiness.",
+    "grammar": "The report exhibits an attempt to use a mix of simple and complex sentence structures, but there are numerous grammatical errors, including tense inconsistencies, subject-verb agreement issues, and punctuation errors. Additionally, there are some awkward expressions and word order problems."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

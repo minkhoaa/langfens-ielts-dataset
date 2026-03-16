@@ -1,0 +1,21 @@
+{
+  "id": "95ab557a-f874-4600-a29b-1d4f752fe31c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7710 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the consumption in grams of fast food in Britain during the period of time from 1970 to 1990. The information focuses maily on three different types of junk food: hamburgers, fish and chips and lastly pizza.\nOverrall the number of grams consumated has continued to increase in regard to hamburgers and fish and chips. The pizza, instead, has found itself in a gradual downfall.\nIn the first ten years, from 1970 to 1980, both categories of hamburgers and fish and chips had a steady increase; however in 1980 the second one experienced a major boost which made it go from roughly 150 grams to 500 grams in just ten years. On the other hand the consumption of hamburgers suddenly intensified by 200 grams in 1985.\nA different pattern, though, is shown for the grams of pizza eaten in Britain through the years. As a matter of fact this category suffered a continous but gently drop across the period going from 1970 to 1985, where, then, it remained constant at 200 grams until 1990.",
+  "word_count": 177,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the overall trends but misses some key details, particularly regarding pizza consumption.",
+    "coherence": "The report is generally well-organized, but some sentences are awkwardly phrased and could be more concise.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or precise.",
+    "grammar": "The report contains several grammatical errors, particularly in verb tenses and subject-verb agreement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

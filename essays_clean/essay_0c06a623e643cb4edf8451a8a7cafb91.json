@@ -1,0 +1,21 @@
+{
+  "id": "6dc8dff6-6668-4a89-8961-ef1426165fc7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6368 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the unemployment rates in the United States and Japan over a six-year period from March 1993 to March 1999, expressed as percentages of the respective workforces.\nOverall, it is apparent that the United States experienced a significant and consistent decline in unemployment rates, while Japan’s rates exhibited a gradual increase, ultimately converging with those of the United States by the end of the observed period.\nIn the United States, the unemployment rate began at approximately 7.5% in March 1993 and demonstrated a steady decline throughout the subsequent years. By March 1995, this figure had decreased to around 5.5%, although a slight uptick to approximately 5.7% was observed shortly thereafter, which persisted for over a year. Nevertheless, this was followed by a marked decrease, resulting in the unemployment rate reaching about 4.5% by March 1999, illustrating a substantial improvement in the employment landscape during this timeframe.\nConversely, Japan commenced with a significantly lower unemployment rate of about 2.5% in March 1993; however, its trajectory was less favorable. After initially hovering below 3.0%, the unemployment rate began to rise, surpassing the 3.5% threshold by March 1996. Despite experiencing brief fluctuations, this upward momentum was maintained, and by March 1999, the unemployment rate escalated to approximately 4.7%. This shift not only underscores the challenges faced by Japan’s labor market but also highlights the convergence of unemployment rates between the two nations",
+  "word_count": 233,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses all parts of the task and provides a comprehensive overview of the data presented in the graph. The analysis is thorough and insightful.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas is clear and consistent, with excellent use of cohesive devices to create a smooth and coherent narrative.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices are precise and enhance the overall clarity and impact of the writing.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used with complete accuracy and fluency. The writing is grammatically impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

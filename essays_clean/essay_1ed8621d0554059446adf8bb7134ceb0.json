@@ -1,0 +1,21 @@
+{
+  "id": "d15c3442-478a-4b23-bcdf-5e54a11c4b58",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The graph presents a compelling narrative of the music industry’s evolution from 2011 to 2018, highlighting the transition in consumer preferences for music acquisition. The x-axis chronologically maps the years, while the y-axis quantifies the percentage of total music sales, distinguishing between streams, downloads, and CDs purchased.\nIn 2011, CDs were the predominant choice, accounting for over half of the music sales. This preference for tangible music formats saw a consistent decline, plummeting to just above 10% by 2018. The graph traces the waning popularity of physical media as digital alternatives gain traction.\nStreaming services, barely a blip on the radar in 2011, experienced an explosive growth, reflecting a seismic shift in consumer behavior. By 2015, streaming had caught up with downloads, and by 2018, it had become the dominant method, commanding a significant majority of the market share. This trend underscores the allure of digital streaming’s convenience and accessibility, propelled by advancements in internet technology and the proliferation of streaming platforms.\nDownloads maintained a steady presence but began to dip after reaching their zenith in the mid-2010s. This suggests that while downloads were once a popular digital solution, they could not compete with the on-demand nature of streaming services.\nThe graph encapsulates a transformative era in the music industry, marked by a clear consumer pivot from physical to digital, and within digital, from ownership to access. It illustrates the industry’s adaptive response to technological advancements and changing consumer demands, where convenience and variety have become paramount. The decline of CDs and the rise of streaming services narrate a broader story of digital transformation and cultural shift towards instant, diverse, and accessible music consumption.",
+  "word_count": 274,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by providing a detailed analysis of the music sales trends from 2011 to 2018, as depicted in the graph.",
+    "coherence": "The report is excellently structured with clear paragraphing and a logical flow of ideas. Cohesive devices are effectively used to connect sentences and ideas, making the report easy to follow.",
+    "lexical": "The report demonstrates an exceptional command of vocabulary, with precise and varied language used throughout. The candidate effectively conveys complex ideas with sophisticated lexical choices.",
+    "grammar": "A wide range of grammatical structures is employed accurately, showcasing the candidate's strong control of grammar and punctuation. The report is virtually error-free in terms of grammar and mechanics."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

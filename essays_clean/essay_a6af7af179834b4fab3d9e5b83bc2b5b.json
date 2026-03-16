@@ -1,0 +1,21 @@
+{
+  "id": "18a9b71f-b96d-4447-810d-da9be71a51d4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how drinking water is made using solar power.",
+  "essay_text": "Given is the picture describing the process of making drinking water by solar power.\nOverall, there are four steps in this process, beginning with collecting sunlight from the sun, and ending with pure water contained in a movable container.\nIn the initiate steps, a solar panel is used to absorb the heat of the sunlight during the day. After which, the heat of the sunlight is transformed and delivered to a converter which turns it to be electricity. Subsequently, by using the electricity, a pump water is operated to flow water to a water tank placed on wooden platform.\nFollowing by, the water is purified in water tank so that it has the removal of dirt and other chemical substances. It is noticeable, there is tape attached to a tap, by which the water can be control. Finally, the clean water is placed on a movable container so that it can preserve for long time, and it is convenient to water consumers simultaneously.",
+  "word_count": 163,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the process of producing drinking water using solar power. However, there are some inaccuracies and omissions in the description of the steps.",
+    "coherence": "The report is generally coherent and easy to follow. However, there are some issues with paragraphing and cohesion, which affect the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and awkward phrasings affect the lexical resource score.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense, and prepositions, impacting the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

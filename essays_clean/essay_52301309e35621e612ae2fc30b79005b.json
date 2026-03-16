@@ -1,0 +1,21 @@
+{
+  "id": "04546fb2-d604-423f-8fb1-dc2329f9e4c0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10940 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart compares the ratio of renewable energy of the total supply between four particular countries in 2000, 2004 and 2007.\nIt is apparent from the graph that more than half of power in Norway and Iceland came from renewable energy sources. In addition, the proportion of renewable energy rose noticeably in all given countries, with exception to Australia, where the figure remained stable.\nIn 2000 and 2004, 60% of energy in Norway made up from renewable energy, followed with significant increase, the index became just under 80% of total supply in 2007, contributing the highest proportion. In contrast, in Iceland, the proportion accounted for approximately 50%, and after dramatic growth to 60% in 2004, it fell back to around 55% in 2007.\nThe other countries–Australia and Germany–had much lower percentages, below 20% for each.\nAs for Australia, the ratio maintained constant over the period given, at under 10% While Germany started with 12% in 2000, and grew gradually to 16% in 2007.",
+  "word_count": 165,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. The report could be improved by providing more specific details about the changes in each country.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. The report could be improved by using more cohesive devices to connect ideas.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and imprecise language. The report could be improved by using more sophisticated vocabulary.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

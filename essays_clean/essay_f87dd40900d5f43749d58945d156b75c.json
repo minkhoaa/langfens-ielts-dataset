@@ -1,0 +1,21 @@
+{
+  "id": "b8996aa6-375e-4737-aa93-149e919d29ed",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The given diagram illustrates the process of producing tomato ketchup, which involves eight main stages. It begins with the collection of tomatoes by farmers and concludes with the consumption of the final product with fast food.\nInitially, the tomatoes are gathered by farmers and then sorted based on their quality. Subsequently, the selected tomatoes are transported to the processing plant, where they undergo various steps to be transformed into ketchup.\nDuring the processing phase, the tomatoes are first de-skinned, deseeded, and the stalks are removed. Afterward, the tomatoes are crushed and a mixture of salt, sugar, and vinegar is added. The resulting mixture is then cooked and left to rest for two hours.\nNext, the ketchup is labeled and packaged into glass bottles. It undergoes rigorous quality control inspections to ensure its quality before being packed into carton boxes and transported to supermarkets. Once it reaches the shelves, the ketchup is ready to be consumed and pairs perfectly with hamburgers and fries.",
+  "word_count": 162,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the ketchup-making process, covering all the key stages from tomato collection to consumption. However, some minor details, such as pasteurizing, are omitted.",
+    "coherence": "The report is well-organized and easy to follow, with each stage of the process logically leading to the next. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report uses a range of vocabulary accurately, including some precise terms like 'de-skinned' and 'deseeded'. However, there is some repetition of words like 'tomatoes', and more nuanced vocabulary could be used in some places.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are a few minor errors, such as the use of the passive voice in some places, and some sentences could be more concise."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

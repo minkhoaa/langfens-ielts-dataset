@@ -1,0 +1,21 @@
+{
+  "id": "b2398d9c-6493-4899-a351-fade6ddd6f62",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams illustrate an air turbine and its possible places to generate electricity.\nAt the beginning, the body of the machine has a high steel tower to withstand on the grand. Moreover, there is a generator on the top of the tower which used to output 1.5 megawatts of energy. In addition, it has blades which are made of fibreglass or wood are connected to the generator to receive wind. The sensor receives information from computer to adjust the speed and direction the blades.\nAccording to the diagrams, there are three possible placements and each has its own benefits. While a turbine mounted on the top a hill will receive the air strengths, the one situated below the sea level does not affect the landscape. There is also the domestic location, but this variety attains a yield of only 100 kilowatts.\nOverall, it can be seen that there are three machines in different places and the air current strengths depend on the location to harvet the most energy",
+  "word_count": 168,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the diagrams. However, it misses some key details, such as the specific features of the turbine's design and the different locations for wind turbines. The report also makes some inaccurate statements about the turbine's capabilities and the locations.",
+    "coherence": "The report is generally coherent, but the flow of ideas is not always smooth. There are some awkward transitions between paragraphs and sentences. The report also contains some grammatical errors that affect the overall clarity.",
+    "lexical": "The report uses a range of vocabulary, but some of the words are not used accurately or appropriately. The report also contains some repetition of vocabulary.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

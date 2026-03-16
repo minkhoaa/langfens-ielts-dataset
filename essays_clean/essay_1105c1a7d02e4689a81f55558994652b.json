@@ -1,0 +1,21 @@
+{
+  "id": "2adbba82-d98a-499c-96d9-28d0d50f3cfd",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Nowadays celebrities are more famous for their glamour and wealth than for\ntheir achievements, and this sets a bad example to young people.\nTo what extent do you agree or disagree with this statement?",
+  "essay_text": "There is no denying that, in modern times, the influence of super starts in each and every life has been significantly increased. Few people think that actors and sprotspersons are known for their fashinable  and wealthy life and instead of that they should have been popular for their struggles and success and it establishes a wrong example to the younger generation.",
+  "word_count": 61,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks \"To what extent do you agree or disagree?\".\n        *   The text provides a paraphrase of the background but fails to offer a clear position or thesis statement.\n        *   Crucially, it is *way* too short. It's just one paragraph. No body paragraphs, no conclusion. No development of ideas.\n        *   Score: < 4.5 (likely 3.0 or 4.0). Let's go with **3.5** because it addresses the topic generally but fails to develop the argument or answer the specific \"extent\" question fully, and is severely under length.",
+    "lexical": "*   Vocabulary is limited.\n        *   Errors: \"super starts\" (stars), \"sprotspersons\" (sportspeople), \"fashinable\" (fashionable).\n        *   Phrasing is awkward (\"in each and every life\", \"wealthy life\").\n        *   Score: **4.5**. Limited range, noticeable errors that cause some strain, but meaning is generally conveyed."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short paragraph (looks like an introduction only, or a very short essay) responding to the prompt about celebrities, glamour, wealth, and bad examples.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria, average for overall score.\n    *   **Output Format:** Specific sections (Intro, To",
+  "_original_topic": "Nowadays celebrities are more famous for their glamour and wealth than for\ntheir achievements, and this sets a bad example to young people.\nTo what extent do you agree or disagree with this statement?\n\nThere is no denying that, in modern times, the influence of super starts in each and every life has been significantly increased. Few people think that actors and sprotspersons are known for their fashinable  and wealthy life and instead of that they should have been popular for their struggles and success and it establishes a wrong example to the younger generation."
+}

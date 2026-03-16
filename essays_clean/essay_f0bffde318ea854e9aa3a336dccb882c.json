@@ -1,0 +1,21 @@
+{
+  "id": "c8f939bf-d767-428c-8cbd-470eb4235798",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12525 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given maps indicate the variation of the town of Fosbury’s environs between the years 1980 and 2015.\nOverall, the area underwent significant changes with a noticeable increase in commercial and recreational development. The most remarkable shift was the construction of major road networks.\nIn 1980, this zone had a main road leading through it from north to south, along with it was tennis courts, fields, block of flats, grocer’s shop and a hotel. Two housing areas could be found in the northwest and northeast, with a park.\nBy 2015, Fosbury had changed with the expansion of commercial facilities. The terraced houses were relocated to where the park once stood to make way for a car park and a supermarket. Moreover, the fields disappeared, and now the southeast features two warehouses. On the other hand, tennis courts and grocer’s shop are were changed and became more advanced by turning into a sports center and supermarket. The existing roads in 1980 had been re-designed with the construction of a roundabout. Unlike the commercial and infrastructure improvements, the houses remain unchanged.",
+  "word_count": 179,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but misses some details. For example, the report does not mention the hotel's location in 2015.",
+    "coherence": "The report is well-organized and easy to follow. However, there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

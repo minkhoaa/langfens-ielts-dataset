@@ -1,0 +1,21 @@
+{
+  "id": "515efa92-5de7-47fd-b13a-c46e1103a6f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10883 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart provides information about how much money the top 1% of 7 different countries earned between the years 1975 and 2015.\nOverall, it is clear that the income of this particular group in Japan, France, and Italy followed the same pattern, while that of the other four countries underwent great fluctuation. However, there was a general upward trend witnessed over the period.\nIn the first twenty years, the income of the top 1% in Japan, France, and Italy remained around 7 to 8 percent, despite a decline followed by an increase of approximately 2% from 1980 to 1990. The figures rose constantly from 2000 onward, except for a small drop in France in 2010, to finish at nearly 8% at the end of the period.\nRegarding the remaining countries, Germany started off with the highest percentage, 10%, which then fluctuated between 8% and 10% before climbing to the same rate as Canada and the UK in 2015, standing at 13%. The latter two countries went through the same upswings from 1990, with a rise of 4% recorded. Finally, although starting at about the same rate as the rest, the US income soared to peak at 18% in 2015 after 40 years of constant fluctuation.",
+  "word_count": 205,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the information presented in the graph, highlighting the trends observed in the income share of the top 1% in the seven countries over the 40-year period. However, there are some inaccuracies in the specific details, and the comparison of the countries could be more precise.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction and overview of the trends. The use of cohesive devices helps to connect ideas within and between sentences. However, there are some instances of unclear reference and a few awkward transitions.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, although some inaccuracies and repetition are present.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The majority of sentences are grammatically correct, and punctuation is generally accurate. However, there are a few instances of tense inconsistency and awkward phrasing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

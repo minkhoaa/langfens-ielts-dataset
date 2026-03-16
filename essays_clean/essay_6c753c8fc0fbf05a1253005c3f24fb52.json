@@ -1,0 +1,21 @@
+{
+  "id": "bbc04ea8-b13f-4361-9584-13f0a8ad2095",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8870 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph demonstrates the average weekly consumption of fish and meat in a European country from 1979 to 2004. Overall, people consumed chicken and beef more than lamb and fish during the 25-year period.\nPrior to 1989, citizens ingested beef the most among all, starting from 220 grams in 1979 and finishing at 200 grams, whereas fish was the least welcome with a slight (corresponding) decrease from 60 grams in 1979 to 50 grams in 1989. The consumption of chicken and lamb changed in opposite ways. These two figures commenced at similar quantities around 150 grams, with chicken consumption fluctuating to 190 grams in 1989 and lamb consumption oscillating to 105 grams.\nAfter 1989, the tendency of these four food intakes remained. The amount of chicken being eaten increased to 250 grams in 2004 as opposed to the dwindling beef ingestion of 110 grams in 2004. Although the figure of lamb saw few increments during this period, it fell to 60 grams in 2004. Meanwhile, alter tiny ebbs and flows, the\n5/10/: consumption of fish remained stable.",
+  "word_count": 178,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the graph, highlighting the consumption trends of chicken, beef, lamb, and fish over the specified period. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect values and missing details.",
+    "coherence": "The report is generally well-organized with a clear structure and logical progression of ideas. There is a good use of paragraphing to separate different aspects of the data. However, there are some issues with coherence and cohesion, such as unclear pronoun references and abrupt transitions between ideas.",
+    "lexical": "The report demonstrates a satisfactory range of vocabulary related to food consumption and trends. However, there are instances of inaccuracies and repetition in word choice. More varied and precise vocabulary could enhance the overall lexical resource.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report, showcasing some variety. However, there are errors in sentence construction, verb tense consistency, and punctuation that affect the overall accuracy. More attention to grammatical precision is needed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

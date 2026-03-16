@@ -1,0 +1,21 @@
+{
+  "id": "f21975b5-e932-41c4-9f05-3d84aa2fe07d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11664 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows the proportion of goods exported from Australia to four different nations: Japan, the US, China, and India, from 1990 to 2012.\nOverall, exports to China and India increased, while exports to Japan and the US decreased.\nTo elaborate, the percentage of exports to Japan was higher than all other countries in 1990, which accounted for 26%. It saw a steep decrease of 6% to reach 20% by the year 1995, from which it further decreased to reach its lowest of 16% by 2010, and remained the same until 2012. In the case of the US, the export percentage decreased to 8% from 11% by 1995, which again rose back to 11% by 2000. In the next decade, this percentage dropped to its lowest point of 5% in 2010, which recovered a bit and closed at 7%.\nIn contrast, exports to China and India increased over the years. In the case of China, the percentage of exports skyrocketed from 3% in 1990 to 27% in 2010, while the exports to India gradually increased to reach their peak percentage of 7% in 2010, from which it dipped a bit to settle at 5% by the year 2012.",
+  "word_count": 199,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the changes in export percentages to the four countries over the years. However, there are some inaccuracies in the data presented, such as the percentages mentioned not aligning with the actual figures provided in the description. Additionally, the report could benefit from a more detailed comparison between the countries.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. The information is presented in a coherent manner, making it easy to follow. However, there could be better cohesion in linking the different trends and comparisons between the countries.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the student demonstrates a strong command of language. Some more precise vocabulary related to trends and comparisons could further enhance the lexical resource.",
+    "grammar": "The student shows a wide range of grammatical structures with mostly accurate and appropriate use of grammar. Some minor errors in sentence structure and tense consistency are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

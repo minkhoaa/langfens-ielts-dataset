@@ -1,0 +1,21 @@
+{
+  "id": "72bd3f2b-50c8-4434-a99b-2ad0050f8522",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7582 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart below illustrates the various transport modes used for commuting to work in a European city during the years from 1960 to 2000.\nOverall, it can be seen from the chart that there was a significant transformation in commuting preferences over the period given. Private car use has risen, eclipsing all other transportation modes. Moreover, cycling and walking declined, indicating a clear shift towards car dominance in transport use.\nTo begin, walking and cycling had the highest percentages compared to the other modes of transport, accounting for almost 40% and around 25% respectively. By the end of 2000, they both had fallen sharply to less than 10 percent.\nTurning to buses, this method had a floating trend. In the beginning, it had 17% and reached a peak of 26% in 1980. However, in the end, there was a decline again to a similar rate as at the start.",
+  "word_count": 150,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the bar chart are adequately summarized, but there are some inaccuracies and omissions in the data presented. The comparisons between the different years are made effectively.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. The use of cohesive devices could be improved to enhance the flow of ideas.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and more sophisticated vocabulary could be incorporated.",
+    "grammar": "A variety of sentence structures are used, and the report demonstrates good control of grammar. Some minor errors in sentence construction and tense consistency are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

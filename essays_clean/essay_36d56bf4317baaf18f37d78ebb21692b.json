@@ -1,0 +1,21 @@
+{
+  "id": "a8aca0eb-1d1b-43a5-b964-fc08438c6924",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagram illustrates a mechanism that generates electricity from the kinetic energy of sea waves. It consists of a chamber, two columns and a turbine, all installed on a sea wall or a cliff.\nWhen a wave arrives, it fills the chamber with water, which pushes the air inside. It creates a difference in pressure of the air, which makes it flow through the turbine and creates a wind. Turbine rotates and creates a current of electricity. But it doesn’t end there, as after that wave goes away, which is shown in the next paragraph.\nWhen the water goes in the direction to the center of the sea, an opposite process occurs. The pressure above the turbine starts to be bigger than under it, so air goes down and the wind rotates the turbine, which generates electricity. The chamber becomes empty, so it immediately fills with air, which leads us to the previous paragraph.",
+  "word_count": 154,
+  "band_overall": 4.5,
+  "band_task_response": 4.5,
+  "band_coherence": 3.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the diagrams but lacks specific details and accurate descriptions of the wave energy conversion methods shown in the diagrams. The explanation of the process is somewhat inaccurate and does not fully address the information presented.",
+    "coherence": "There are some coherence and cohesion issues in the report. The organization of ideas is somewhat confusing, and the flow of information could be improved for better clarity and logical progression. Additionally, the use of pronouns and referencing could be more precise to enhance coherence.",
+    "lexical": "The report demonstrates an attempt at using a range of vocabulary, but there are inaccuracies and repetitions present. More precise and varied word choices could enhance the lexical resource score. Additionally, some technical terms related to wave energy conversion are missing.",
+    "grammar": "While the report shows an attempt at using a variety of sentence structures, there are grammatical errors and awkward phrasings throughout. More attention to sentence structure and grammatical accuracy is needed to improve the overall score in this criterion."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

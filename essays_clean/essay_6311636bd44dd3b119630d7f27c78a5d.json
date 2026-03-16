@@ -1,0 +1,21 @@
+{
+  "id": "682629ee-bd7e-4a84-8ba1-4690f3bcd73f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #473 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the total duration of telephone calls in the UK across three distinct categories from 1995 to 2002, measured in billions of minutes.\nOverall, the data reveals a marked decline in local fixed-line calls, a steady trend in national and international fixed-line calls, and a significant surge in mobile calls over the specified period.\nIn detail, local fixed-line calls exhibited a downward trend, starting at 72 billion minutes in 1995 before experiencing an increase, reaching a peak of approximately 90 billion minutes in 1999. However, this category experienced a gradual decline thereafter, falling to 59 billion minutes by 2002, which represented a return to the levels observed at the beginning of the period. In contrast, national and international fixed-line calls remained relatively stable throughout the years, with minimal variation, beginning at 38 billion minutes in 1995 and slightly decreasing to 37 billion minutes by 2002.\nConversely, mobile calls demonstrated remarkable growth, escalating from a mere 2 billion minutes in 1995 to an impressive 45 billion minutes by 2002. This dramatic increase reflects a significant shift in consumer preferences towards mobile communication, indicating a profound transformation in telecommunications during this period. The stark contrast between the declining local fixed-line calls and the rapidly expanding mobile calls underscores a significant evolution in the landscape of telephone communication in the UK..",
+  "word_count": 221,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately",
+    "grammar": "The grammar is flawless and a wide range of structures are used with complete accuracy"
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

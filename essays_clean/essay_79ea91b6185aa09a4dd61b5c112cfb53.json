@@ -1,0 +1,21 @@
+{
+  "id": "c2b242bc-099e-4b23-9362-498dfd6eca84",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8939 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the amount of wheat sold overseas by three different locations during the time period from 1985 to 1990.\nOverall, among the three Canada has shown the larges fluctuation in export, followed by the European community and Australia. This country was also the main provider of the grain, by selling more than double the amount of the other two at some point.\nIn 1985, almost the market was dominated by Canada with almost 20 million tonnes of wheat exported, and despite the dip in 1985, that number grew consistantly until 1988, where it reached its peak of 25 million, which is also the biggest of all time. after that year the figure plumitted below 15 million, and Canada was no longer at the top. On the other hand, the market share of the European community dropped to it’s lowest point, from around 17 million to just below 15 million, after that it remained stagnant, but in 1988, it started to rise and by 1990, it reached more than 20 million surpassing canada to become the number one exporter. the saler with least volatile market is the Australia, although it increased slightly to over 15 million in 1986, all the years after that, the export figure has been dropping stedyly.",
+  "word_count": 211,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the wheat exports from 1985 to 1990 for three different areas, but there are some inaccuracies and omissions in the details. The report should focus more on the trends and comparisons shown in the graph.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some awkward phrasing that affect the overall flow of the response. The use of transition words could also be improved to enhance coherence.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied vocabulary to better describe the trends in wheat exports.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors throughout the report, including verb tense inconsistencies and subject-verb agreement issues. Punctuation errors also detract from the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

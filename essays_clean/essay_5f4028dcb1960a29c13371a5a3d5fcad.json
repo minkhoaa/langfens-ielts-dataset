@@ -1,0 +1,21 @@
+{
+  "id": "c46c9eff-01c7-4a64-8dc3-18585300adfd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The provided diagram illustrates the comprehensive process of manufacturing tomato ketchup, which is delineated through a series of 15 sequential steps.\nThis meticulous procedure commences with the harvesting of tomatoes and culminates with the product’s enjoyment alongside various dishes.\nInitially, the process begins with the picking of tomatoes, which are subsequently sorted into acceptable and defective categories. The good tomatoes are then transported to the processing facility, where they undergo essential preparation, including the removal of stalks, seeds, and skins. Following this, the tomatoes are placed into a large container, where they are crushed to produce a puree. To enhance the flavor profile, sugar, vinegar, and salt are introduced into the mixture before it is subjected to boiling. This heating stage serves to concentrate the flavors and achieve the desired consistency in the ketchup.\nOnce the boiling process is completed, the concoction is allowed to cool for approximately two hours before it is bottled. The packaging phase includes filling bottles with the prepared ketchup, followed by the application of labels that provide pertinent product information. A rigorous quality control procedure ensues to ensure safety and palatability for consumers. Finally, the bottled ketchup is packaged for distribution to retail outlets, where it is made available for purchase, ultimately culminating in its use as a condiment for hamburgers and fries.",
+  "word_count": 218,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of all the main features of the provided diagram. All stages are described in detail and the report is well-structured and easy to follow.",
+    "coherence": "The report is exceptionally well-organized and coherent. The flow of information is smooth and logical, with excellent use of cohesive devices to link ideas and paragraphs.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately. The language is precise and natural, enhancing the overall quality of the report.",
+    "grammar": "The grammar is impeccable throughout the report. A wide range of complex grammatical structures is used accurately and effectively, demonstrating excellent control of grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

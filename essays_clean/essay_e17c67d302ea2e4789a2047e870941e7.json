@@ -1,0 +1,21 @@
+{
+  "id": "a4015a73-997e-4eed-ab77-69a85c954e5a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10287 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The depicted bar chart illustrates the proportion of men and women who were engaged in exercise by different ages groups in Australia in 2010.\nOverall, females did more physical activity compared to men in all age groups, except the 15 to 24 age group, where the percentage of men outnumbered that of women. It is interesting to note that in the oldest age group, the gap between females and males was the least among other age groups.\nTurning to the details, we can see that in the age group ranged from 15 to 24, males accounted for 52.8%, which was slightly higher than that of women (47.7%). The figure for females in the 25 to 34 age group outnumbered their counterparts (42.2%) at 48.9%. Meanwhile, the rate of women has increased to 52.5% in next age interval and remained almost the same by averaging at 53% before dropping to 47.1% in the 65 and above age group. On the other hand, in the subsequent age group(35 to 44), the percentage of men drooped to 39.5, though it kept rising in next age groups, and finished at 46.7% in the last age group.",
+  "word_count": 192,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the bar chart, making relevant comparisons between males and females across different age groups. However, some minor inaccuracies are present, such as the incorrect percentage for males in the 15-24 age group.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated terms used accurately. However, there are some minor errors in word choice and collocation, and the language could be more nuanced and precise in places.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors in verb tense consistency and subject-verb agreement, and some sentences could be more concise and clear."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

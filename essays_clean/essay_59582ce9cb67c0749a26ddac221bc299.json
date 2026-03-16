@@ -1,0 +1,21 @@
+{
+  "id": "45d02b49-7270-4b1d-92cc-48bbfa02f4d8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10652 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart gives information about the percentage of employment and general unemployment in 15 and 24 years individuals in five various nations in 2005.\nOverall, it is evident that the unemployment rate in Poland in both categories experienced the highest percentage, while Denmark had the lowest rate of overall unemployment and unemployed young individuals.\nPoland witnessed the highest unemployment rate among 15 and 24-year-old people, accounting for more than 35%, whereas there was a significant difference with the overall rate of unemployed individuals, at 15%. In contrast, more than 5% of the young workforce in Denmark had no job, and the overall rate was just 2.5%.\nThere was a little discrepancy between unemployed people and the overall rate in Germany, under 15% and exactly 10%, respectively. Moreover, the overall rate of unemployment in Italy and Hungary exhibited a small difference, around 7% for both. While the percentage of 15 and 24-year-old unemployed people accounted for more than 20% in Italy and higher than 15% in Hungary.",
+  "word_count": 167,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and highlighting the main trends and differences in the data. However, some minor inaccuracies and omissions are present, such as the incorrect percentage for Denmark's overall unemployment rate.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and a few sentences are a bit wordy or awkwardly phrased.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not entirely accurate or natural (e.g., 'various nations' instead of 'five European countries'). Additionally, there is some repetition of vocabulary and a lack of more precise or nuanced terms.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation (e.g., missing articles, incorrect verb tenses). Overall, the grammar is clear, but not entirely error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

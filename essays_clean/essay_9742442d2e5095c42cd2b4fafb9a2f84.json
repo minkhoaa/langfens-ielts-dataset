@@ -1,0 +1,21 @@
+{
+  "id": "e3157145-16a2-46b9-870c-70012c653fc5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11066 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presents detailed information on the number of international students enrolled to study in the UK by continent between 1995 and 2015.\nIn general, it is clear that there is an upward trend in the number of students coming from Asia and North America over the given period, while at the end of the period, both African and European students remained the same after changes. It is also worth noting that the huge number of students accounts for Asian students in all years.\nThe total number of students from Africa witnessed no changes during the years 1995 and 2005; it stood at 20 thousand after reaching its peak of 30 thousand in 2010. However, after a modest increase, student enrollment figures returned to their initial number in 2015. By contrast, there were varying changes in the percentage of European students throughout the period, but it maintained the same proportion in 2015, at 50 thousand.\nAs for the rest, students from Asia were the ones to make up the largest group of international students the entire time, experiencing sharp growth over the years, from 60 thousand to almost 120 in 2015. In comparison, between 1995 and 2000, North American students remained static at around 40, following a slight decrease to approximately 38. Having declined, it continued rising until the end of the period by roughly 30 thousand students.",
+  "word_count": 229,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart, highlighting the trends for each region over the 20-year period. However, there are some inaccuracies in the data interpretation, such as mentioning 'thousand' for the number of students, which is not specified in the description. Additionally, the comparison between the regions could be more detailed.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. There is a good use of cohesive devices to connect sentences and ideas. However, there are some instances of repetition and awkward phrasing that slightly affect coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with attempts at using varied and precise language. Some inaccuracies and awkward word choices are present, affecting the overall lexical resource score. More sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a decent range of grammatical structures. However, there are some errors in sentence construction, verb tense consistency, and subject-verb agreement that impact the overall grammatical accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

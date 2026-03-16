@@ -1,0 +1,21 @@
+{
+  "id": "a75123e0-fbf2-46e0-b2b4-51329c85c5f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "Two flow charts show water falling, flowing and flying back into the sky on a forest area on the left and a city area on the right. The difference between the two areas is shown in the details.\nThere is more evaporation in the forest and more transpiration. The rainfall is the same in the two charts, but there are no trees in the city and the water runs down the hill quickly, as the bigger arrows sugest that.\nThe same applies to infiltration; the signs under the forest show more water going deep down. In the city there is less. This is also shown in the water table which is much deeper under the urban.\nRegarding erosion, the effects of the points above mean that more run off on the city side creates stronger flow in stream and rivers and the river at the bottom gets deeper too. The increased pollution is also mentioned, but not on the forest side.",
+  "word_count": 161,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the water cycle in forested and urban areas are identified, but the comparison could be more detailed and specific. Some relevant information is missing, such as the baseflow and the impact of reduced transpiration and evaporation in the urban area.",
+    "coherence": "The report is somewhat coherent and organized, but there are some issues with clarity and logical progression. The use of transitions could be improved to enhance the overall cohesion.",
+    "lexical": "There is a decent range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the water cycle and urban vs. forested areas could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. Some grammatical errors and awkward phrasings are noticeable, affecting the overall accuracy and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

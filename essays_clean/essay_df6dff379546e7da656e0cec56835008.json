@@ -1,0 +1,21 @@
+{
+  "id": "8f0c2c67-85d6-4d95-961e-baf9f7f7eca3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The presented graphs depict a dramatic transformation in appliance ownership and housework hours within a specific nation from 1920 to 2019.\nA clear upward trend is evident in ownership of electrical appliances like washing machines, refrigerators, and vacuum cleaners. Particularly noteworthy is the rapid proliferation of refrigerators, which were virtually nonexistent in 1920, reaching near-universal ownership by 1980. Vacuum cleaners followed suit, achieving similar saturation by 2000. In contrast, washing machines experienced comparatively modest growth, rising from 40% in 1920 to 70% in 2019.\nThe second chart reveals a strikingly inverse relationship with housework hours declining significantly, plummeting from 50 to 10 hours per week. However, the past few decades suggest a plateauing of housework time, potentially indicating a ceiling effect on time reduction achievable with appliances alone.\nThe potential correlation between the charts suggests that increased appliance popularity translates to reduced housework demands. Several factors likely contribute to this phenomenon. Washing machines freed up time by eliminating hand-washing, refrigerators allowed for meal prepping, and vacuum cleaners offered superior cleaning efficiency.\nIn conclusion, the charts illustrate a trend of growing appliance ownership and shrinking housework time. This suggests a shift in lifestyles with the potential for increased leisure time in the future.",
+  "word_count": 202,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the charts, making relevant comparisons, and providing a clear overview of the changes observed from 1920 to 2019.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are effectively used to link information and maintain the flow of the report.",
+    "lexical": "There is a wide range of vocabulary used accurately and precisely throughout the report. The language is sophisticated and demonstrates a high level of lexical resource.",
+    "grammar": "A variety of complex structures are employed with full control and accuracy. The report is free from grammatical errors and punctuation is used correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

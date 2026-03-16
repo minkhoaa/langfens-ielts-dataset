@@ -1,0 +1,21 @@
+{
+  "id": "b7a2ae73-a638-40cd-9c6c-868dec161472",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11661 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph provides information about the proportion of Australian exports to four countries, Japan, US, China, and India from 1990 to 2012.\nOverall, there was an upward trend in the percentage of Australian goods exported to India and China, while the US and Japan witnessed an opposite trend over the period shown. In addition, at the beginning, Japan was the main importer of Australian goods, but in the last year China surpassed it and ranked first.\nIt is immediately evident that in 1990, Japan was the dominant destination for Australian exports with around 27% compared to just over 10% for the United States. China and India, on the other hand, experienced a negligible figure with roughly 2% and 3%, respectively.\nAfterward, the data for Japan consistently fell in a range of 5% over 5 years before remaining fairly stable at 18% to 20% in the remaining time. Likewise, the percentage of Australian exports to United States and India fluctuated throughout the period, both ending in the approximate range of 5%. The most notable development was the statistic for imported Australian goods in China, it started with only 3%, but skyrocketed from 2000 to 2012 and peaked at 30%.",
+  "word_count": 200,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "There are a few grammatical errors in the report, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

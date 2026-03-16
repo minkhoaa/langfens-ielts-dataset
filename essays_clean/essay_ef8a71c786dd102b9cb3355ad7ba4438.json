@@ -1,0 +1,21 @@
+{
+  "id": "2469afec-6ea1-4a88-9f1c-799c9723ae7d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the evolutionary process of the horse, highlighting the significant changes in its foot structure. From an overall perspective, it is evident that this species underwent significant evolutionary changes, growing larger and developing a single, elongated hoof in place of its ancestral digits.\nAccording to the information, the Eohippus, an early ancestor of the modern horse, formed approximately 40 million years ago and was characterized by its unique paw structure, which featured four distinct toes. Around 30 million years ago, the horse’s evolution progressed to the Mesohippus stage, marked by an increase in body size and the development of three distinct toes.\nThe Merychippus emerged 15 million years ago, it was more similar to the modern horse, demonstrating greater bulk and a subtle increase in length relative to previous iterations. This direct line of evolution has led to the contemporary horse, characterized by its larger size, a flowing mane, and a single hoof resulting from the merging of ancestral digits.",
+  "word_count": 162,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features of the diagram, highlighting the significant changes in the horse's foot structure and body size over time. However, some minor details, such as the exact number of toes in the Mesohippus, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph building on the previous one to create a clear narrative. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report demonstrates a good range of vocabulary, including words such as 'ancestral', 'elongated', and 'contemporary'. However, some word choices could be more precise, and there is room for more nuanced and sophisticated vocabulary.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as the use of the passive voice, and some sentences could be more concise and varied."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

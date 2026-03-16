@@ -1,0 +1,21 @@
+{
+  "id": "67f7d834-8bc5-4621-9a68-4fa9d6d389c3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10934 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates the total proportions of how 4 various countries supplied with renewable energy over a period of 3 years(2000-2004).\nAs can be seen from the chart,it is clear that all countries less supplied with renewable energy in the initial year(2000),compared to in other years.Notably,Norway mostly supplied with renewable energy in 3 years,followed by Iceland, Germany and Australia.\nLooking at the details of Australia and Germany,although Australia received the minor energy in the first year(2000),at approximately 7%,it saw a moderate increase in 2004,accounting for 10%.However,there was a slight dip in the last year,at around 9%.Compared Australia to Germany,Germany witnessed only rises over the whole period of 3 years and all figures are higher than in Australia,making up around 12%, 14 and 18%(2000,2004 and 2007).\nMoving on to the last 2 countries,Norway experienced the significant proportions ever in all years,accounting for approximately 61%, 63% and 79%.As for Iceland,it stood at around 51%,althoug it saw a rise in 2004,it gradually decreased to around 52% in the last year(2007).",
+  "word_count": 169,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the exact percentages for each country in each year, which would be helpful for a complete analysis.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the message.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or inappropriately. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and coherence of the message. The report needs to be carefully proofread and edited for grammatical accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

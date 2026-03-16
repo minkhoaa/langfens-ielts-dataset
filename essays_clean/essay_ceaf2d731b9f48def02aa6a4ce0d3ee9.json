@@ -1,0 +1,21 @@
+{
+  "id": "423cd454-c75b-4a61-a77b-b31a699e8846",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process diagram details the steps by which liquid chocolcate is produced from cocoa beans.",
+  "essay_text": "The shown process diagram illustrates the stages for producing liquid chocolate from cocoa beans, which are grown in South America, Africa, and Indonesia. Overall, there are ten steps for manufacturing the liquid chocolate, beginning with the growing cocoa trees in three different countries and ending in pressing the inner part of beans.\nTo begin, the cocoa trees are grown, and then the riped pods are harvested by workers with machetes. After harvesting, the collected beans are fermented between two leaves. Following the fermentation step, beans are spread in the sun to dry completely. Dried beands are collected in large socks for weighting.\nThe next step is called transportation. In this step, sacks, which they filled with cocoa beans, are transported to the factory by trains or lorries. After that, beans are heated in an oven at a high temperature (350 °C). Next, heated beands are crushed and their outer shells removed. In the final stage, inner parts of the beands are pressed with two cylinders. Finally, the liquid chocolate is produced.",
+  "word_count": 171,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details from the visual information.",
+    "coherence": "The report is generally well-organized, but some sentences lack smooth transitions and flow.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or precise.",
+    "grammar": "The report contains some grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

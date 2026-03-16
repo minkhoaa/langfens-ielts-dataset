@@ -1,0 +1,21 @@
+{
+  "id": "3044025a-85f9-4dfe-8ed6-15efad921c2e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram illustrates the various stages involved in the production of tomato ketchup.\nOverall, fifteen steps are recorded in the process, beginning with harvesting tomatoes and ending with serving ketchup with fast food.\nAt the beginning of the process, tomatoes are gathered manually and put into baskets, after which they are sorted into bad and good quality groups. Next, tomatoes are loaded onto trucks to be transported to factories, where their stalk, seeds and skin are removed. Subsequently, the prepared tomatoes are put into containers and crushed in it. Before boiling the tomato liquid at a high temperature, sugar, vinegar and salt are added to the mixture.\nThe process continues with the tomato sauce being left for two hours, the cooling stage. Afterwards, once the resulting liquid is poured and divided into separated bottles, they are labeled with production information and tested to ensure the high quality of the final products. After being labeled, tomato ketchup is packed into boxes and delivered to supermarkets so that it can be sold to customers. At the final stage of the process, ketchup can be served with hamburger and fries.",
+  "word_count": 187,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and includes some inaccuracies.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are a few minor issues with cohesion.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of less precise language.",
+    "grammar": "There are a number of grammatical errors throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

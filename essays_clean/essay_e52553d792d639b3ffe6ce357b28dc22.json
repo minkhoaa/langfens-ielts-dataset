@@ -1,0 +1,21 @@
+{
+  "id": "00cd339f-74c1-4ecf-a325-b0d00a9fdc74",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show agricultural production in two different regions of the country",
+  "essay_text": "The chart illustrates the percentage of men and women participating in sports across various age groups. It seems that the data has been collected for ages ranging from 15 to 65 and above.\nFirstly, the youngest age group (18-24) is the most active in sports for both men and women. Approximately 80% of men participate in sports, while the figure for women is slightly lower at around 70%. As we move to the 25-34 age group, participation maintains the same level as it was in the youngest age group. After that, it begins to decline slightly.\nThe decline continues through the middle age groups. In the 45-54 age group, participation rates for both sexes are around 60%, but men still maintain a slightly higher rate than women. The most significant decline occurs in the 55-64 and 65-and-above age groups, where participation drops to below 50% for both sexes, with men still being slightly more active than women.\nOverall, the chart shows that men consistently have higher levels of participation in sports than women across all age groups. However, participation rates for both men and women decline steadily with age.",
+  "word_count": 189,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the main trends in the data. Minor inaccuracies in data interpretation do not detract from the overall quality.",
+    "coherence": "The report is well-structured and easy to follow. The logical flow of information is clear and well-maintained.",
+    "lexical": "The vocabulary used is appropriate and accurate, demonstrating a good range of lexical choices. More sophisticated vocabulary could be incorporated for a higher score.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

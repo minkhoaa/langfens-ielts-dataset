@@ -1,0 +1,21 @@
+{
+  "id": "cb8dbe39-af6c-4cfb-9fad-3c9724e1c861",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7012 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart shows the migration data in the UK from 1999 to 2008, consisting of immigration and emigration in the line chart and net migration in the bar chart. Overall, the number of immigrants and emigration simultaneously rose, whereas the net migration fluctuated over a 10-year period.\nIn 1999, the number of immigrants who entered the UK stood at around 459 thousand, followed by a slow increase until 2003, then a dramatic incline happened in 2004 to almost 600 thousand people. Consequently, The number of immigrants leaving for the UK reached a peak in 2006 at 600 thousand and continued to level off around the latest number.\nOn the other hand, the number of people leaving the UK were just under 300 thousand in the late 1990s and remained growing until 2003 to nearly 400 thousand of people. In contrast to the immigration condition in 2004, the number of emigrants fell to about 350 thousand. The amount of emigrants returned to the 2004 level after reaching its temporary highest in 2006 at 400 thousand. Finally, the number of emigrants soared to just above 400 thousand in 2008.",
+  "word_count": 187,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well by summarizing the data on immigration, emigration, and net migration in the UK between 1999 and 2008. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency in presenting the data.",
+    "lexical": "There is a good range of vocabulary used, and some attempt at less common vocabulary. However, there are inaccuracies in the use of vocabulary and some repetition.",
+    "grammar": "A variety of sentence structures are attempted, but there are some errors in grammar and punctuation throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

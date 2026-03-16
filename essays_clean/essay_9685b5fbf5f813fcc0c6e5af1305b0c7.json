@@ -1,0 +1,21 @@
+{
+  "id": "e45217a9-5ce9-4860-b1c8-8df3d860dd14",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of creating and managing a modern landfill for household waste, which involves three primary phases: construction, operation, and closure.\nIn the construction phase, a deep pit is excavated into the natural rock and then lined with clay and synthetic materials to prevent groundwater contamination. At the base, drainage pipes and a collection tank are installed to manage leachate, the liquid that seeps through the waste.\nDuring the operational phase, household waste is added to the landfill, generating leachate. This liquid is captured by the drainage system and stored in the tank to avoid environmental pollution.\nIn the closure phase, the landfill is covered with a clay layer, and a vent pipe is installed to release gases produced from decomposing waste.\nOverall, the modern landfill design incorporates several safety measures, including clay and synthetic linings, drainage systems for leachate, and gas vents to minimize environmental impact.",
+  "word_count": 150,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the landfill design and makes relevant comparisons between the stages.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and coherently, with clear transitions between paragraphs.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the landfill design and processes.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

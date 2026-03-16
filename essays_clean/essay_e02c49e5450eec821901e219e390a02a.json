@@ -1,0 +1,21 @@
+{
+  "id": "f93dd4a4-f13d-4285-831e-6e4f859ef263",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12002 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart presents the percentage of students who successfully passed their high school competency examinations, categorized by subject and gender during the academic year 2010-2011.\nOverall, the data indicates a noticeable variation in pass rates across different subjects and between genders, with certain subjects exhibiting a more balanced performance among male and female students.\nIn the realm of Physics, female students achieved a slightly higher success rate of 36.7% compared to their male counterparts at 34.6%. The disparity is more pronounced in Chemistry, where 30.2% of girls passed versus a mere 14.1% of boys, marking Chemistry as the subject with the lowest overall success for males. In contrast, Geography records a pass rate of 20.1% for female students, which is lower than the 30.4% recorded by boys, thus highlighting a notable gender divide in this subject.\nConversely, Mathematics and Computer Science demonstrate a much more competitive landscape, with female students achieving 49.2% and 56.3% pass rates respectively, outpacing their male peers who scored 48.4% in Mathematics and 42.1% in Computer Science. Notably, the highest overall pass rate across all subjects is recorded in Computer Science, with a total of 98.4% of students successfully passing. Similarly, the discipline of Foreign Languages shows nearly equal success rates, with 47.4% for girls and 46.8% for boys, illustrating a more balanced performance. Overall, these figures underscore significant disparities in achievement based on gender across various subjects.",
+  "word_count": 233,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the bar chart. It effectively addresses all aspects of the task, demonstrating a strong understanding of the information.",
+    "coherence": "The report is well-structured and logically organized. The ideas flow smoothly, and the transitions between paragraphs are seamless. The use of cohesive devices enhances the clarity and readability of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, which is used accurately and appropriately. The language is sophisticated and varied, reflecting a high level of lexical control.",
+    "grammar": "The report exhibits a wide range of grammatical structures, which are used correctly and with precision. The grammar and punctuation are flawless, contributing to the overall clarity and fluency of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

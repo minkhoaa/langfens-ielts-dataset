@@ -1,0 +1,21 @@
+{
+  "id": "b5793cc0-03f1-4e34-b868-9ec83a9d566d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram beneath indicate the process involved in the extraction of sugar from sugar cane\nOver all, there are seven steps involved in the making of sugar from sugar cane. The process begins with growing of sugars cane for 12 to 18 months to drying and cooling of the sugar.\nTo begin with, the sugar cane is grown for 12 to 18 months. It is then been harvested either by a machine or by the farmers. It is then squeezed by a squeezing machine in order to extract juice from it.\nAfter that, the purified sugar cane juice is then put into a lime stone filter to filter it. It is then put on fire for evaporation to take place which make the juice turn into a syrup. It is then centrifuged to separate crystals from the syrup. The last stage involves the drying and cooling of the crystals to form a sugar",
+  "word_count": 153,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the manufacturing process are mentioned, but there are inaccuracies and omissions in the report. The report mentions seven steps instead of six and misses the step of carrying the sugar cane on a conveyor belt. The comparison of the steps is not clearly presented.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and the flow of information. Some ideas are not logically connected, affecting the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the manufacturing process could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are grammatical errors throughout the report. More attention to subject-verb agreement, verb tense consistency, and article usage is needed for improved accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

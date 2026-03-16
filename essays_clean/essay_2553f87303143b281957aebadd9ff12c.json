@@ -1,0 +1,21 @@
+{
+  "id": "97864e9b-9d8e-4fa8-ae79-225a9f5f16f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The picture delineates the process of electricity generation in a hydroelectric power station.\nOverall, this cyclic, man-made procedure involves flowing water into the station during the day and pumping it to the high-level reservoir at night.\nFirstly, the water of the river is kept behind a dam at an elevation. During the day, the intake at the bottom of the dam is open, allowing the flow of water to the power station in order to generate electricity. In the power plant, the entered water causes reversible turbines to revolve, activating the generator to produce electricity. The generated power is then conveyed to power lines before transferring to the national grid for consumer distribution, while the remaining water enters a low-level reservoir.\nAt night, the water in the low-level reservoir is transported to the high-level reservoir through turbines which pump the water. As a result, it flows in the reverse direction to reach the high-level reservoir when the intake is closed.",
+  "word_count": 160,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate description of the process of electricity generation in a hydroelectric power station, covering all key aspects of the diagram.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences. The information flows smoothly and effortlessly.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the process. The choice of words is accurate and appropriate.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with accuracy and fluency. The sentences are grammatically correct and well-constructed."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

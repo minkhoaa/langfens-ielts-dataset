@@ -1,0 +1,21 @@
+{
+  "id": "8fa8ad46-9540-46ce-917a-54982cf0e35e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the design and operation of a modern landfill for household waste.\nIt can be seen from the diagram that there are four distinct stages in the man-made process of designing and using this landfill, involving careful construction, usage and closure phases to minimize the environmental impact.\nThis diagram commences with man-made hole which is excavated in a natural rock base. After that, this hole is lined with a layer of clay and synthetic substance to limit contamination. Also, drainage pipes and drainage tank are installed in order to contain liquid waste, known as leachate, which results from waste decomposition.\nIn the subsequent step is that household waste is deposited into this landfill. Over time, It is compressed, and leachate is made, but it can not harm the environment by means of above careful construction. Lastly, this landfill is sealed once it reaches capacity. It is evident that a layer of clay is added above landfill and a layer of soil is added below to curb negative impacts on the environment. Additionally, gas pipes are installed to safely vent gases generated during waste composition.",
+  "word_count": 187,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the stages and their features. However, some details are missing, and the comparison aspect could be further developed.",
+    "coherence": "The report is generally well-organized, but some sentences lack smooth transitions and flow. Minor grammatical errors affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but some terms could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a good range of grammatical structures, but there are some errors in sentence construction and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

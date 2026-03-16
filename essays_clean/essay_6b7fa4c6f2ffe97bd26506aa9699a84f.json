@@ -1,0 +1,21 @@
+{
+  "id": "cdd5aa93-43e0-4435-843f-53652b4515e3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1715 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph depicts the recycling rates for various materials from the year 1982 to 2010. Overall, there was an upward trend in recycling rates for most materials, albeit with some fluctuations. However, the recycling rate for paper and cardboard experienced a decline over the period.\nIn 1982, paper and cardboard had the highest recycling rate at 65 percent, while glass containers started at 50 percent. Over time, the recycling rate for paper and cardboard fluctuated, reaching its peak at 80 percent before declining to 70 percent by 2010.\nConversely, glass containers began at 50 percent but underwent a drastic decrease to 40 percent in 1990. Despite subsequent increases, the recycling rate for glass containers remained lower than that of paper and cardboard throughout the period.\nAluminium cans and plastics were introduced later, in 1986 and 1990, respectively. Aluminium cans experienced a rapid growth, starting at less than 10 percent and soaring to 45 per cent by 2010. In contrast, the recycling rate for plastics showed a steady growth pattern, beginning below 10 percent and remaining relatively unchanged until 2010.",
+  "word_count": 180,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the description of specific data points, such as the decline in the recycling rate for paper and cardboard, which is not supported by the given data.",
+    "coherence": "The report is well-organized with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices to connect ideas. Paragraphing is also well-managed.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, although some repetition of words and phrases is present.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The majority of sentences are grammatically correct, and punctuation is generally accurate throughout the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5a2fe124-36f6-4cc7-a368-731fe79d7678",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The charts illustrate the percentage of families owning electrical appliances and the relative to amount of time they spend doing housework in nearly a century (1920-2019)\nOverall, the percentage of families who owned washing machine, refrigerator and vacuum cleaner generally increased from 1920 to 2019, with the number of hours each household spent on chores reducing\nAccording to the first line graph, 40% of families had a washing machine in 1920. This grew to around 75% in 2019, despite a slight drop between 1960 and 1980. The ownership percentage of refrigerators started at 30% in 1920, while the proportion of family owning vacuum cleaners was 0% in that year. The former increased gradually by nearly 50% in two periods: from 1920 to 1940 and 1940 to 1980, while the latter went up by around 20% per 20 years between 1920 and 1980. During the last 19 years, from 2000 to 2019, almost all the households had a refrigerator and vacuum cleaner.\nRegarding the second line graph, each family did housework 50 hours per week in 1920, this number fell steadily over the years to about 15 hours in 1980. From that time onwards, the amount of time people spent doing housework stayed almost unchanged.",
+  "word_count": 204,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes relevant comparisons. However, there are some inaccuracies in the specific data reported, such as the ownership percentages of appliances and the hours of housework. It would be better to provide more accurate and specific data from the charts.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are some minor issues with cohesion, such as the use of transition words and the repetition of certain phrases. It would be beneficial to vary the vocabulary and sentence structures more to enhance cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and generally accurate word choices. However, there is room for improvement in terms of using more precise and sophisticated vocabulary to describe the trends and comparisons. Additionally, some grammatical structures could be more varied for a higher score.",
+    "grammar": "The report exhibits a wide range of grammatical structures with generally accurate use of punctuation and grammar. However, there are a few instances of awkward phrasing and minor errors in sentence structure and tense consistency. It would be beneficial to pay closer attention to these details for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

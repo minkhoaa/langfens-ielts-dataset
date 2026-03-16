@@ -1,0 +1,21 @@
+{
+  "id": "7bee7f5e-6589-4905-a1d4-db9c7e8db98d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show agricultural production in two different regions of the country",
+  "essay_text": "The two pie charts provide information about agricultural production in two different regions of the country. The levels of agricultural production reached were different for each region. The evaluated items were meat, vegetables, grain, and dairy.\nOverall, in the eastern region, meat constituted the highest production segment, while grain was the smallest segment. In comparison, in the western region, grain became the largest production share, and the lowest contribution came from vegetables.\nThe proportion of meat produced was the same for both regions, at 35% of the total in the east and west. In addition, the grain share accounted for 15% of estren production and experienced than three-fold increase in the westren region.\nConversely, the dairy production segment made up 30% in the east and decreased considerably by half in the west. Additionally, the vegetable share was 20% in the eastern region, which was significantly lower at 5% in the western region.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the information presented in the charts. It effectively compares and contrasts the agricultural production in the two regions.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly from one sentence to the next.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

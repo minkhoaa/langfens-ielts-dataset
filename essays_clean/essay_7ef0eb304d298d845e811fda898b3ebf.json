@@ -1,0 +1,21 @@
+{
+  "id": "a290c6d6-fd1a-484e-8e18-797a5e341c89",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram illustrates the sequential steps involved in the recycling process of aluminum cans.\nIt is clear that the manufacturing process comprises seven key stages. It is also noticeable that, starting from the collection of used canes to waste disposal, the final stage is reusing cane.\nAt the beginning of the recycling process for aluminum cans, the used cans are collected from waste aluminum bins. Subsequently, the collected used cans are transported by disposal truck to the recycling facility. After that, the discarded cans are crushed, shredded, sorted, and cleaned in preparation for the next step.\nFor the remaining stages of the aluminum can recycling process, the compressed aluminum cans are heated and melted to make a liquid. Afterwards, the melted aluminum is cool and makes a roll that is approximately 2.5 mm to 6mm thick. Then, the rolling site sends it to the factory to make recycled cans. In the final stage, the recycled cans are reused; in the UK, approximately 74% of the aluminum cans are currently used.",
+  "word_count": 171,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the recycling process of aluminum cans. However, there are some inaccuracies and omissions in the report, such as mentioning seven stages instead of six and missing details about the rolling process and the symbol for aluminum recycle.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is generally well-managed, but there are some issues with accuracy and clarity in the information presented.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in word choice, and some technical terms could have been used more accurately.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some errors in grammar, punctuation, and sentence construction that affect the overall clarity and accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

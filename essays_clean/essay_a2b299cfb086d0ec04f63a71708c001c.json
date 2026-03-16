@@ -1,0 +1,21 @@
+{
+  "id": "8de78d08-3534-4242-bcdf-73b66c02c31c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4916 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph represents the change in the number of tourists who travelled to a Caribbean island in the seven-year period from 2010 to 2017. It measured in millions of visitors.\nOverall, the total number of visitors to the Caribbean island increased. In the beginning, visitors preferred to stay on the island. By the end of the period, visitors preferred to stay on cruise ships.\nIn 2010, the number of visitors who stayed on the island was triple that of the visitors who stayed on cruise ships. It remained constant in 2011 (0.75 million). It rose to double in the next two years and plateaued from 2013 to 2015. It dropped 0.25 million in 2016 and recovered in 2017.\nCruise ship’s options climbed gradually reaching 2 million in 2017 while decreasing in 2012 and growing steadily since 2013. In 2016, visitors who stay on cruise ships surpassed the number of visitors who stay on the island. Consequently, the cruise ship option is preferable to staying on the island.",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the changes in the number of tourists visiting a Caribbean island between 2010 and 2017. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information in certain sections.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, affecting the overall lexical resource score.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence construction and tense usage that impact the accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

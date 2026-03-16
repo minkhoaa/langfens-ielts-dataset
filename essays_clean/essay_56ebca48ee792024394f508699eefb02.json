@@ -1,0 +1,21 @@
+{
+  "id": "9a21b112-d7d1-4555-9d98-af834374f61c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1707 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the changes in the recycling rates of paper & cardboard, glass containers, aluminum cans, and plastics in a specific country from 1982 to 2010.\nOverall, paper & cardboard had the highest recycling rate, decreasing after 1994, while aluminum cans showed a consistent increase over the period. Glass containers also experienced a slight rise from 1994 to 2010, whereas plastics had the lowest recycling rate fluctuating between 0-10% throughout the years.\nThe recycling rate of paper and cardboard started at 60% in 1982, peaked around 80% in 1994, and then declined steadily towards 70% by 2010. In contrast, glass containers began at just above 40% in 1982, increased slightly to about 50% by 1994, and further rose to approximately 60% by 2010.\nOn the other hand, aluminum cans had a recycling rate of 5% in 1982, which consistently increased to around 55% by the end of the period. In sharp contrast, plastics started at 0% in 1982, saw a minimal rise to approximately 2% in 1990, and displayed a gradual increase to about 8% by 2010, representing the lowest recycling rate among the materials analyzed.",
+  "word_count": 188,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by accurately describing the changes in recycling rates of four different materials from 1982 to 2010 in a specific country.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are effectively used to connect ideas, making the report easy to follow.",
+    "lexical": "The report demonstrates a wide range of vocabulary accurately used to describe the trends in recycling rates. The language is precise and sophisticated, enhancing the overall quality of the report.",
+    "grammar": "A variety of grammatical structures are used with full control and accuracy. Punctuation and grammar are consistently applied correctly, contributing to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

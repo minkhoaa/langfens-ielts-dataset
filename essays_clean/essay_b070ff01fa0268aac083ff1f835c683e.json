@@ -1,0 +1,21 @@
+{
+  "id": "9a1891c6-100f-450e-8ee4-e91214d177c4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5645 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given pie chart illustrates the percentage of global motor car production in 2015.\nOverall, at first glance it is clear that Great China leads in automobile manufacturing, and also nearly the same proportion is noticeable in Europe, whereas Middle East and Africa provide the lowest indicators during the year.\nFrom the above statistics it can be seen that Greater China has the highest level of auto performance, at 26%. This figure is approximately similar for passenger vehicle production in Europe which accounts for a quarter of the total number.\nIt will also be important to note that the percentage of motor car manufacturing in Africa and the Middle East is not particularly impressive, only a small minority, 2%, as well as in South American where it is only 2% higher. Meanwhile, Korea and Japan produce automobiles slightly less than North America since their productivity accounts for only 16% and 19% respectively.",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the pie chart, highlighting the leading regions in passenger car production in 2015. However, there are some inaccuracies in the data mentioned, such as the percentages for South America and South Asia. The report meets the word count requirement and makes relevant comparisons.",
+    "coherence": "The report is generally coherent and cohesive, with a clear introduction, body, and conclusion. There is a logical progression of ideas, and the use of transition words helps in connecting different parts of the report. Paragraphing is appropriately managed.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are instances of repetition ('auto performance' and 'motor car manufacturing'). Some inaccuracies in word choice ('Great China' instead of 'Greater China') and awkward phrasing ('only a small minority') slightly affect the lexical resource score.",
+    "grammar": "A variety of grammatical structures are used throughout the report, showcasing a good range. However, there are some errors in subject-verb agreement ('Great China leads' should be 'Greater China leads') and preposition usage ('in Africa and the Middle East' should be 'in Africa and the Middle East'). Overall, punctuation and grammar are mostly accurate."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

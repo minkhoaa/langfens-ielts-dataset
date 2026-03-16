@@ -1,0 +1,21 @@
+{
+  "id": "0c931746-64d1-4c1d-8be2-07243cecb687",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10895 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The displayed line graph illustrates the income share of the top 1 percent in seven different countries during a 40-year period, commencing from 1975 to 2015.\nOverall, most of the countries exhibit an upswing trajectory and fluctuations except for 1 nation that stays constant over the years.\nStarting with the United States, which began at around 7% and then soared to 18%, the highest point of the graph. Next, the United Kingdom, Canada and Germany have a similar pattern. The United Kingdom started with 10% in the first year, Canada with nearly 9% and Germany with slightly above 10%. Then they all ended at 13% in the final year of the period.\nRegarding the more stable countries, they are France, Japan and Italy. In 1975, France began at around 8% and then remained unchanged until the end of the period. Meanwhile, Italy and Japan both had around 7% in the first year and then mildly increased to 9% in 2015.",
+  "word_count": 160,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by providing an overview of the income share trends in the seven countries over the 40-year period. However, there are some inaccuracies and omissions in the specific details of the data, such as the percentages and the consistency of the trends.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some minor lapses in coherence, such as the inconsistent comparison of countries and the lack of clear paragraphing for each country's data.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, the use of lexical features lacks the level of sophistication expected for a band 9, and there are some repetitive expressions.",
+    "grammar": "There is evidence of a range of grammatical structures, and the majority of the language used is accurate. However, there are some errors in sentence structures, verb tenses, and word forms that affect the overall fluency and precision of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "51d8092e-123e-44af-90c3-f448a5a2b4c3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram illustrates the steps to recycle plastic containers.\nOverall, the whole process consists of 9 steps, from gathering the plastics to manufacture the new products. After being collected and categorized, the plastics are addressed through a sophisticated industrial process to create raw material for end products.\nAt the beginning of the process, individuals put the plastic bottles to the recycle bin, so that these bottles will be collected by a special truck for recycling. The plastic containers will be brought to a specialized site or factory for sorting the plastics, before being compressed into many blocks and crushed into thousands pieces. After that, the pieces will be washed thoroughly, preparing for the process of producing plastic pellets.\nThen, the pellets will be melted by heat to produce raw material and ready to form into big blocks. These blocks of raw material will be the main resource for other products, such as food containers, water bottles, clothes and stationeries. With these items being discharged, the whole process starts again, creating a cycle of life for plastic products.",
+  "word_count": 178,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the recycling process, covering the main stages from collection to the manufacturing of end products. However, there is a minor inaccuracy in the number of steps mentioned. The report states that the process consists of 9 steps, while the diagram actually shows 8 steps. Additionally, the comparison of the recycling process is not clearly presented.",
+    "coherence": "The report is generally well-organized with a clear introduction, body, and conclusion. There is good use of cohesive devices to link the stages of the recycling process. However, there are some instances of repetition and wordiness, which slightly affect the overall coherence and cohesion.",
+    "lexical": "The vocabulary used is varied and generally accurate. There is a good range of vocabulary related to the recycling process, and the report demonstrates a relatively sophisticated control of lexical features. However, there are a few instances of awkward or inaccurate word choices.",
+    "grammar": "The report exhibits a wide range of grammatical structures, including complex sentences and appropriate use of tenses. The majority of the sentences are grammatically correct, but there are a few errors in subject-verb agreement and preposition usage. Overall, the report shows a good level of grammatical control."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

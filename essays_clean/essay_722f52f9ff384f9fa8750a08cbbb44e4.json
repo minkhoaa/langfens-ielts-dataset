@@ -1,0 +1,21 @@
+{
+  "id": "e214064f-5eb9-4ad3-a9f4-42c1304858bd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams depict the design of wind turbines and their optimal location. large industrial turbines are placed on hillsides the wind is strongest and each turbine can produce 1.5 megawatts of power.\nIn the first stage of the process is when the wind turbine and the wind sensor pick up information about the speed and direction of the wind and information is then sent to the computer to make adjustments to the blades direction and angle. At the same time the blades rotate with the wind and increase the power.\nThe wind turbines should be installed near a water source. There should be a maximum wind strength and the landscape not spoiled.Conversely, smaller turbines for domestic use are installed on rooftops .\nIn conclusion, wind turbines should be installed in areas with the maximum wind strengths rather than in areas with less wind strength. A wind turbine has a domestic turbine output of 100 kilowatts.The installation area should have landscape not spoiled.",
+  "word_count": 162,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report does not fully address the task. It focuses on the general principles of wind turbine placement but does not adequately describe the specific features of the diagrams.",
+    "coherence": "The report lacks a clear structure and logical flow. The paragraphs are not well-connected, and the ideas are not presented in a cohesive manner.",
+    "lexical": "The report uses a limited range of vocabulary and some of the words are not used accurately.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

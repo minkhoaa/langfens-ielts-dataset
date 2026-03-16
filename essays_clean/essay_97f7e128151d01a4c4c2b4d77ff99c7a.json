@@ -1,0 +1,21 @@
+{
+  "id": "7c43b354-844f-45b0-b43b-3dc00f90ca17",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7708 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates three different foods – hamburger, fish and chips, and pizza – were eaten in Britain between 1970 and 1990. The units are measured in gram. Overall, fish and chips were the lowest desirable one to consume in the initial 1970, but it became the most preferred food over the period. Also, in 1970, pizza consumption was the highest over the others. In contrast, it was not preferred as much as other foods over the period.\nRegarding fish and chips, in 1970, a clear increase was observed in the consumption of fish and chips, representing under 100 grams. Interestingly, it went up dramatically from under 100 grams to around 500 grams over the period, and became the highest. By contrast, pizza consumption had a significant lead in the initial 1970, accounting for about 300 grams. Also, in 1970, pizza consumption was far more desirable than other foods. There was a significant decrease in the consumption of pizza from about 300 grams to about 205 grams between 1970 and 1990, coming in third.\nAs for hamburger, there was a sharp rise in the consumption from approximately 50 grams to approximately 299 grams between 1970 and 1990, from the lowest to come in second.",
+  "word_count": 205,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph, but there are some inaccuracies in the data. The report also lacks some details about the trends in consumption.",
+    "coherence": "The report is generally well-organized, but the flow of information could be improved. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately. The report could benefit from using more precise and descriptive language.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

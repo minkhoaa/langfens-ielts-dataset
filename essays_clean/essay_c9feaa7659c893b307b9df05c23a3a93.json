@@ -1,0 +1,21 @@
+{
+  "id": "a98852a2-682f-489d-b1e1-3cab9b6cc46c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10802 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the average annual expenditures by American consumers on cell phone services, as well as national and international fixed-line services, over the period from 2001 to 2010.\nAn examination of the data reveals a pronounced shift in consumer spending habits, characterized by a dramatic increase in cell phone service expenditures, a decline in international fixed-line service spending, and the relative stability of national fixed-line service expenditures.\nIn detail, the expenditure on cell phone services commenced at approximately $200 in 2001, demonstrating a remarkable upward trajectory that culminated at around $700 by 2010. This consistent growth underscores a significant consumer transition towards mobile communication technologies. Conversely, international fixed-line services commenced at approximately $700 but displayed a steady decline over the decade, ultimately settling at $400 by 2010. This downward trend may reflect broader shifts in communication preferences, as consumers increasingly opted for alternative services.\nFurthermore, national fixed-line services exhibited relative stability throughout the observed period. Beginning at roughly $300 in 2001, expenditures experienced minor fluctuations, peaking at $400 midway through the decade before reverting to approximately $300 by 2010. This pattern indicates that while some consumers continued to utilize national fixed-line services, their spending remained largely unchanged, contrasting sharply with the dynamic shifts observed in the other service categories.",
+  "word_count": 212,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the graph are accurately described and analyzed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

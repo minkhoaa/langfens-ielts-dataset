@@ -1,0 +1,21 @@
+{
+  "id": "6e7ade09-40c4-4873-ac24-04a3dc671d44",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11324 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how the average cost of three precious metals changed throughout the year 2014.\nOne of the most striking events can be seen in prices of nickel, which experienced significant volatility. It recorded a sharp decline during two periods – from January till March (by 5%), and then again – between April and June it declined to -3%.\nIn contrast, the changes in prices of zinc and copper exhibit less pronounced price swings. Although zinc had a steady drop between February and June (by 4%), it managed to reach its peak at 2.1% at the end of the year. Copper was continually changing over the given period, without any noticeable variations. It began at 2% in the first month and then finished the year at the point of 1.7%. Notably, indicators of all three metals remained stable from July to September.\nThus, over the course of the year, all three figures exhibited considerable fluctuations, with nickel showing the greatest decreases while zinc and copper displayed more stable trends by year-end.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the graph and making relevant comparisons. While the main trends are captured, some details could be more precise.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. Minor improvements in the linking of ideas could enhance the overall coherence.",
+    "lexical": "The report uses a range of appropriate vocabulary to describe the price changes. While the language is generally accurate, more precise and sophisticated vocabulary could be used to enhance the description of the fluctuations.",
+    "grammar": "The grammar is mostly accurate, but there are a few errors that detract from the overall fluency. Improving grammatical accuracy will enhance the overall quality of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

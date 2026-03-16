@@ -1,0 +1,21 @@
+{
+  "id": "7907b8a3-114c-41f9-827c-64a5c45aca75",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The provided charts represent the Germany and France electricity generation from all sources and renewables in the year 2009. It is measured in billions KWH.\nOverall, it is patently obvious that the production of electricity in ceremony outrace the France with 50 billion KWH in the given year.\nThe overall production of electricity in Germany is 560KWH, more power come from conventional thermal with 59.6% on contrast it was almost 6 times less in France.Nuclear was the major source for the generation of electricity in France which accounted three-quarter of the total 510, billion KWH whereas it comprised nearly a quarter in Germany.\nThe utilization of renewable sources to generate electricity – in both countries ,was least ,no more than 16%. In Germany the proportion of biomass and wind figured out highest with 39.3% and 36.9% respectively on contrast to the France the total of both remained under 20%.furthermore, solar and geothermal are negligible in both countries .In France hydroelectricity occupied 80.5% which is at 17.7% in Germany",
+  "word_count": 168,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the pie charts regarding electricity generation in Germany and France in 2009. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect figures and missing details.",
+    "coherence": "The report has some coherence and cohesion issues. The overall structure is clear with an introduction, body paragraphs, and a conclusion. However, there are some instances of unclear pronoun references and awkward phrasing that affect the flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions present. Some technical terms related to electricity generation are used, but there is room for improvement in the precision and appropriateness of the vocabulary.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including subject-verb agreement issues, incorrect word choices, and punctuation errors that impact the overall clarity and accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

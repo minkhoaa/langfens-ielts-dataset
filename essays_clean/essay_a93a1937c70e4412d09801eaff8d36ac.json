@@ -1,0 +1,21 @@
+{
+  "id": "8e3d2ed9-2519-4d97-b3f0-8a560eff392d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show agricultural production in two different regions of the country",
+  "essay_text": "The provided pie charts present the distribution of agricultural production in two distinct regions of the country. The percentages of different agricultural products vary significantly between the two regions.\nIn the Eastern region, meat production constituted the highest proportion, accounting for 35% of the total agricultural output, slightly surpassing dairy production, which stood at 30%. Together, these two products comprised approximately one-third of the overall production. Meanwhile, vegetables and grain collectively accounted for over 35% of the agricultural output. However, the production of grain was slightly lower than that of vegetables, differing by nearly 5%.\nConversely, in the Western region, grain production dominated, representing approximately 45% of the total agricultural output – three times higher than dairy production, which only contributed about 15%. Similar to the Eastern region, meat production in the Western region constituted almost a third of the overall output. Vegetables, however, had minimal significance in this area, with their production constituting a negligible fraction.\nIn conclusion, the agricultural production in these two regions exhibits distinct preferences for certain products, with varying quantities based on the specific region of production.",
+  "word_count": 182,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by describing and comparing the agricultural production in the Eastern and Western regions based on the given pie charts. The overview provided is clear and relevant. However, there are minor lapses in accurately representing the specific percentage values from the charts.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. The information is presented logically, and there is effective use of cohesive devices. Paragraphing is skillfully managed. However, there are a few instances where the coherence could be improved by more explicitly linking ideas within and between sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, and the candidate effectively conveys meaning. However, there is room for even more varied and nuanced vocabulary to further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The candidate consistently demonstrates correct and appropriate use of punctuation and grammar. However, there are a few minor errors in sentence structure and word choice that slightly affect the overall accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

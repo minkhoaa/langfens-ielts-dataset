@@ -1,0 +1,21 @@
+{
+  "id": "a5a7909a-3c50-415d-9a85-0a407c68906f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4970 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given diagram gives information about the proportion of residents eating 5 portions of vegetables and fruits in a day in the UK over an 8 – year period, starting from 2001. Looking from an overall perspective, it is readily apparent that the statistics for all 3 surveyed objects experienced a similar trend throughout the period. In addition, women always ate the highest amount of vegetables and fruit, while this figure for children always showed the lowest.\nRegarding the percentage of women who ate 5 portions of vegetables and fruits per day, it increased gradually from 22 percent to 35 percent in 2001 and 2006, respectively. After that, it witnessed a drop to 31 percent in 2007 and then to a sharp number of 30 in 2008. Despite having the same tendency with women, the data for children was always the lowest, with a slow rise from only 12 to 27 percent in 2007, before having a slight fall to 24 percent in 2008.\nIn terms of men, their figure remained stable with 18 percent until 2003. Afterwards, this number grew moderately to 24 percent in 2006. This growth was flat until 2007 before experiencing a marginal decrease to 23 percent in 2008.",
+  "word_count": 203,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the trend and highlighting the differences between men, women, and children. However, some minor inaccuracies and omissions are present, such as the incorrect percentage for women in 2001 and the lack of detail in the description of the men's trend.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and a few sentences are a bit wordy or awkwardly phrased.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not entirely accurate or natural (e.g., 'surveyed objects', 'sharp number'). Additionally, there is some repetition of vocabulary and a lack of more precise or nuanced language to describe the trends.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation (e.g., missing articles, incorrect verb tenses). Additionally, some sentences are a bit awkwardly phrased or wordy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

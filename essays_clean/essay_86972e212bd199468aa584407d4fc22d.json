@@ -1,0 +1,21 @@
+{
+  "id": "a447bbd9-5598-46e9-9201-7c7888770434",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The illustrations represent the operation used to produce bricks for the construction industry.\nOverall, it can be clearly seen that clay undergoes 6 steps of modification before being delivered to destinations.\nTo begin,clay used to make bricks is dug up by a large digger.After that,the clay is placed onto a metal grid .Then, the chunks are broken up into smaller pieces by a roller. Subsequently, sand and water are mixed into clay . The mix is then shaped into bricks by either cutting it with a wire cutter or planting it into the mould.\nAfter this stage is complete,the bricks are placed inside an oven and dried for 1-2 days .\nNext,the building materials are put in a kiln and heated at a moderate and high temperatures , ranging from 200 to 1300 degrees Celsius.Afterwards, the heated bricks are cooled in a cooling chamber.Once the blocks are cooled,they are packaged.Once the final stage has been completed the bricks are ready to be shipped out.",
+  "word_count": 164,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well, providing an overview of the brick production process. However, some steps are not fully explained, and there are minor inaccuracies in the details.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical progression of ideas. However, there are some issues with paragraphing and the flow of information could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in punctuation, tense consistency, and word choice. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

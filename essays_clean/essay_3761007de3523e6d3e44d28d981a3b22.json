@@ -1,0 +1,21 @@
+{
+  "id": "6c608303-f000-4d01-95de-975b2edfb436",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5647 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart illustrates the percentage distribution of passenger car production by different regions of the world in 2015.\nOverall, it is noticeable that the proportion of spending allocated to car manufacture in both China and Europe accounted for the largest share. Japan and North America followed as the second largest regions, while other areas represented less than one-tenth of the total expenditure over the given period.\nIn 2015, according to the chart, China emerged as the main producer of passenger cars, accounting for 26% of the total. Europe closely followed with a similar percentage of 25%. North America, including Japan, also played a significant role in vehicle manufacturing, with the former contributing 19% and the latter 16% at the same time.\nWhen it comes to other nations, which occupied only 14% of total expenses in 2015, car production in South Asia amounted to only 8%. While South America accounted for 4% of car production, the share of the Middle East was 2% over the same period.",
+  "word_count": 167,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the main features of the pie chart, highlighting the percentage distribution of passenger car production by different regions in 2015. The comparisons between the regions are well-presented, with a focus on the largest producers. However, there are some minor inaccuracies in the data mentioned, such as referring to North America including Japan, which is not accurate according to the description.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas and facilitate the flow of the report. However, there could be a smoother transition between the overview and specific details of each region.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of language. Some sophisticated vocabulary choices enhance the overall quality of the writing. However, there are a few instances of repetition ('largest share' and 'similar percentage') that could be improved.",
+    "grammar": "A wide range of grammatical structures is employed accurately in the report. The sentences are mostly error-free, showcasing a good command of grammar and punctuation. Some minor improvements could be made in terms of sentence variety to further enhance the overall quality of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

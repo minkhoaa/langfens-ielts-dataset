@@ -1,0 +1,21 @@
+{
+  "id": "c02a81f3-46dd-4944-ad4c-63c77cde9721",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The provided diagrams outline the process of generating electricity by utilizing the rise and fall of sea waves.\nThe process involves a structure which is situated on a cliff or sea wall consisting of a large chamber. The end of which is open to allow the water to pass through it and the other end of the chamber runs vertically with its end open to the atmosphere. A turbine is installed in the centre of the column for generating electricity in two phases.\nIn the first diagram, the electricity generation process starts, when the sea level rises and the waves are forced into the chamber applying pressure on the air which passes through the column. The air escapes into the atmosphere with a turbine rotating in the meantime to produce electricity.\nConversely, in the second diagram electricity is produced with retreating waves, when the waves return to the sea leaving the chamber, air from the atmosphere is sucked in to pass through the column making the turbine rotate again. As a result, electricity continues to be generated. The turbine rotates in the same direction regardless of the airflow.\nHence, the above structure is quite useful as it creates electricity with both high and low sea levels to ensure a non-interrupted supply.",
+  "word_count": 211,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more detailed in its description of the two different systems.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically awkward and could be improved for clarity.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and technical language.",
+    "grammar": "The report contains some grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

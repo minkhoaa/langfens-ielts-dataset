@@ -1,0 +1,21 @@
+{
+  "id": "5b8b604b-550e-40e4-8bf9-01c323cc11d8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9902 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates data on the percentage of people going to cinemas in a European country on different days of the week.\nOverall, the most people engaged in going to cinemas on Saturdays, whereas the least popular days were Mondays and Thursdays for visiting cinemas.\nIn detail, on Mondays exactly 10% of people went to cinemas, while in 2005 and 2007 these indicators were almost 15% and approximately 12%, respectively. Tuesdays were relatively more popular with 20% in 2003, roughly 17% in 2005 and 18% in 2007. On Wednesdays 16% of visits to cinemas were made in 2003, 14% in 2005 and a small proportion of 8% in 2007. Moreover, Thursdays were less preferred for visiting cinemas in 2005, with only 8%, whereas the percentages for 2003 and 2007 were 13% and almost 15%, respectively.\nFridays, and weekends were fairly more selected for going to cinemas. In all 3 years 30% of people went to see movies on Fridays. In 2005 the percentage of people visiting cinemas skyrocketed with almost 50%, in 2003 with 40% and in 2007 with 43%. On Sundays the percentages for 3 years were almost identical, which were 30% in 2003, 34% in 2005 and 32% in 2007.",
+  "word_count": 203,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the least popular days for visiting cinemas, which is Sunday. The report also provides inaccurate data for some days.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are very few minor errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

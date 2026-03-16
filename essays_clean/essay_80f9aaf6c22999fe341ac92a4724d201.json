@@ -1,0 +1,21 @@
+{
+  "id": "1790e085-9c10-4732-a483-d6763569e212",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram depicts the production processes of instant noodles.\nOverall, there are a total of eight processes, starting from silos to labeling and storing and sealing of the final product. The process contains water, oil, vegetables, spices, and factory utensils, and is carried out inside a factory.\nFirstly, flour from the truck is stored inside storage silos, which is transferred to the mixer. With that, a combination of water and oil is mixed with flour forming a dough, which is rolled through a rolling machine. For the actual body of the noodle, dough sheets are stripped using a stripper. Following that, strips are rolled giving a disc-like body separately through a machine.\nAfter giving the disc shape, it is moved towards a heating machine where noodles are cooked with oil and then dried. Dried noodles are kept inside cups for further packaging with vegetables and spices. Moving on, it is labeled using a labeling machine where labels are already ready for use. Finally, the product is sealed and ready for consumption.",
+  "word_count": 172,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more detailed in its comparisons.",
+    "coherence": "The report is well-organized and easy to follow, but could benefit from more sophisticated linking words and phrases.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise and varied in its language.",
+    "grammar": "The report demonstrates good grammatical control, but there are some minor errors that could be improved."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

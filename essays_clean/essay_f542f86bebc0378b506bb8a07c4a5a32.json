@@ -1,0 +1,21 @@
+{
+  "id": "4fd48d56-36dd-4231-91df-8baad25a3cff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #773 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provided depicts the variation in average carbon dioxide emissions per capita in four countries: the UK, Sweden, Italy, and Portugal, from 1967 to 2007. The values are presented in metric tonnes.\nOverall, Italy and Portugal experienced an evident upward trend in their emissions, while the figure for the UK and Sweden showed a decline over the period. The United Kingdom consistently recorded the highest emissions throughout the entire period, surpassing the other three countries.\nInitially, the United Kingdom started as the highest, at nearly 11 metric tonnes in 1967. However, its emissions decreased over time, dropping to around 9 metric tonnes by 2007. Sweden witnessed a decreasing trend as well, with values starting around 9 metric tonnes, then it saw a rapid surge to slightly over 10 metric tonnes in 1977 before significantly falling to about 5 metric tonnes in 2007.\nIn contrast, Italy and Portugal exhibited an increasing trend from 1967 to 2007, with values starting just over 4 metric tonnes and 1 metric tonne respectively. After consistent year-on-year growth, Italy’s average CO2 emissions reached approximately 7.8 metric tonnes, and Portugal’s rose to 5.5 metric tonnes.",
+  "word_count": 190,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately identified and compared.",
+    "coherence": "The report is very well-organized and easy to follow. The information is presented logically and smoothly.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

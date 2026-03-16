@@ -1,0 +1,21 @@
+{
+  "id": "52303cee-bf7a-4b28-97e9-d14b8223712d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The figure illustrates the steps involved in production of milk and milk products.\nOverall, there are total 8 steps which lead to formation on milk and related products. The final product is then transported to the stores where it is sold.\nIntitially the cows are fed properly to ensure efficient and quality milk production followed by putting them through milking machine twice a day which results in collection of milk. The milk so formed is stored in the refrigeration storage. After that the milk is kept in the trucks having tankers and later it is later delivered to desiginated dairy.\nThe dairy than process the milk if they want another products of milk like cheese, cream and butter it not than the milk is pasteurized to kill the unwanted bacterias and is packed properly. Lastly, the milk and the byproducts are given to the supermarket or the local stores from where the coustomers can purchase milk.\nIn conclusion, the process begins by collecting cow milk and end with selling the processed milk at store.",
+  "word_count": 174,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of milk production and distribution, covering most of the main features. However, some steps are inaccurately described or omitted, such as the refrigeration storage and the production of cheese, cream, and butter. The conclusion could be more specific and tied back to the main features mentioned in the report.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive language use. The flow of ideas could be improved for better clarity and organization of information.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource. Additionally, there are some spelling errors ('Intitially', 'desiginated', 'bacterias', 'coustomers').",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are issues with subject-verb agreement, verb tense consistency, and word form errors. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

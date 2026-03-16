@@ -1,0 +1,16 @@
+{
+  "id": "2bf4385c-b63c-4a2b-9a93-4dd196676b96",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph and chart below give information on the average daily maximum and minimum temperature in degrees Celsius and the average number of days with rainfall each month for two Australian cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words",
+  "essay_text": "The chart illustrates monthly weather patterns in two Australian cities, including average maximum and minimum temperature and the number of rainfall days each month. \n Overall, average temperature in Brisbane is higher than Caberra, both of them recorded lowest in early Autumn. Rainfall in Brisbane fluctuated significantly between seasons, while this figure for Canberra remained relatively stable.\n In terms of temperature, Brisbane recorded an oscillation in the maximum temperature between 21 and 30 degrees, reaching a peak in February. Moreover, its monthly minimum temperature remained higher than 10 degrees, which is quite pleasant. In contrast, the weather in Canberra is quite harsh in which the daily maximum temperature fluctuated with a wider range, peaking at 27 degrees in winter and reaching a trough of 11 degrees in July. Notably, in coldest conditions, this figure decreased remarkably to nearly 0 degrees, which is significantly lower than Brisbane.  \n Mean while, in Brisbane, rainfall days were concentrated in the first half of the year, reaching a peak of 14 days in February and March, and then decreasing sharply to around 7 days during the period June - September before recovering. Conversely, the number of days with rainfall in Canberra is highest in the latter months, peaking at 10 days, while the former period witnessed lower rainfall days, which is half as many as that of Brisbane, about 7 days.",
+  "word_count": 225,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

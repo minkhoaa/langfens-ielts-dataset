@@ -1,0 +1,21 @@
+{
+  "id": "c7e17288-e788-4070-83ea-bb7a2e05ea8c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates how an Australian town collects rainwater to process in order to use as drinking water. Overall, rainwater collected from houses can be used for drinking after it has been processed by being filtered and then being treated with chemicals.\nInitially, the rain which falls on the rooftop is collected by the gutter and then runs down the pipe at the side of the house into the drain at the bottom. Each house collects rainwater in this way and the rainwater is then passed along underground drains to the water filter.\nThe rainwater passes through the water filter to remove any impurities. Once it has been filtered, it continues along the pipes to a storage tank. From this point, the water goes from storage to the water treatment. At this stage of the process, the water is treated with chemicals in order to make it fit for consumption. When the water is ready for drinking, it travels along pipes that lead back into the houses in the town where people can use the water for daily consumption.",
+  "word_count": 179,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the process of rainwater collection for drinking water in an Australian town. However, there are some inaccuracies and omissions in the description of the process.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical flow of information. However, there are some issues with paragraphing and some repetitive use of words.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in punctuation, verb tense consistency, and subject-verb agreement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

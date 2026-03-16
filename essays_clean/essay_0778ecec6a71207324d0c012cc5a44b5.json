@@ -1,0 +1,21 @@
+{
+  "id": "1976d896-7aaf-47d0-b322-2df0f1a2ae5a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The flow chart given illustrates the process of producing sugar from sugar cane.\nOverall, it is evident that there are 7 stages in the whole sugar producing process, beginning with planting cane and ending with drying and cooling step.\nFirstly, sugar canes have been grown for about 12 to 18 months. Following this, they can be harvested using two approaches. The first way is done manually by a farmer and another method is employing some machines to cut and pick up the canes to a container. At the next stage, the canes are crushed to produce juice. The liquid is then put through a limestone filter in the purifying stage to remove some impurities.\nAfter being heated inside an evaporator for a certain amount of time, the juice becomes syrup. Afterward, to be able to extract sugar crystals, the syrup is passed through a centrifuge. Finally, the sugar can be obtained by drying and cooling the crystals inside a huge bucket.",
+  "word_count": 161,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the manufacturing process are well summarized, covering all 7 stages. Some minor inaccuracies in the details, such as the method of harvesting, but the overall process is clearly explained.",
+    "coherence": "The report is logically organized with clear progression from one stage to the next. Paragraphing is well-managed, contributing to the overall coherence. Some minor cohesion issues with linking words could be improved.",
+    "lexical": "A wide range of vocabulary is used appropriately to describe the sugar making process. Some minor errors in word choice and collocations, but overall, the vocabulary is precise and varied.",
+    "grammar": "There is a good mix of sentence structures used throughout the report. Minor errors in verb tense consistency and prepositions are present. However, the majority of the grammar is accurate and contributes to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

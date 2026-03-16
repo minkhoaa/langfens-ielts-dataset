@@ -1,0 +1,21 @@
+{
+  "id": "cd602e93-0eb7-44a5-839b-cfcca79ed3ae",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11484 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Two tables present the sales figures of Fairtrade-labelled coffee and bananas in five different countries which are Switzerland, Belgium, Sweden, Denmark, and the United Kingdom. These tables show the sales in 1999 and 2004 in millions of euros.\nIt can be clearly seen that the sale of coffee in Switzerland was higher than earnings from any other country, at 3 million euros in 1999. The earnings from coffee in Switzerland doubled in 2004, starting from 3 million euros to 6 million euros. The sales of coffee in the UK also accounted for a significant number with 1.5 million euros. Surprisingly, the earnings remarkably jumped to 20 million euros in 5 years.\nIn addition, Switzerland not only showed the highest sales among other countries, but also good performance in the sales of bananas, at 15 million euros in 1999. The earnings then noticeably increased by approximately three times in 2004. Sweden presented poor sales performance in 1999 with only 1.8 million euros. There was a moderate reduction in the total sales by 0.8 million euros in 2004.\nTo conclude, Switzerland is the country that accounted for most sales of coffee and bananas, while Sweden showed an unsuccessful performance in terms of banana earnings.",
+  "word_count": 202,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it could be improved by including more specific comparisons between the countries and products.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

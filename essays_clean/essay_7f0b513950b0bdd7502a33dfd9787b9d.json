@@ -1,0 +1,21 @@
+{
+  "id": "1f07d8c6-20b6-4749-8f46-22b3ce778d7c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The first chart illustrates the exports of the top three pineapple-producing countries from 2009 to 2019. The second graph shows the breakdown of the cost per pineapple for a consumer in 2019.\nOverall, it can be seen that exports from countries A and C increased, while imports from country B fell dramatically. Regarding the breakdown of costs, distribution and retail occupied the greatest proportion.\nFirstly, the number of pineapples exported from country A rose considerably from roughly 1 to 10 million metric tons in 2019. In contrast, imports from country B declined sharply by approximately 2 million metric tons. Concerning country C, there was an export growth of about 0.3 MT.\nSecondly, the breakdown of costs mainly consisted of distribution and retail, which had 35%, followed by profit at 18% and taxes at 16%. The figures for international transport and import licenses were lower, at 12% and 10%, respectively. The remaining 9% was taken by export costs and producer, although producer was slightly greater by a percent.",
+  "word_count": 167,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts, but there are some inaccuracies in the data. The report also misses some key comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

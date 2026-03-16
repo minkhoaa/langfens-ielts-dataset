@@ -1,0 +1,21 @@
+{
+  "id": "11180a56-61d0-4f59-b02e-831d52786ae7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7569 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart compares various types of transportation use in European city in the years 1960, 1980 and 2000. Overall, the use of car among four modes of transport increased during the given period, while others fell down.\nIn 1960, the motor car was the least popular way of traveling with about 7% of population use. But it grew steady and strongly for the whole period and finally reached roughly 37% of the users by 2000.\nOver the same time, the popularity of walking, which was the most common method of traveling to and from work, with 35% of population in 1960, decreased to roughly 8% in 2000. Bicycle use also fell down from its 27% in 1960 to just 7% at the end.\nBus, on the other hand, jumped in use in 1980 with the percentage of around 27, but then fell down, reaching in 2000 almost the same number of use as in 1960 (23%)",
+  "word_count": 158,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the bar chart and makes relevant comparisons. However, there are some inaccuracies in the data presented, such as the percentages of car and bus usage in 1960 and 1980.",
+    "coherence": "The report is generally well-organized with clear paragraphing. The ideas are logically presented, but there are some issues with coherence and cohesion, such as inaccurate data comparisons and inconsistencies.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence construction is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2a1b00b8-b42b-4cbe-9d69-04b496b4c21e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7679 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of three groups of people\nconsuming the recommended daily amount of fruit and vegetables in the UK in three years 2002, 2006, and 2010.\nIn general, there was a noticeable increase in the consumption of fruit and vegetable by three sections of population. Notably, the figure for women was higher than for any other category throughout the period shown.\nAnalyzing the information in greater detail, in 2002, about 25% of women in the UK had the suggested diet, compared to approximately 22% of men, and 11% of children. Over the subsequent 4 years, the UK saw a significant climb in the daily consumption of fruit and vegetables by women, to 32% in 2006. Additionally, men and children followed similar trends, with the figures eventually increasing to roundly 28% and 16%, respectively.\nRegarding the other type of sections, the percentage of women having the suggested diet declined slightly over the next 4 years, reaching 27% in 2010. Finally, the figures for men and children fall gradually to about 24% and 14%, respectively, in the final year.",
+  "word_count": 181,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by explicitly stating the overall trend in the final paragraph.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs.",
+    "lexical": "The report uses a good range of vocabulary, but could be further enhanced by using more precise and sophisticated language.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

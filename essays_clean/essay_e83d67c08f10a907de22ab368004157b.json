@@ -1,0 +1,21 @@
+{
+  "id": "44644dd6-23d3-4ea7-93c1-80da30502d3d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph provided shows the relationship between age and crime, and the pie chart illustrates the proportions of crime types in the last year in the UK.\nFirst of all, there were no crimes before the age of eight, and the crime rate started to increase slightly until the age of 12. After these slight changes, a dramatic rise happened and the crime rate reached around 8 percent. This increase was followed by a significant drop in the number of criminals between the ages of 20 and 28.\nAccording to the pie chart, the most common type of crime was violent crime, with a proportion of 46 percent, while the least common was 9 percent, and it was the puplic order crime. The property and drug crimes were approximately the same with a difference of 1 percent, while the property proportion had the second highest crime rate of 23 percent.\nFinally, It is clear that people in their twenties had the highest rate of crime in comparison to other ages. The dominant crime type was violent crime.",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be improved by including more specific details about the trends in the line graph.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be improved by using more precise and sophisticated language.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

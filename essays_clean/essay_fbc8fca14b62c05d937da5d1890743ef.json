@@ -1,0 +1,21 @@
+{
+  "id": "42dc3769-db9e-4f9b-8e23-98e9a8946a80",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram highlights the process by which how bottled and canned carbonated drinks are manufactured.\nIn general, what remarkably stands out from the process is that this consists of five stages, which begins with water cleaning although it ends with distributing the final products to the market.\nAt the first stage in the process of bottled and canned carbonated drinks production, raw water is filtered before it mixed with water softener and chemicals. After pumping to the electric heaters, the water is pumped through the cooling pipe in order to mix with carbon dioxide.\nAt the following stage, carbonated water is flowed to the mixing tank through a pipe so as to add syrup, flavour, and colour. The next step involves filtering and filling the bottles and cans. At the final stage of the bottled and canned carbonated drinks manufacture, the final products are packed in boxes and distribute to the markets.",
+  "word_count": 152,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some key details and comparisons. For example, it doesn't mention the specific purpose of the water softener or the chemicals used in the first stage. It also doesn't compare the different stages in terms of their importance or complexity.",
+    "coherence": "The report is generally coherent, but there are some awkward sentence structures and transitions that make it difficult to follow at times. The use of passive voice in some sentences also makes the report sound less natural.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not quite accurate or appropriate. For example, 'remarkably stands out' is a bit too informal for an academic report. The report also uses some repetition of words and phrases, which could be improved.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, prepositions, and articles. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

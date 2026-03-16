@@ -1,0 +1,21 @@
+{
+  "id": "242d6416-e269-4586-b1df-5607b70ad47d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The charts show how energy is used in an average Australian household and the greenhouse gas emissions resulting from this energy use.\nOverall, heating accounts for the largest proportion of energy use, while water heating contributes the most to greenhouse gas emissions. Interestingly, other appliances use significantly less energy but produce a considerable amount of emissions.\nIn terms of energy use, heating is the biggest category, making up 42% of the total, followed by water heating at 30%. Other appliances account for 15%, while refrigeration and lighting contribute 7% and 4%, respectively. Cooling uses the least energy, with only 2%.\nTurning to greenhouse gas emissions, water heating has the highest share, producing 32% of the total. Other appliances are the second largest contributor, at 28%, despite using less energy. Heating, which consumes the most energy, is responsible for only 15% of emissions. Refrigeration produces 14%, while lighting and cooling account for 8% and 3%, respectively.",
+  "word_count": 155,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main features and comparisons between energy use and greenhouse gas emissions. All key information is accurately presented.",
+    "coherence": "The report flows smoothly and logically. The use of cohesive devices is seamless and enhances the clarity of the message.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2cf6c21b-cfc2-4144-8904-9f0ae57950a2",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinion?",
+  "essay_text": "The diven diagrams illustrate the home designs according to climate.\r\n\r\n \r\n\r\nIt is apparent that  houses are in a cool climate have  different kind of roof and materials than those in a warm climate. Moreover, the number of windows  and their design also differ from each other.\r\n\r\nRegarding the homes in a colder place, they have a high-angled roof to allow sunlight enter to the house through the window; whereas, in the warm climate, homes are designed with a peak angle in the middle and some extra roof on each side of a house to render the shade. Furthermore, the building materials and insulation are used in the houses of cool climate to keep it warm; however, external insulation and reflective materials are for a warm climate to keep heat out.\r\n\r\nFinally, the cool climate house has only one window which faces the direction of the sun, while the warm climate house has windows on two sides that are shaded away from the sun. By  opening the window at night, the stored heat can be removed by the ventilation process.",
+  "word_count": 179,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt. It describes a diagram instead of giving an opinion on AI. This is a fundamental failure. Score: <4.5 (likely 2 or 3).",
+    "lexical": "\"high-angled roof\", \"render the shade\", \"insulation\", \"reflective materials\", \"ventilation process\". Some attempt at specific vocabulary, but errors like \"diven\" (driven/diagrams?), \"different kind of roof\" (pluralization issues)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinion?\"\n    *   **Essay Content:** The user has provided an essay that describes \"home designs according to climate\" (likely based on a diagram/graph, Task 1).\n    *   **Mismatch:** The prompt asks for an opinion essay on AI and robots (Task 2), but the essay is a description of house designs (Task 1).\n    *   **Implication:**",
+  "_original_topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinion?\n\nThe diven diagrams illustrate the home designs according to climate.\r\n\r\n \r\n\r\nIt is apparent that  houses are in a cool climate have  different kind of roof and materials than those in a warm climate. Moreover, the number of windows  and their design also differ from each other.\r\n\r\nRegarding the homes in a colder place, they have a high-angled roof to allow sunlight enter to the house through the window; whereas, in the warm climate, homes are designed with a peak angle in the middle and some extra roof on each side of a house to render the shade. Furthermore, the building materials and insulation are used in the houses of cool climate to keep it warm; however, external insulation and reflective materials are for a warm climate to keep heat out.\r\n\r\nFinally, the cool climate house has only one window which faces the direction of the sun, while the warm climate house has windows on two sides that are shaded away from the sun. By  opening the window at night, the stored heat can be removed by the ventilation process."
+}

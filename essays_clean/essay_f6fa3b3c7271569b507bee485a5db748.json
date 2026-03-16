@@ -1,0 +1,21 @@
+{
+  "id": "7bef9e1c-3914-4020-be99-c5d2f96d7c10",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The pie chart demonstartes the despenses and revenues of an American children’s charity in 2016.\nOverall, the amount of money the charity receives in a year is slightly more than the amount they spent. The highest proportion among various income sources is the food donations. The cost of the program services is where the most of the money is expended.\nIn 2016, the charity has found 53,561,580 dollars at total. With a rate of .6, the most of this money is in form of donated foods, followed by the contributions of the community (.4) and the money received from the program(%2.2). Other sources of incomes comes from investments, government or other, are negligibly low (lower than %0.5). The money from these sources is used for 3 main purposes. With a propotion of .8, the program services costs dominate other expenses. The rest is spent on fundraising and management.\nIt is seen that the yearly income is higher than the expenses in 2016. At the end of the year, the charity closes up their budget with around + 340K dollars.",
+  "word_count": 179,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the revenue sources and expenditures of a children's charity in the USA in 2016. However, there are some inaccuracies in the specific figures and a lack of comparison between the revenue and expenditure. The report should focus more on the main features and make relevant comparisons as per the task requirements.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some awkward sentence structures. The overall organization of the report could be improved for better coherence and cohesion.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and some awkward word choices. The report would benefit from more precise and accurate use of vocabulary.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are numerous grammatical errors and inaccuracies. Punctuation and sentence structures need improvement for better accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

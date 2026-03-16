@@ -1,0 +1,21 @@
+{
+  "id": "f24d06bc-7b72-4835-8b9c-518acae20ae5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9781 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the annual number of British immigrants from 2004 to 2007 in 5 chosen countries.\nOverall, it is observable that Australia was the most popular destination among the examined countries. Another noteworthy information is that in 2007 the amount of people migrating to any of the countries was less, compared to the year before.\nStarting with the crowd-favorite, Australia was preferred by a bit over 40000 Brits at the start of the period. This amount stayed more or less constant throughout the years, except for 2006, when it surpassed the 50000 mark. As for New Zealand and Spain, both of these countries experienced a slow decrease in the quantity of UK residents moving there overtime.\nAccording to the chart, in the USA and France the emigration was fluctuating quite a bit during the period in question. The USA’s population was increased around 21000 by British people in 2004 and 2006, whereas these numbers were lower in 2005 and 2007. Similarly, the quantities in France were quickly changing as well. Nevertheless, it peaked in 2005 with over 50000 Brits choosing the French country.",
+  "word_count": 185,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data presented in the chart, mentioning the countries and the trend of emigration. However, there are some inaccuracies and omissions in the specific numbers and trends for each country over the years.",
+    "coherence": "The report is mostly coherent and follows a logical structure. However, there are some issues with cohesion, as some ideas are not consistently developed or connected. Additionally, the report would benefit from more varied linking devices to improve overall cohesion.",
+    "lexical": "The report demonstrates an attempt at using a range of vocabulary, but there are inaccuracies and repetitions present. More precise and varied word choices could enhance the lexical resource score.",
+    "grammar": "There is evidence of a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, prepositions, and word forms that affect the overall grammatical accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c2d75567-3297-44c4-8763-7574558b9c9c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10256 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presented encapsulates the varying modes of communication employed by teenagers aged 12 to 19 in a particular U.S. state from November 2006 to September 2009.\nA discernible shift in communication preferences is evident, marked by a notable increase in text messaging usage and a corresponding decline in more traditional forms of interaction.\nIn November 2006, the predominant mode of communication among teenagers was via cell phone calls, accounting for approximately 50% of interactions, followed closely by face-to-face conversations at around 45%. Text messaging initially constituted about 18%, while email usage stood at 35%. However, by February 2008, the landscape of communication had transformed significantly; text messaging surged to approximately 36%, overtaking face-to-face interactions, which had declined to 33%. By September 2009, the trend had shifted precariously, with texting rising dramatically to around 55%, thereby establishing itself as the favoured communication method among teenagers within this timeframe.\nConversely, the percentage of communication conducted via cell phone calls exhibited a general decline, decreasing to roughly 35% by September 2009. Face-to-face interactions similarly followed this downward trajectory, ending at approximately 30%. Email communication, which initially appeared to have a robust foothold at 35% in November 2006, displayed a gradual decline throughout the period, culminating in an anemic 10% by the final data point. This illustrates a clear trend where traditional communication methods have increasingly been supplanted by digital alternatives, particularly texting, as the preferred choice for teenagers.",
+  "word_count": 237,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses all parts of the task. It provides a clear and accurate summary of the main features of the graph and makes relevant comparisons between different communication methods over time.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The ideas flow logically, and the use of cohesive devices is seamless and sophisticated.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately. The lexical choices enhance the clarity and precision of the report.",
+    "grammar": "The report uses a wide range of grammatical structures with complete accuracy and fluency. The grammar is impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

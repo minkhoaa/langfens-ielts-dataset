@@ -1,0 +1,21 @@
+{
+  "id": "3d7561e5-6e1e-4a90-aaa2-ebcd4f32f2b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1107 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of audiences using Radio and Television in the UK between October and December in the year 1992.\nOverall, it can be seen in the chart that Television had more viewers at night time while radio had less audiences in the same time. Whereas both television and radio experienced the same amount of audiences early in the morning.\nThe data reveals that the percentage of audience in television at 1 am was slightly over 5%, and then there was a minimal drop to about 3% after 1am. After that the number of TV audiences remained steady until 11am, before it rose marginally to 15% at 1pm. Additionally, it continued to grow until it reached its highest point at around 45% at 9pm, but a sudden drop of 15% was seen at 11pm.\nOn the other hand, From 1 am to 5am, the proportion of radio’s listeners remained consistent at under 5%, and the followed by a sharp incline of 25%. Following that a gradual decrease of radio audiences was observed, dipping to approximately under 5% at 11pm.",
+  "word_count": 182,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the data presented in the line graph regarding radio and television audiences in the UK from October to December 1992. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of ideas, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence structure is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

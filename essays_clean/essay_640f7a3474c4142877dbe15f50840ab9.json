@@ -1,0 +1,21 @@
+{
+  "id": "6c8b29ee-7fea-41c5-bb8b-bafd88c169cf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The picture demonstrates the life span of a monarch butterfly.\nOverall, the reproduction of the monarch butterfly includes four phases: egg, larva, pupa, and adult, commencing with eggs being laid on milkweed plants and culminating with mating and egg-laying.\nFirst, the female butterfly lays its eggs on milkweed leaves, seemingly to keep danger at bay. It takes approximately 14 days for the eggs to hatch into larvae, also known as caterpillars. The caterpillar then feeds on the milkweed leaves to grow, and when ready to pupate, it attaches itself to the side of a leaf and hangs upside-down before covering its body in a type of temporary shell called a chrysalis.\nAfter about 10 days, the chrysalis splits open, and the adult butterfly finally emerges. With the capability of flight, it migrates south, living there for about 6 months. When returning north, it finds a partner to mate, and then the whole process begins again.",
+  "word_count": 155,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the life cycle, including the four stages and their durations. It also makes relevant comparisons, such as the duration of each stage and the migration patterns of the adult butterfly. The report could be improved by including more specific details about the caterpillar's growth and the adult butterfly's mating behavior.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices, such as transition words and phrases, helps to connect the ideas smoothly. The report could be improved by using more sophisticated sentence structures and by varying the length of sentences.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, such as 'culminating' and 'chrysalis'. The vocabulary is used accurately and appropriately, and the report demonstrates a good command of lexical features. The report could be improved by using even more precise and varied vocabulary.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, including complex sentences and a variety of tenses. The grammar is accurate and error-free, and the punctuation is used correctly and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

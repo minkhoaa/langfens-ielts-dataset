@@ -1,0 +1,21 @@
+{
+  "id": "1d7add75-262e-4605-883d-365c5450d358",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1130 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts illustrate the employment percentages of men and women aged 60 to 64 in four countries, specifically Belgium, the USA, Japan, and Australia, during the years 1970 and 2000.\nThroughout the observed period, male employment rates displayed a notable increase in all four nations, while female employment rates exhibited significant variation across these countries.\nIn terms of male employment, Belgium experienced the most substantial growth, with an increase from 19% in 1970 to an impressive 79% in 2000, marking a rise of 60 percentage points. Japan followed closely, with employment rates for men rising from 74% to 85% over the same duration. The USA saw a moderate increase from 55% to 73%, whereas Australia recorded an ascent from 47% to 76%. This progression underlines a general trend of enhanced male participation in the workforce as the century turned.\nConversely, the employment trends for women aged 60 to 64 reveal a less uniform pattern. Belgium and Japan noted an increase in female employment, climbing from 7% to 36% in Belgium and from 43% to 40% in Japan, indicating a complex scenario where Japan’s growth stagnated. In stark contrast, female employment in the USA slightly rose from 36% to 39%, while Australia only saw a minimal increase from 16% to 18%. This analysis underscores that, despite some countries observing an upward trend in female employment, overall rates remained considerably lower than their male counterparts in both years.",
+  "word_count": 237,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the data. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

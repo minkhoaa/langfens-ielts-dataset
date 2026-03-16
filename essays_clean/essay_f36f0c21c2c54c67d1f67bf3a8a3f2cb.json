@@ -1,0 +1,21 @@
+{
+  "id": "1e028439-5b9d-44b7-9400-e97e5a6680f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9675 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provide information on underground railway systems located in six major cities: London, Parid, Tokyo, Washington DC, Kyoto and Los Angeles. The data are date opened, route’s length in kilometres and annual number of passengers in millions.\nOverall, it is evident that the newer the subway system, the shorter its track is. Moreover, the three oldest MST have the most users yearly, while the others have significantly less passengers.\nLooking at the data, the oldest railway system – being opened in 1863 – is found in London with a 394 kilometres-long route. In contrast, the latest one, which was built in Los Angeles in 2001, only spans for 28 kilometres.\nRegarding the annual passengers count, Tokyo’s, Paris’s and London’s are the three most used subway with 1928, 1191 and 775 million users every year consecutively. In comparison, the number of users of subways built in Washington DC, Kyoto and Los Angeles are only 144, 45 and 50 million people sequentially, which are more than 10 times less.",
+  "word_count": 168,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be more detailed in its analysis. For example, it could mention the relationship between the length of the route and the number of passengers.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of commas and conjunctions could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. The student should focus on improving their accuracy in areas such as subject-verb agreement, article usage, and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

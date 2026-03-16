@@ -1,0 +1,21 @@
+{
+  "id": "61b2fe0e-914c-48c5-a119-178ae42e29fc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6260 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates a survey on the range of population in Iceland by age from 1990 to 2020. The measurement was conducted in percentage. Overall, it is evident from the chart that the number for age group of 25-54 years was the most dominant among other age categories.\nIn detail, the population of 25-54 year olds far exceeded those of other four age categories, at just above 30% in 1990. In the following twenty years, there was a slight increase, and the figure reached the peak of almost 50% in the final period.\nIn the opposite comparison, the population of 0-14 year olds was experiencing a gradual decline. It stood at approximately 25% in 1990, falling slowly in the next twenty years, and then ending at just below 20% in 2010. Similarly, the pattern for 15-24 year olds was witnessing a sharp drop. Starting from just above 20% in 1990, the figure decreased sharply in the following thirty years, accounting for the lowest percentage than other age groups, at just under 10%.\nThe pattern for 65 above and 55-64 year olds was closely similar, with both accounting for 12% in 1990, then standing in the range of 10-14% at the end of the period.\nIt can be understood that there was an upward trend for the population of 25-54 year olds over the time frame, whereas the age group of 0-14 ywars and 15-24 years displayed a downward pattern over the same period. As for the age group of 65 above and 55-64, the pattern provided exhibited a stagnant change from 1990 to 2020.",
+  "word_count": 265,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the graph and highlighting the main trends. However, some minor inaccuracies and omissions are present, such as the incorrect statement that the population of 15-24 year olds witnessed a sharp drop.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and a few sentences are a bit wordy.",
+    "lexical": "The report demonstrates a good range of vocabulary, but some word choices are not entirely accurate (e.g., 'ywars' instead of 'years'). Additionally, some phrases are a bit repetitive or clichéd (e.g., 'it can be understood that').",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar is generally accurate. However, there are a few minor errors, such as subject-verb agreement issues and incorrect use of articles."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

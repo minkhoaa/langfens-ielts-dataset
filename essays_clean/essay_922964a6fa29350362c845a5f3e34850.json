@@ -1,0 +1,21 @@
+{
+  "id": "0b71eea6-370a-4e57-ba85-1d1a53e2a666",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The maps illustrate the process of rainfall which happen in natural forest and city areas.\nOverall, the water flow in urban region is faster than that in the forest due to the difference in soil structure. Another striking feature is that in nature, the water evaporation and transpiration are stronger than that in urban areas.\nWith regards to forested nature, when precipitation happens, water will infiltrate to baseflow through two layers, which are topsoil and subsoil. In contrast, this infiltration process is limited in urban city due to the differences in soil thickness, leading to the decrease in baseflow. Furthermore, there are no trees in the city center which results in the increase of runoff, causing the erosion, whereas trees in the forest play a significant role in slow down the runoff process and prevent soils from the erosion.\nLast but not least, it is clear that the evaporation and transpiration in nature take places in a higher level, compared to these process in city which are reduced.",
+  "word_count": 168,
+  "band_overall": 5.5,
+  "band_task_response": 5.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the water cycle in forested and urban areas are adequately summarized. However, the comparison between the two settings could be more detailed and specific.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. Some improvements could be made in linking ideas more effectively within and between sentences.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the water cycle and urban vs. forest settings could enhance the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. Some grammatical errors and awkward phrasings are noticeable. More attention to sentence structure and grammar accuracy would improve the overall quality."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

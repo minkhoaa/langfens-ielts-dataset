@@ -1,0 +1,21 @@
+{
+  "id": "db54e3bb-0c78-4981-a238-2bd89029f4a1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The plans below show the layout of a university's sport centre now, and how it will look after redevelopment.",
+  "essay_text": "Cambridge 13/Test 4/Task 1/ Map\nThe maps provided depict the current layout of a particular universityʼs sports centre and its proposed future transformation. Broadly, the sports centre is set to undergo a metamorphosis, particularly, expanding in size and enhancing its recreational amenities.\nPresently, the facility features two outdoor courts located in the west and east sections. A central 25m pool is positioned between a changing room and a seating area, with a gym situated above the pool, perpendicular to the reception.\nIn accordance with planned developments, the sports centre will experience considerable changes while retaining its core structures — the 25-meter pool, changing room, and seating area. Not only will the outdoor courts be wiped out, but their spaces will also be integrated into the main building. The northeastern section will house two new dance studios, accompanied by an additional changing room directly below. Upon entering the facility, visitors will encounter a cafe on the right and sports market on the left. In addition to this, a leisure pool will be made available for the public, positioned adjacent to the main pool, with another changing room situated beneath it. Concurrent with these developments, the gym will be doubled in size.",
+  "word_count": 200,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key changes, but misses some details about the future layout. For example, it doesn't mention the sports hall or the location of the sports shop.",
+    "coherence": "The report is well-organized and easy to follow. The use of cohesive devices is generally effective, but there are a few instances where the flow could be smoother.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

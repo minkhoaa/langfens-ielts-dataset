@@ -1,0 +1,21 @@
+{
+  "id": "4bb9c998-f933-4671-b08b-093d6867db6e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given process diagram illustrates the whole process to paper recycling step by step.\nOverall, it is evident that total four step involve in this process, which is commence with collecting used paper and culminate at getting ready recycled papers.\nTo begin with making pulp, in which used paper are dipped in water and other chemicals, followed by filtering. Afterwards, filtered pulp used to clean with the water and soap. There is air pump attached to container, which help in cleaning filtered pulp and remove ink through separate small pipe.\nFurther, clean pulp go for recycling through pipe in larger container which have heated rollers. In the four stage, recycling take place when clean pulp go through two heated rollers one by one to give it a proper shape for further use. During this process, water used to get eliminate through larger pipe below the rollers. Finally, recycled paper are ready to use.",
+  "word_count": 153,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of the paper recycling process. Minor details could be more precisely conveyed for a higher score.",
+    "coherence": "The report is generally easy to follow, but the flow could be improved with more sophisticated linking words and sentence structures. Grammar errors impact the overall coherence.",
+    "lexical": "The vocabulary used is adequate, but more precise and varied language would enhance the report. Some word choices are slightly inaccurate.",
+    "grammar": "While the report attempts to use a range of grammatical structures, there are numerous errors that affect clarity and accuracy. Improved grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1e2229a2-fa9b-4828-a2bf-00542d6d6168",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the relevance between age and crime and the pie chart illustrates different forms of crime which both give information about last year in the UK. The numbers on the pie chart are in percent and the numbers on the line graph are in tens of thousands.\nOverall, on the line graph, a tendency to crime starts at an early age, and after its peak, it decreases. The majority of the percentage on the pie chart comes from violent crimes.\nOn the line graph, the crime rate starts at an early age which peaks at 20 years old and then there is a considerable decrease afterwards. On the pie chart, the majority of percentages comes from violent crime with 46%. Levels of property crime and drug crime are very similar to each other at 23% and 22% respectively. Public order crime has lowest percentage among other crime forms.",
+  "word_count": 151,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features of both the line graph and pie chart are adequately summarized. However, there are some minor inaccuracies and repetitions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with repetition and lack of paragraphing.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

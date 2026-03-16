@@ -1,0 +1,21 @@
+{
+  "id": "4d672dcb-8b20-4412-a3da-cde9d09bbd37",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12685 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart displayed below shows the change in three various domains of criminal activities in Manchester city center between 2003 and 2012.\nOverall, The number of cases registered for burglary dropped significantly over the years. Whereas crimes such as car thefts and robbery remained nearly constant in their respective statistic with minor surges.\nBurglary experienced a small increase from 3500 to about 3800 cases for the year 2004. The following years consisted of a dramatic recline and dropped to almost a 1000 cases. This data remained at a constant of about 1500 between 2009 and 2012.\nCar Thefts persisted in figure of around 2000 – 2300 for the years illustrated till 2009. This data showed a fluctuation to approximately 2800 criminal cases registered against Automobile Thefts in 2012. Robbery cases remained stable at numbers between 500 for most years. However, this crime reported to an almost double the cases in the year 2005 and then receded back to the steady number of about 500 for the following years.",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the chart. However, there are some inaccuracies in the data interpretation, particularly regarding the specific figures for car theft and robbery.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some sentences could be more concise and the paragraphing could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "There are a few grammatical errors in the report, particularly in the use of articles and verb tenses."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

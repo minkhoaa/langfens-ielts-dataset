@@ -1,0 +1,21 @@
+{
+  "id": "7fc10fcd-85ba-4db4-8275-a9395e147221",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The Pie charts compare the population of three different age groups in Yemen and Italy in 2000 and also give projections for 2050.\nOverall, from 2000 to 2050, the younger population in Yemen is predicted to drop significantly whereas the adult population who are pelow 60 is expected to increase. On the contrary, the adult population in Italy is estimated to drop substantially but the older population is set to be increased\nIn 2000, the younger group of Yemen covered just over half the population in Yemen but it was only just around 14% in ltaly. However, the adult population was significant in both the countries with around 46% and 61% in Yemen and Italy, respectively. The elder group was the least in Yemen with below 4% but in ltaly, it was approximately a quarter of the population.\nIn 2050, the adult population in Yemen and Italy is predicted to be the largest of the three age groups with over 57% and 46%, respectively However, the younger population of Yemen is set to increase more when\ncompared to the same group in Italy. On the contrary, the elderly population in Italy is predicted to cover around 42% and only around 5% in Yemen .",
+  "word_count": 204,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but misses some key details and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors that detract from the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

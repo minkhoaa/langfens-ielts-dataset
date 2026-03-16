@@ -1,0 +1,21 @@
+{
+  "id": "75f73dd0-8abe-4207-8f67-d6b8145dd882",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10377 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart depicts the proportion of travelers who spent their leisure time in various destinations within Scotland, specifically entertainment attractions, over a period of 30 years.\nOverall, while the percentage of travelers who took vacations to Castle and Zoo increased, the opposite trend was true for Aquarium and Festival destinations. Also, the figure for Aquarium hit the lowest point during the period.\nIn 1980, started at roughly 22%, the fraction of tourists who selected the Castle as their holiday destination was twice the figure for Zoo, at only 10%. Subsequently, there was a significant surge in Castle visitations by 23% to become the highest point in 1995 before witnessed a drop to 35% in 2000, in comparison to Zoo, which fluctuated and returned to its initial rate of 10% in 2000. Over the following decade, the proportion of Zoo visitors increased dramatically to 20%, whereas Castle destination lost appeal, gradually declining to just above 30%.\nOn the other hand, with 30% of Scotland tourists who chose Festival, clearly it was the most attractive place in 1980, compared to 20% for Aquarium. Over the next 5 year, the figure for Aquarium reached a peak of 35% in 1985 before decreasing back to 20% five years later and continued to decrease significantly to just below 10% in 2010. Meanwhile, the proportion of Festival travelers gradual decrease throughou the period, ending just below 20%.",
+  "word_count": 232,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the trends shown in the graph but lacks specific details about the attractions mentioned in the description. Some inaccuracies in data interpretation are present.",
+    "coherence": "The report has some coherence and cohesion issues due to inconsistencies in presenting the data. The organization of ideas could be improved for better clarity.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are noticeable. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a range of sentence structures is attempted, there are errors in grammar, punctuation, and word usage throughout the report. More attention to accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

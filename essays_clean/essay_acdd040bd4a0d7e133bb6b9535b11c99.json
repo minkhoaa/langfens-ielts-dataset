@@ -1,0 +1,21 @@
+{
+  "id": "8e308a40-06dd-4066-be6d-0205bc1261d0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The maps below shows university sports courts in 1990 and now. Summarise the information by selecting and reporting the main features, and make comparisons whereT",
+  "essay_text": "The provided map illustrates the changes that have taken place in university sports courts from 1990 to the present day. Overall, significant changes between the two phases can be seen, with the biggest change being the conversion of the parking lot and the park into tennis courts and basketball courts, respectively, and the addition of a new sports center.\nIn 1990, on the left side of the map was a park with lots of greenery and a parking lot. Years later, however, the park was demolished to make way for a new basketball court, while the original two tennis courts located in the lower right of the map have doubled in size and replaced the parking lot. Furthermore, these courts are now separate from other facilities.\nOn the other side of the map, the cafe and reception desk remain the same as they were in the new building. While the outdoor pool has been transformed into an indoor one, the dressing room next to the front desk has also been relocated and expanded. At the same time, a large fitness center was built on the site of the old tennis court.",
+  "word_count": 191,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main changes, but could be more specific about the location of the new fitness center and the expansion of the changing room.",
+    "coherence": "The report is well-organized and easy to follow. The use of linking words and phrases helps to create a smooth flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its descriptions.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

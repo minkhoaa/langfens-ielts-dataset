@@ -1,0 +1,21 @@
+{
+  "id": "7aac4ca1-6629-4db1-8bad-4eb8d085e4e4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5598 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph presents fluctuations in U.S. government research funding from 1980 to 2008 across various sectors.\nOverall, Health research consistently garnered the most financial backing, while General Science received the least support over the examined period.\nFrom 1980 to 2008, spending on Health research demonstrated a general upward trend, starting at approximately $8 billion and peaking at $22 billion in 2004 before a slight decline to $18 billion by 2008. General Science, in contrast, began with a modest $2.5 billion, saw a gradual increase to $5 billion by the end of the period, illustrating minimal growth compared to Health.\nRegarding other sectors, Space and Energy research showed varied trends. Space funding started at $6 billion, underwent minor fluctuations, and reached $9 billion by 2008. Energy research funding was more erratic, peaking at $8 billion in 1996 but generally maintaining a lower profile with figures around $5 billion. Meanwhile, funding for Other areas witnessed a decrease from $7.5 billion in 1980 to a low of $5 billion in 2008.",
+  "word_count": 168,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. It accurately describes the trends in spending for each category and provides specific data points to support its claims. However, there are some minor inaccuracies in the data, such as the starting point for Health research spending and the peak for Energy research funding. These inaccuracies are minor and do not detract significantly from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the paragraphs are well-structured and flow smoothly together. The use of cohesive devices, such as transition words and phrases, helps to create a clear and coherent message.",
+    "lexical": "The report demonstrates a good range of vocabulary, using words such as 'fluctuations,' 'garnered,' and 'erratic' appropriately. However, there are a few instances where the vocabulary could be more precise or sophisticated. For example, the phrase 'underwent minor fluctuations' could be replaced with a more specific term, such as 'experienced slight variations.'",
+    "grammar": "The report is grammatically accurate and uses a wide range of grammatical structures. The sentences are well-constructed and varied in length and complexity. The punctuation is also accurate and appropriate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

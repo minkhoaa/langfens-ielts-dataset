@@ -1,0 +1,21 @@
+{
+  "id": "443b3275-dde7-4d4d-9057-0616db4f652b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10855 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the percentage of people in three countries who used the Internet between 1999 and 2009.\nIt is clear that the proportion of the population who used the Internet increased in each country over the period shown. Canada experienced the fastest growth in Internet usage, whereas Mexico remained the country with the lowest proportion of people who accessed the Internet.\nIn 1999, the proportion of people using the Internet in the USA stood at about 20%. By contrast, the figures for Canada and Mexico were significantly lower, at around 10% and 5% respectively. However, in the year 2002, Canada overtook the USA in terms of the proportion of its citizens who went online.\nIn 2005, Internet usage in both the USA and Canada rose to around 70% of the population, while the figure for Mexico reached just over 25%. Four years later, in 2009, the percentage of Internet users was considerably higher in Canada than in the other two countries. In that year, almost 100% of Canadians used the Internet, compared to about 80% of Americans and only 40% of Mexicans.",
+  "word_count": 184,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph, but there are some inaccuracies in the data. The report should be more precise in its description of the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

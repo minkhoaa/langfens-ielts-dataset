@@ -1,0 +1,21 @@
+{
+  "id": "451e3232-fd92-4a8b-8613-db28d4573463",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2808 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents data on the underground railway systems in six major cities, highlighting the year each system opened, the total kilometers of route, and the number of passengers per year (in millions).\nThe oldest system is in London, which opened in 1863. It has the longest route, covering 394 kilometers, and serves 775 million passengers annually. In contrast, the Los Angeles system, which opened in 2001, has the shortest route of 28 kilometers and the lowest passenger count at 50 million.\nTokyo’s underground, which started in 1927, handles the most passengers, with 1928 million annually, despite its route being only 155 kilometers long. Paris, which opened its system in 1900, serves 1191 million passengers over 199 kilometers of track.\nWashington, D.C.’s system opened in 1976, covering 126 kilometers and serving 144 million passengers. Kyoto, with its system inaugurated in 1981, has the shortest route (11 kilometers) and serves 45 million passengers annually.\nOverall, there is a notable variation in the age, size, and usage of these underground systems, with newer systems tending to have shorter routes and fewer passengers, while older systems like those in Tokyo and Paris handle significantly higher passenger volumes.",
+  "word_count": 194,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key information is accurately presented and discussed.",
+    "coherence": "The report is very well-organized and easy to follow. Paragraphing is clear and logical.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

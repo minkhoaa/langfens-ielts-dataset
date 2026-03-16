@@ -1,0 +1,21 @@
+{
+  "id": "896f81fd-2ae6-492a-8e53-1e2af30171eb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8677 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the annual GDP growth rates of three countries—Tunisia, Japan, and Ecuador—between 2007 and 2010.\nOverall, Tunisia experienced a gradual decline in its GDP growth over the four years, while Ecuador showed significant fluctuations. Japan, on the other hand, consistently had the lowest growth rates but demonstrated slight improvements toward the end of the period.\nIn 2007, Tunisia recorded the highest GDP growth, reaching approximately 6%, followed by Ecuador with about 3%, and Japan with the lowest figure, slightly under 2%. The following year, GDP growth in Tunisia decreased marginally to 5%, while Ecuador’s growth dropped slightly to around 2%. Japan’s GDP growth remained relatively stable, still below 2%.\nIn 2009, Ecuador experienced a sharp increase, reaching over 6%, becoming the leading country in GDP growth that year. In contrast, Tunisia’s growth declined further to 4%, while Japan’s growth remained the lowest, at just over 1%. By 2010, Ecuador maintained its high growth rate, slightly exceeding 6%, while Tunisia’s GDP remained steady at around 4%. Japan showed minimal improvement, but its growth stayed below 2%, making it the country with the lowest GDP growth throughout the period.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and addresses all parts of the task. However, there are some minor inaccuracies in the data interpretation, which prevent a higher score.",
+    "coherence": "The report is coherent and well-organized, with clear paragraphing and smooth transitions between ideas. The overall message is easy to follow.",
+    "lexical": "The report uses a range of appropriate vocabulary, but there is room for more precise and sophisticated word choices in some instances.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and error-free, demonstrating a wide range of grammatical structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

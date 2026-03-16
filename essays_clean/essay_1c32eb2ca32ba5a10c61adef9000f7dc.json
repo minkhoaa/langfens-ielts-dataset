@@ -1,0 +1,21 @@
+{
+  "id": "810850d6-cb18-45c1-a3d5-55f1a6c38382",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "This pie charts illustrates the comparison among different types of energy production of France in two different years\nOverall, it can be seen that production of Nuclear has been increased significantly in 2005 as compare to the year 1995.On the other hand, it can be observed that the production of gas , coal and other elements also been enhanced minorly in 2005 while production of petrol is seen declining significantly.\nAs we can see gas produced in 1995 is 29.63% which is less than amount generated in the year 2005 which is around 32%.The petrol generation faced downfall as it went from nearly 30 % to almost 19.5% which is pretty visible gap.\nThe coal production made a slight change over the period of 10 years as it went from 29.80% to pretty much 32%,while generation of nuclear really thrived over the time as it gained almost 4% of total production. It went from 6.40% to around 10 % making a quite visible difference. At the same time , other elements also faced increased development and production going going from almost 5% to around 9%.",
+  "word_count": 185,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by comparing different types of energy production in France in 1995 and 2005. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of ideas. Some sentences are repetitive and could be more logically organized.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "While a variety of structures are attempted, there are errors in grammar, punctuation, and sentence structure throughout the report. More attention to accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

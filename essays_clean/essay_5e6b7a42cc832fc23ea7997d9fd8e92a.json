@@ -1,0 +1,21 @@
+{
+  "id": "da8f7095-42c0-47e1-a06d-af33a136411b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_2",
+  "topic": "Essay #9616 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The statistics provide information on how much money was given to charity by British people in different age ranges over a 20-year period, ending in 2010.\nOverall, all age ranges from 18 to 50 in Britain saw a downward trend in the number of donors, with the exception of two age groups from 51 to over 65, which had a reverse pattern. Among these categories of donations, people aged 51 to 65 had the highest percentage at the end of the period.\nIn 1990, the number of donors aged 36 to 50 stood at around 42%, solidifying its position as the leading category. This was followed by the 51-65 and over 65 age groups, with respective figures being 35% and 32%. At the bottom of the list came the 18-25s, as their corresponding figures stood at 17%.\nThereafter, a significant increase was observed in the rate of donors aged 51 to 65, with its figure reaching a high of nearly 40% in 2010. Similarly, the over 65 year-group rose slightly to 35% in the amount of money given to charity. Meanwhile, the 36-50s registered a dramatic decrease until its figure matched that for the over 65 year olds in 2010. The 18-25 and 26-35 age groups also followed a similar pattern, with respective figures being 7% and 24%.",
+  "word_count": 218,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the 26-35 age group in 1990, and the figures for the 36-50 age group in 1990 are incorrect. The report also does not mention the overall trend of increasing donations across all age groups.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and is virtually error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f4582a00-5ded-489f-8470-033b7f6a998e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The given information represents the proportion of total music sales by method from 2011 to 2018.\nOverall, there was a gradual increase in the percentage of streams, making it the most favored method in 2018, while the opposite was true for CDs purchased. Additionally, the figure for downloads saw a slight fluctuation.\nAs can be seen, the proportion of CDs purchased was the highest at 55% in 2011, compared to only 5% in the statistics of streams, which was the lowest. However, the figure for streams rose sharply in the next 5 years to the same point with CDs purchased, with nearly 30% in the middle of 2016, then continued to grow to reach the peak of 40% in 2018. A contradicting trend was seen in the percentage of CDs purchased, hitting the lowest point at 25% after 7 years.\nIn terms of music sales by downloads, the statistics started at 35% in 2011, followed by a dramatic rise to more than 40% in the next 3 years and exceeded those of CDs purchased and streams. Before dropping to the second-highest point at 30% in 2018, the downloads method remained dominant until 2017.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the line graph. All key trends and significant changes are identified and discussed in detail.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly from one paragraph to the next, with clear transitions and cohesive devices used effectively.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including precise and sophisticated terms related to the topic. The language is accurate and appropriate for the academic context.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A variety of complex sentence structures are used correctly and effectively, contributing to the overall clarity and sophistication of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f2be36d5-0738-4329-9920-0cc3b7165a0e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5247 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The map illustrates how the school campus has changed since 1985\nOverall, the campus witnesses a striking transformation, the most noticeable is the arrival of the learning resources center.\nIn 1985, the school campus had a library, an office, a car park, classrooms located on the left side of the map, while 2 classroom blocks were on the opposite side. Remarkably, the playing fields occupied an enormous area of the dorm.\nCurrently, the library has been demolished to allow for the learning resources center which contains a computer room. Additionally, the size of the playing fields has been reduced by a half to set up the pool and the fitness center. Furthermore, the shape of the office and the road track have been changed with the removal of the car park. The classrooms have been adjusted from one to two rooms and the classroom block has been increased by 1.",
+  "word_count": 150,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but misses some details about the increase in classroom blocks and the addition of trees.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is mostly accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

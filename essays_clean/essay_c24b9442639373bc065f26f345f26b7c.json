@@ -1,0 +1,21 @@
+{
+  "id": "64652bac-9ba0-405a-b1f6-e5dafab54338",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3936 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar graph depicts the proportion of households in owned and rented house in England and Wales during 1918 to 2017.\nIn general, there was somewhat consistent incline of households in owned dwelling over the years, while percentage of household in hired house declined with tiny variations. Surprisingly, there was equal households in both type of accommodations in 1971.\nIn 1918, there was minimal proportion of households in owned house (above 20%) and, remained at roughly 30% in 1939 and 1953. Subsequently, households started inclining till 200, peaking at nearly 70%. Comparitively, the proportion in 2001 was almost 50% greater than in 1918. Finally, there was a tiny decline of approximately 5% in 2017.\nIn 1918, there had dominant percentage of house members (nearly 80%) in rented house. Unlike owned accommodation, it started dipping off with minor fluctuations until 2001, where it was lowest (just above 20%). Despite bearish trend, there was a tiny increase to roughly 35% in 2017.",
+  "word_count": 161,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. The report does not mention the year 1961, which is a significant point in the data. The report also mentions 2017, which is not included in the chart.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of information. The report could be more cohesive and easier to follow.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

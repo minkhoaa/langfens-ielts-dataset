@@ -1,0 +1,21 @@
+{
+  "id": "194d508e-83f6-4c79-8bd5-1035ee8543cf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the changes in the proportion of exported items in Australia to four areas from 1990 to 2012.\nThere was a decrease in the data of Japan and the US, while the figures for China and India were significantly increased.\nAbout 26% of goods were imported by Japan in 1990 and gradually decreased to around 16% in the year 2010 before remaining stable for the last two years. Similarly, the percentage of products moved to the US was 11 in the first year, and reached its peak at the same amount after fluctuating in a ten-year period. Next, the figure for the US dramatically dropped at 5% in 2010 and slightly rose to 6% in the last year approximately.\nIndia only imported around 3% in the year 1990 and remained unchanged for the next 10 years. It is witnessed that after a significant growth from 2000, the proportion was doubled and reached its highest point in 2010, then dropped to 5% in 2012. The figure for China also started at 3%, the lowest point, and plumbed to 26%, taking the highest place among 4 categories in 2012.",
+  "word_count": 190,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the graph but lacks specific details and comparisons between the countries. The information is somewhat inaccurate in places.",
+    "coherence": "The report is somewhat organized but lacks coherence and cohesion. There are some issues with paragraphing and the flow of information.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetition are present. More precise and varied word choices could enhance the report.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence structure is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

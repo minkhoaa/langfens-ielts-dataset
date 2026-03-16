@@ -1,0 +1,21 @@
+{
+  "id": "b01440b6-8b5e-409b-ad29-d61e847333b3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4523 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph below illustrates the average total percentage of fans who preferred either listening to the radio or watching television on a daily basis in 1992. Overall, it is clear from the graph that television was more popular than radio during this time.\nThe majority of people listened to the radio from 6:00 AM until just past midday. Additionally, there was a significant decline in the viewership for both radio and television between 2:00 AM and 6:00 AM.\nIn contrast, television viewership experienced a rapid increase from 4:00 PM, starting at just over 10%, to 10:00 PM, when viewership reached slightly over 40%. After that peak, there was a sharp decrease in viewership, dropping from 40% at 8:00 PM to just below 5% by 4:00 AM.\nOn the other hand, radio was more popular in the morning, with viewership peaking between 6:00 AM and 8:00 AM at 20%. After that, it gradually declined to just 2% by 6:00 PM.",
+  "word_count": 159,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, it could be improved by mentioning the specific times of the peaks and troughs in radio and television viewership.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated words and phrases. However, there are a few instances where the language could be more precise.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

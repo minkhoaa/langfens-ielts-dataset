@@ -1,0 +1,21 @@
+{
+  "id": "c88c081f-87ff-46cb-9396-7c3858108519",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of plastics. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the cyclical process of plastic recycling, which involves six main stages, starting with the purchase and disposal of plastic products and concluding with the distribution of newly recycled items back into the market.\nOverall, the process follows a continuous cycle, where discarded plastic products are collected, processed, and reused, ensuring sustainable use of materials and minimizing waste.\nIn the first stage, plastic items are purchased and used before being discarded. While some plastic waste, such as plastic bags, is sent to landfill sites along with other types of garbage, discarded plastic bottles are collected separately for recycling. These bottles are then transported to sorting facilities, where they are categorized into different types by machines or manual labor.\nAfter sorting, the separated plastics are loaded onto trucks and delivered to factories. Here, the materials are processed and manufactured into new plastic products. Finally, the recycled items are distributed to retail shops and reintroduced into the market, completing the cycle as consumers purchase and use them once again.",
+  "word_count": 170,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the main features of the plastic recycling process. All stages are clearly described and the cyclical nature of the process is well-highlighted.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and the use of cohesive devices create a seamless reading experience.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the description.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is grammatically impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

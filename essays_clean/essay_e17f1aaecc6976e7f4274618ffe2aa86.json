@@ -1,0 +1,21 @@
+{
+  "id": "0ce9e288-3fc0-41a6-ab14-ed4c8b009512",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8948 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the wheat exports from Australia, Canada, and the European Community over a 5-year period, from 1985 to 1990. Overall, the graph highlights an increase in wheat exports from Canada and the European Community, whereas Australia witnessed a decline in the quantity of wheat exports during the same period. Notably, Canada dominated the market at the beginning of the period, but by the end, the European Community surpassed Canada in wheat exports.\nCanada’s wheat exports were just below 20 million in 1985, with a slight drop to 18 million in the following year. The exports then surged over the next two years, peaking at 25 million before dropping to 15 million in 1989. However, there was a rebound, reaching 20 million in 1990. In contrast, the European Community started at 12 million in 1985, experienced minor fluctuations until 1988, followed by a significant increase over the next two years, ending around 20 million.\nOn the other hand, Australia exhibited a different trend. Its exports were at 15 million in 1985, slightly increasing to 16 million in the next year. However, there was a steady decline, with exports reaching 10 million by the end of the period in 1990.",
+  "word_count": 201,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the differences in wheat exports over the specified areas during the given time frame. The overview provided captures the main trends observed in the graph.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure that aids in the flow of information. Paragraphing is well-managed. However, there are some minor lapses in cohesion, such as the transition between discussing Canada and the European Community.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the trends in wheat exports. The report demonstrates a precise vocabulary and control of lexical features. Some more sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly error-free, and punctuation is used correctly. Some minor errors are present, but they do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dd1f49f1-d77e-47eb-9b09-deb4b94d069d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #519 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the American household numbers of five different annual income ranges in 2007, 2011, and 2015.\nOverall, the lowest number of households was within the $75000-$99999 bracket in all the three years examined, while that of the highest income group generally dominated and changed the most over the course.\nRegarding households earning no more than $49999 per year, the quantity of those making less than $25000 per year was consistently lower than that of the $25000-$49999 cohort over the timeframe. Specifically, in 2007, the former accounted for a quarter billion households, about 2 million lower than the latter, both then increased to 29 and 30 million, respectively in 2011, before decreasing to 28 and 29 million, in that order in 2015.\nConcerning the two next income bands, while the number of families earning $50000-$74999 annually stabilised at just over one-fifth billion over the period, that of the $75000-$99999 group fell minorly from just below 15 million in the first year to 14 million in the middle year and recovered to 15 million in the last year.\nAs for the range exceeding $100000, almost 30 million families fell within this range in 2007, which was the highest, with a subsequent marginal decline to approximately 28 million over the next 4 years, and peaked at roughly 33 million in 2011, surpassing its initial level to remain the highest group.",
+  "word_count": 230,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the bar chart, comparing household incomes in 2007, 2011, and 2015. The comparisons are made effectively, and the key trends are appropriately highlighted. However, there are some minor inaccuracies in the data, and the report could benefit from a more comprehensive coverage of the information presented.",
+    "coherence": "The report is generally well-organized and coherent, with a clear progression of ideas. The information is presented in a logical sequence, and there is effective use of cohesive devices to connect the different parts of the report. However, there are a few instances where the expression of ideas could be more precise, and some minor issues with paragraphing.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is a good level of flexibility and precision in word choice. The language used is generally accurate and appropriate, with some sophisticated expressions. However, there are a few instances of awkward or inaccurate phrasing that slightly affect the overall lexical resource.",
+    "grammar": "There is evidence of a wide range of grammatical structures used with flexibility and control. The majority of the sentences are grammatically correct, and punctuation is generally accurate. However, there are a few instances of awkward or unclear phrasing that affect the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8e8a0526-5815-4ceb-8c68-e426d122f195",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The flow chart illustrates the process of bricks creation to be delivered to plants.\nOverall, there are 9 main steps starting with clay digging and ending with the trasportation by vans.\nAt first, clay is digger by special transports before being sorted on roller with a metal grid. Next, sand and water are adding and the whole mixture undergo creating the form to be cut by a wire cutter and packaged to moulds. After that, the drying process begins and continuous approximately two days to be prepared to hot procedures, where bricks are being under 200 C to 1300 C hot depends on high and moderate states. Builded bricks are packaged before being delivered by vans after the time in cooling chamber, where they are roughly from 48 to 72 hours.\nIn conclusion, the process of making bricks is simple without any additional directions within 9 main steps from resource collection to delivery to factories.",
+  "word_count": 155,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the process but lacks specific details and accuracy. Some key stages are inaccurately described or omitted.",
+    "coherence": "The report is somewhat coherent, but there are issues with paragraphing and some ideas are not logically connected. Transition words could improve the overall cohesion.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetition are present. More precise and varied word choices would enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More attention to subject-verb agreement and verb tense consistency is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

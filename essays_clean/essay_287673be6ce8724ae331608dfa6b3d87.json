@@ -1,0 +1,21 @@
+{
+  "id": "e1d0b19d-242a-42f2-915b-5edc6bafa91f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates how the town in Australia harvest their rainwater and purifying it as convenient drinking water.\nOverall, the process of obtaining the rainwater and carefully turning it into consumable water undergoes 4 stages such as collecting, filtering, storing and conditioning.\nTo serve it as pure drinking water, firstly every roof has water collecting pipes, which drain the water from the roof and send it to a water filtering tank which is located under the house. Now the water has entered the first stage of filtration, this helps in cleaning the water to some extent. After that, the second part of the process is to collect the water in a large storage tank.\nNow comes the final purification, conditioning as the water is transported into large container in which the chemicals are induced into the water and slowly impurities like microbes and bacteria are destroyed. Finally, the run-off water has been recycled and redirected into houses.",
+  "word_count": 157,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details about the system, such as the drain outlet and the specific chemicals used in the treatment stage.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less clear.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

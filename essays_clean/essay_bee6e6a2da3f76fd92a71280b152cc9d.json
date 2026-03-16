@@ -1,0 +1,21 @@
+{
+  "id": "6fc47a8d-faa4-4cab-b141-6505aa4926e8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4854 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table displays the number of people in four countries in 2003 and their projected figures in 2025 and 2050. Overall, all countries, except Italy, are expected to experience population growth. Indonesia was the most populous country in 2003, and it is predicted to maintain its top ranking in the future years.\nIn 2003, Indonesia’s population was 238 million, dwarfing the figures for Italy, Korea, and Argentina, which were 54, 48, and 34 million, respectively. According to the table, by 2025, this data will have increased by 36 million to 274 million people. The Argentinian and Korean populations are also predicted to grow to 48 million for the former, and 52 million for the latter. Italy’s figure, meanwhile, is expected to shrink to 47 million, making it the least populous country by 2025.\nAccording to 2050’s projections, Indonesia’s population is likely to reach 312 million, and while that of Argentina will also grow, it amounts to merely one-fifth of Indonesia’s, at 62 million. There seems to be no change after 2025 in Korea’s data, whereas Italy’s population is predicted to continue declining to 45 million. At the end of the period, Italy will have been the country with the fewest people.",
+  "word_count": 201,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the table and makes relevant comparisons between the countries. The response addresses the task appropriately, with minor lapses in content.",
+    "coherence": "The report is well-organized and coherent, with a clear progression of ideas. The information is presented logically, and there is effective use of paragraphing. Cohesive devices are used appropriately, although there are a few instances where sentence structures could be more varied for smoother transitions.",
+    "lexical": "There is a wide range of vocabulary used accurately throughout the report. The language is precise and demonstrates a good level of flexibility. Some more sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used with good control. The report demonstrates accurate and appropriate use of punctuation and grammar, contributing to clarity and coherence. Some minor errors are present, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

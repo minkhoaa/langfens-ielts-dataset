@@ -1,0 +1,21 @@
+{
+  "id": "57b3ec78-7be9-48b3-9a3f-8f7c1c7bb630",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #946 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the levels of three fuels produced in the United Kingdom in the period from 1981 to 2000.\nOverall, it can be seen from the graph that the UK had a tendency to manufacture more petroleum and coal. Additionally, petroleum was the most mosthighest most highest fuel produced in this country through the period of given time.\nIn 1981, starting at about 90 million tons, petroleum got the first position of three fuels, followed by coal with 80 MT, and the last position belonged to natural gas with approximately 38MT. In the period of six years, ending in 1987, petroleum level of production witnessed an increase and remained stable at approximately 140MT. In the next two years, its production saw a dramatic decrease to 100 MT before recovering and rising up to roughly 142 MT in 2000. Natural gas, from 1981 to 1991, saw a slight increase in the range 40 to 50MT. After that, it was produced significantly to reach nearly 100MT at the end of the period.\nIn contrast, coal experienced an exponential fall to hit the lowest point at about 30MT in the first three years, ending in 1983. After this substantial fall, coal production rose up to 60MT in 1986 and fell down to roughly 38MT in 2000, being the least pollution producing fuel in the UK.",
+  "word_count": 224,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. However, there are some inaccuracies and the comparison between the fuels could be more explicit. The word count is sufficient.",
+    "coherence": "The report is generally well-organized with clear paragraphing. There is a logical progression of ideas, but some sentences are overly complex and could be simplified for better coherence. Transition words could also be used more effectively.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary related to fuel production could enhance the lexical resource. Additionally, some awkward phrasing affects the overall lexical quality.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in subject-verb agreement, article usage, and tense consistency. Punctuation is generally accurate, but there are issues with sentence structure and word choice."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

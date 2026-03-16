@@ -1,0 +1,21 @@
+{
+  "id": "f168b564-1b20-4a3c-b462-d81b9505dcbb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4647 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the average monthly contract cost for four different mobile phones (Demo, Lex, Sim TX, and Alpha) in a European country from January to September 2002, measured in euros.\nOverall, it is evident that the costs of three of the mobile phones experienced significant fluctuations over the period, while Sim TX witnessed a steady decline.\nTo begin with, the cost of the Alpha cell phone was the lowest in January, starting at 5 euros. It experienced fluctuations throughout the period, rising to 7 euros in April, dipping in June, and then showing a slight increase from June to September, reaching 25 euros.\nIn contrast, the Demo cell phone had the highest cost in January, starting at 15 euros. Its cost saw a dramatic rise in July, peaking at approximately 23 euros, before declining slightly to around 20 euros by September. The trajectory of the Lex and Sim TX cell phones followed a similar pattern, with both starting at approximately 10 euros in January..",
+  "word_count": 166,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the average monthly contract cost for four different mobile phones in a European country from January to September 2002. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some repetition in sentence structures.",
+    "lexical": "The report demonstrates a good range of vocabulary and mostly accurate word choices. Some improvements can be made in using more varied and sophisticated vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are only minor errors in punctuation and grammar throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

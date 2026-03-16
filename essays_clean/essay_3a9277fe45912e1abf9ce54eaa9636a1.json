@@ -1,0 +1,21 @@
+{
+  "id": "8eeda24c-384b-43a2-9f31-6ada7d313e7a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5602 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided visual representation illustrates the funding allocation by the U.S. government towards research in five key sectors, namely Health, Space, Energy, General Science, and Other fields, throughout the period spanning from 1980 to 2008.\nOverall, the analysis highlights a significant rise in research funding for Health, with consistent fluctuations in Space expenditure, stable allocation for Energy, a moderate increase in General Science spending, and varied fluctuations in funding across Other fields.\nThe investment in Health research showed a substantial increase over the years, starting at approximately 5 billion in 1980, dipping slightly by a billion in the following years, and peaking at around 23 billion in 2004. Despite a minor decline to 18 billion in 2008, Health research remained the most heavily funded. Conversely, General Science research received the lowest funding, starting at 5 billion and reaching just over 7 billion by the end of the period.\nThe trends in Space and Energy research exhibited similar patterns, with expenditures rising from about 15 billion and 10 billion in 1980 to approximately 20 billion and 15 billion in 2008, respectively. In contrast, research funding for Other fields experienced a decline, dropping by 2.5 billion over the depicted years",
+  "word_count": 198,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the information presented in the graph about U.S. government spending on research between 1980 and 2008. There are minor inaccuracies in the data, such as the mention of a peak in Health research funding in 2004 instead of 2008. However, these inaccuracies do not significantly impact the overall understanding.",
+    "coherence": "The report is well-structured with clear paragraphs discussing each sector's funding trends over the years. The information is logically organized and transitions smoothly between different aspects of the data. Some minor improvements could be made in linking ideas more explicitly for enhanced cohesion.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The student demonstrates a good command of academic and descriptive language to describe the trends in research funding. Some more varied and sophisticated vocabulary could further enhance the lexical resource.",
+    "grammar": "The report showcases a variety of grammatical structures with overall accuracy. Complex sentences are used effectively to convey the information, and there are minimal errors in grammar and punctuation. To improve further, the student could incorporate more complex sentence structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

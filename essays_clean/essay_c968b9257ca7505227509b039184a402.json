@@ -1,0 +1,21 @@
+{
+  "id": "b075cc22-7724-49c7-9460-593d4f6e1400",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8766 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts break down the major sources of energy (oil, natural gas, coal, hydroelectric power, and nuclear power) in the United States between 1980 and 1990.\nOverall, the five different energy sources in the United States showed significant differences over the ten-year period. In detail, Oil consumption, which was the largest energy source, decreased significantly by 9%, from 42% in 1980 to 33% in 1990. Output from natural gas indicated a minor reduction by 1%, from 26% to 25% over the same period.\nConversely, the use of Coal increased slightly by 5%, from 22% in 1980 to 27% in 1990. Similarly, nuclear power consumption depicted a marginal rise by 5%, from 5% to 10% over ten years. Notably, the output from hydroelectric power remained relatively stable, at 5% in both years, which was the smallest number record throughout the period.\nIn summary, energy sources in the United States exhibited various changes over the ten-year period. While nuclear power and coal experienced modest increases, oil and natural gas marked a downward trend, but remained the highest proportions among other categories.",
+  "word_count": 180,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts. All key features are identified and discussed in detail.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly and effortlessly, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The language is natural and appropriate for the academic context.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and with complete control. The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "91e933fa-bf12-45ae-bca0-b70cbf88a184",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3013 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The charts show the expected changes in energy capacity in 2040 compared to 2015.\nThe most noticeable feature is the drop in the proportion of the annual gross capacity of fossil fuels, with the projected capacity almost doubling from 6.688 to 11.678 gigawatts. It is expected to experience a significant decline, falling from 64% in 2015 to 44% in 2040. By contrast, it is predicted that there will be a dramatic rise in the proportion of energy capacity from solar energy with a jump from 2% to 18% in 2040. While the proportion of the capacity for wind is anticipated to increase more than twofold from 5% in 2015 to 12% in 2040, it is estimated that other renewables will account for a smaller proportion with a decrease from 23% to 21%. The projected proportion for nuclear energy will be 5% in 2040, a slight decline from 6%.\nIt is clear that despite the decline in the proportion of energy capacity from fossil fuels and the rise in solar and wind sources, the former will remain a major energy source in 2040.",
+  "word_count": 182,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the charts, highlighting the key changes in energy capacity between 2015 and 2040. The report effectively compares the proportions of different energy sources and accurately identifies the most significant trends.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences. The use of cohesive devices, such as 'by contrast' and 'while', enhances the flow and clarity of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The use of terms like 'proportion', 'capacity', 'dramatic rise', and 'significant decline' effectively conveys the information.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. The sentences are grammatically correct and varied, demonstrating a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

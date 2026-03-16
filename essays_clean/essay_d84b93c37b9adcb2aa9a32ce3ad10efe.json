@@ -1,0 +1,21 @@
+{
+  "id": "51c43978-38b1-4148-84b3-4c29e4b01c47",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10352 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table gives information about the age and average income of the residents of three American states, as well as the proportion of population below poverty line.\nOverall, it is noticeable that of the three states, California has the most people living below poverty line despite being the state with the largest average income per person.\nRegarding age statistics, 17% of the population in California are below eighteen years of age, whereas 13% are aged over sixty. By contrast, 16% of those in Florida fit in the category of under eighteen, while the elderly account for 23% of its population, which is the largest percentage by far among the three states. Utah, on the other hand, has the largest percentage of young people at 28%, as well as the smallest for old people at 8%.\nAs for the data on their financial status, the personal income in California exceeds that of the other two states as it averages at 23,000$. The figures for the same category for Florida and Utah were 22,000$ and 17,000$ respectively. In Florida, 12% of residents are under poverty line, but in the case of California and Utah, the figures for average income are discrepant with the figures for poverty, as 16% of Californians are below poverty line, whereas only 9% of the population of Utah fall under that category.",
+  "word_count": 224,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the table are well summarized, and relevant comparisons are made. However, there are a few minor inaccuracies in the report, such as stating 'Utal' instead of 'Utah' and some discrepancies in the data interpretation.",
+    "coherence": "The report is well-organized with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect information. Some minor improvements can be made for smoother transitions.",
+    "lexical": "A wide range of vocabulary is used appropriately, enhancing the overall quality of the report. Some minor errors and awkward phrasings are present, but they do not significantly impact understanding.",
+    "grammar": "There is a good range of grammatical structures used throughout the report. The majority of sentences are grammatically correct, but a few errors in verb agreement and prepositions are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

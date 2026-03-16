@@ -1,0 +1,21 @@
+{
+  "id": "273c64cb-9f0c-444d-8da1-d4ead2e51763",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The pictures illustrate how chocolate is manufactured with regards of ten stages.\nThe processes commences when pods are grown in a special cocoa trees in two countries, namely in America, Africa and the country Indonesia. The next stage follows when harvested pods are gathered and white cocoa beans are removed. In the following stage of fermentation, beans are laid out on a tray where they are heated under the sun in order to be dried.\nNext, the beans which were dried are placed into large sacks to be delivered to the factory with the help of train or trucks. When this stage is complete they will be roasted at a temperature of 350 degrees. When they reach their destination beans are crushed in a special machine where the outer shells are removed. The final stage ends when the inner part is pressed with the usage of two rollers in order to produce chocolate.",
+  "word_count": 153,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, but there are some minor inaccuracies and omissions. For example, the report mentions 'two countries' when in fact the description mentions three regions (South America, Africa, and Indonesia). Additionally, the report omits some details, such as the removal of the outer shell.",
+    "coherence": "The report is generally easy to follow, but there are some minor issues with cohesion. For example, the use of transitional phrases is limited, and some sentences are a bit disconnected. Additionally, some sentences are a bit wordy and could be simplified for better clarity.",
+    "lexical": "The report uses a range of vocabulary, but there are some limitations. For example, the use of 'special' to describe the cocoa trees and the machine is a bit vague. Additionally, some word choices are not entirely accurate (e.g., 'heated under the sun' instead of 'dried in the sun').",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation. For example, there are some issues with subject-verb agreement and some sentences are a bit awkwardly phrased."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

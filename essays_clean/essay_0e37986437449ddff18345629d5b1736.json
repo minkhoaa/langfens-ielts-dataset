@@ -1,0 +1,21 @@
+{
+  "id": "d6f9124f-069c-4e20-bafc-d8c932025363",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Nowadays many people use social media to keep in touch with others and be aware of news. Do you think the advantages of this outweigh the disadvantages?",
+  "essay_text": "T\r\n\r\nOn the other hand, the possible drawbacks cannot be ignored while communities can talk to anyone online, it can have some bad effects on children, as they get used to using these places rather than having real conversations with people. Accordingly, as therapists always say, this stuff can have = inevitable effects on their mental health and social life. \r\n\r\nIn conclusion, I  consider the advantages to outweigh the disadvantages.",
+  "word_count": 70,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is incomplete. It misses the introduction, the \"advantages\" paragraph, and only has a partial \"disadvantages\" paragraph. The conclusion contradicts the content (says advantages outweigh disadvantages but doesn't list them).\n        *   *Score:* <4.5. It's a Band 3 or 4. It does not address the task requirements. Let's go with **3.5**.",
+    "lexical": "\"therapists,\" \"mental health,\" \"social life.\" \"This stuff\" is too informal. \"Inevitable\" is likely misused (meant \"inevitable\" in the sense of \"negative\" or \"detrimental\"? Or maybe \"inevitable\" as in \"unavoidable\"? It's awkward).\n        *   *Score:* **5.0**. There is a minimally adequate range, but the text is too short to show much."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria.\n    *   **Input Essay:** A very short, incomplete essay (only three paragraphs, missing the introduction and the main body paragraph discussing advantages, plus the conclusion is abrupt).\n    *   **Prompt:** \"Nowadays many people use social media to keep in touch with others and be aware of",
+  "_original_topic": "Nowadays many people use social media to keep in touch with others and be aware of news. Do you think the advantages of this outweigh the disadvantages?\n\nT\r\n\r\nOn the other hand, the possible drawbacks cannot be ignored while communities can talk to anyone online, it can have some bad effects on children, as they get used to using these places rather than having real conversations with people. Accordingly, as therapists always say, this stuff can have = inevitable effects on their mental health and social life. \r\n\r\nIn conclusion, I  consider the advantages to outweigh the disadvantages."
+}

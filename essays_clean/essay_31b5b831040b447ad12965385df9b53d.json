@@ -1,0 +1,21 @@
+{
+  "id": "365ca22c-8a5c-4c10-be5a-a6bfb9322d88",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11363 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives information about the national recycling rates every five years, from 1960 to 2011, a period of 51 years.\nOverall, total waste recovery and percent recycling went up slightly during the first half of the period, but the former grew faster than the latter. However, they increased to register a peak in 2011.\nFrom 1960 to 1985, the figure for total waste recovery rose slightly from 5.6 million tons to 16.7 million tons, while the proportion of percent recycling decreased steadily from 6.4% to 6.2% for the next 5 year and then climbed by 3.9% to 10.1% in 1985 . During the next 26 years, the number for total waste recovery went up dramatically before reached a peak of 86.9 million tons in 2011. In the remaining years, the data of percent recycling went up more slowly than total waste recovery, after which it peaked at 34.7% in 2011.",
+  "word_count": 152,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed and specific in its analysis. For example, it could mention the specific years when the rates increased or decreased most significantly.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but it could be more varied and sophisticated. For example, it could use more specific vocabulary related to recycling and waste management.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are generally well-constructed and error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

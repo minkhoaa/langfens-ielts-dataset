@@ -1,0 +1,21 @@
+{
+  "id": "62da025f-6e51-4ed6-8cc1-a631e2d4cf48",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of energy production through geothermal processes, which involves various stages.\nGeothermal energy is generated in different phases as depicted in the diagram. The energy is produced by passing water through different phases and converting it into steam, which is then used to generate electricity.\nInitially, cold water is pumped from storage to the Geothermal zone, also known as hot rocks, through a 4.5 km deep Injection well. Subsequently, the water is heated and pumped up to the condenser via the Production well. As the water reaches the condenser, it undergoes a phase change from liquid to steam.\nNext, the steam is directed to the Generator Turbine, where the rotation of the turbine is facilitated by the movement of gas particles. Eventually, the rotation of the turbine generates power in the generator, which is then supplied to consumers through energy cables.\nIn conclusion, this entire process primarily involves the generation of electricity by converting water into its gaseous phase.",
+  "word_count": 163,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the diagram, explaining the process of geothermal energy production. However, there could be more specific details and comparisons to enhance the report further.",
+    "coherence": "The report is well-organized with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect the different stages of the process. Some minor improvements could be made to enhance coherence further.",
+    "lexical": "There is a good range of vocabulary used to describe the geothermal energy production process. However, more technical vocabulary related to geothermal energy could be included to demonstrate a deeper understanding of the topic.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. There are only minor errors in grammar and punctuation, showcasing a strong command of language."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

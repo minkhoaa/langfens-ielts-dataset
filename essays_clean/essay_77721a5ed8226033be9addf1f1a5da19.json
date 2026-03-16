@@ -1,0 +1,21 @@
+{
+  "id": "c3d62493-2230-46e5-b6ec-8ee77d30e679",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13156 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart and line graph provided illustrate the average monthly rainfall in Australia for the previous year alongside the 40-year average for the same period.\nOverall, the data reveals notable discrepancies between the rainfall totals of the last year and those of the long-term average, particularly highlighting contrasting trends in specific months.\nIn January, the average rainfall for the previous year was approximately 77 mm, slightly exceeding the 40-year average of 75 mm. However, this trend did not persist, as February’s total decreased to 67 mm, remaining below the long-term average of about 70 mm. Similarly, March recorded an average of nearly 50 mm compared to the 40-year average of 65 mm. A significant decline continued into April, where the monthly total dropped to around 40 mm, in stark contrast to the historical average of 60 mm. This pattern of lower-than-average rainfall persisted until May when the total fell to 35 mm against a long-term average of slightly over 50 mm, marking a clear deviation from historical trends.\nFrom June through August, the rainfall figures uniformly declined, with June recording nearly 30 mm against an average of approximately 45 mm, and July witnessing the lowest total at about 25 mm, significantly beneath the 40-year average of 40 mm. However, this downward trajectory shifted in October, where the rainfall surged to nearly 80 mm, surpassing the long-term average of roughly 55 mm. This remarkable increase was followed by November’s total of approximately 60 mm. December concluded the year with a monthly total of around 65 mm, exceeding the 40-year average of just below 60 mm, indicating a noteworthy recovery in the latter part of the year.",
+  "word_count": 276,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the visual information, highlighting key trends and comparisons.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures, with no errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

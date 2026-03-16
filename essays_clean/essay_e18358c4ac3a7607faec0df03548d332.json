@@ -1,0 +1,21 @@
+{
+  "id": "a3fe09ad-b261-4ca5-9200-7d8bef274b90",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts compare the age distribution of Yemen and Italy’s populations in 2000 with projections for 2050.\nOverall, both countries had the highest proportion of people in the 15-59 age group in 2000, a trend expected to continue in 2050. However, while the percentage of young people (0-14) is predicted to decrease in both countries, the elderly population (60+) is forecast to rise.\nIn 2000, the working-age group in Yemen accounted for 46.3% of the population, while in Italy, it made up the majority at 61.6%. Yemen had a significantly larger percentage of children (46%), compared to only 14.3% in Italy. Meanwhile, the elderly population was relatively small in both countries, at 3.6% in Yemen and 24.1% in Italy.\nBy 2050, the working-age population in Yemen is expected to grow to 57.3%, while Italy’s will decline to 46.2%. The percentage of children in Yemen is projected to fall sharply to 37%, while Italy will see a more moderate decrease to 11.5%. The elderly population is anticipated to rise significantly in both countries, reaching 42.3% in Italy and 5.7% in Yemen.",
+  "word_count": 181,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor improvements in data precision would elevate the response.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is excellent, and the paragraphs are well-structured.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. More precise and sophisticated vocabulary choices would enhance the response.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar and punctuation are accurate and error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

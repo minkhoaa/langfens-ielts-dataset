@@ -1,0 +1,21 @@
+{
+  "id": "75f0683e-193b-4214-9d6d-881630288f00",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "The increase in the production of consumer goods results in damage to the natural environment.\nWhat are the causes of this?\nWhat can be done to solve this problem?",
+  "essay_text": "The pictures illustrate the structures of a city hospital in terms of 2007 and 2010.\n\nAt a general glance, the bus stops were grouped together and relocated while two roundabouts on hospital Road were added. An entrance in the East of the hospital was added, leading to the newly built public parking lot and the space that the multipurpose car park originally located was then used for the staff-only.\n\nIn 2007, the Ring Road only led to Hospital Road where the six bus stops and multipurpose parking lot were located on the two sides, after the reconstruction, besides the entrance to the employees’ car park, there was another one on the left side leading to the patients’ parking lot in 2010. \n\nBefore 2010, the Ring Road was simply constructed around the City Hospital and led to the Hospital and City Road by only two paths, after some fixing periods, the paths going to the two roads in the South were generated into two roundabouts. Those new features additionally made way to the bus station which the bus stops grouped together after 2007.",
+  "word_count": 182,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It describes a map, not causes/solutions for environmental damage. Score: <4.5 (specifically, Band 2 or 3 because it is completely irrelevant to the task).",
+    "lexical": "Vocabulary is related to maps (roundabouts, relocated, entrance, parking lot). There are some errors (\"generated into\", \"fixing periods\"). It's adequate for a map description but irrelevant for the prompt. Score: ~5.0."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"The increase in the production of consumer goods results in damage to the natural environment. What are the causes of this? What can be done to solve this problem?\"\n    *   **Essay Content:** The user has written an essay describing the changes to a city hospital between 2007 and 2010.\n    *   **Mismatch:** The prompt asks for a problem-solution essay about consumer goods and the environment. The essay is a Task 1 (Map) description a",
+  "_original_topic": "The increase in the production of consumer goods results in damage to the natural environment.\nWhat are the causes of this?\nWhat can be done to solve this problem?\n\nThe pictures illustrate the structures of a city hospital in terms of 2007 and 2010.\n\nAt a general glance, the bus stops were grouped together and relocated while two roundabouts on hospital Road were added. An entrance in the East of the hospital was added, leading to the newly built public parking lot and the space that the multipurpose car park originally located was then used for the staff-only.\n\nIn 2007, the Ring Road only led to Hospital Road where the six bus stops and multipurpose parking lot were located on the two sides, after the reconstruction, besides the entrance to the employees’ car park, there was another one on the left side leading to the patients’ parking lot in 2010. \n\nBefore 2010, the Ring Road was simply constructed around the City Hospital and led to the Hospital and City Road by only two paths, after some fixing periods, the paths going to the two roads in the South were generated into two roundabouts. Those new features additionally made way to the bus station which the bus stops grouped together after 2007."
+}

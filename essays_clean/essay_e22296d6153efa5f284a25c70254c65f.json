@@ -1,0 +1,21 @@
+{
+  "id": "7f961b07-f717-4142-976a-3f4ef0c5c735",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7530 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the average amount of time taken by four factories in the US respectively General Motor, Ford, Toyota, and Honda to produce one product over a period of 7 years.\nOverall, General Motor manufacturer saw a sharp decline in their average hours throughout the period. By contrast, the amount of time spending by Ford grew dramatically.\nIn 1998, General Motor was the factory that needed the largest amount of time per vehicle at about 32 hours while the figure for Ford was 28 hours. However, about 2 years later, Ford overtook General Motor and became the slowest factory in producing vehicles with its figure grew dramatically to a peak of almost 32 hours spent on each product then declined again after.By contrast, General motor experienced only a trend of decrease the its bottom in 2005 at about 22 hours.\nThe time taken by Toyato and Honda by far less than Genral Motor and Ford. Their consumed time for production fluctuated and both reached the peak at only 24 hours per vehicle in 2002 and then both reduced slightly though the rest of the period.",
+  "word_count": 187,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the data presented in the graph, but there are some inaccuracies and omissions in the content. The overview provided is partially accurate but lacks detail on the trends for Toyota and Honda.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information, which affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that impact the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, subject-verb agreement, and word choice that affect the overall grammatical range and accuracy score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

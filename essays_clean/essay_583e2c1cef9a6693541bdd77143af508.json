@@ -1,0 +1,21 @@
+{
+  "id": "83d8a9b4-88c1-443f-9782-c4d3a6ce55df",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The diagram illustrates the sequential stages involved in the manufacture of instant noodles.\nOverall, the process comprises of eight stages including the storage of flour in silos and ending with labeling and sealing cups.\nAt the first stage of this process, flour is pumped from the truck into silos tower for storage before being put into a mixing machine where it is mixed with the combination of water and oil. After this stage has been completed, the resulting mixture is rolled over to create dough sheets and then going through a machine to be separated into strips.\nDuring the next stage, the strips are molded in order to create noodle disc, after which they are cooked in oil and left to dry. Following this the dried noodle discs, together with vegetable and spices are placed into cups. The cups are then rolled over to labeling machine where the process finally ends with the cup being labeled and sealed.",
+  "word_count": 158,
+  "band_overall": 6.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and comprehensive summary of the instant noodle manufacturing process, covering all the main stages. However, there is room for improvement in making comparisons and highlighting the most significant features.",
+    "coherence": "The report is well-organized and easy to follow, with each stage of the process logically leading to the next. However, some sentences could be more cohesive, and transitional phrases could be used more effectively.",
+    "lexical": "The report uses a range of vocabulary, but some words and phrases are repeated, and there is limited use of precise and sophisticated vocabulary. Additionally, some word choices, such as 'rolled over', could be more accurate.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation, such as missing articles and incorrect verb tenses. With more attention to detail, the report could achieve a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

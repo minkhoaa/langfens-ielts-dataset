@@ -1,0 +1,21 @@
+{
+  "id": "b9b25ecf-e525-43c8-a80e-35e65ed39751",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The three pie charts present the average ditribution of three different nutrients including sodium, satured fat and added sugar in the four daily meals (breakfast, lunch, dinner, snacks). Theses nutrients can cause health problems if eaten with big quantities.\nOverall, sodium and satured fat are highly present in dinner than other meals, whereas added sugar is more in snacks. The three nutrients are less present in breakfast.\nBreakfast has the lowest average percentages of the three nutrients (sodium, satured fat and added sugar) with 14%, 16% and 16%, respectively. However, in lunch, the proportion of these nutrients increase significantly, as the perecentages of sodium, satured fat and added sugar are 29%, 26% and 19%, respectively.\nIn dinner, sodium is more present than the other nutrients with an average percentage of 43%, compared to 37% for satured fat and 23% for added sugar. Snacks are low in sodium and satured fat (14% and 21%, respectively). However, added sugar is highly present in this meal with a percentage of 42%.",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the visual information and provides an overview of the nutrient distribution in different meals. However, there are some inaccuracies in the specific percentages mentioned, and the report could benefit from a more detailed comparison of the nutrient distribution across meals.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are some minor issues with cohesion, as the comparison of nutrient percentages could be more effectively linked between sentences and paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of terms related to nutrients and meals. However, there are some inaccuracies and repetitions in the use of vocabulary, and a more precise and varied choice of words could enhance the lexical resource.",
+    "grammar": "The report exhibits a wide range of grammatical structures and generally accurate use of punctuation and grammar. However, there are some errors in sentence structure and word choice that affect the overall accuracy, and a more careful proofreading would improve the grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

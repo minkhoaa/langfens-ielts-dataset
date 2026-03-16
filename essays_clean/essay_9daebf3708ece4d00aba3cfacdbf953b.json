@@ -1,0 +1,21 @@
+{
+  "id": "6e9c643a-4c9e-418a-9316-1c6411bfcfdf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4947 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the breakdown of annual milk production in 1990, 2000, and 2010. It shows data from four countries of Netherlands, Australia, Tanzania, and Guatemala. The data in the table represent the amount in unit of litres.\nTaking a general overview, the Netherlands produced the highest amount of milk among these four countries for all three consecutive years with an amount of more than eleven million. Australia produced the second highest amount of milk, followed by Tanzania, and Guatemala.\nIt can be seen that even though Australia is the second highest, their production quantities have decreased over the years from eleven million to nine million. In comparison to Australia, Tanzania and Guatemala gradually increased for three consecutive years although the discrepancy amount of production between these two countries with Australia was huge.\nTo conclude, it is worth pointing out that Tanzania and Guatemala were barely able to reach two hundred thousand while Australia and Netherlands produced the highest with amount of more than nine million.",
+  "word_count": 166,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the main features of the table and making relevant comparisons. However, there are some inaccuracies in the data presented, as the report discusses milk production instead of water consumption, and the specific figures mentioned do not align with the information provided in the description.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some issues with accuracy and relevance, as the data presented does not match the visual information provided in the description.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates an attempt at using a variety of sentence structures. However, there are inaccuracies in the use of vocabulary and some awkward phrasing that affect the overall precision and sophistication of language.",
+    "grammar": "The report exhibits a relatively wide range of grammatical structures, and the majority of the sentences are grammatically correct. However, there are some errors in sentence structure and word usage that impact the overall accuracy and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

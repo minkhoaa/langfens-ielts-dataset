@@ -1,0 +1,21 @@
+{
+  "id": "a2de9cd3-cc92-4104-8b7f-cf6d791f92ac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The pictures show the steps involved in making ceramic pots. There are 13 stages in the diagram, from taking the raw materials to manufacturing ceramic pots.\nFirst of all, the raw materials are mined by special machines and then they are loaded onto lorries, which transport the materials to the factory. The next step is that the raw materials are crushed by two types of special crushing apparatuses. The next step is that they are mixed with water. After the mixing stage, the materials are filled into molds and then they are dried in the molds.\nWhen the materials have been dried for 4-6 hours, the clay pots are then assembled. The following step is that the half-ready pots are put into the oven at 1000 degrees Celsius. At this point, they are painted with the same colors. After the pots have been painted, they are then put into the oven again for color firing. The last step is that one method of manufacturing ceramic pots is finished.",
+  "word_count": 168,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some details and includes some inaccuracies. For example, the report mentions 13 stages, but the diagram only shows 8. Also, the report mentions that the pots are painted before being put into the oven for color firing, but the diagram shows the opposite. Overall, the report demonstrates a good understanding of the process, but it could be improved by paying closer attention to the details of the diagram.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly. However, there are a few instances where the language could be more concise and precise.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where the language could be more sophisticated and precise. For example, the report uses the phrase \"special crushing apparatuses\" instead of a more specific term like \"grinders\" or \"mills.\" Overall, the report demonstrates a good command of vocabulary, but it could be improved by using more precise and sophisticated language.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are well-constructed and there are very few errors. The report could be improved by using a wider range of grammatical structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

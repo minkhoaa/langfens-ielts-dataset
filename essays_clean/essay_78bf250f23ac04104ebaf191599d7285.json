@@ -1,0 +1,21 @@
+{
+  "id": "e9f1dab2-5032-45f8-8c2b-d65e2ae98960",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4635 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line chart compares how much four types of cell phones cost for a monthly contract in a European country in the first nine months of 2002.\nOverall, there was an upward trend in the annual expense for all types of mobile, except for Slim TX which underwent a gentle decrease. Additionally, the average cost for Alpha surpassed that for Domo to become the highest at the end of the survey.\nIn January 2002, the average cost of a monthly contract for Domo was the highest at 15 euros, while the opposite was true for Alpha at 5 euros. The figure for Domo climbed significantly and peaked at 25 euros in July, before slightly declining to about 23 euros. On the other hand, a monthly contract for Alpha charges almost unchanged for the first six months, before experiencing remarkable growth to 25 euros at the end of the survey period.\nRegarding Slim TX and Lex, the average cost for the former was about 10 euros in the first month, which underwent a fluctuation during the survey period, hitting the lowest point at 7 euros in the last month after peaking at nearly 15 euros in May. Meanwhile, the figure for Lex experienced a slight decrease to 10 euros in the first month, previously going up moderately to the highest point of approximately 18 euros in September.",
+  "word_count": 227,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the data. Minor inaccuracies in data interpretation do not significantly detract from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth and natural.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some lexical choices could be more precise and sophisticated.",
+    "grammar": "The grammar is mostly accurate, but there are a few errors that affect the overall fluency and precision. Improving grammatical accuracy would enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

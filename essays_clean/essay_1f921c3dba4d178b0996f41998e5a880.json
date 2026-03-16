@@ -1,0 +1,21 @@
+{
+  "id": "ab43fce0-5d39-4894-b02d-76438b22a5ac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The images provided show the pathway of making a violin by hand with necessary tools. Process starts with just a single piece of wood and ends with a completed violin with the help of basic carpentry tools.\nFirstly, a saw is used to cut the thin piece of wood into the front and back part of a violin. Following that, an f-hole is made with the help of a cutting tool. After that, a bass bar is attached to the front part of the violin using glue. Next, unshaped rib strips is shaped using a heating tool and after the shaping, the front and back part are glued together. Then, the scroll and neck is assembled into the main body. Once that is done, additional parts are attached to the main body. And finally, we use varnish to coat the violin.\nIn summary, the process of making a violin from a thin piece of wood is done using few carpentry tools like a saw, glue, etc.",
+  "word_count": 166,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the process of making a violin by hand are adequately summarized. The report includes the key steps involved in creating a violin and mentions the basic tools used. However, there could be more emphasis on comparisons between the steps where relevant.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is appropriately used to separate different stages of the process. Some minor improvements could be made in linking the steps more effectively.",
+    "lexical": "There is a good range of vocabulary used to describe the process of making a violin. However, more precise and varied vocabulary could enhance the description further. Some terms like 'rib strips' could be more accurately described.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar. Some minor errors in sentence structure and word choice are present, but they do not impede overall understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

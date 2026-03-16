@@ -1,0 +1,21 @@
+{
+  "id": "39c8f989-8679-4dad-a2ab-a068f5302ed9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.",
+  "essay_text": "The line graphs illustrate the ownership trends of household appliances and the corresponding number of hours spent on household chores in a country during the timespan from 1920 to 2019.\nOverall, it is evident that while the refrigerator and vacuum cleaner experienced significant rise in ownership throughout this period, the washing machine had a more moderate increase. On the other hand, the time given to household work underwent a considerable decline.\nLooking at the first chart, the figure for the refrigerator began from near zero and exponentially surged until 1980 when it hit almost 100%. This trend plateaued until the final year. Likewise, the vacuum cleaner reached the maximum in 2000 from that of 30% in the first year which remained at the same level. The washing machine had not reached 70% from the initial value of 40% when it marginally dropped to 65% before recovering to over 70% again in the final decade.\nTurning to the other chart, as more people possessed household machines, the figure for the hours steadily declined from 50 to 20 until 1960. This trend was followed by another moderate decrease till the final year when it plummeted to only 10 hours.",
+  "word_count": 197,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth and natural.",
+    "lexical": "The report demonstrates a good range of vocabulary, although some choices could be more precise and sophisticated. The language is generally accurate and appropriate.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, there are a few errors that affect the overall clarity and accuracy. Improving grammatical accuracy would enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "40ae647d-38c6-4769-9b4f-a1343c5eafcf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5595 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates government expenditure in five sectors—Health, Space, Energy, General Science, and Others—from 1980 to 2008.\nOverall, the government allocated the most funds to Health, while General Science consistently received the least.\nHealth received the highest investment, rising steadily from around $8 billion in 1980 to $22 billion in 2004 before dropping to $18 billion in 2008. Similarly, investment in Space grew from just over $5 billion in 1980 to nearly $10 billion by 2008. Although General Science had the lowest funding, it still saw a gradual increase from $3 billion to $5 billion during the same period.\nEnergy expenditure fluctuated significantly, peaking at $8 billion in 1996, then dropping to $5 billion in 2000 before rising again to $7 billion in 2008. Spending on ‘Others’ varied, starting at $7 billion, falling to $5 billion, then briefly rising to $7 billion in 2000 before declining to $5 billion in 2008.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends in government spending on research. However, there are some minor inaccuracies in the data, such as the starting point for health expenditure and the peak for energy expenditure.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

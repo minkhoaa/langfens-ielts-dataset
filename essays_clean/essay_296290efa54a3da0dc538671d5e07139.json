@@ -1,0 +1,21 @@
+{
+  "id": "0b003f4b-1cbc-4d87-9c68-0861daebb182",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process details the steps by which smoked fish is produced. Looking from an overall perspective, it is readily apparent that smoking fish can be divided into 3 main stages beginning with catching and transportation, followed by storage and processing, and finally further storage and transportation to fish shops for retail.\nThe process commences when fish are caught in nets and then transported by boat to a port. From this point, they are frozen and then later undergo a thawing process in fresh water. The next stage is to slice open the fish and put them in a salt water solution that also contains some amount of yellow coloring. Following this, the actual smoking takes place.\nAfter smoking, the fish are packaged in boxes and frozen at zero degrees centigrade in larger containers. They are finally grouped into cold storage bins and distributed by truck to shops to sell to consumers.",
+  "word_count": 151,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of the process. Minor details are missing, but the overall understanding is excellent.",
+    "coherence": "The report is well-organized and easy to follow. The transitions between stages are smooth and logical.",
+    "lexical": "The vocabulary is adequate and mostly accurate. More sophisticated vocabulary could be used in places.",
+    "grammar": "Minor grammatical errors are present, impacting the overall grammatical accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

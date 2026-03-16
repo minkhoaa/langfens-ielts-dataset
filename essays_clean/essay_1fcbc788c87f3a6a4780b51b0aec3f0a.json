@@ -1,0 +1,21 @@
+{
+  "id": "fe2b5ab7-1554-4600-8e2c-b0babbc4075f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11052 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of students from four different continents (Asia, Africa, Europe, and North America) who enrolled in UK universities at 5-year intervals from 1995 to 2015.\nOverall, the number of students from Asia and North America increased, albeit at different rates, with Africa experiencing the most significant growth. In contrast, the figures for Europe fluctuated throughout the period. Notably, the disparity between continents widened towards the end.\nIn 1995, the number of students from Asia started at 60. This figure increased dramatically from 65 in 2000 to 110 in 2010 and continued to rise, reaching an all-time high of 120 in 2015. Meanwhile, the figures for North America stood at 40 in 1995, remained unchanged until 2000, and then decreased marginally by 5 before rising significantly to about 70 in 2015.\nEurope and Africa saw less dramatic changes. The number of students from Europe fluctuated between 50 and 55 from 1995 to 2015. Africa started with 20 students in 1995, maintained this level until 2005, then rose slightly to 25 followed by drop to its initial number by the end of the period and hitting the lowest point on the chart.",
+  "word_count": 195,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the details. The report also misses some key trends, such as the peak in African students in 2005.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the choices are not quite accurate or precise.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with no errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

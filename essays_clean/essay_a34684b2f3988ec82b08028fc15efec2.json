@@ -1,0 +1,21 @@
+{
+  "id": "1475ccdb-6f37-4608-9701-e5a09c6093dc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10872 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line chart illustrates how many people in the USA, Mexico, and Canada use the internet over a span of 10 years, starting from 1999. Overall, the percentage of internet users in all three nations experienced an upward trend. Additionally, the figure for Mexico was the lowest during the whole period.\nIn 1999, the proportion of people using the Internet in the USA was about 20%, which was higher than that of Canada and Mexico, at about 10% and 5% respectively. In 2005, Internet usage in both the USA and Canada rose substantially to around 70% of the population, while the figure for Mexico increased modestly to just over 25%\nFrom 2005 onwards, Canada went up significantly and reached a peak of 100% in the percentage of internet users at the end of the period. Almost 100% of Canadians used the internet, compared to about 80% of Americans and only 40% of Mexicans. By 2009, Mexico still experienced the lowest proportion of people using the internet.",
+  "word_count": 167,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the line graph, covering the trends in internet users in the USA, Mexico, and Canada from 1999 to 2009. However, there are some inaccuracies in the specific data mentioned, such as the starting percentages of internet users in the countries.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. The information is presented logically, but there are a few instances where the data provided does not align perfectly with the details in the description of the graph.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in the use of specific terms related to the data presented in the graph. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar usage. However, there are some errors in verb tense consistency and subject-verb agreement that slightly affect the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

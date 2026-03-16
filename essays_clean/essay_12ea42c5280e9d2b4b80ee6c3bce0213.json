@@ -1,0 +1,21 @@
+{
+  "id": "bcd17930-2ac0-404b-9df7-09501f22f8fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The pie charts illustrates the usage of energy by Australian households and percentage of greenhouse gasses emitted as a result of their usage, respectively.\nOverall, it can be observed that highest amount of energy is used for heating while, the lowest is used for cooling. Due to which, most of the harmful gas is formed by heating up of water and least by cooling.\nAround forty percent of energy is used for heating while, thirty percent of energy is consumed for heating up of water. The refrigeration accounts for about 10% of power usage whereas, lighting and cooling for less than 5%. All other appliances together consumed fifteen percent of the energy.\nThe greenhouse gas is emitted because of the energy consumed by the households. Around 30% of which is caused by heating of water and the least by cooling which, adds only 3% of gas. Both refrigeration and heating leaves approximately 15% of harmful gas while one- forth of theses gasses comes due to the usage of all other appliances. The lightning emits 8% of greenhouse gas in the environment.",
+  "word_count": 181,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the charts but could benefit from a clearer overview of the information presented in the charts. Some inaccuracies in data are present, such as mentioning cooling as the lowest energy usage when it is actually lighting. Additionally, the report should focus more on the comparison of energy use and greenhouse gas emissions.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure of introduction, body paragraphs, and conclusion. However, there are some issues with paragraphing and the flow of ideas. Some sentences are repetitive and could be more varied for better cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score. The report could benefit from more precise and accurate word choices.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors present, such as subject-verb agreement issues, incorrect prepositions, and tense inconsistencies. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

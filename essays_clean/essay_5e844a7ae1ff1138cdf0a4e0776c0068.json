@@ -1,0 +1,21 @@
+{
+  "id": "a833c37f-bec4-4469-a32e-9c7bf27994a4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6820 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph reveals how Chinese and the US birth rates changed during the period from 1920 to 2000.\nAt a glance, it is evident that both nations witnessed significant fluctuations in fertility throughout a span of 80 years, with highs in 1950s and lows in 1940s.\nRegarding China, its figure started at 10% and then increased to 15% in 1935. After this growth, this number experienced a substantial decline to the lowest point at just 5% during the 1940s before skyrocketing to a peak at 20% in 1950. Following this striking rise, Chinese fertility plummeted to approximately 3% at the end of period.\nIn relation to the USA, it is clear that its birth rate remained almost slightly over than that of China through every decade. Beginning at more than 10% in 1920, the US proportion then stayed relatively the same prior to undergoing a plunge to less than 5% in 1945. Post this decline, this percentage reached a peak at 15% in 1950 until it saw a dramatic fall to just about 7% in 2000.",
+  "word_count": 178,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the graph by describing the fluctuations in birth rates for both China and the USA over the period from 1920 to 2000. However, there are some inaccuracies in the data presented, such as mentioning a peak of 20% for China and 15% for the USA, which are not reflected in the description provided. The comparisons made are relevant, but there is room for improvement in accurately reporting the data.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure that includes an introduction, body paragraphs for China and the USA, and a conclusion. The information is presented logically, but there are some issues with sentence structure and word choice that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and awkward phrasings detract from the precision and sophistication of the language. More precise and accurate word choices could enhance the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are errors in verb tense consistency, subject-verb agreement, and word form. Improvements in grammatical accuracy would elevate the score in this criterion."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "aca2494c-0d19-4af1-92d4-b5e18d2f8ef0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6389 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the rate of joblessness in the US and Japan from March 1993 to March 1996. The percentage of joblessness is shown on the x-axis and the years are indicated on the y-axis. The US is represented with a blue line and Japan with a yellow line.\nOverall, there is a steep decline in the rate of joblessness in the US whereas Japan shows a gradual increase.\nIn the US, the percentage of people not having jobs was the highest in March 1993 (7%). From 1993 to 1995, a steep fall is observed (5.4%), followed by an infinitesimal rise in 1996 which is subsequently followed by consistent fall.\nJapan witnessed an almost linear rise till 1996 (3.5%) after which it became stagnant till 1998 (3.5%) which was succeeded by a steep rise.\nThe highest rate or absence of jobs was 7.1% witnessed by the US in March 1993, and 4.6% in case of Japan, in the March of 1999. The unemployment rate for both the countries is same at almost 4.4% after March 1998 and line graphs intersect each other.",
+  "word_count": 182,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, but there are some inaccuracies in the timeframe mentioned. The report covers the main trends in both countries but lacks details for the period after March 1996.",
+    "coherence": "The report is generally coherent and easy to follow. However, there are some issues with cohesion, such as abrupt transitions between different time periods and inconsistent use of verb tenses.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some inaccuracies and repetitions. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report shows a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement and tense consistency that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

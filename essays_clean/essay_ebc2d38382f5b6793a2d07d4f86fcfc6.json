@@ -1,0 +1,21 @@
+{
+  "id": "478acd57-b648-4bcf-b3a5-fb4c53377101",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2339 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts illustrate the number of native speakers of various languages in Canada in the years 1996, 2006, and 2016.\nOverall, the three pie charts highlight three main categories namely English, French, and other Non-official Languages. The common trend amongst the data depicts that the majority of the speakers, natively speak English.\nLet’s focus on English native speakers to begin with. In 1996, 60% of the total population of Canada, spoke the language. This number took a slight dip in 2006 by decreasing by 2%. It further decreased by 1% in 2016 which resulted in the final number to be 57%.\nTaking a look at the other two languages, French and Non-Official Languages, we can see a constant increase in the number of French native speakers, from 17% in 1996 to 22% in 2016. On the other hand, people speaking Non-Official Languages have had a constant decrease by 1% every 10 years from 23% in 1996 to 22% in 2006 to finally round up to 21% in 2016.",
+  "word_count": 170,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features are well identified and compared. The overall trends are effectively summarized. However, there could have been a more detailed comparison between French and Non-Official Languages speakers.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing. Some minor issues with transitions between ideas could be improved for better flow.",
+    "lexical": "A good range of vocabulary is used, and the report demonstrates a precise choice of words. Some more varied vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used accurately. Minor errors in sentence structure and tense consistency are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

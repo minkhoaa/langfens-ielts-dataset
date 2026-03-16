@@ -1,0 +1,21 @@
+{
+  "id": "cd513eb4-f7b1-4b0f-b5f6-ff47069f750d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13118 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts compare the household spending patterns in the UK and New Zealand across five categories—food & drink, utility bills, transport, leisure, and other expenses—between 1980 and 2008.\nOverall, there were significant changes in how households allocated their spending in both countries over the given period. Utility bills and food & drink saw a decrease in their share of total expenses, while spending on leisure activities increased significantly.\nIn 1980, utility bills accounted for a large proportion of household spending in both countries, with New Zealand at 27% and the UK at 26%. However, by 2008, this category’s share had decreased in both countries, dropping to 14% in the UK and 16% in New Zealand. A similar trend was observed in spending on food & drink, which decreased from 23% to 13% in the UK and from 29% to 25% in New Zealand over the same period.\nConversely, spending on leisure activities increased significantly. In the UK, leisure spending rose from 15% in 1980 to 34% in 2008, becoming the largest category by the end of the period. In New Zealand, leisure spending also increased, albeit more modestly, from 17% to 22%. Transport costs and other expenses remained relatively stable in both countries, with only slight fluctuations.",
+  "word_count": 208,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends in household spending patterns. However, there are some minor inaccuracies in the data, which could be improved.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

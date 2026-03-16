@@ -1,0 +1,21 @@
+{
+  "id": "255bf327-e18f-4931-9c94-6dd323956c04",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The maps compare two road tunnels in two cities in Australia, one eracted in 1986- 1998 and the other in 2002-2006.\nAs observed, although these two tunnels are enclosed, they serve different purposes, with one connecting two banks of a water body and the other working as an underground road. The costs and times also vary for the construction of these tunnels.\nThe differences are seen in the designs of these tunnels as one is a curved tunnel and the other is a normal underground road. Furthermore, the former is drilled beneath the layer of sand, whereas, the latter is drilled through layers of clay and stone. Also, these two tunnels present the differences in their parametres, as the curved tunnel is 1.5 metres high and 2.2 kilometres long while the other tunnel is 2.5 metres high and 3.6 kilometres long.\nCutaways of these two tunnels show the curved one has two entrances while the other one is a 3-lane tunnel. It took 12 years for the construction of the curved tunnels, with the cost being $555 million. The building time needed for the second tunnel was 3 times shorter relative to that of the curved tunnel, with a nearly doubled cost ($1.1 billion).",
+  "word_count": 204,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the diagrams. However, it could be improved by including more specific details about the tunnels, such as the location of each tunnel and the type of vehicles that use them.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly from one paragraph to the next.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

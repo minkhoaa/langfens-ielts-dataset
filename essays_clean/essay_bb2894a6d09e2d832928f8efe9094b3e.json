@@ -1,0 +1,21 @@
+{
+  "id": "a8d421f0-6327-4375-842c-c9c35608dfad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3032 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate a comparison between the percentages of different types of Energy generators in gigawatts in 2015 with a future prediction in 2040.\nOverall, Fossil fuels made up the majority of energy capacity in 2015 despite its proportion will decrease in 2040, it will still make the highest share. Wind and Nuclear had roughly the same percentages in 2015, however each will take a different turn in 2040. On the other hand, Solar was the lowest energy capacity in 2015, its predicted it will take a higher share than Wind and Nuclear.\nFor more details, in 2015, Fossil fuels made up the most of energy capacity among the other types of energy generators with 64% in contrast with Solar which was the lowest one with 2%, However, Solar will make a significant increase in 2040 to 18% and Fossil fuels will make 44%.\nRegarding Wind and Nuclear, although they had nearly the same percentages in 2015 with 5% and 6% respectively, each will take a different trend in 2040 when Wind will have a dramatic climb up to 12% and Nuclear will have a slight decline to 5%. Other renewables will make 21% of the total energy capacity in 2040 after holding nearly quarter of the shares in 2015 with 23%.",
+  "word_count": 213,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear comparison of the energy capacity in gigawatts between 2015 and the predictions for 2040. The main features are appropriately selected and reported, with relevant comparisons made. However, there are a few minor lapses in content, such as inaccuracies in the specific percentages and some missing details.",
+    "coherence": "The report is generally coherent and cohesive, making it easy to follow. Paragraphing is mostly well-managed. However, there are some instances where the flow could be improved for better clarity and organization of ideas.",
+    "lexical": "There is a good range of vocabulary used throughout the report. Some terms related to energy generation are accurately employed. However, there is room for improvement in using more precise and sophisticated vocabulary to enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is utilized with overall control. Punctuation and grammar are mostly accurate, contributing to the clarity of the report. Some minor errors are present but do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d21bc875-f9ef-4a6e-999a-b40d77b4e1d2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The three pie charts compare the distribution of a UK school’s annual spending across five categories—teachers’ salaries, other workers’ salaries, resources, furniture and equipment, and insurance—in the years 1981, 1991, and 2001.\nIn 1981, teachers’ salaries accounted for the largest portion at 40%, followed by other workers’ salaries at 28%. Spending on resources and furniture/equipment was equal, at 15% each, while insurance had a minimal share of 2%.\nIn 1991, the school increased its spending on teachers’ salaries to 50%. Resources also rose to 20%, but spending on other workers’ salaries decreased to 22%, and furniture/equipment dropped to just 5%. Insurance increased slightly to 3%.\nBy 2001, teachers’ salaries remained the largest expenditure at 45%, though spending on furniture and equipment rose sharply to 23%. Resources decreased to 9%, other workers’ salaries fell to 15%, and insurance grew to 8%.\nIn summary, teachers’ salaries consistently held the highest share, while spending on insurance increased gradually over the years.",
+  "word_count": 158,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All main features are clearly described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

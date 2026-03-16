@@ -1,0 +1,21 @@
+{
+  "id": "20f8f24c-e815-47d0-9a90-718438b32fdd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9836 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provides information on the contributions to the sectors in India’s gross domestic product over a 40-year period, starting in 1960.\nOverall, it can be seen that the contributions from three different sectors – Agriculture, Services, and Industry – have changed over time. Agriculture decreased, Services increased, and Industry fluctuated. Further, the contributions from Agriculture and Services remained the same in the years 1960 and 2000.\nLooking at the chart in more detail, it is evident that the sector contributions of Agriculture were around 63% in 1960. By 2000, they had diminished by about 13%. This decline continued consistently over the years.\nTurning to the remaining data sets, it can be seen that the contributions of the Services sector to India’s gross domestic product stood at around 16% in 1960, but grew to 63% in 2000. On the other hand, the Industry sector started at almost 15% in 1960 and remained around 14% in the years 1990 to 2000.",
+  "word_count": 161,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the bar chart have been identified and summarized well. However, there are some inaccuracies in the report, such as stating that the contributions from Agriculture and Services remained the same in 1960 and 2000, which is not accurate.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure. However, there are some minor issues with linking ideas and maintaining consistency.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, and the report demonstrates good grammatical control overall. Some errors in sentence structure and tense consistency are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

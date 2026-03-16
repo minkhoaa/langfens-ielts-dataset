@@ -1,0 +1,21 @@
+{
+  "id": "1f6ecdfd-fb0e-4769-af2f-1bf3dca4fcb0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8697 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the annual GDP development of three countries from 2007 to 2010.\nOverall, the GDP growth for each countries showed different patterns when Tunisia and Japan maintained stable while Educador was volatile.\nRegarding Ecuador, its GDP status was the only one being volatile. Clearly, the GDP grew significantly during the first year which increased from 3% to nearly double, presenting the highest percentage among three countries. Howver, the decrease can be seen in the following year when the figure went down to only 1%. Although the economic has become more positive, the growth only showed 1% increased, being the lowest value.\nIn cases of others, there was a unchanged trend in Tunisia and Japan’s figure. During the given period, the GDP growth of Tunisia decrease gradually every years, especially in the first 2 years. After declining from above 6% to 3%, the figure stable at the same percentage in the last years. In contrast, Japan showed the significant GDP development when it increased annually and became the highest GDP growth after reaching the peak of the given period. Beginning from 3%, the GDP grew gradualy to nearly 7% in 2010, surpassing the old record.",
+  "word_count": 197,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some minor lapses in content. The writer provides a good overview of the main features, but some comparisons could be more explicit.",
+    "coherence": "The message can be followed, but cohesion is not always used effectively. Paragraphing is mostly well-managed, but some transitions between sentences could be smoother.",
+    "lexical": "The writer uses a range of vocabulary, but with some inaccuracies (e.g., 'Educador' instead of 'Ecuador'). There is room for more precise and sophisticated vocabulary use.",
+    "grammar": "The writer uses a range of structures, but with some errors (e.g., 'Howver' instead of 'However'). Punctuation and grammar are mostly correct, but there are some minor lapses."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fb0b8673-538d-4bd5-91d3-246ef06f4d71",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "Given Figures explains the production cycle for the creating sugar from the sugar cane.\nOverall, industrial process of extracting sugar from sugar cane has 7 important steps.\nPhysical steps of the industrial process of extracting sugar from sugar cane start with growing the sugar cane which takes 12 to 18 months, following step is to harvesting the fully grown sugar canes either using trucks equipped with farming blades or the or raw human power.After all of the sugar canes are collected next step is to chrushing them into juice.\nChemical parts start with the purifying the juice with the help of the limestone filter, following the purifying we will now obtain syrup by evaporating the syrup in a big metal pot called evaporator using heat, after evaporting the syrup next step is to applying the centrifuge step so that we can succesfully separate the sugar crystals from the syrup, and lastly with some cooling time and drying sugar is ready to use.",
+  "word_count": 162,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the manufacturing process are identified, but there are some inaccuracies and omissions in the report. The comparison between the steps is not clearly presented.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are overly long and complex, affecting the overall clarity.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in verb tense consistency, word choice, and punctuation. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

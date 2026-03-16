@@ -1,0 +1,21 @@
+{
+  "id": "4ccf7718-ce6f-48f0-a62d-7db91fc362a0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram highlights the steps in making tge tomato ketchup\nLooking for an overall perspective,it is apparent from the diagram that a tomato ketchup making process consists of several steps starting from picking them and finishing with comsuming it with a hamburger and fries\nThe first step is that tomatoes are picked and put into the baksets by the farmer and they are sorted in two groups according to their quality. Once the tomatoes have been sorted sufficiently, they are then sent to a factory. Next , stalk,seeds and skin are removed from the tomatomatoes, then tomatoes are placed into a container. Following this, the tomatoes are crushed and essential ingredients such as sugar, winegar and salt are added . After this stage, they are boiled and mixture is then left to rest for two hours.\nThe process continues with pouring ketchup into glass bottles, a labelling and quality control are checked before being packed and sent to supermarkets. The final step is that ketchups are ready to serve with hamburger and fries",
+  "word_count": 173,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of making tomato ketchup but lacks specific details and features mentioned in the description. Some steps are inaccurately described or omitted.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and linking of ideas, affecting the overall flow.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the ketchup-making process could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. Punctuation errors and tense inconsistencies also impact the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

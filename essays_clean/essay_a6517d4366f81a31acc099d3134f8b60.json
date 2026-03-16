@@ -1,0 +1,21 @@
+{
+  "id": "7597345d-aab9-42d1-9901-19d5faea7490",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #21 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the percentage of goods or services sold to the other countries from Australia between 1990 and 2012. On the graph, percentages start from 0 to 35.\nOverall, exports to China and India is generally in growth even though it drops from 2010 to 2012 for India. On the other hand, the case is opposite for Japan and US since it is in the trend of dropping trend.\nTo begin with rising trend, it seems that exports to India was stable from 1990 to 1995 while it continously increases for China. After 1995, exports to both China and India rise even it is slightly increase for India till around 2008(from around 3% to 27% and 1% to 7.5% respectively) . After around 2008, this sale to China continue to increase to 30% but less than recent past whereas it drops to India to around 6%.\nOppositely, for US and Japan it was getting lower percentages of exports. Exports to Japan has dramatically drops from around 27% to 20% between 1990 and 1995 and after there is minor continious drop untill around 18% to the year 2012. Altough there are drops and rises for exports to US, at final exports drop to around 7% in 2012 when it was around 12% in 1990.",
+  "word_count": 214,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the graph but lacks specific details and accurate descriptions of the trends for each country over the period. Some inaccuracies and omissions are present.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat unclear, and there are instances of repetition. Paragraphing could be improved for better structure.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are noticeable. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors throughout the report. Punctuation and sentence construction need improvement for better accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

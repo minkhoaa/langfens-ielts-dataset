@@ -1,0 +1,21 @@
+{
+  "id": "40c2c845-4877-4ec8-8664-85e241d0225d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12689 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The above graph clearly illustrates the numbers of instances of burglary, car theft and robbery, occurring in Manchester city between the years 2003 and 2012.\nWe can observe that the cases of burglary and robbery have both shown a decline, however the number of burglary instances have shown a much steeper fall as compared to instances of robbery. On the contrary, car theft has displayed a steady rise, especially after the year 2008.\nRobbery seems to be at its highest in the year 2005, with almost a thousand cases being recorded, however, after that, a stark 50% decrease in the same can be examined in 2012.\nCar theft cases seem more rampant, surpassing those of burglary by almost a thousand. The highest records are in the year 2012 at approximately 2800, illustrating a 30% increase from the year 2006.\nAlthough instances of burglary were at their highest among all the types, a major decline among the same can be seen. There has been more than a 50% reduction burglaries with the highest number being recorded at almost 4000 and the latest statistics showing just 1500 in comparison to the past.",
+  "word_count": 190,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, covering the changes in burglary, car theft, and robbery in Manchester city center from 2003 to 2012. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized and coherent, with a clear structure and logical progression of ideas. There is a good use of paragraphing to separate different aspects of the analysis. Some minor issues with cohesion and coherence could be addressed for further improvement.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of language. There is a good variety of vocabulary used to describe the trends in the graph. Some minor improvements could be made to enhance the sophistication of the language further.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The punctuation and grammar are mostly accurate, contributing to the overall clarity of the writing. Some minor errors are present but do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

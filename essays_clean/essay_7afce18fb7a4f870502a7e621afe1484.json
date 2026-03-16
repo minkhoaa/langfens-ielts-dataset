@@ -1,0 +1,21 @@
+{
+  "id": "1ad3666a-8d52-45f3-aafc-dfa2d0e6f97e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7377 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the percentages of elderly US citizens who spent their leisure time on various activities from 1980 to 2010. Overall, it is clear that activities such as hiking and watching TV were popular among older individuals, while the reverse was true for going to theatres.\nIn the 1980s, watching TV was the most common activity among the elderly, constituting 60% of their leisure time. This figure rose steadily to 70% in the 2000s before experiencing a slight dip to around 65% by 2010. Hiking, conversely, saw a dramatic increase, rising from 20% in 1980 to 80% by 2010, making it the most favored leisure activity.\nAs for reading and surfing the internet, both showed upward trends, albeit varying degrees. Reading was the third most common activity in 1980, at 30%. It then decreased significantly to 20% by 2000 before rising to 60% in 2010. Starting at 5%, the figure for surfing the internet saw a relatively stable growth to 15% in 2000 and then climbed to 50% by the end of the period. In contrast, the only activity that decreased over the given timeframe was going to the theatre, which accounted for 50% in 1980 before declining slightly to 45% by 2010, making it the least popular choice among American elderly citizens.",
+  "word_count": 214,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the figures. The report also misses some key details about the trends.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a841a5e7-899a-41db-8e9d-9f324697c1d5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the percentage of people aged 23-65 in different occupations in one UK town (Ashby) and in the UK as a whole in 2008.",
+  "essay_text": "The provided pie charts illustrate the employment distribution of individuals aged 23 to 65 in different fields in Ashby town compared to the overall distribution in the UK in 2008.\nOverall, it is evident that the unemployment rate in Ashby was higher than the national average in the UK. The predominant occupation in Ashby was personal service, whereas office work was the most prevalent employment category across the UK.\nIn Ashby, the highest proportion of individuals, at 21%, were engaged in personal service, which was 4% higher than the corresponding figure for the entire UK. Following this, office work accounted for 18% of the workforce in Ashby, a figure comparable to the national average. Additionally, 14% of individuals in Ashby were employed in shop work, mirroring the percentage for the whole UK.\nIn contrast, significant disparities were observed in the percentages of construction, professional work, and technical work. Specifically, the construction and professional work sectors in Ashby constituted 14% and 8% of the workforce, respectively, in contrast to 10% and 13% for the UK. Moreover, the proportion of individuals engaged in technical work in Ashby stood at 9%, half the figure recorded for the UK. Notably, the rate of unemployment in Ashby was notably higher at 14% compared to the 10% national average in the UK.",
+  "word_count": 216,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the employment data between Ashby and the UK. The overview provided in the introduction is clear and gives a good summary of the main trends. However, there is a minor lapse in content as the report mentions the age group (23-65) which is not included in the description of the visual information.",
+    "coherence": "The message is presented coherently and cohesively. The report is well-organized with clear paragraphs that logically develop the main trends. There is effective use of cohesive devices to link ideas and information. However, there are minor lapses in coherence and cohesion as some information is repeated, and the comparison between Ashby and the UK could be more explicit.",
+    "lexical": "The report demonstrates a wide range of vocabulary with precise and accurate use. There is a good variety of lexical resources used, and the language is highly sophisticated and natural. The candidate effectively conveys meaning with precision and clarity.",
+    "grammar": "A wide range of grammatical structures is used with full flexibility and control. The candidate demonstrates a high level of grammatical accuracy throughout the report. Punctuation is used correctly and appropriately, contributing to the overall coherence of the response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

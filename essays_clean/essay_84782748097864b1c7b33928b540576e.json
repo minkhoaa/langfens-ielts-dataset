@@ -1,0 +1,21 @@
+{
+  "id": "823a56cc-db25-4c18-b044-67bd0c97fde5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line charts compare the proportion of households with three different electrical appliances—washing machines, refrigerators, and vacuum cleaners—as well as the number of hours spent on housework from 1920 to 2019.\nIt is clear that the ownership of all three electrical appliances steadily increased over the 99-year period, with refrigerators experiencing the most significant growth. Additionally, the time spent on housework dramatically decreased from 1920 to 1960 and remained relatively stable after 1960.\nFrom 1920 to 1960, the usage of washing machines and vacuum cleaners rose steadily from 40% and 30% respectively, reaching the same percentage of households with these electrical appliances at 70%. Meanwhile, the proportion of households with refrigerators grew dramatically from nearly 0% to 90%. Over the following 59 years, both refrigerators and vacuum cleaners peaked at 100% ownership in 2000, while washing machine ownership remained stable at approximately 70%.\nIn 1920, the number of hours spent on housework per week in each household peaked at 50 hours. Over the next 40 years, this number fell dramatically to 20 hours per week and continues to decline, reaching nearly 10 hours by 2019.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the key trends and comparisons.",
+    "coherence": "The report flows smoothly and logically, with clear connections between ideas.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

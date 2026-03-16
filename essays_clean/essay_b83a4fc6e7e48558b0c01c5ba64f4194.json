@@ -1,0 +1,21 @@
+{
+  "id": "437a38b3-0fc9-45d4-a466-5b6aabc57b79",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9501 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart displays how many times 5 specific European medical facilities were visited in a week from 2004 to 2018. Overall, it is evident that despite fluctuations, the number of patients increased in all hospitals throughout the period under consideration, with one exception: Oxley, which experienced dramatic decrease. Additionally, Adlin had the greatest growth in visitor numbers compared to the others over the time span.\nTo begin, in 2004, Oxley was the most visited hospital, with almost 250 admission weekly, before declining dramatically to a low of around 100 by 2018. Making it the hospital with the lowest admission rate. Bardley, however, was the second most popular hospital in 2004, at 200 patients, surpassing to Oxley in 2006 and proceeding to increase by over 50 patients to over 250 by 2018.\nIn spite of fluctuations, Forthsmith’s admission numbers rose slightly to just above 200 over the given period, compared to Adlin, which rose over twofold from around 110 to 250. Lastly, Stanton was at it lowest in 2004, with just below 100, before increasing to just over 150 patients.",
+  "word_count": 180,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details and makes a few inaccuracies. The report could be improved by including more specific data points and by focusing on the overall trends rather than just individual hospitals.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

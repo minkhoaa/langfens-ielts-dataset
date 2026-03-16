@@ -1,0 +1,21 @@
+{
+  "id": "73c58df7-a343-4a2e-b379-681fba2620ad",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that robots are important for humans’ future development. Other think that robot have negative effects on society. Discuss both views and give your opinion.",
+  "essay_text": "I think AI is rather our enemy. \r\n\r\nDespite the fact that AI can assist and improve human efficiency vastly, its ultimate long-standing effects on human society are sceptical. \r\n\r\nAI is going to take over a lot of job positions and it brings negative effects. AI may even outperform their human “competitors” way better. AI was developed to bring happiness and easiness to  human beings. However, the harsh reality of millions of people losing their jobs tells a different story. \r\n\r\nAnother aspect I am more concerned about is personal privacy. With AI growing in almost every field and active usage of social media and online platforms, we are actually empowering AI to hijack human beings.\r\n\r\nCurrently, AI technology is far from being mature. Yet with the exponential development phase of technology, humans will eventually get there, and this is going to happen much faster than expected.",
+  "word_count": 145,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is significantly under length (approx 130 words). It fails to discuss the \"positive\" view adequately. It is heavily one-sided despite the prompt asking for a discussion of both. *Score: 4.5* (Addresses the task only partially; the format is inappropriate; underlength).",
+    "lexical": "*   Vocabulary is okay but repetitive (\"AI\", \"human beings\").\n        *   \"sceptical\" (adjective used as noun? No, \"effects... are sceptical\" is wrong usage. The effects are *doubtful*, or the situation is *skeptical*. Or the writer meant \"questionable\").\n        *   \"easiness\" (a bit informal/unnatural).\n        *   \"hijack\" (good metaphor)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay on the topic of robots/AI and their impact on society.\n    *   **Prompt:** \"Some people think that robots are important for humans’ future development. Other think that robot have negative effects on society. Discuss both views and give your opinion.\"\n    *   **Constraints:**\n        *   Use 0.5 i",
+  "_original_topic": "Some people think that robots are important for humans’ future development. Other think that robot have negative effects on society. Discuss both views and give your opinion.\n\nI think AI is rather our enemy. \r\n\r\nDespite the fact that AI can assist and improve human efficiency vastly, its ultimate long-standing effects on human society are sceptical. \r\n\r\nAI is going to take over a lot of job positions and it brings negative effects. AI may even outperform their human “competitors” way better. AI was developed to bring happiness and easiness to  human beings. However, the harsh reality of millions of people losing their jobs tells a different story. \r\n\r\nAnother aspect I am more concerned about is personal privacy. With AI growing in almost every field and active usage of social media and online platforms, we are actually empowering AI to hijack human beings.\r\n\r\nCurrently, AI technology is far from being mature. Yet with the exponential development phase of technology, humans will eventually get there, and this is going to happen much faster than expected."
+}

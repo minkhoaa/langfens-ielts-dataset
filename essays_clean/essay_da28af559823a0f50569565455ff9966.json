@@ -1,0 +1,21 @@
+{
+  "id": "a37b784d-3c9e-4eee-9c26-1b6b042c16d6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11078 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates the proportion of obese males and females in Australia between 1980 and 2010\nOverall, it can be seen that the figure for overweight women witnessed an upward trend, while the rate of obese men fluctuated and returned to its beginning level. Notably, the rate of overweight women was the highest throughout the period.\nIn 1980, the percentage of overweight women, which stood at 40%, was over 2 times as much as that of males. In the next 10 years, both the rate of obese men and women rocketed suddenly; while the former rose significantly to 50%, there was an increase of 20% in the latter. In 2000, the figures for the 2 genders exhibited downward trends, declining by 20%.\nIn the last 10 years, the figure for men continued to fall to its starting percentage. In contrast, the proportion of obese women climbed rapidly and peaked at 70%.",
+  "word_count": 153,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the interpretation. The report should focus on the key trends and avoid making unnecessary comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

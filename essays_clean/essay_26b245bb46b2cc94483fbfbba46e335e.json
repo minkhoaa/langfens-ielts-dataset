@@ -1,0 +1,21 @@
+{
+  "id": "5bfe565a-663a-4c58-badc-60852a3d6cea",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram illustrates the process of producing tomato ketchup in a factory.\nOverall, the manufacturing of tomato ketchup has fourteen steps. The process starts by picking tomatoes from farmland and ends by delivering the tomato ketchup to supermarkets.\nThe initial phases involve the picking and sorting of good and bad tomatoes by farmers, after which these are sent to the factory, where stalks, seeds, and skins are removed. The tomatoes are placed into containers. Then, they are crushed until they become pulp. After that, sugar, vinegar, and salt are added, and this mixture is boiled at a high temperature with a closed lid. In the next step, the container is left for two hours to cool.\nThe process continues with the pouring of the ketchup into glass bottles, labeling them with information, and quality control to ensure the proper packaging of the bottles. These bottles are packed into carton boxes and delivered to supermarkets. Finally, the ketchup is ready for consumption, and it can be served with hamburgers and fries.",
+  "word_count": 170,
+  "band_overall": 9.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The task is addressed well, covering the main features of the process. Minor omissions or inaccuracies are present, but they do not detract significantly from the overall response.",
+    "coherence": "The report is clearly organized and easy to follow. The logical progression of steps is maintained effectively, with cohesive devices used naturally and skillfully.",
+    "lexical": "The vocabulary used is wide-ranging, accurate, and appropriate for the task. The language demonstrates sophisticated control and natural expression.",
+    "grammar": "The report demonstrates excellent control of grammar and punctuation. Sentences are well-structured and error-free, contributing to clarity and overall fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

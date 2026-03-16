@@ -1,0 +1,21 @@
+{
+  "id": "9d276a47-5940-4c25-a767-39e667140268",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9487 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line charts illustrate the number of patients admitted weekly in five different hospitals (Forsmith, Adlin, Stanton, Bardley and Oxley) in a country of Europe between 2004 and 2018.\nOverall, Bardley shows the highest number of weekly admissions of patients by the end of the given period, while the hospital named Oxley had the lowest reported admission. The minimum number of admission was recorded for Standton whereas the maximum number of patients was admitted at the hospital Bardley.\nThe hospitals Bardley, Stanton and Adlin depict a rising number from 200 to around 275, approximately 120 to 250 and approximately 75 to slightly above 150 respectively for the given period of 2004 to 2018. Moreover, Fortsmith exhibits a fluctuating pattern of admissions from 175 to 220, approximately.\nOn the contrary, Oxley gives information about having a declining graph starting from slightly less than 250 admissions in 2004 to ending at a little above 100 in 2018.",
+  "word_count": 155,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate or missing. The report should focus on the key trends and patterns in the data, rather than just listing the hospitals and their admissions.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not precise or appropriate. The report could benefit from using more specific and accurate vocabulary.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dc629d77-650e-473f-9139-948c9a3cdff4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram elucidates the sequential stages of a frog’s life cycle, from the fertilization of eggs to the emergence of adult frogs.\nIt is evident that the life cycle encompasses several distinct phases, each characterized by specific developmental milestones, ultimately leading to the maturity of the frog.\nThe life cycle commences with the laying of eggs, typically in an aquatic environment, where fertilization occurs. These eggs then undergo a transformation into embryos, initiating the developmental process. Following this, the embryos develop into tadpoles, which are fully aquatic and exhibit gills for respiration. As the tadpoles grow, they undergo significant morphological changes, including the sprouting of front legs and the reabsorption of their tails, marking their transition into a more frog-like form known as the tadpole frog.\nIn the subsequent phase, the tadpole frog develops the ability to breathe air through lungs, indicating a pivotal shift towards terrestrial life. The final stage of the life cycle involves the maturation of the frog, characterized by the complete formation of limbs and the capacity to thrive in both aquatic and terrestrial environments. At this point, the adult frog possesses the necessary attributes to reproduce, thereby perpetuating the life cycle and ensuring the continuation of the species.",
+  "word_count": 203,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent coverage of all stages. Well-organized and clearly written.",
+    "coherence": "Logical flow of ideas. Sophisticated use of cohesive devices.",
+    "lexical": "Wide range of precise and sophisticated vocabulary used effectively.",
+    "grammar": "Error-free and demonstrates a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

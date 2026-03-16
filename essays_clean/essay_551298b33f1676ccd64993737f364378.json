@@ -1,0 +1,21 @@
+{
+  "id": "da7a0e19-8695-4079-9fc0-53e0f394488b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2994 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provided illustrates the number of people from five European nations residing in each other’s countries in 2011.\nOverall, the data reveals significant variations in the number of individuals from different European nations living in one another’s countries.\nLooking at the data, we observe that the highest number of individuals from a specific country living in another European nation is the Italians residing in the United Kingdom, with a total of 550,000 individuals. On the other hand, the lowest number is the Spanish population in Poland, which is not provided in the table. The total number of British individuals living in other European nations is 297,000, with the majority of them residing in Italy, Germany, and Spain. Interestingly, Germany has the highest number of its citizens living in different European countries, with a total of 1,198,000 individuals.\nIn contrast, when we focus on the number of individuals from various European nations residing in Poland, we see a different distribution. The Polish population living in the United Kingdom is the most significant at 760,000 individuals, followed by Germany with 4,400 individuals. It is notable that the Spanish population in Poland is missing from the data presented. Moreover, the total number of people from all five nations residing in Poland is 6,000, indicating a relatively lower cross-national mobility compared to other European countries.",
+  "word_count": 222,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by summarizing the data presented in the table. However, there are a few inaccuracies such as the mention of missing data for the Spanish population in Poland, which is not accurate as the data was not provided in the table.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. However, there are minor coherence lapses due to inaccuracies in the data interpretation.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of lexical resources. The language is precise and accurate, contributing to the overall clarity of the report.",
+    "grammar": "A wide range of grammatical structures is used accurately in the report. The sentences are well-structured, and there are minimal errors in grammar and punctuation, contributing to the overall coherence of the response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

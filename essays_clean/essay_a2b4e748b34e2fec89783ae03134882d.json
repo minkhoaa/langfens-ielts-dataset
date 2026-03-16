@@ -1,0 +1,21 @@
+{
+  "id": "cf7d0610-ce78-4fd4-9023-70c877505ddf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1132 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts depict the employment percentages of men and women aged 60-64 in four countries in 1970 and 2000.\nOverall, there is a clear downward trend in employment rates across all regions, particularly among men, though the extent of change varies. Women’s employment rates, on the other hand, remained relatively stable during this period.\nBetween 1970 and 2000, the employment rates for men experienced significant declines, ranging from 19% to 76% in all the specified countries. Belgium witnessed the most dramatic drop, with male employment plummeting from 79% to just 19% in 2000, the lowest rate recorded. The USA and Australia followed a similar downward trajectory, with employment rates of 55% and 47%, respectively, by 2000. Japan, however, saw the smallest decline, with male employment falling by only 8% during this period.\nConversely, women’s employment rates were generally lower but remained more stable. In Japan and Belgium, female employment decreased by no more than 3%. In contrast, the USA and Australia saw slight increases in female employment, with rates rising by around 2% from 1970 to 2000.\nIn conclusion, men’s employment rates showed the greatest fluctuation, with Belgium experiencing the sharpest decline, while women’s employment remained relatively constant. Japan had the smallest changes in both male and female employment rates.",
+  "word_count": 211,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the data, highlighting the key trends and making relevant comparisons. It effectively addresses all aspects of the task.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences. The use of cohesive devices is seamless and contributes to the overall clarity of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The vocabulary is used with accuracy and fluency, creating a sophisticated and engaging report.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with accuracy and flexibility. The grammar is error-free, and the punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

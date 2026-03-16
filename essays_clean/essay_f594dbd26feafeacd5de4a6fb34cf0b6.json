@@ -1,0 +1,21 @@
+{
+  "id": "42f9706c-8d6b-4ca8-a108-61e436e6cf13",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The pie chart illustrates the amount of revenue and expenditures for a childrens charity in the USA for the year 2016. Overall, it can be seen that donated food accounted for most of the income while program services accounted for majority of the expenditures. The total revenue sources just about exceeded the total expenditures.\nIn detail donated food brought in more revenue for the charity, at approximately 86%. On the other hand, program services were responsible for most of the of the outgoing expenditures, at 95%.\nThe other categories were much smaller. Community contributions, which were the second largest source of income, brought in 10.4% of the overall income and it was followed by program revenue at 2.2%. Government grants, investment income and other income were very small sources of revenue accounting for a combined total of 0.8%.\nThe only other two expenditures were fund-raising and, management and general, accounting for 2.6% and 1.6% respectively. The total income was $ 53,561,580, which as was more than enough to cover the total expenditure at $ 53,224,896.",
+  "word_count": 175,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the main features of the pie charts, including comparisons between revenue sources and expenditures. The word count meets the minimum requirement, and the key information is accurately presented. However, there are minor inaccuracies in the data, such as the total income and expenditure not being exactly matched. Additionally, the report could benefit from a more formal tone.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. However, there are a few instances where the report could be more cohesive, such as smoother transitions between sentences and paragraphs.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the visual information. The report demonstrates a good command of lexical resources with precise and varied vocabulary choices. Some minor improvements could be made by using more formal language and avoiding repetition.",
+    "grammar": "The report showcases a variety of grammatical structures with good control and accuracy. Complex sentences are used effectively to convey information. There are only minor errors in punctuation and grammar, which do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

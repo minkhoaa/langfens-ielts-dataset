@@ -1,0 +1,21 @@
+{
+  "id": "00aebe66-bf88-42a4-acac-339060137fd2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9803 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how much money was spent on books in 4 countries, namely Germany, France, Italy, and Australia from 1995 to 2005.\nOverall, there were increases in the amount of money spent on books in both nations, with Australia witnessing the most dramatic rise. In addition, Germany invested the most money over the period.\nIn 1995, the amount of money spent on books in Germany was the highest, starting at 80%, while the figure for Australia was significantly lower, at 30 million. After 10 years, book expenses in Germany increased slightly to around 95 million, whereas Australia witnessed a dramatic rise to 60 million.\nTurning next to other countries, the expenditure on books in France and Italy was about 50 million in 1995 and both saw fluctuations over the next years. In the final period, the spending money in France grew considerably to nearly 75 million, which was 10 million higher than that of Italy.",
+  "word_count": 157,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, covering the trends in book spending for Germany, France, Italy, and Austria between 1995 and 2005. However, there are some inaccuracies in the data mentioned, such as referring to Australia instead of Austria and incorrect values for the money spent on books. To improve, ensure accurate data representation.",
+    "coherence": "The report is well-structured with clear paragraphs discussing each country's book spending trends over the specified period. There is good use of cohesive devices to link ideas within and between sentences. However, there are minor coherence issues due to inaccuracies in data representation and some awkward phrasing.",
+    "lexical": "The report demonstrates a satisfactory range of vocabulary to describe the trends in book spending. However, there is room for improvement in terms of accuracy and appropriateness of word choices. Some sentences could be more precisely articulated to enhance lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a good range of grammatical structures. The majority of the sentences are grammatically correct, but there are a few instances of errors and awkward phrasing that slightly affect the overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

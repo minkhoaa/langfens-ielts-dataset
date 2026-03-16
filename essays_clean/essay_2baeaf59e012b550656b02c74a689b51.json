@@ -1,0 +1,21 @@
+{
+  "id": "dcd28177-dae7-43ad-ba34-921b71f1af9c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9913 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar graph illustrates the proportion of people visiting cinema in one European nation from 2003 to 2007.\nIt is apparent from the graph that most individuals opted for the weekends to visit the cinema than the normal days. But, there has been a slight fluctuations in the preference of the days to go to the cinema over the period of time.\nIn 2003, 40% of the people went to the cinema on Saturday, compared to 30% on Friday and Sunday. Whereas, on the other days, Tuesday was the highest with 20% and Monday being the lowest at 10%.\nOver the next four years, the people going to the cinema on weekends increased slightly 45% 35% for Saturday and Sunday respectively. Whereas, Thursday was least popular among the cinema-goers in 2005 while Tuesday being highest among working days above 15%. In 2007 as well, most people opted to go to the cinema on Saturday and Sunday which is almost 43% and 33% percent respectively. It is interesting to see that the proportion of people who went to cinema remained stable on Friday over the period of time which is 25%.",
+  "word_count": 191,
+  "band_overall": 5.5,
+  "band_task_response": 5.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the data presented in the bar chart, but there are some inaccuracies and omissions in the specific details of the percentages for each day and year. The trends over the years are mentioned, but the comparison between the days within each year could be more precise.",
+    "coherence": "The report is generally coherent and well-organized. There is a logical progression of ideas, and paragraphs are used effectively. However, some sentences could be more concise, and there are a few instances where the information could be presented more clearly for better cohesion.",
+    "lexical": "The vocabulary used is fairly varied, and there is an attempt at using a range of words. However, there are some inaccuracies and repetitions in the vocabulary choices. More precise and varied vocabulary related to data description could enhance the lexical resource score.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. While most of the grammar is accurate, there are some errors in verb tense consistency and word choice. Paying more attention to grammatical accuracy and sentence structures could improve the score in this criterion."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

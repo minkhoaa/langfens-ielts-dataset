@@ -1,0 +1,21 @@
+{
+  "id": "c273576a-8103-4ee2-94de-b8c081ffdcf0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "the diagram illustrates the biological clock of a morden landfill used to decompose household waste.\nIt can be seen that there are a total of three main stages in the life cycle of a landfill: the construction; the usage and the closure.\nfirstly a huge hole is dugged by men above a bed of natural rock. Once the hole has been bugged, it is lined with a thick layer of clay, followed up by a thin layer of synthetic materials in order to minimize the lackage of toxic waste substances into the surrounding earth. Drainage pipes and a drainage of tank are also set up to get rid of toxic waste liquids from the bottom of the landfill.\nwhen the man-made landfill has been build, household wastes will be filled in it. During the disposal process, toxic waste liquids will dive into the bottom where they are trapped in the drainage tank and then removed through drainage pipes to prevent the accumulation of toxic gasses. Once the landfill is fully filled up, it is covered with a layer of clay. As the wastes degrade over time, it then will be emitted to the landfill.",
+  "word_count": 194,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report does not accurately describe the stages of the landfill. It also includes irrelevant information about the biological clock and toxic gases.",
+    "coherence": "The report is difficult to follow due to grammatical errors and unclear sentence structure.",
+    "lexical": "The report uses a limited range of vocabulary and some words are used incorrectly.",
+    "grammar": "The report contains numerous grammatical errors, including incorrect verb tenses, articles, and prepositions."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

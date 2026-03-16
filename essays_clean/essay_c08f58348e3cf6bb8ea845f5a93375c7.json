@@ -1,0 +1,21 @@
+{
+  "id": "0628d067-30be-4678-bf8c-e89246ff82dc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the manufacturing process of olive oil.\nIn brief, the olive oil production is a linear process consisting of 8 total stages, starting with the harvesting of olives and culminating in the transporting of the finished bottles.\nThe process commences with the collecting of olives by farmers using rakes. Then, the produce is store in a Vat for a maximum duration of 3 days. Before starting the oil extraction, these olives are washed with cool water on a conveyor belt to remove any remaining dirt. In the subsequent step, clean olives are hammered into a find paste, leaving behind a byproduct called olive stones which are stored in a seperate container.\nThe olive paste is transfered to a hydraulic press in a stage called “Pressing and filtering”. The hydraulic press crushed the olives to extract oil while impurities are filtered out. Next, the oil is transported to a centrifuge where it is spun spontaneously to remove any remaining water content. Before the products are ready to be shipped, the finished olive oil is bottled.",
+  "word_count": 176,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of olive oil production. Minor inaccuracies and omissions are present, but they do not significantly detract from the overall understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is clear, and the use of cohesive devices is effective in linking sentences and paragraphs. Minor improvements in paragraphing could enhance the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated word choices. However, there is room for improvement in the precision and accuracy of vocabulary use in certain instances.",
+    "grammar": "The report displays a range of grammatical structures, but there are a few grammatical errors that affect the overall accuracy. Improving grammatical accuracy will enhance the overall quality of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

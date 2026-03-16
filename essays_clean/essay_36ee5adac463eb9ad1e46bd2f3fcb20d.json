@@ -1,0 +1,21 @@
+{
+  "id": "bce3cb25-7023-4acf-ae32-ea8645968823",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The illustrations demonstrate stages in the production of chocolate.\nOverall, it is a 10 stage, man-made, linear process. It starts with picking up cacao pods, then they are dried on sunshine and finally be crushed and pressed to produce chocolate liquid.\nFirst of all, workers gather grown ripe red pods from cacao trees and break them to get white cacao beans. After that, the gathered white beans are fermented on large tables, and placed on big wooden structures to dry on sun. After that point, the dried beans are picked up and packed in large sacks and being delivered to a factory by train or trucks.\nFollowing that, the transported sacks with dried cacao beans are roasted in ovens by 350 celsius. Next, the roasted beans are located in giant chunks to crush them and to remove the outer shell from beans. Finally, the inner parts of beans are pressed to manufacture the chocolate liquid.",
+  "word_count": 155,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the stages in the production of chocolate. However, there are some inaccuracies and omissions in the report, such as not mentioning the origin of cacao trees, the fermentation process, and the transportation method of the beans to the factory.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is appropriately used. However, there are some issues with linking words and transitions, affecting the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used to describe the process of chocolate production. However, some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency, prepositions, and word choice. More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

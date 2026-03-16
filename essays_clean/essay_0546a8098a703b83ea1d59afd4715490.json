@@ -1,0 +1,21 @@
+{
+  "id": "ff8b9233-1be8-4f4a-a9fd-f8f05d9841d1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3014 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts present a comparison of energy capacity in gigawatts (GW) for the years 2015 and the projected figures for 2040.\nOverall, the highest proportions of capacity are allocated to Fossil Fuels and Other renewable resources in both 2015 and the predictions for 2040. Notably, Solar energy exhibits the lowest share in 2015 but is expected to experience significant growth by 2040.\nIn 2015, the energy capacity was 6.688 GW, with Wind and Solar accounting for 23% and 2% respectively. However, the projections for 2040 indicate a substantial increase in both, with Wind expected to rise to 21% and Solar to 12%. Conversely, Fossil Fuels, which held 64% of the capacity in 2015, are anticipated to decrease to 44% by 2040. Other renewables, with a 23% share in 2015, are predicted to reduce marginally to 5% in 2040.\nFurthermore, Nuclear power, which represented 6% in 2015, is projected to decline slightly to 18% in 2040. The total energy capacity is expected to grow to 11.678 GW by 2040, indicating an increase of 5 GW from 2015. While Fossil Fuels and Other renewables will still occupy the most significant proportions in 2040, their shares are expected to diminish, reflecting a shift towards more sustainable energy sources.",
+  "word_count": 207,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by comparing the energy capacity in gigawatts (GW) for 2015 with the predictions for 2040. The key features of the charts are accurately summarized, and the trends are effectively highlighted.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to link ideas and facilitate understanding. The progression of ideas is smooth and easy to follow.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to energy capacity and trends. The language used is precise, accurate, and sophisticated, enhancing the overall quality of the report.",
+    "grammar": "A variety of complex structures are used throughout the report with full control. Grammar and punctuation are consistently accurate, contributing to the clarity and coherence of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "240d7adb-cf83-4755-819c-8eb6e45b9715",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10526 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The supplied bar chart gives an overview of visitor numbers in three London-based museums over a six-year period from 2007 to 2012. Overall, it can be be observed that the popularity of the National Gallery graudally increased while the Victora and Alber Museum attracted less visitors over the years. The British Museum experienced sharp fluctuation in terms of visitor numbers.\nAs far as the National Gallery is concerned, the museum was frequented by the least number of visitors in 2007 with slightly more than 5 million visitors. This number steadily rose with only a minor dip in 2011 to more than 15 millions by 2012, making National Gallery the most visited London museum out of the three.\nIn contrast, that same year, in 2012 only 10 million people was interested in visiting the Victoria and Albert Museum. The number of visitors oscillated over the years, starting from 14 million in 2007 and 2008, with a dramatic drop to 9 and then 7 millions in 2009 and 2010 after which it went up a little by the end of the period.\nAs regard to the British Museum a similar trend can be observed. In 2007 the museum was visited by 13 million people after which it saw a dramatic decline in the number of visitors with only 6 million in 2008 and 2009. That gradually increased to 14 million by 2012.",
+  "word_count": 230,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the bar chart, highlighting the trends in visitor numbers for each museum over the specified period. However, there are some inaccuracies in the data presented, such as the visitor numbers for the National Gallery and the Victoria and Albert Museum. Additionally, the comparison between the museums could be more detailed.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that affect the overall flow of the report. Additionally, the use of transition words could be improved to enhance the coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some attempt at using varied and precise language. However, there are instances of inaccuracies and awkward word choices that slightly impact the lexical resource. To improve, aim for more accurate and sophisticated vocabulary choices.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are several grammatical errors, such as subject-verb agreement issues, tense inconsistencies, and punctuation errors. To enhance grammatical accuracy, pay closer attention to these aspects."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

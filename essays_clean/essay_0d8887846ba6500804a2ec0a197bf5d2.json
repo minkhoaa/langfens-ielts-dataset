@@ -1,0 +1,21 @@
+{
+  "id": "7465b299-0312-4723-8d25-7a1d3a59da3d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #792 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives information about the amount of CO2 released per person in four countries from 1967 to 2007.\nOf the four countries, Portugal and Italy experienced increases in their CO2 emissions. In 1967, the quantity for per person in Italy was 4.3 metric tonnes, while that of Portugal was only 1.3. There were similar upward trends in CO2 emissions in the two countries until 2007, when the figures for Italy and Portugal reached 7.8 and 5.4 respectively. Noticeably, the CO2 release per capita in Portugal was the lowest of all four countries throughout the period.\nOn the other hand, each United Kingdom and each Sweden emitted less CO2 on average at the end of the time period than at the beginning. The amount for United Kingdom had remained the highest across the the whole period. IT started at 10.9 and declined to 8.7. The figure for Swedes rose from 8.7 in 1967 to 10.3 in 1977. It declined below the figure for Italians after 1990 and reached 5.4 in 2007.\nOverall, each person in Portugal and Sweden had released widely differing amounts of CO2, but the amounts converged until the equaled in 2007.",
+  "word_count": 195,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main features of the graph, including the trends in CO2 emissions for each country over the period. However, there are some inaccuracies and omissions in the data, and the comparisons between the countries could be more detailed.",
+    "coherence": "The report is generally coherent and the progression of ideas is mostly clear. However, there are some issues with cohesion, such as unclear reference to 'each' and some repetitive language use. Additionally, the paragraphing could be improved for better organization of information.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and awkward phrasing are present. The report would benefit from more precise and varied word choices to convey the information more effectively.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including subject-verb agreement, tense consistency, and article usage. Punctuation is also inconsistent."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

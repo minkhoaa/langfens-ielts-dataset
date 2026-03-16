@@ -1,0 +1,21 @@
+{
+  "id": "ff3b3ac5-529a-4c66-be3b-b4dd099b0f8c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the information about the manufacturing process of sugar production from sugar cane. There are eight steps to complete the whole process. Overall, the process begins with growing sugar cane on a farm and ends with the process of sugar drying and cooling in a vessel.\nTo commence, the sugar cane is planted on a farm where it takes about one and a half years to grow. After that, the sugar cane is harvested with the help of a person or a mechanical machine. After harvesting, the sugar cane is sent for the crushing process where a crusher produces juice. Another step is purifying, where the juice is purified by using a limestone filter.\nThe second stage is heating, where the juice is heated in an evaporator vessel, resulting in the juice becoming syrup. Next, the syrup is sent for the centrifuge process where it changes its form from liquid to crystals. Finally, the sugar is ready for the drying and cooling process in the vessel and then transported for sale at a retailer store.",
+  "word_count": 177,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response appropriately addresses the task by summarizing the main features of the sugar production process from sugar cane. However, there are some minor inaccuracies and omissions in the report, such as not mentioning the drying and cooling of the juice and the separation of the juice into sugar crystals using a centrifuge. These lapses are minimal and do not significantly detract from the overall understanding.",
+    "coherence": "The report is generally coherent and cohesive, with the information presented in a logical sequence. Paragraphing is skillfully managed, and the message can be followed effortlessly. However, there are a few instances where the cohesion could be improved, such as the transition between the stages of the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally accurate and appropriate. However, there is room for improvement in terms of lexical precision and sophistication. Some repetitive language and less precise word choices are present, which slightly affect the overall lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. Punctuation and grammar are mostly used correctly and appropriately throughout the report. However, there are a few instances of awkward phrasing and minor errors, which slightly affect the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

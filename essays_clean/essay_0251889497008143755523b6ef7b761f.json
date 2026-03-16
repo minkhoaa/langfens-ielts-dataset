@@ -1,0 +1,21 @@
+{
+  "id": "cfec6beb-8e2f-4ffd-a352-2ce134e20b87",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8864 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line illustrates information about the amount of meat consumed such as fish, lamb, beef, and chicken in a European country from 1979 to 2004.\nLooking from an overall perspective, it appears that there were two trends: An upward and a downward. Chicken had the largest proportion of meat consumption, which had an upward trend. Moreover, fish experienced the lowest usage of meat and had a downward tendency.\nFrom 1979 to 2004, Chicken and lamb followed almost an opposite pattern each other, the former saw a significant increase from nearly 150 to 250 grams, and the latter decreased sharply, which started the point at 150 grams and finishing at around 60 grams per week. In 1979, beef was the most favorite meat in the country, consuming around 220 grams per person per week, however, it gradually decreased and arrived at about 100 grams in 2004. In addition, there was a moderate decline in fish consumption, dropping from 53% to 35% in the period from 1979 to 2004.",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, it misses some details and makes a few inaccuracies.",
+    "coherence": "The report is well-organized and easy to follow. However, there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

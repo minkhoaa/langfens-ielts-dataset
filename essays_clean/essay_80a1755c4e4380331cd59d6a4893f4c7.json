@@ -1,0 +1,21 @@
+{
+  "id": "2fd51633-50de-433d-8235-7964869f081d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7592 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of women pursuing higher education after high school in five countries between 1980 and 2015. The measurements were indicated as percentages. Overall, it is evident from the chart that the trend for women to pursue higher education was upward across the five countries over the period.\nIn detail, there were clear differences between 1980 and 2015. In the USA, the gap in the number of women going to higher education widened significantly, standing at just below 40% in 1980 compared to just under 60% in 2015. Similarly, in the UK, the number of women pursuing higher education experienced a sharp increase, constituting approximately 35% in 1980 compared to about 55% in the following thirty-five years.\nInterestingly, women in Australia accounted for an equal proportion, standing at about 58% both in 1980 and in 2015. However, in France, there was a small increase in the proportion, starting at 50% in 1980 and approximately 54% in 2015. The figure for women in South Korea accounted for the lowest proportion among the other four countries, standing at just 15% in 1980 compared to 30% in 2015, pointing out a doubling over the period.\nIt can be understood that the proportion of women pursuing a degree increased correspondingly in the five countries. The most noticeable change was indicated by the UK and the USA, whereas South Korea displayed a similar increase despite accounting for the lowest figures. Strikingly, Australia managed to maintain the exact same figure over the time frame.",
+  "word_count": 252,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the figures. The report also misses some key details about the trends in South Korea and France.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where the language could be more precise.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

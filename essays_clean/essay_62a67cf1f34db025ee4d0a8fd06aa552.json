@@ -1,0 +1,21 @@
+{
+  "id": "37228d26-0b3f-4953-a292-45e26b0b8074",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9940 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of British residents between 25 and 34 years old who possessed a house or rented from 2004 to 2014.\nOverall, this British population group’s ability to afford a house was declining over the period, which led to an increased demand for rented accommodation.\nFrom 2004 to 2009, although it declined, the number of people who owned a house predominated over that of the tenants, which rose steadily. Starting at 58% in 2024, which tripled that of renters, the percentage of homeowners went down modestly, from 58% to 53%. In contrast, the figure for tenants climbed slightly by 12%, from 20% to 32%.\nBetween 2010 and 2012, the gap between homeowners and renters narrowed significantly. Tenants witnessed a 10% rise and reached 41%, while that of their counterparts plummeted from 53% to 44%, dropping their distance between to only 3%. These numbers remained unchanged in 2012.\nIn the last two years, the proportion of people renting a house still grew significantly and took the lead over that of the homeowners. The figure for homeowners continued to plunge from 40% to 36%, whereas the percentage of renters continued to soar 45% to 48%.",
+  "word_count": 197,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the proportion of British residents aged 25-34 who owned a house or rented from 2004 to 2014. There are minor inaccuracies in the data, such as incorrect percentages and years mentioned.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and a few instances where the progression of ideas could be smoother.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some attempts at less common vocabulary. However, there are instances of awkward phrasing and inaccuracies.",
+    "grammar": "A variety of sentence structures are attempted, and the majority of the grammar is accurate. However, there are some errors in verb tense consistency and word choice."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

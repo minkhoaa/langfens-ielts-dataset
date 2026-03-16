@@ -1,0 +1,21 @@
+{
+  "id": "61c7cbe4-48b5-4069-92da-798a0257292a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The picture illustrates the process of ketchup production. There are 15 stages in the diagram, from picking tomatoes to serving with other foods.\nOverall, the manufacturing process consists of 9 steps. It requires 6 stages to turn crushed tomatoes into bottles of ketchup, which can be seen in supermarkets.\nThe first step is that tomatoes are picked by the farmer and put into baskets. After the picking stage, the tomatoes are loaded onto lorries and sent to the factory. Next, the workers remove the tomato skin, stalk, and seeds. Once the removal is finished, they put tomatoes into a container. Following this, the tomatoes are crushed and ingredients such as sugar, vinegar and salt are added for flavouring. The mixture is then left for 2 hours after boiling.\nThe process continues by pouring the mixture of flavoured tomatoes into glass bottles, labelling and verifying the quality before it is packed into boxes and taken to supermarkets. Finally, the ketchup is ready for consumers to use with hamburgers and fries.",
+  "word_count": 169,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details from the visual information.",
+    "coherence": "The report is generally well-organized, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "There are a few grammatical errors that affect the clarity and flow of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

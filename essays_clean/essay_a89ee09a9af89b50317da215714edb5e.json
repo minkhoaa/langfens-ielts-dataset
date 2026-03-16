@@ -1,0 +1,21 @@
+{
+  "id": "1e64f7a3-ca75-46ff-9514-f3175e8231f1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1649 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graphs illustrate the distribution of films released and ticket sales percentages in a particular country for the years 1996 and 2006.\nOverall, a noticeable escalation in the quantity of films introduced and cinema tickets sold is evident across the two periods. Drama and comedy genres dominated the market, surpassing fantasy and romance in both years.\nDrama films witnessed a substantial surge from approximately 25% in 1996 to a peak of 35% in 2006, accompanied by a considerable ticket sales percentage exceeding 15%. In contrast, the proportion of comedy movies saw a remarkable increase, reaching 25% in 2006, although their ticket sales peaked at less than 25% during the same year.\nThe representation of fantasy films in the market experienced a slight growth to over 15% by 2006, with a corresponding ticket sales fraction of about 7%. On the other hand, the release rates for romance films remained steady at slightly above 5% in both years; however, ticket sales plummeted from 5% in 1996 to approximately 2% in 2006, marking the lowest ticket sales percentage across genres and years.",
+  "word_count": 181,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the bar graphs for the years 1996 and 2006. The key trends and comparisons are well-analyzed, but there are a few minor inaccuracies in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. Paragraphing is effectively used to organize information. However, there are some instances where the flow could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of lexical resources. The language is precise and varied, enhancing the overall quality of the writing.",
+    "grammar": "A wide range of grammatical structures is employed accurately in the report. The sentences are well-constructed, and there are minimal errors in grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

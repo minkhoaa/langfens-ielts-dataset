@@ -1,0 +1,21 @@
+{
+  "id": "5d576482-e1f4-4649-9853-9ca4f02d12a7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The two diagrams illustrate a method of creating electricity from the force of waves using a specifically designed man-made construction.\nOverall, this structure, consisting of a wave chamber and a tall column containing a turbine, is erected on a steeply sloping coastal cliff or sea wall where it is subject to the movement of the ocean waves.\nThe first diagram shows how the incoming wave fills a large chamber and forces the air inside this space up the column and through the turbine. The pressure of the air rotates the turbine which generates a current of electricity. The process does not end there for the structure is able to continue producing power as the sea recedes as can be seen in the second diagram.\nAs the water now flows away from the structure, it draws air back down the column and downwards through the turbine in the same direction as the previous upward flow of air. The turbine continues to turn thus generating even more electricity.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of both diagrams and fulfills all parts of the task.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is excellent.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. Minor improvements in lexical precision could elevate the score further.",
+    "grammar": "While the grammar is mostly accurate, minor errors are present. Improving grammatical accuracy would enhance the overall score."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

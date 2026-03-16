@@ -1,0 +1,21 @@
+{
+  "id": "5a77f278-0a07-451a-a95c-c99c283e3326",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The scheme illustrates the natural circle of life of the Monarch butterfly.\nOverall, this cyclinar process consists of four periods: an egg, a larva, a pupal and finally, an adult Monarch butterfly. During these stages, enourmous changes occur, resulting into a full transformation of an insect.\nIn the beginning, eggs are laid on leaves of a plant called milweed. In two weeks these eggs will hatch, thus releasing larvas, making it the start of the larval period. Then, they’ll transform into caterpillars and attach themselves to branches of trees, so as to form chrysalises. The creatures will remain still for the next 10 days.\nAfter that, adult Monarch butterflies will emerge. The so called pupal stage will end when with their long journey south which will take about half a year. The next interval, named the adulthood will start when the insects’ll change the direcriton of their travel to north, in order to find mates and begin a process of laying new eggs. In such a manner, the Monarch butterflies will reproduce and keep the numbers of their population in control.",
+  "word_count": 181,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the life cycle, but misses some details from the diagram.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information difficult to follow.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

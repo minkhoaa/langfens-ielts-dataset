@@ -1,0 +1,21 @@
+{
+  "id": "399a361e-366f-4698-88ea-279d5e2b4cac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10892 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph provides the data reflecting the proportion of income earned by the top 1% of the population from 1975 to 2015 within the seven countries, including the USA, Canada, Italy, Germany, the UK, France, and Japan.\nFrom an overall perspective, almost all of the surveyed nations followed upward trends of varying slopes with the exception of France which fluctuated in a relatively small margin. It is also worth noting that the variance among the figures at the beginning is relatively small, while the dispersion at the end is huge with groups of three countries clustering together at certain values and the USA being the outlier.\nThe USA accounted for the lion’s share for most of the period despite starting at 8%; the figure experienced a roughly two-fold surge to roughly 18% in 2015. However, it was all but a continuous climb with fluctuations around the year 1990, 2000, and 2010; in fact, its peak of 19% was reached in the year 2012.\nThe numbers for the UK, Canada, and Germany also increased in fits and starts, resulting in figures not exceeding 10% until 1995. Towards the end of the period, these countries saw a rapid climb with the UK being first and Germany being last. Nevertheless, all three nations fell back to approximately 13% in 2010.\nOn the other hand, Italy, France, and Japan showed marginal rise to none at all, confining the proportions to the region between 5% to 10% in the surveyed period. The French initial percentage was just over 8%, slightly higher than the two remaining countries placed at 7%. Regardless, the three aforementioned countries arrived at 8% at the end of the selected time window.",
+  "word_count": 282,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the line graph and provides an overview of the trends observed in the income share of the top 1 percent in the seven countries over the 40-year period. However, there are some inaccuracies and omissions in the specific details of the data, such as the precise percentages and the timing of fluctuations.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented logically, and there is effective use of cohesive devices to connect ideas. However, there are a few instances where the coherence could be improved, particularly in accurately representing the data trends.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses a variety of cohesive devices effectively. There is also evidence of precise and accurate word choice, contributing to a natural and sophisticated control of lexical features. However, there are some inaccuracies in the use of specific terms related to the data, and some expressions could be more precise.",
+    "grammar": "The report exhibits a wide range of grammatical structures, including complex sentences and varied sentence structures. The majority of the grammar and punctuation is used correctly and appropriately, contributing to the overall clarity of the report. However, there are a few instances of awkward phrasing and minor grammatical errors that could be improved."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

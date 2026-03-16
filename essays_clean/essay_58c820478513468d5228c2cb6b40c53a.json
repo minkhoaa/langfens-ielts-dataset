@@ -1,0 +1,21 @@
+{
+  "id": "bdc85227-f264-47f6-9340-7b3d352a0ca0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of plastics. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the process of plastic recycling.\nOverall, the process entails six stages, beginning with the buying of plastic, using and discarding of used plastics, and ending with newly recycled products entering the markets once again.\nIn the first stage, the plastic products displayed are purchased, used, and thrown away. The plastic bags, along with other sorts of garbage, are sent and buried in landfill sites. Discarded bottles, however, are collected for recycling. After being gathered, they are then taken to sorting houses, where they are divided into various categories by either machines or humans.\nOnce the plastic has been sorted, it is then loaded into trucks and transported to factories, where it is then processed and made into new plastic products. These new, recycled products are delivered and finally distributed back to retail shops, where they are sold, reused, and discarded once again, thereby continuing the whole process.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes all stages of the plastic recycling process shown in the diagram. Minor details could be more precise but the overall understanding is excellent.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is highly effective.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. While sophisticated, a few more precise terms could elevate the lexical range further.",
+    "grammar": "The grammar is mostly accurate, with only minor errors. A wider range of grammatical structures could be employed to achieve a higher score."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

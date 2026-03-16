@@ -1,0 +1,21 @@
+{
+  "id": "d62ed63d-27cb-43ac-9f5c-9c5fd90b832d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process outlines the steps required to produce olive oil.\nOverall, the entire manufacturing procedure comprises eight steps, starting with the collection of olives and ending with the final products ready for consumption.\nThe first stage begins with the olives being collected manually by farmers using a rake to harvest them from the trees. These fresh olives are then stored in a large vat for two to three days before being treated in the next phases. Following this, the stored olives are placed on a conveyor chain and washed under cool water to remove any remaining residues. In the next step, three hammers apply force that crush them into either olive stones that go into a container or olive paste for further treatment.\nThe previous olive paste is transported in a pipe, connecting the crushing machine to a pressing machinery system. This stage includes a process of applying hydraulic pressure and filtering the olive paste that transforms them into oil. Additionally, the produced oil is spun in a centrifuge while wastewater is excluded from the mixture to produce clean olive oil. There are bottles of pure olive oil, which are ready to be transported to stores and consumed by their customers.",
+  "word_count": 201,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of olive oil production. Minor details are missing, but the overall understanding is excellent.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information could be improved with clearer transitions between some stages.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is precise and sophisticated.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, there are a few grammatical errors that detract from the overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0e58a427-4649-4c2c-82f4-cfea212ec39f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The first diagram shows the overall structure of a wind turbine and the other one compares the cons and pros of different locations where wind turbines can be installed.\nOverall, it is a clever way of generating electricity using wind power and the system is run by a computer to work with maximum efficiency. The overall design of a turbine is simple.\nThe machine is erected on a tall tower made of steel and has three long blades that are attached to a generator. The blades can be made from wood or fiberglass. The force of the wind turns the blades and the generator starts to produce electricity. For maximum efficiency, the tower is equipped with a sensor that identifies the speed and direction of wind and it is connected to a computer on the ground that controls the direction of a turbine so that it can always look at the wind direction. The wind turbine usually has an output of 1. 5 megawatts.\nThere are different variations of wind turbines. A smaller one, which produces around 100 kilowatts, can be installed for domestic use. The larger turbines are usually put up in secluded places such as on top of hills and near the shores. If installed at higher levels the turbine makes greater amount of energy due to high speed of the winds but it does not look good. When installed near the coast the energy output is lover, although it does not spoil the landscape.",
+  "word_count": 247,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some lapses in content. The student provides a good overview of the wind turbine's design and its locations, but some details are not accurately presented, and some information is not relevant to the diagram.",
+    "coherence": "The report is easy to follow, but cohesion is not always well-managed. The student uses transitional phrases, but the connection between sentences is sometimes unclear. Paragraphing is not always logical.",
+    "lexical": "The student uses a range of vocabulary, but with some inaccuracies and limitations. There are some errors in word choice, and the language is not always precise.",
+    "grammar": "The student uses a range of sentence structures, but with some errors in grammar and punctuation. There are some inaccuracies in verb tenses, subject-verb agreement, and sentence formation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

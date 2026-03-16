@@ -1,0 +1,21 @@
+{
+  "id": "a5272222-8664-43ab-8fa0-e7536b0b98c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #29 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the proportion of Australian goods sent to four economies between 1990 and 2012.\nOverall, the fraction of exports to China inclined steadily throughout the period and India experienced a gradual growth, but the ratio of goods sent to rest of the countries dropped during the entire duration.\nThe imports to Chinese market from Australia increased significantly during the whole period, up to 30 percent in 2012 and saw a steep incline from 5 percent in 2000 to more than 25 percent in 2010. Whereas, exports to India raised at a slow pace from approximately 1 percent in 1990 to around 6 percent in 2012, marking the highest fraction of close to 9 percent in 2010.\nHowever, over the period, the Australian exports to the US and Japan dropped. Japan’s imports declined from around 26 percent in 1990 to 18 percent in 2012, with a noticeable decrease during the duration between 1990 and 1995. On the other hand, the scale fluctuated for the US until 2000, and started declining afterward till 2010 marking just above 5 percent, with a slight increase in next 2 years reaching close to 7 percent.",
+  "word_count": 193,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the line graph, covering the trends for each country over the specified period. However, there are some inaccuracies and omissions in the details, such as mentioning the rest of the countries collectively instead of individually.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs discussing each country's trend, and a conclusion summarizing the overall trends. There is a good use of cohesive devices to link ideas. However, there are some minor issues with paragraphing and a few awkward transitions.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words to describe the trends. However, there are some inaccuracies in word choice and a few awkward phrases that affect the overall lexical resource score.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report, showcasing some variety. However, there are errors in subject-verb agreement, tense consistency, and preposition usage that impact the grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

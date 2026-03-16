@@ -1,0 +1,21 @@
+{
+  "id": "04352c7e-b2e0-4cf3-a54d-9753c4a623b8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The first pie chart illustrates the average of household energy consumption in Australia followed by the proportion of greenhouse gas emissions from that use in the second pie chart.\nIt is remarkable that heating has been used the most by Australians among all types of energy which accounted for 42%. The usage of energy from water heating also shows a high proportion about 30% of all energy types. However, while greenhouse gas emissions from heating show a proportion of only 15%, water heating produces the highest greenhouse gas among all energy which accounted for 32%.\nIn addition, the usage of energy for cooling and lighting is the lowest with the proportion of 2% and 4% respectively. The results from the greenhouse gas emissions in the second figure show a similar percentage of 3% and 8%.\nIn conclusion, the proportion of energy usage in heating and water heating is higher than any other household purposes. Cooling and lighting not only display the least amount of energy that has been used in Australian households but also the lowest greenhouse gas emissions from energy use.",
+  "word_count": 182,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

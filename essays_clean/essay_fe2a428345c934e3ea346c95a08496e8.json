@@ -1,0 +1,21 @@
+{
+  "id": "126b15a8-dd0b-4548-ae98-88ba046a2a9d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The provided four pie charts compares electricity generated during 2009 in Germany and France from all sources and renewables which are illustrated in billion kWh.\nLooking from an overall perspective, as it illustrated , it is noticeable that both countries, Germany and France, have different proportion of sources for generating electricity. Moreover, the main source in Germany was conventional thermal while nuclear was in France.\nStarting with all types pie chart, divided into t portions, in Germany the most generated electricity, thermal, consumes more than a half of pie chart whereas in France it only took 10.3% which makes it the lowest point from all. Oppositely, the nuclear accounted 128.8 billion kWh in Germany but in France it constituting the highest proportion such as more than seven of ten. The source renewables that were a bit over than 10% hence making it mediocre.\nAnother point worth noting is renewables pie chart that is consisting of hydroelectric, wind, biomass and solar.Furthermore, in terms of renewable sources in Germany, biomass and wind power nearly have the same percentage with more that a third. In comparison with Germany, these sources only have a low proportion at just 8.1% and 10.5% respectively in France, and the highest value was hydroelectric sources at 80.5%.",
+  "word_count": 209,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the electricity generation in Germany and France in 2009, but there are some inaccuracies and omissions in the data presented. The comparison between the two countries is somewhat clear, but the report could benefit from a more detailed analysis of the pie charts.",
+    "coherence": "The report has some coherence and cohesion issues as there are instances of unclear progression and repetition. The organization of ideas could be improved with better paragraphing and smoother transitions between points.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices would enhance the lexical resource score.",
+    "grammar": "While a range of grammatical structures is attempted, there are errors in sentence structure, verb tense, and agreement. More attention to grammatical accuracy and sentence construction is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

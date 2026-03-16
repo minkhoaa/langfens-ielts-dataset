@@ -1,0 +1,21 @@
+{
+  "id": "d32682df-92f2-4c0d-be77-2723f4354ee4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2069 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the population of four Asian countries from 1970 to 2020. The countries mentioned are Thailand, Malaysia, the Philippines, and Indonesia. Furthermore, predictions have been made from the year 2030 until 2040, which are also present in the graph.\nBy observing the population graph, it can be stated that Thailand, Malaysia, and Indonesia’s populations were increasing until 2020, as it was convenient to provide the prediction for these countries. Whereas in the Philippines’ case, the population rate was in a declining state from 1990 until 2010, after which it began to increase.\nIn 1970, Thailand and Indonesia’s populations were 19% and 13% lower, respectively, compared to Malaysia and the Philippines, because at that time their population percentages were 32% and 30%. Moreover, Malaysia’s population is enormous when compared to the Philippines, Thailand, and Indonesia because from 1990 onwards, their population rate was high, which led to a high population percentage. In 2020, the percentage was at 75%, and in 2040, the predicted value is even higher, at 85%. The predicted population percentages for the Philippines, Thailand, and Indonesia are lower, which are 50%, 60%, and 45%, respectively.",
+  "word_count": 189,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the population trends in the mentioned countries but lacks specific details and accurate comparisons as described in the graph. The trends for the Philippines are inaccurately described as declining from 1990 to 2010, which is not supported by the data. More focus on the actual percentages and trends as shown in the graph would have improved the task response.",
+    "coherence": "The report is somewhat coherent but lacks a clear structure. The information is presented in a slightly disorganized manner, making it challenging to follow the progression of ideas. Additionally, there are some repetitive statements that could have been avoided for better cohesion.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. The report could benefit from more precise and varied word choices to better convey the information. Additionally, there are instances of awkward phrasing that hinder the overall lexical resource.",
+    "grammar": "While the report demonstrates an attempt at varied sentence structures, there are noticeable grammatical errors and awkward constructions throughout. More attention to subject-verb agreement, verb tense consistency, and sentence clarity is needed to enhance grammatical accuracy and range."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

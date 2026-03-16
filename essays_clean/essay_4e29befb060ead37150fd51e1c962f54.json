@@ -1,0 +1,21 @@
+{
+  "id": "8d910931-b3d7-48cc-8ab2-8ecac7dad8fa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10568 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the changes in three distinct areas of crime such as burglary, car theft, and robbery in Manchester City centre between 2003 and 2012\nOverall, there was a decrease in the number of burglary whereas there was an increase in the figure of car theft. However, the rate of robbery remained relatively stable throughout the period.\nBurglary had initial figures of 3,400 in 2003, which rose to 3,700 in 2004 and dropped significantly to 1,000 in 2008. Later had a small growth to 1,400 and maintained the same level until 2012. On the other hand, car theft was around 2,400 in 2003 , had small variations and reached 2,100 in 2008 and later demonstrated a moderate climb to 2,600 in 2010 and 2,600 in 2012.\nRobbery maintained the same level as starting in the end with minor fluctuations in the middle. Beginning with 6,00 in 2003 it had a steep increase to 9,00 in 2005 and maintained at 5,00 until 2009. Further demonstrated a small rose to 6,00 in 2010 and again dropped to 5,00 and maintained same rate until 2012.",
+  "word_count": 184,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends, but some details are inaccurate and the report could be more concise.",
+    "coherence": "The report is generally well-structured, but the flow is disrupted by some grammatical errors and inconsistencies in the presentation of data.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "77c07280-60cd-48c8-8498-7ea802a9be38",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the steps to produce instant noodles. Overall, there are total eight steps to manufacture instant noodles.\nFirst, bags of flour are sent to the storage silos by trucks. Then, flour are put into a mixer with water and oil to become dough. Dough are put on the rollers so that it will be shaped to dough sheets. After that, dough sheets are delivered to dough strips machines to become dough strips.\nBefore putting noodles into the cups, the dough strips are squeezed to flat by noodles discs and then cooked with oil, later on let it dry. Seasoning such as vegetables and spices are also put into the cups with the noodles as well to make the noodles taste delicious. Lastly, the covers of the cup are labelled with some information such as manufacturing dates, expiring dates and nutrition facts. After all of these done, the cups are sealed with the covers. Now, the instant noodles are ready to serve.",
+  "word_count": 163,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well, covering the main steps of instant noodle production. However, there are some inaccuracies and omissions in the description of the process.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences could be better connected for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in verb tense consistency, subject-verb agreement, and word form. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

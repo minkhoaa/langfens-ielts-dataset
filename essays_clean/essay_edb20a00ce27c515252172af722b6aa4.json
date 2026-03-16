@@ -1,0 +1,21 @@
+{
+  "id": "cfb1d0c6-2fa3-4431-9a88-c829d6721ab4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9859 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart displays the frequency with which people in the USA ate in fast-food outlets between 2003 and 2013.\nOverall, in all three years, a major proportion of the US population ate in fast-food restaurants either once a week or once or twice a month. In comparison, only a minor proportion ate outside daily or never ate fast-food.\nA substantial 31% to 33% of people in the USA ate in fast-food outlets once a week in both 2003 and 2006, although this proportion showed a moderate decline to around 27% in 2013. There were a significant number of Americans, in these three years, eating there once or twice a month. This category has seen a drop in numbers from 30% in 2003 to 25% in 2006, and then jumped to around 33% in 2013.\nThe proportion of those eating in fast-food centers several times a week varied between 15% and 20%, while the proportion eating there a few times a year showed an increase from approximately 13% to 15% over the period. By contrast, in the three years, there were less than 5% of people in both the “every day” and the “never” category.",
+  "word_count": 195,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the chart are well summarized, but there are some inaccuracies in the specific percentages mentioned. The comparisons made are relevant and contribute to the overall understanding of the data.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor issues with accuracy and consistency in reporting the data.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in the use of specific terms, which slightly affect the overall lexical resource.",
+    "grammar": "A variety of grammatical structures are used effectively in the report. There are some minor errors in grammar and punctuation, but they do not significantly impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

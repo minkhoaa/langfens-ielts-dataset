@@ -1,0 +1,21 @@
+{
+  "id": "ad7c659f-dee2-4202-a4c6-4a0c6763c2aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3018 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts present a comparison of energy capacity in gigawatts (GW) between 2015 and the projected values for 2040.\nOverall, the charts show changes in the proportion of energy sources over the indicated time frame, with fossil fuels decreasing, nuclear and solar energy increasing, and wind energy experiencing a slight rise.\nIn 2015, fossil fuels dominated the energy capacity at 64%, which is expected to decline to 44% in 2040. Conversely, wind energy will only see a marginal increase of two percentage points. The portion attributed to nuclear energy is projected to rise significantly by 12%, while solar energy is forecasted to grow to represent 12% of the total capacity by 2040.\nMoreover, the capacity from other renewable sources in 2040 is expected to increase by 3%, reaching 5% of the total capacity. Interestingly, the figures reveal that nuclear energy will become the second-highest contributor to energy capacity by 2040, surpassing wind and solar resources. This growth in nuclear energy is especially noteworthy compared to the modest changes expected for wind energy.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by comparing the energy capacity in gigawatts (GW) between 2015 and the projected values for 2040. The key changes in energy sources are identified and discussed.",
+    "coherence": "The report is well-structured with clear paragraphs discussing different aspects of the data. Ideas are logically presented, and there is a good use of cohesive devices to connect sentences and paragraphs.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data and trends. The report demonstrates a good command of lexical resources and effectively conveys the information.",
+    "grammar": "A variety of grammatical structures are used correctly throughout the report. The sentences are well-constructed, and there are minimal errors in grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c537bc9d-8bca-4179-89cc-f500328abc75",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5601 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the allocation of U.S. government spending on research across various sectors from 1980 to 2008.\nOverall, it is evident that research funding for Health garnered the highest investment from the U.S. government throughout the given period, whereas funding for General Science remained consistently low. Notably, there was an overall upward trend in expenditure for research in Health, Space, Energy, and General Science, with the exception of Other fields, which experienced a decrease in funding by 2008 compared to 1980.\nBetween 1980 and 2000, expenditure on Health research experienced a significant increase, rising from $8 billion to approximately $17 billion, surpassing General Science funding by $12 billion. Although spending on General Science remained stagnant at $5 billion from 2000 to 2008, funding for Health continued to rise, reaching $18 billion by 2008, despite a peak of $22 billion in 2004.\nDuring the same period, government funding for Energy research remained relatively stable at $5 billion, trailing behind Space and Other research, which received $7.5 billion and $9 billion respectively by 2000. Subsequently, from 2000 to 2008, there was a slight increase in funding for Space and Energy to $9 billion and $7.5 billion respectively, while funding for Other areas declined to $5 billion.",
+  "word_count": 207,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the information presented in the graph, addressing the trends in U.S. government spending on research across different sectors from 1980 to 2008. However, there are a few minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Transition words and cohesive devices are used effectively to guide the reader through the trends in government spending on research. Some minor improvements could be made to enhance the overall coherence and cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of academic language. The student effectively conveys the information using precise and varied vocabulary. To improve further, more sophisticated vocabulary could be incorporated.",
+    "grammar": "The report showcases a wide range of grammatical structures used accurately. The student demonstrates control over sentence structures and effectively conveys the information. Some minor errors in punctuation and grammar are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

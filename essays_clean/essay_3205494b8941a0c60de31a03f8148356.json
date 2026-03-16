@@ -1,0 +1,21 @@
+{
+  "id": "3f0a5689-c7d4-4359-a845-2cb324de3242",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_2",
+  "topic": "Essay #1105 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following illustration depicts the proportions of individuals using radio and television at various times throughout the day in the United Kingdom in 1992.\nOverall, the data reveals distinct patterns in the percentage of radio and television audiences over the course of a day, with television audience peaking at 45% at 8 pm and radio audience peaking at around 30% at 8 am.\nThe TV audience displays fluctuating numbers in the morning hours, ranging from 0% at 6 am to 15% at 1 pm. Subsequently, there is a brief increase until 2 pm, followed by a temporary decline before surging rapidly to its peak of 45% at 8 pm. Conversely, the radio audience peaks between 6% and 26% from 6 am to 9 am, gradually decreasing to 12% by 2:30 pm. Despite concurrent increments in both TV and radio audiences until 4:10 pm, radio users witness a continuous decline thereafter.\nIn conclusion, the morning hours witness a larger radio audience, whereas television captures a significant share of viewers during the evening hours, especially post 5 pm.",
+  "word_count": 176,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. There is a minor omission in the report, as it does not mention the overall trend of the TV audience, which is consistently higher than the radio audience throughout the day.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, and the language is generally accurate and appropriate. There are a few instances where more precise vocabulary could be used.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that detract from the overall clarity and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

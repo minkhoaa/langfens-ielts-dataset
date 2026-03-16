@@ -1,0 +1,21 @@
+{
+  "id": "6619fdcb-84ad-4794-beb0-610539ae8d9d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7767 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows changes in the forest industry production of three different goods over a period of 20 years.\nOverall, it is clear that the number of all three manufacturing goods increased. While paper production saw the highest growth within that time.\nIn 1980, 6 million tonnes of timber were produced, and that was 2 million tonnes more than pulp manufacturing. Producing paper was uncommon for people at that time, so the figure for it was just over 3 million tonnes.\nWith the increasing demand for paper, paper production rose significantly by nearly 7 million tonnes in 2000. The figure for timber production reached its peak of almost 9 million tonnes in 1985, but fell to just under 8 million tonnes in 2000. Finally, producing pulp saw some fluctuation between 5 and 4 million tonnes in the initial decade, and it began to rise steadily to 6 million tonnes in 2000.",
+  "word_count": 152,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph have been identified and compared to some extent. However, there are some inaccuracies and omissions in the report, such as incorrect data points and missing comparisons.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized. However, there are some issues with paragraphing and the flow of information could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used with mostly accurate grammar. Some errors in verb tense consistency and word choice affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

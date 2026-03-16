@@ -1,0 +1,21 @@
+{
+  "id": "ca4d8d0a-9b1a-4ea8-bf6a-d9ca9e463a83",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11580 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart demonstrates the estimated proportion of aggregate citizen expenditure in the UK, broken down by age group and by three distinct fields in 2004.\nOverall, as individuals grew older, they usually spent the most on food and beverages and entertainment , with the exception of the 60 and over age group, which experienced a rise in entertainment. Notably, the 61-75 age group assigned the highest proportions of spending on all activities despite the drop in customer spending in entertainment.\nThe expenditure in leisure activities and food and drink sectors was much higher than those of the remaining sectors. Expenses on food and beverage categories rose steadily as residents aged, which accounted for over 5% for the youngest group and around 12% , 17% and 20% for the next three age cohorts. The budget share of the entertainment sector is closely followed by those of food and drinks. The expenditure rate among age groups in this sector approximated 8% for people aged under 30 for people aged under 30, from 31-45, and 14% for the next cohort, in that order. The percentage of total expenditure on the food and beverage sector, despite reaching one-fifth in the age range of 61-75, was surpassed by the corresponding figure for entertainment, at approximately 23%. Ultimately, individuals falling within the oldest age range remained at its highest level of 23% of total expenditure on food and beverages, whereas the figure for spending on entertainment activities was approximately half of that for the same age group\nUltimately, individuals falling within the oldest age range remained at its highest level of 23% of total expenditure on food and beverages, whereas the figure for spending on entertainment activities was approximately half of that for the same age group. Additionally, about 7% of the oldest people spent on eateries and hotels, compared to only 3% of residents aged 61-75.",
+  "word_count": 312,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the data presented in the chart, discussing the expenditure on different categories among various age groups in the UK in 2004. However, there are some inaccuracies and repetitions in the report that slightly affect the overall task response.",
+    "coherence": "The report is generally coherent and well-organized, with clear paragraphing. However, there are some instances of repetition and the flow of ideas could be improved for better cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of sentence structures. Some inaccuracies and awkward phrasings are present, but overall, the vocabulary is quite sophisticated.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control. However, there are some errors in sentence structure and tense consistency that slightly impact the accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

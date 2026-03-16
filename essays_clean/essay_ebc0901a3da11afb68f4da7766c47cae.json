@@ -1,0 +1,21 @@
+{
+  "id": "ba0d0bc6-07cf-408b-82a2-2a358e8ca47f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1126 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the proportions of people watching TV and listening to the radio during a typical day in the UK in 1992.\nIn general, there are some noticeable fluctuations in the use of both mediums, but it is clear that radio has a larger audience in the morning, while TV’s viewership in the afternoon and evening time is significantly higher.\nTurning to specifics, although the radio listening span stayed relatively unchanged between nighttime and early morning, it then recovered, reaching its highest level of use at 25% at roughly 8:00. However, TV’s view time in the afternoon gradually decreased, reaching a peak of decline at around below 5%.\nLater in the day, after 13:00, there was a shift in preferences as TV’s audience was markedly larger on a consistent basis, reaching roughly 45% at around 21:00. In the meantime, radio’s saw an overall downward trend, decreasing from 15% at 13:00 to under 5% at 23:00",
+  "word_count": 157,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data and makes some accurate observations about the fluctuations in TV and radio audiences. However, there are some inaccuracies and omissions in the specific details, such as misinterpreting the highest levels of audience for both TV and radio and inaccurately describing the trends during the day.",
+    "coherence": "The report is somewhat coherent and generally follows a logical progression. However, there are issues with paragraphing and some ideas are not consistently developed. Additionally, there are some coherence and cohesion lapses, such as unclear comparisons and inconsistent use of tenses.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices. There is also a lack of precise and sophisticated vocabulary, and some awkward phrasing is present.",
+    "grammar": "There is an attempt to use a variety of sentence structures, but there are noticeable grammatical errors, especially in the use of verb tenses and sentence construction. Punctuation is also inconsistent, and there are errors in subject-verb agreement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

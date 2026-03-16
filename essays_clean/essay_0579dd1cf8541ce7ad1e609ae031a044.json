@@ -1,0 +1,21 @@
+{
+  "id": "79e5d595-87d2-4a1e-b0a9-f6004d52169d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how drinking water is made using solar power.",
+  "essay_text": "The given flow chart illustrates how to utilize energy from the Sun to produce water for drinking.\nOverall, there are five main steps involved in the process starting with absorbing the heat from sunlight into solar panels and ending with storing water in a movable container.\nLooking at the first three steps to get water from a undergound well, initially, solar energy is absorbed by solar panels and then transferred to a machine. After this, the power is converted into electricity and transmitted to a pump which is placed at the bottom of the well. Subsequently, the pump pushes up the water from the underground well.\nTurning to the remaining steps to store drinking water, after being moved up, the water is transferred by pipes into a water tank which is put on a high wooden platform. After this, the liquid is filtered by an equipment to get drinkable water. The drinking water is then moved by a pipe to a tap. Finally, the tap is opened to store the clean water in portable containers for consumption.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by describing the process of generating drinking water using solar power. There are minor inaccuracies in the description of some steps, but they do not significantly impact the overall understanding.",
+    "coherence": "The report is well-organized and easy to follow. The ideas are logically presented with clear transitions between the steps. Paragraphing is effectively used to separate different stages of the process.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic. Some terms could be more precise, and there are a few instances of repetition ('moved up'). Overall, the vocabulary use is accurate and contributes to a clear description of the process.",
+    "grammar": "A variety of grammatical structures are used effectively throughout the report. There are minor errors in sentence structure and word choice ('a undergound well' should be 'an underground well'), but they do not hinder overall comprehension. Punctuation and grammar are generally used correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

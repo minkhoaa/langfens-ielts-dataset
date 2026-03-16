@@ -1,0 +1,16 @@
+{
+  "id": "4cc1f326-e8e5-4d4b-bfcc-fbd8f40c7164",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "This graph shows the proportion of four different materials that were recycled from 1982 to 2010 in a particular country. Summarise the information by selecting and reporting the main features, making comparisons where relevant.",
+  "essay_text": "This graph provides information about the recycling rate for four different materials from the period of 1982 to 2010 in a specific country. Overall, there was a developed trend in three materials. Although there was a slight decrease, paper and cardboard were still the most recycled materials in the country.\nFirst of all, we can see clearly that paper and cardboard had the highest rate of recycling, starting with about 65% in 1982, going through some fluctuations and reaching a peak in 1994. After that, the percentage decreased slowly and ended at 70% in 2010. The second-highest rate belonged to glass containers, with 50% in 1982, then it had a plunge to 40% in 1990 and rose again to 60% in the year 2010. The most impressive figure is the rate of aluminum cans. Just under 10% of this material was reused in 1986, then it rose dramatically more than 30% percent in 20 years, and finally reached nearly 45% at the end of the period. Plastics had the smallest amount of recycling rate, which started from 1990 and increased steadily until 2010.",
+  "word_count": 183,
+  "band_overall": 5.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

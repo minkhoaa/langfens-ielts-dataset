@@ -1,0 +1,21 @@
+{
+  "id": "db0ea773-68d8-49d2-8048-019042f01c75",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The bar graph illustrates the production numerous modes of energy sources in America for a span of ten years.\nOverall, the use of natural gas has predominantly increased which resulted in decreasing the production of coal. Moreover, wind and hydroelectric power serves the major energy sources which can be reused gradually.\nThere is a double increment in utilization of renewables, along with the sharp hike in natural gas (921 to 1582 billion kilowatt hours). Whereas coal production reduced by 50 % in the span of ten years (1756 to 966). Along with this, there is a little change in petroleum production just like the nuclear gas which has a constant supply throughout this tenure.\nWith respect to the distinctive mode of renewables, geothermal (15 billion Kw-h), and hydroelectric (273 billion KWh) maintain its rate of production at a constant pace. On the other hand, solar energy has a positive increment of 73 times than earlier even though most significant rise that can be seen is wind, almost 3 times than that of 2009.",
+  "word_count": 173,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the visual information are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between the different energy sources are not consistently made where relevant.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of ideas. Some sentences are unclear or awkwardly phrased, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasing affect the overall lexical resource. More precise and accurate word choices could enhance the quality of the report.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense consistency, and word form. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

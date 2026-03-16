@@ -1,0 +1,21 @@
+{
+  "id": "e1f64d5e-62d1-4e36-b484-c4236b48a7a3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1890 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the purchasing and consumption of tea and coffee among residents from five distinct cities in Australia.\nAs regards Sydney, Melbourne, and Hobart, it is noticeable that they are inhabited by most people bought fresh coffee in the past 4 weeks with percentages of 61%, 64% and 63% respectively. Additionally, purchases of instant coffee in Melbourne is approximately 48%, which is 6% fewer than in Hobart and 3% higher than in Sydney. Moreover, in contrast with Sydney and Melbourne which have nearly the same fraction of cafe visits at nearly 47%, whereas Hobart residents went out for coffee and tea 10% less frequently.\nTurning to the remaining parts of Australia, Brisbane and Adelaide demonstrate an equal number of fresh coffee purchases each constituted 34%. Furthermore, the number of people bought instant coffee in Brisbane is 3% higher than in Adelaide where this percent reached 50. Concerning visits to café, the fraction of residents in Adelaide is slightly less than a half, while in Brisbane the percentage marginally exceeds 55%.\nOverall, the data indicates that Sydney, Melbourne, and Hobart represent the highest proportions of individuals buying and drinking coffee within all three categories. Nonetheless, the remaining cities are not far behind in terms of indicators compared to the previous ones.",
+  "word_count": 212,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good summary of the main features of the bar graph, highlighting the differences in coffee and tea buying and drinking habits among the five Australian cities. However, there are some inaccuracies and omissions in the data presented, such as incorrect percentages and missing information for some categories.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and logical progression of ideas. There is a good use of cohesive devices to connect information within and between sentences. However, there are some minor issues with clarity and consistency in presenting the data.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of words throughout. There is a good variety of lexical resources used to describe the data and make comparisons effectively.",
+    "grammar": "A wide range of grammatical structures is used effectively, showcasing flexibility and control. The report is mostly free from grammatical errors, with correct punctuation and sentence structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

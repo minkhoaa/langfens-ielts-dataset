@@ -1,0 +1,21 @@
+{
+  "id": "bbfc83d8-d9a0-49b8-a9cd-bade206669ec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10580 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the crime rate in various regions of Manchester city over a period of nine years, and divides the data into three main categories on types of crimes comitted. A visible fluctuation can be specifically seen on the number of burglaries, while robbery and car hijackings experience somewhat stable numbers compared to the former.\nBurglaries start the chart from the highest data, and show growth for the initial year of the graph. Right after this slight jump, an owerwhelming plunge is displayed with mild changes in different periods of time up until the year 2008. The rate of this crime falls behind the number of car thefts between 2006 and 2007, slowly coming close to the number of robberies, yet it does not go lower than that.\nCar thefts, on the other hand, exhibit no drastic changes for this 9-year-period. After a quite small decline in the first 3 years, various fluctuations can be observed. However, it shows a mostly upward trend between 2008 and 2012, possibly surpassing its own initial data in 2009.\nFinally, robberies commence the chart greatly behind the rate of others, and continue in a similar manner for the rest of the years. An almost doubling of the amount could be noted for the first 2 years. Yet, in 2005, the act circles back to the same numbers in one year, struggling to move beyond until the very end of the chart. A barely notable increase is shown, however, it is safe to say that compared to other crimes, robberies goes over an almost straight line, staying very stable in terms of numbers.",
+  "word_count": 270,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the changes in crime rates in Manchester city center from 2003 to 2012, covering the three specified categories. However, there are some minor deviations from the main features and comparisons could have been more explicit.",
+    "coherence": "The report is generally coherent and well-structured with clear paragraphing. However, there are some instances of repetition and the flow could be improved for better cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use varied expressions. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some complexity. However, there are errors in grammar, punctuation, and tense consistency that impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

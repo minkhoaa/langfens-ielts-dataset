@@ -1,0 +1,21 @@
+{
+  "id": "34e1e52d-fa13-46fc-a141-c0feea85cf52",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The diagram illustrates the order of production of frozen fish pies.\nAs can be observed, the process includes two main lines, the first connects with potato preparation and the second one with cooking fish and combining all ingredients. The final product consist of fish, potato, peas and sauce\nThe manufacturing started with the receiving potatoes, which are delivered once per month, then a running line moves them through the cleaning system to the peel device. The next essential step is slicing on the small pieces that are boiled after that and chilling before packaging and transportation to the store. The parallel process line starts almost at the same time as the first one, the initial step provides cooking fresh salmon with lemon juice and salt for good taste. After the stage of steaming in the oven the ingredients go through the workers, who used to remove skins and bones, then it is essential to inspect the fish. Previous preparation of peas and sauce leads to the step of combining the ingredients in layer by layer way, then the ready dishes are wrapped and moved to the freeze station. In the final stage the products are transported to the store or dispatch.",
+  "word_count": 201,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are well covered, but there are some inaccuracies and omissions in the report. The comparisons between the two production lines could be more detailed.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are overly complex and could be clearer.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency, word form, and punctuation. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a8db7ada-a156-4f34-80ea-91564d8fcad8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13178 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of visitors, in thousands, to three London museums (British Museum, Science Museum, Natural History Museum) from June to September 2013.\nOverall, the number of visitors demonstrated significant changes across the three London museums. The proportion of the British Museum depicted a fluctuation. It remained between 500 thousand and 750 thousand from June to August, peaking at 650 thousand in September, the highest among the three museums.\nIn contrast, the pattern for the Natural History Museum expressed a downward trend. Visits dropped sharply between June and July, reaching below 400 thousand. It remained at the same level until August, before increasing slightly to nearly 500 thousand in September.\nScience Museum visitors signified a significant decline. Visits slowly decreased from 400 thousand in June to 300 thousand in August, rising sharply approximately 450 thousand in September, slightly lower than the number of the Natural History Museum.\nIn summary, there were considerable changes in the number of London museum patrons over the four-month period, with the British Museum fluctuating dramatically, culminating in September, and the Natural History Museum decreasing consistently, except between August and September, while the Science Museum experienced a slow decline initially, then rising quickly in the final month.",
+  "word_count": 204,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the details. For example, the British Museum's peak was in August, not September, and the Science Museum's visitor numbers increased steadily, not decreased.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the choices are not entirely accurate or appropriate. For example, 'proportion' is not the best word to describe the number of visitors.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

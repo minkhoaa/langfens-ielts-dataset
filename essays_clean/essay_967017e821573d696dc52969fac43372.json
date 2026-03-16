@@ -1,0 +1,21 @@
+{
+  "id": "c76c56d5-b000-4c30-a399-d8ae7f9e5604",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1101 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph shows the percentage of the UK population over 4 years old who watched television or listened to the radio during different times of the day from October to December 1992.\nAt the start of the day, radio audiences show a significant rise, starting at around 6 AM and peaking between 8 AM and 9 AM at approximately 25%. This peak likely corresponds to people listening to the radio during their morning routines or commutes. After 9 AM, radio listenership declines gradually, with a small peak around 4 PM and another rise in the evening, peaking again at around 15% between 5 PM and 6 PM, before declining steadily through the night.\nTelevision audiences, in contrast, have a different pattern. There is a gradual increase starting around noon, which becomes more pronounced after 4 PM. The peak viewership occurs between 8 PM and 10 PM, reaching around 45% of the population. After this peak, television viewership declines sharply, falling below 10% after midnight and remaining low throughout the early morning hours.\nIn comparison, radio has a more consistent audience throughout the day, whereas television has a more pronounced peak in the evening. Both media types see a significant drop in audience during the early hours of the morning.\nOverall, the graph indicates that radio is more popular during the morning hours, while television dominates the evening. The data reflects typical daily routines, with radio being a companion during commuting and work hours, and television serving as the primary source of entertainment in the evening.",
+  "word_count": 256,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the graph, highlighting key trends and making relevant comparisons. It demonstrates a strong understanding of the data and effectively conveys the information to the reader.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas. The flow of information is smooth and easy to follow, making the report highly coherent and cohesive.",
+    "lexical": "The report uses a wide range of vocabulary, including precise and sophisticated terms, to describe the data and make comparisons. The language is accurate and appropriate, demonstrating a high level of lexical control.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, including complex sentences and varied sentence lengths. The grammar is accurate and error-free, showcasing a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

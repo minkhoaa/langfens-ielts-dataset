@@ -1,0 +1,21 @@
+{
+  "id": "bb49849e-4144-4a56-836f-dd7f7f1d96f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #22 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presented visually represents the percentages of Australian exports to four specific countries over a span of 22 years, from 1990 to 2012.\nOverall, the data depicts an upward trend in the percentage of exports to China, a gradual decline in exports to Japan, fluctuating trends in exports to the US, and significant fluctuations in exports to India.\nThe proportion of Australian exports to China experienced steady growth from 3% in 1990 to around 30% in 2012. In contrast, exports to Japan, starting at approximately 27% in 1990, steadily decreased over the years, dropping below 20% by 2012.\nThe United States initially received about 10% of Australian exports in 1990, with fluctuations until 2000, after which a gradual decline ensued, reaching 7% in 2012. As for India, the proportion of Australian exports started at 3% in 1990, increased to about 8% by 2010, and then slightly dropped to 5% by 2012.",
+  "word_count": 153,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the trends shown in the line graph. However, there are some discrepancies in the specific percentages mentioned.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. Some improvements could be made in transitioning between ideas for better flow.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the trends in the graph. Some more sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. Minor errors do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

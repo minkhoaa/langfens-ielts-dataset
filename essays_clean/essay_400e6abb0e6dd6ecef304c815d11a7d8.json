@@ -1,0 +1,21 @@
+{
+  "id": "0411b586-6454-4f50-a8f7-e45b61549333",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The picture illustrates how drinking water in an Australian town is used from the collected rainwater. Overall, it has 5 different stages from the rainwater collected to the drain, water filter, storage, water treatment, and finally rainwater become a drinking able water.\nTo begin, rainwater will fall on many rooftops and collected to the drain that connected each other. Water will flow to the water filter, which is a device used to filter water from large germs. The product from water filter, will go to the storage, a temporary storage place before the water will get to the water treatment.\nFurthermore, water from the storage will flow to the next step, which is water treatment. In the process of water treatment, there are some specific chemical reactions that has the purpose for sterilizing the water and also make it possible to drink by killing some micro germs that left. After all stages are completed, the rainwater now can be used for healthy drinking water.",
+  "word_count": 164,
+  "band_overall": 5.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, making the flow less smooth.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

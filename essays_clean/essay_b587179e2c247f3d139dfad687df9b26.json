@@ -1,0 +1,21 @@
+{
+  "id": "dbe0dd3e-e169-4ce4-84d9-e1b1580cedd7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6370 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph delineates the unemployment rates in the United States and Japan from March 1993 to March 1999.\nOverall, the data demonstrates a marked decline in the unemployment rate in the United States, while Japan experienced a gradual increase over the same period.\nIn March 1993, the unemployment rate in the United States stood at approximately 7.5%. This figure exhibited a consistent decrease over the subsequent years, diminishing to around 5.5% by March 1995. Following this period, the rate continued to decline, ultimately reaching approximately 4.5% by March 1999. This downward trend signifies an improvement in the labor market within the country throughout the observed timeframe.\nConversely, Japan’s unemployment rate commenced at a modest 2.5% in March 1993. The rate then displayed slight fluctuations, with a gradual increase over the following years. By March 1999, Japan’s unemployment rate escalated to around 4.5%. Notably, despite this rise, Japan’s unemployment figures remained significantly lower than those of the United States for the initial years; however, they converged by the end of the observed period, highlighting a notable shift in the employment landscape",
+  "word_count": 181,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy"
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

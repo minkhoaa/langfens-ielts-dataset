@@ -1,0 +1,21 @@
+{
+  "id": "434d74f5-f1e9-49aa-af31-9dd8de02cf30",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13152 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart presents the standard rainfall for Australia by month for last year, while the line illustrates the average rainfall for Australia by month over the previous 40 years.\nOverall, the average rainfall for Australia has not changed a lot over the last 40 years. The figures in winter were significantly higher than other periods, while rainfall was the lowest at the end and beginning summer and fall respectively.\nIn last year, in January was a highest point 80 mm, and it significantly plummet from February to April, which amount of approximately 30 mm. After, it keep stable decreasing over the next 5 month, when it reached the lowest point in September, it was just under 20 mm . At the fall the average rainfall was increasing to December.\nFor last 40 years, this show a peak in January with just over 65 mm, and it remained relatively stable for the next 2 month. In april the average rainfall amount of almost 20 mm, which means it dramaticaly decreased. In may it increases and was decreasing to October. After this rocket up in November.",
+  "word_count": 185,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report presents the main features of the data. However, there is room for improvement in terms of accuracy and completeness of the data description.",
+    "coherence": "The report's organization and flow could be significantly improved. The connections between ideas are not always clear, and the overall structure needs more work.",
+    "lexical": "The vocabulary used is adequate, but there's potential to use more precise and sophisticated language to enhance the description.",
+    "grammar": "Grammatical errors and inaccuracies detract from the overall clarity and fluency of the report. Improving grammatical accuracy is crucial."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

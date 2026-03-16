@@ -1,0 +1,21 @@
+{
+  "id": "d81c44f0-2314-4b8a-926d-b0ed3bccd0ea",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #723 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of supplies transported across the UK between 1974 and 2002, which is divided into four different types of transport. According to the data provided by the graph, there are four transportation methods, including road, water, rail, and pipeline. Among these four, the highest amount of transportation was through roads, and pipeline was the least used mode throughout the years.\nStarting with the greatest, road transportation experienced a steady increase, starting from 70 million tons in 1974, it has been rising ever since. Although there was an ignorable drop in 1982 (dropped to less than 70 million tons), it again increased steadily between 1982 and 1994. Moreover, there was a significant jump between 1995 and 1998 (reaching approximately 100 million tons). Water, however, experienced a rather stable trend compared to others. Even though it jumped from 40 million tons to almost 60 million tons between 1978 and 1982, it remained steady from 1982 to 1998 at 60 million tons.\nThirdly, railway transportation was the most different compared to others, in terms of trends. It fluctuated during 1974 and 1994, from 30 to 40 million tons. However, in 1995, there was a notable decline reaching its lowest, at just above 20 million tons. And finally, although pipeline transportation was the least used method of transportation, it had a similar trend compared to water. Starting from just above 0 million tons in 1974, it had risen constantly and reached almost 20 million tons in 1982. While it remained constant between 1982 and 1990, it had a small rise (passing the 20 million mark) in 1994. Since then, it again experienced a steady trend.",
+  "word_count": 276,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the quantities of goods transported in the UK between 1974 and 2002 by four different modes of transport. However, there are some minor inaccuracies and deviations from the information provided in the description, such as incorrect tonnage values and trends.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. However, there are some instances where the flow of ideas could be improved for better coherence and cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings that affect the overall accuracy. More attention to grammar and sentence construction is needed for improvement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

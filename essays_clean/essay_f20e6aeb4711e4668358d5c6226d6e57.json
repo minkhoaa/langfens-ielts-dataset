@@ -1,0 +1,21 @@
+{
+  "id": "c2ee71c2-f3e1-4453-9a03-dbb55311444a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4581 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares the proportions of people who rode a bike in one town by age and gender in June 2011.\nOverall, females showed bigger proportions in all age categories compared to their male counterparts.\nMoreover, the youngest age groups exhibited much higher numbers, regardless of their gender.\nAmong males, children under 9 years old made up the largest proportion of cyclists, at 52%. However, with the older groups, the rates were only 42% for teenagers aged from 10 to 17, and 17% for people aged between 18 and 39. The proportion of 40- to 50-year-old male cyclists was the lowest, at just 12%, while only nearly a fifth of men aged over enjoyed this activity.\nThe percentage of girls younger than 9 years old who cycled was slightly higher than that of boys of the same age, at 52%. However, the figure for girls aged 10 to 17 was just under a quarter, much lower than that of their counterparts. Similar to men in the same age groups, cycling was not very popular among women aged 40 to 59 and 60 or over, accounting for only 8% and 14% of females, respectively.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by explicitly stating the overall trend of decreasing cycling rates with age.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are well-constructed and varied."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

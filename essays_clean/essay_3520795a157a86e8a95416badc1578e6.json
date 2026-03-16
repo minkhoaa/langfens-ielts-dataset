@@ -1,0 +1,21 @@
+{
+  "id": "bc720873-466f-4b74-8d3d-d9dc53beb64d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2862 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the number of employees whose decision to temporarily move abroad was categorized by four countries in the years 2003 and 2006, as well as the rate of the mentioned groups per thousand in 2006.\nOverall, there was an upward trend of temporary migrant workers after the period of four years (from 2003 to 2006). The US accounted for the largest proportion among these four nations, while New Zealand was the country holding the highest rate of 1,000 people at the end of the period. However, it was the citizens of the United Kingdom who preferred working in another country to their homeland due to its highest population compared to the others.\nIn details, the number of temporary migrant workers in the UK increased by 129,000 (from 137,000 to 266,000), followed by the US with 101,000 people (from 577,000 to 678,000) between 2003 and 2006. The figures for Australia and New Zealand slightly increased by 67,000 (from 152,000 to 219,000 for the former) and 22,000 (from 65,000 to 87,000 for the latter). On the flip side, New Zealand stood in the first position with 21.1 per thousand people in 2006, followed by Australia with 10.7. The other two countries both stayed below five: 4.4 for the UK and 2.3 for the US.",
+  "word_count": 215,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features presented in the table, including the comparison of temporary migrant workers in 2003 and 2006 and the number of these workers per 1,000 people in 2006. However, there are some inaccuracies in the details provided.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. There is a logical progression of ideas. However, some sentences could be more concise for better cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words. However, there are instances of inaccuracies and awkward word choices that slightly affect the overall lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a good range of grammatical structures. However, there are some errors in sentence construction and word form that impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

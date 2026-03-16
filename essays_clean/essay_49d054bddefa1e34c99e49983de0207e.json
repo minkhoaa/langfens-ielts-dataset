@@ -1,0 +1,21 @@
+{
+  "id": "9f488323-ae71-4f06-90a9-ef0a9cea41bf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The process describes the steps involved in the production of orange juice.\nFrom an overall perspective, it is clear that orange juice, which is available in supermarkets, can be produced either directly from fresh oranges or from concentrated juice. Depending on the packaging—whether labeled as direct fresh juice or concentrated juice—the production methods differ.\nThe process begins with fresh oranges being transported to factories. After being washed, they are fed into an extractor. The rinds and other solid waste are still useful, as they can be used to feed animals. Once extracted, the fresh juice is ready and is packed for distribution to supermarkets.\nIn addition to being used directly by consumers, fresh juice can also be transported in refrigerated trucks for evaporation, which allows for the production of concentrated juice in cans. By choosing this method, the cans can be sent to warehouses. When the concentrated juice is mixed with water, orange juice is then ready to be packaged and distributed for sale.",
+  "word_count": 164,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of the orange juice production process and makes relevant comparisons between the two methods. Minor improvements in the clarity of the comparison could elevate the score.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and the use of cohesive devices are excellent.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated word choices. A few more precise terms could enhance the lexical resource.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar and punctuation are accurate and sophisticated throughout. The wide range of grammatical structures used is impressive."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

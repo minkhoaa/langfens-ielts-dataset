@@ -1,0 +1,21 @@
+{
+  "id": "f2c62bcf-7358-43fd-ac9b-29ff445b01ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how recycled paper is produced. Overall, before turning into recycled paper, used paper must go through four steps, in which chemical and physical processes are applied.\nThe first step consists of turning the used paper into a pulp. It starts with the used paper being carried by a conveyor belt into a tank filled with water and chemicals. Once this process is concluded, the unfiltered pulp is moved through a pipe into a new tank, when the filtering step starts. The pulp is filtered and falls into a tank filled with water and soap.\nSubsequently, the third step, cleaning, takes place. In this phase, the ink in the pulp is removed as an air pump pushes the inked water out of the tank. The clean pulps, then, are moved through a new pipe into the last phase, in which the recycled paper is created. For that to happen, the clean pulp needs to be heated in rollers while the remaining water is drained.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the paper recycling process. Minor improvements could be made to incorporate more direct comparison where possible, but the response is already very strong.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas is clear and the transitions between steps are smooth and natural.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. While sophisticated, a few more precise terms could elevate the lexical range further.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

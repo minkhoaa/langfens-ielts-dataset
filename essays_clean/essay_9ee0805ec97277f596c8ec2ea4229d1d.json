@@ -1,0 +1,21 @@
+{
+  "id": "2b9c23fb-f9cf-4a6c-b63f-7e83f3e22c80",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The given flow chart demonstrates the way ceramic pots are produced. Overall, there are several steps in the process, beginning with the extraction of raw materials and culminating in finalized products.\nIn the first stage, raw materials are dug from the ground and then transported to a factory by a truck. After being sent to the factory, the materials are poured into a grinder to be crushed into powder. Once being finely ground, this powder is blended with water in a mixing machine before being pumped into molds which shape the mixture into pots. These molds are left to dry for approximately 4 to 6 hours. Subsequently, the dried clay pots are removed from the molds and are ready for next stages.\nThe following phase of the process is that the clay pots are put into an oven and are baked at 1000 degrees celsius to remove any remaining water molecules. After being heated, these pots are colored and put into the oven to be fired again to become more durable, making them suitable for future use.",
+  "word_count": 177,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the process of manufacturing ceramic pots as shown in the diagram. The overview provided at the beginning gives a clear indication of the stages involved.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. Minor improvements can be made to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the manufacturing process. However, some inaccuracies and repetitions are present. To improve, aim for more precise and varied word choices.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. The sentences are mostly error-free, contributing to the overall clarity of the response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

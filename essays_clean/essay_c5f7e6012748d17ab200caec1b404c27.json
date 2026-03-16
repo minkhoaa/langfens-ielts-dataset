@@ -1,0 +1,21 @@
+{
+  "id": "18a2494a-c8f9-4167-bf24-dd6867f4924d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8514 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about the price changes in banana sales among the four countries(Japan,France,Germany and the USA) between 1994 and 2004.\nOverall,Japan saw the most erratic changes in the cost of banana, while the USA experienced almost no changes in banana price.\nIn 1994,banana price recorded 2 dollars per kilos in Japan, while banana prices in France and Germany were 1.75 and 1.50 US dollars respectively. Unlikely to other countries the USA started the trend by 80 cents and then there was some rise in the 4 years after that the figures remained relatively unchanged until 2004 by 1.20 dollars. From 1995 to 2001 Japan,France and Germany saw sharp instability where Japan witnessed the cheapest cost in banana sales by 1.25 in 2001, while France boomed its peak by almost 1.75 dollars in 2001.After that prices in Germany plateaued until 2004 bu stable 1.25.Japan closed the trend with a bit more 2.50 and France by 1.75 US dollars in the costs of banana.",
+  "word_count": 165,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by providing an overview of the price changes in banana sales among the four countries between 1994 and 2004. However, there are some inaccuracies and omissions in the details provided.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure. However, there are some issues with clarity and accuracy in presenting the information, affecting the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions. Some sentences are awkwardly phrased, impacting the lexical resource.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in verb tenses, article usage, and sentence structures, affecting the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

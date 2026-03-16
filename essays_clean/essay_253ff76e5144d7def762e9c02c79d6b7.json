@@ -1,0 +1,21 @@
+{
+  "id": "165cc020-2a4b-458d-a997-c36c44df5cbc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9659 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides information about underground railway systems in six cities, including the year they were opened, the total length of their routes, and the number of passengers they serve annually.\nOverall, Tokyo has the highest number of annual passengers, while London’s system is the oldest and longest. In contrast, Kyoto and Los Angeles have the smallest and least-used systems.\nLondon, which opened its railway system in 1863, has the longest route at 394 kilometers and serves 775 million passengers annually. Tokyo, despite having a shorter network of 155 kilometers, has the highest passenger numbers, with 1927 million users each year. Paris, which opened in 1900, has a moderately long system of 199 kilometers but still accommodates 1191 million passengers annually, making it the second most popular system.\nIn comparison, the newer systems in Washington DC, Kyoto, and Los Angeles have much smaller networks and lower usage. Washington DC, which opened in 1976, has a route length of 126 kilometers and carries 144 million passengers annually. Kyoto and Los Angeles, opened in 1981 and 2001 respectively, are the smallest systems, with route lengths of 11 kilometers and 28 kilometers. They also handle the fewest passengers, with Kyoto serving 45 million and Los Angeles 50 million per year.",
+  "word_count": 207,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the data, accurately highlighting the main features and making relevant comparisons. All key aspects of the table are covered.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. The comparisons are smoothly integrated into the text.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural, enhancing the clarity and impact of the report.",
+    "grammar": "The grammar is impeccable throughout the report. A wide range of grammatical structures is used accurately and flexibly, contributing to the overall fluency and sophistication of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

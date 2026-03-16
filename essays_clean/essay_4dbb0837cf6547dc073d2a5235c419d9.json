@@ -1,0 +1,21 @@
+{
+  "id": "a043200b-3f46-469f-9c33-e55c10feaa8d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #27 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of exports from Australia to four different nations over a period of 22 years starting from 1990.\nOverall, the percentage of Australian exports to China and India increased, while this rate to US and Japan decreased over the period.\nThe figure for the proportion of Australian goods exported to China started at just about 2.5% in 1990, then rose slightly to 5% in 2000, before grew dramatically to around 27% in 2010 and reached a peak of 30% in 2012. Next, the import percentage of India remained unchanged from 1990 to 1995 with only 1%, after which it increased gradually to approximately 8% in 2010 and dropped to 6% in 2012.\nConversely, Japan saw a significant reduction in the rate of Australian exports from almost 27% in 1990 to 20% in 1995. This figure fell minimally to roughly 18% in 2012.\nBesides, the value of exports from Australia to the US accounted for about 12% of the total in 1990, then declined to around 9% in 1995. Eventually, the percentile of Australian goods exported went up in the region of 12% and reduced steadily to approximately 7% in the last year of the period.",
+  "word_count": 200,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the percentage of Australian exports to four countries from 1990 to 2012. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with accuracy and relevance in the data presented.",
+    "lexical": "There is a good range of vocabulary used, but there are inaccuracies and imprecise language choices throughout the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect the clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

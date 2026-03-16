@@ -1,0 +1,21 @@
+{
+  "id": "4c17e1c8-fcc1-48a5-8839-7b027e67e167",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #626 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the population distribution in New Zealand in terms of age groups from 2011 to 2012.\nOverall, it is evident that the total population experienced a modest increase, with the most significant growth observed in the older age demographic.\nLooking at more specific age groups, the younger cohort, particularly those under 15, witnessed a slight decline from 898,160 in 2011 to 896,364 in 2012, marking a decrease of 0.2%. Similarly, the population within the 15-39 age group decreased slightly, dropping from 1,577,256 in 2011 to 1,574,102 in 2012, which again corresponds to a 0.2% reduction.\nIn contrast, the number of people aged 40-64 rose by 0.6%, growing from 1,331,907 in 2011 to 1,339,898 in 2012. The most notable expansion occurred within the senior age group (65+ years), which grew significantly by 4%, from 573,946 to 596,903 individuals over the same period. Ultimately, the overall population of New Zealand rose from 4,381,269 to 4,410,284, equivalent to a 0.6% increase.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the data presented in the table.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

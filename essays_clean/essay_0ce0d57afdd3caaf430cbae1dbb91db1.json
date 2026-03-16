@@ -1,0 +1,21 @@
+{
+  "id": "244c12fe-656d-429d-bdcc-29c727eaf34c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9107 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates trends in the exports of rubber ducks to the EU, USA, and UK over the five-year period between 2013 and 2017.\nGenerally, the exports to both the EU and UK rose significantly. The former slumped after 2014, while the latter experienced a considerable increase. The figure representing the exports to the USA remained at the lowest level over the given period.\nIn 2013, the highest number of rubber ducks was exported to the EU at just under 30,000, almost equal to the amount of exports to the UK and USA combined at 20,000 and marginally lower than 10,000, respectively. In 2014, there was growth in the exports to the EU and USA with respective gains of about 3,000 and 5,000. On the other hand, the export to the UK dropped by a small margin.\nBy 2015, as the shipments to the EU tumbled, the figure for the UK witnessed a sharp surge and overtook it, reaching 25,000. In contrast, the line for the USA maintained the same level. From 2015 to 2017, the exported goods to the UK got overtaken by those to the EU, and both of them continued to grow significantly, reaching a peak at 40,000 (the EU) and a fraction below 40,000 (the UK). In comparison, the downturn for the exports to the USA began after 2015 and started to fall sharply one year later, reaching an all-time low until the end of the period.",
+  "word_count": 241,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the trends in rubber duck exports to the EU, USA, and UK from 2013 to 2017. Some minor inaccuracies and omissions are present, such as not mentioning specific export numbers for each year accurately.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances where the flow could be improved for better clarity and coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and precise word choice. There is evidence of sophisticated control of lexical features, enhancing the overall quality of the report.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are minor errors present, but they do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

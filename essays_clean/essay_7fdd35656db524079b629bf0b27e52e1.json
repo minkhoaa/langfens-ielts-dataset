@@ -1,0 +1,21 @@
+{
+  "id": "3f4d73be-a86c-4ba6-9687-3bab6e3a0d46",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The diagram gives information about olive oil synthesis process in details.\nOverall, there are seven steps in the procedure of olive oil manufacturing, started with picking the olives from trees and ended up with storage and sale of the oil.\nFirst of all, olives are picked and collected in containers, then they rinsed using cold water. After that, the clean olives are transferred in a belt to a machine to be smashed. In addition, smashed olives have two faiths as olive stones or as olive paste.\nSecond, further processing in the olive paste lead to olive oil production. Olive paste is collected in large bags with holes, which allow the liquid part to squeezed out. Then, the bags are pressed under weights to extract the liquid, after that, this liquid is separated into oil and water in a special tank. Finally, olive oil is stored and sold to the markets.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the steps involved in the olive oil manufacturing process. However, some key details from the description are missing, such as the use of a press to extract oil and olive stones, and the specific mention of rinsing with cold water on a conveyor belt.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. However, there are some issues with paragraphing, as some information could be better organized into separate paragraphs for clarity.",
+    "lexical": "There is a good range of vocabulary used to describe the process of olive oil production. However, there are some inaccuracies and awkward phrasings that slightly affect the overall lexical resource score.",
+    "grammar": "A variety of grammatical structures are used, but there are some errors in sentence structure and tense consistency. Additionally, there are punctuation errors that impact the overall grammatical accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

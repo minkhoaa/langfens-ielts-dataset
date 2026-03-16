@@ -1,0 +1,21 @@
+{
+  "id": "93d5cfe5-cc8b-46be-9673-f749bb215321",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagrams compare the design of two underground tunnels of two distinct cities in Australia.\nOverall, in addition to geological differences and measurements, it can be seen that the more recently built tunnel, which facilitates urban traffic, displays more advanced features at twice the cost of the older, river-spanning one.\nThe construction of the first tunnel, which cost 555 million dollars, began in 1986, and it was not until the next 12 years that the route was utterly finished. It stretches from one end to the other of a bridge over a river, covering a distance of 2.2 kilometres. Additionally, this tunnel, which could accommodate four lanes of vehicle traffic, went 1.5 meters underneath a surface of sand.\nMeanwhile, the second tunnel was constructed from 2002 to 2006, necessitating one-third of the total building time for the aforementioned tunnel. With a price tag of 1.1 billion dollars, this tunnel has a span of 3.6 kilometres and lies beneath an overground motorway. Besides being longer than the former tunnel, it provides more space for vehicles as well, at 6 lanes. The more modern building technology is further reflected in the fact that this route went 2.5 meters deep in terrain composed of clay and stone.",
+  "word_count": 204,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed comparison of the two tunnels, covering their geological differences, measurements, and construction details. However, the report could have included a brief summary of the main features at the beginning to better address the task.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. However, there are some minor lapses in cohesion, such as the transition between the overview and specific details. Additionally, some sentences could be more concise for better cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of language. There is evidence of sophisticated control of lexical features, contributing to a natural tone.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

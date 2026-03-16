@@ -1,0 +1,21 @@
+{
+  "id": "703abbf2-abd5-46c1-94f5-bab65c677dd9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10807 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates mean annual expenditure on three factors: cell phone, national, and international fixed-line services in America during the period from 2001 to 2010.\nOverall, cell phone services had an upward trend, meanwhile, national fixed-line services were observed to fall dramatically. In addition, international fixed-line services remained stable.\nIn 2001, national fixed-line services were the most common among those three, at approximately $700, while cell phone services were at its lowest point, approximately $200, and overseas fixed-line services at around $250. Just a year later, both mobile and overseas fixed-line services slightly increased to about $300, in comparison with approximately $600 for national fixed-line services. Lastly, in 2006, mobile phone services experienced a significant jump, overtaking national fixed-line services for the first time.\nBy contrast, there was stability for overseas fixed-line services in the remaining years. Furthermore, national fixed-line services slightly dropped to approximately $400 in 2010 while mobile phone services continued to rise and hit its highest peak, around $750 in the last year.",
+  "word_count": 167,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. There are some minor inaccuracies in the data, but the overall understanding of the information is strong.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

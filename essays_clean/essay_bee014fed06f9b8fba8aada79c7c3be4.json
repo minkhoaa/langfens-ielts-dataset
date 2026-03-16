@@ -1,0 +1,21 @@
+{
+  "id": "0072cb20-e760-4945-9e55-2e6e75c7ddcf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #940 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram below illustrate the productivity of three main fuel in the UK over a period of 19 years.\nAs it can be seen from the graph, the petroleum takes the first place with the biggest index, followed by natural gas and the smallest is coal. The data of coal were higher than that ones of natural gas in a first decade.\nIn first 5 years, the index of petroleum increased significantly to 140, which was stay at under 100 in 1981. And then, there was a fall after an experience of the next 5 years. After that, it increased steadily to about 140, from 1991 to 2000. Next, natural gas had a constant and stable increase. In 1981, it remained at about 40 and increased slowly to about 45 after 10 years. There was a moderate growth from 45 in 1991 to 100 in 2000.\nFinally, the data of coal was unstable over a nineteen period experience. In 1981, it stayed at 80 and had a fall to about 40 in 1984. After that, it went up to 60 in 1986 and decreased slowly to under 40 in 2000.",
+  "word_count": 190,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph but lacks some key details and comparisons. The trends of petroleum, coal, and natural gas are mentioned, but the report could benefit from a more detailed comparison between the fuels over the entire period.",
+    "coherence": "The report is somewhat coherent and cohesive, with an attempt at organizing information into paragraphs. However, there are some issues with clarity and logical progression of ideas. The use of linking words and cohesive devices could be improved for better flow.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource. Additionally, some terms related to fuel production could be used more accurately.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. Subject-verb agreement, tense consistency, and word form accuracy need improvement for a higher score. Punctuation usage could also be refined."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

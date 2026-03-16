@@ -1,0 +1,21 @@
+{
+  "id": "e6f130d4-d4ea-4071-918d-4c3c99f55f31",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1160 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents the percentage of children experiencing various educational difficulties in two primary schools in 2005 and 2015.\nOverall, School A had a significantly higher percentage of students struggling with educational issues compared to School B in both years. However, while School A saw a noticeable improvement across all problem areas over the decade, School B experienced a slight increase in difficulties.\nIn 2005, the most prevalent issues in School A were following instructions (42%), concentration in lessons (40%), and verbal expression of ideas (35%). However, by 2015, these figures had dropped significantly to 18%, 18%, and 21%, respectively. Similarly, listening skills, which affected 35% of students in 2005, declined to 20% in 2015. Although handwriting remained unchanged at 28%, spelling difficulties decreased from 30% to 25%.\nConversely, School B had far fewer students facing educational challenges, with the highest recorded issue in 2005 being concentration in lessons at 15%. By 2015, this figure rose slightly to 15%, alongside small increases in reading ability (from 8% to 9%), spelling (from 5% to 10%), listening skills (from 11% to 12%), and following instructions (from 6% to 12%). Handwriting, however, remained stable at 7%.\nIn summary, School A showed a significant reduction in learning difficulties over the years, while School B saw minor increases in some areas but still maintained much lower rates of educational challenges.",
+  "word_count": 225,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the visual are described accurately and concisely.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the report.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

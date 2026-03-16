@@ -1,0 +1,21 @@
+{
+  "id": "c1f9f6cc-2595-4a28-a3db-f6b9f9c95ca9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7492 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph shows the number of trips made by children in a nation in 1990 and 2010 to commute to and from school using various modes of transportation.\nOverall, there is a significant difference between the methods of travel used by students aged 5-12 in both years. In 1990, most of the children walked to school, while in 2010, cars were the most used way to commute to and from school.\nIn 1990, the majority of the children walked to school, resulting in just over 12 million trips. All the other modes of transport were used almost equally by the students, at around 6 million total trips in the year, except for cars, which was the least used mode of travel, at slightly over 4 million trips.\nWhereas in 2010, cars were the preferred mode, at around 11 million trips. Walking was the second most used method at exactly 6 million trips in the year. Other modes of transport like bus, walking and bus, and cycle had significantly fewer trips compared to the year 1990, at 5, 3, and 2 million, respectively.",
+  "word_count": 183,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data, such as the number of trips made by car in 1990 and the number of trips made by walking in 2010. These inaccuracies are minor and do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly from one paragraph to the next. The use of cohesive devices is appropriate and effective.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated words and phrases. The vocabulary is used accurately and appropriately, and there is no evidence of overuse or inappropriate use of vocabulary.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, including complex sentences and a variety of tenses. The grammar is accurate and error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "410a81fe-f6df-45b1-a751-1d8aff8782d2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The bar and line graphs illustrate that average temperatures per month and swimsuits sales in New York between January and June in the year 2012. Overall, when the average temperatures are high, the revenues of bathing suits tend to decrease.\nWhen focusing on the average temperatures in New York from January to June in 2012, except for the temperature in February, the figure increased gradually from 30 degrees in January to 65 degrees in June.\nOn the other hand, the income from the sales of bathing suits grew from $100 in January to $280 in April as the highest point within this six-month period. Compare to the revenue in January, that of April almost doubled. However, the sales sharply dropped into $80 in May. Furthermore, it became $20 in June in the end.\nSurprisingly, it can be said that the sales of bathing suits are not always related to the average temperatures in New York. This is because the sales were higher in the winter season rather than the months with higher temperatures such as May and June.",
+  "word_count": 178,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. The writer fails to identify the positive correlation between temperatures and sales, and instead, incorrectly states that 'when the average temperatures are high, the revenues of bathing suits tend to decrease.'",
+    "coherence": "The report is divided into clear paragraphs, but the cohesion is not well-managed. The writer jumps abruptly from describing the temperatures to discussing the sales, and the connections between the ideas are not smooth.",
+    "lexical": "The vocabulary is limited, and there are some inaccuracies (e.g., 'revenues of bathing suits tend to decrease' instead of 'increase'). The writer could have used more precise and nuanced vocabulary to describe the trends and correlations.",
+    "grammar": "The grammar is mostly accurate, but there are some errors (e.g., 'the income from the sales of bathing suits grew from $100 in January to $280 in April as the highest point within this six-month period'). The sentence structures are simple and lack variety."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

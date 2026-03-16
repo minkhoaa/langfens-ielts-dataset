@@ -1,0 +1,21 @@
+{
+  "id": "8c09053a-03a2-43d1-b79a-ee7e51eaa561",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7670 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the proportion of men, women, and children in terms of consuming five portions of fruits and vegetables daily in the UK between 2001 and 2008.\nOverall, the highest amount of fruits and vegetables was consumed by women during the period. Notably, although accounting for the least percentage at the start, the figure for children surpassed that for men in 2004 and 2005.\nRegarding the females first, starting at just above 20% in 2001, the percentage of females eating fruits and vegetables increased steadily untill it reached its peak of above 35% in 2006. However, this was followed by a decline to 30% over the next two years.\nBy contrast, the proportion of males consuming fruits and vegetables on a daily basis in the UK started at just under 20% in the initial year, remaining relatively stable untill 2003. Furthermore, there was a modest growth between 2004 and 2006, reaching approximately a quarter. This figure showed a slight decrease in two years.\nAs for the children, approximately 15% of youngesters ate five portions of fruits and vegetables per day over the first 3 years, with this percentage experiencing a jump to roughly 29% in 2005. Having fell to 22% in the next year, the figure for children recovered to a quarter throughout the period.",
+  "word_count": 217,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, but there are some minor inaccuracies in the data interpretation. The overall analysis is good, but some specific data points need to be double-checked against the chart.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. Minor improvements in transition words could enhance the flow even further.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated. There is potential to use more academic and formal language.",
+    "grammar": "The grammar is excellent. The report demonstrates a wide range of grammatical structures with accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

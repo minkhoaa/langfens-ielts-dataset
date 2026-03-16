@@ -1,0 +1,21 @@
+{
+  "id": "c7d4e783-d985-4dac-a5e4-d55986bb67aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2212 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram displays how much kWh of electricity was produced and consumed by ten countries in 2014. Overall, China and the United States were the top two countries that led high production and consumption of electricity. Also, the production exceeded the rate of consumption in almost all countries.\nAt 5,398 and 4,099 billion kWh, China and the United States were ranked the first and second countries that produced the highest amounts of electricity and surpassed the consumption rate at 5,322 and 3,866 billion kWh. Russia, on the other hand, had about equal frequencies of production and consumption at an average of 1,000 billion kWh.\nFrom Japan being the fourth to Brazil being the eighth country, the power generated, ranging from 900 billion kWh to 500 billion kWh, remained greater. However, Germany was the only country that utilized more power than it produced, respectively at 526.6 billion kWh and 582.5 billion kWh. At about 400 billion kWh, the Republic of Korea’s production and consumption of electricity was ranked the last.",
+  "word_count": 169,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be more detailed in its analysis of the trends and comparisons between countries.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise and varied in its language choices.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

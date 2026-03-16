@@ -1,0 +1,21 @@
+{
+  "id": "e081072b-314c-44e7-985e-01c25f0f0a82",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram depicts the steps involved in producing recycled paper.\nOverall, there are four main stages in the process, starting with grinding paper, followed by several process steps, ending with heating and washing to make the final product.\nRegarding the two first stages, used paper was passed in the conveyor belt, which comes to a large bath. After immersing in the water and chemical, pulp is made. Next, the substance was purified by a filter machine, then it will be poured in a water tank.\nConcerning the remaining stages, two primary substances, namely water and soap are added to the cleaning process with an air pump. Once the pulp is cleaned, unwanted elements like ink will be removed. Following this, the mixture goes through a pipe to come to the next steps, where the resulting substance is created in a heavy machine. Here the purities pulp is subjected to two heated rollers to filter out excess water. Finally, recycled paper such as toilet paper is distributed either directly to consumers.",
+  "word_count": 170,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of recycled paper production. Minor inaccuracies and omissions are present, but the overall understanding is clear.",
+    "coherence": "The report is generally well-organized, but some transitions between stages could be smoother. Minor grammatical errors affect the flow in a few places.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. More precise and sophisticated vocabulary could enhance the description in places.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, some errors affect the overall accuracy and coherence. Improved accuracy would elevate the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

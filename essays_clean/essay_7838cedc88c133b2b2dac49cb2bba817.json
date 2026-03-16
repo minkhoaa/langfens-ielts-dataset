@@ -1,0 +1,21 @@
+{
+  "id": "c4844dfd-3063-44aa-9212-2525fa3391f0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12742 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table presents data on international travel over a 15-year period, measured in millions. Notably, America held the highest index of travel in 1990, with 680.5 million travelers, surpassing Europe’s 280.2 million. However, by 2005, America experienced a dramatic decline to 113.2 million, while Europe steadily grew, reaching a peak of 400.2 million in the same year.\nConversely, the Middle East consistently had the lowest index throughout the period. Starting at 9.8 million in 1990, it increased to 15.8 million by 2005. Similar trends were observed across other continents. Asia and the Pacific began with 60.2 million travelers, rising to 135.8 million by 2005. Africa also experienced a slight increase, from 18.2 million to 28.7 million over the 15 years.\nOverall, international tourism showed an upward trend from 1990 to 2005, with the exception of America. This period witnessed significant shifts in travel patterns, with Europe emerging as a leading destination and other regions experiencing varying degrees of growth.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data presented in the table, but there are some inaccuracies in the specific numbers mentioned. The trends and changes are generally well described, but there is a slight deviation from the actual data in some instances.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas. Overall, the report is easy to follow and maintains coherence throughout.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a precise and varied choice of words. However, there are some inaccuracies in the use of specific numbers, and a few instances of imprecise language.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of sentences are well-constructed with accurate use of punctuation and grammar. However, there are a few instances of tense inconsistency and minor grammatical errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

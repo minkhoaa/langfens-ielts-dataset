@@ -1,0 +1,16 @@
+{
+  "id": "a3db5401-2624-4b42-8f7d-ef5d40045a57",
+  "source_url": "https://huggingface.co/datasets/binhng/scoring_ielts_dataset_v1",
+  "task_type": "TASK_2",
+  "topic": "Essay #2 from binhng/scoring_ielts_dataset_v1",
+  "essay_text": "You are an Ielts examiner and you need to grade the following essay. Emphasize varied vocabulary, accurate spelling, and proper word formation to give lexical resource score for the essay. The score must be in [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0]\nThe expected output format is exact 'Your lexical resource score is <score>'. For example: Your lexical resource score is 6.5 \nNow, please give lexical resource score for the following essay:\n\nQuestion:\nHaving more money and less free time is better than earning less money and having more free time. Discuss both views and state your opinion.\n\nAnwser:\nSome say that earning important quantities of cash as well as having fewer intervals of leisure is better than having less money with more free time. This essay will suggest that owning loads of it is necessary in order to have quality relaxation periods and having more spare time allows you to feel, overall, more relaxed. \r\nIt is thought that  thanks to having a large capital, individuals can enjoy the small amount of it they have. Furthermore, when having a lot of money, people are able to book extravagant trips to foreign countries and live countless and luxurious experiences. For instance, my uncle has only 2 weeks per year of vacation because he spends all of his hours working towards building an empire. Though he might seem tortured, he is one of the happiest men alive as a consequence of how perfectly he manages those two weeks and creates unforgettable memories with the cash he owns.\r\nPeople also believe that money is not a crucial factor in having the knowledge of how to spend a free stretch. Moreover, it is possible to enjoy most of life with not much in capital since having a pleasure in life is accessible to everyone. For example, in the 2023 annual Harvard Social study, the results illustrated that  all in all, individuals with less cash were happier than those possessing a lot of it. Between the first category, 50% explained that their happiness was due to the simple yet qualitative life they have thanks to the important amount of leisure periods. \r\nTo conclude, I personally think that having an important capital with little relaxation time is better than the opposite since it is possible to know how to organise these small periods of leisure in order to enjoy the most of it.\n\nYour lexical resource score is 9.0",
+  "word_count": 415,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "essay_only"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a581d07a-c42e-4201-aa78-f59aab0fe6d7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1720 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the recycling rate for four different materials such as paper & cardboard, glass containers, aluminum cans and plastics in a country between 1982 and 2010.\nThe line that belongs to recycling proportion of papers & cardboards showed a fluctuating trend between 1982 and 1994. Then, it decreased constantly from 1994 with 80% to 2010 with 70%. Likewise, the rate of recycling for glass containers followed some kind of irregular trend until 1994. After that year it rose from 50% to 60% at a constant rate.\nThe aluminum cans’ recycling rate escalated at the same rate between 1986 and 2002. Then, it followed a different constant line trend until 2010. The recycling proportion of plastics was relatively low compared to the other three materials, but it followed a slowly increasing trend. However, it did not exceed 10%.\nOverall, the recycling rate for paper & cardboard and glass containers fluctuated at first. Then, while paper & cardboard constantly decreased, glass containers increased. On the other hand, both recycling proportion of aluminum cans and plastics rose.",
+  "word_count": 176,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response appropriately summarizes the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in reporting specific data points, such as the recycling rates for glass containers and aluminum cans. Additionally, the overview could be more concise and focused on the main trends.",
+    "coherence": "The report is generally easy to follow, with a clear structure and logical progression of ideas. However, there are some instances of repetition and the use of cohesive devices could be more varied to enhance coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, more sophisticated and precise vocabulary could be used to describe the trends in recycling rates.",
+    "grammar": "There is evidence of a wide range of grammatical structures, and the majority of the sentences are accurate. However, there are some errors in tense consistency and word form, which slightly affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

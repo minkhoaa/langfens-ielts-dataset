@@ -1,0 +1,21 @@
+{
+  "id": "5eac9149-6fa4-420a-9a63-afd44b983180",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12676 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates and compares three different types of crime in the center of Manchester over a nine-year period between 2003 and 2012.\nOverall, there are three types of crime: burglary, car theft, and robbery, which vary significantly. Another interesting point is that robbery fluctuated but remained relatively stable over the period.\nIn 2003, burglary had the highest number of incidents, making it the most common crime in this area. It started at approximately 3,300 incidents and increased to 3,700, but after this peak, the figure dropped sharply and remained steady for four years. From 2003 to 2008, the number of car thefts fluctuated between just below 2,500 and just over 2,000, before rising steadily to nearly 3,000 in 2012. Robbery, the least common crime, had consistently low numbers of incidents.\nBy 2012, burglary had decreased to just over 1,500, while car theft increased to nearly 3,000. Meanwhile, robbery remained stable throughout the period, with figures hovering between 500 and 1,000, showing minimal change over time.",
+  "word_count": 168,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the crime trends. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. The overall structure is clear and effective.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. While the vocabulary is accurate, there is room for more sophisticated word choices to enhance the overall impact.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

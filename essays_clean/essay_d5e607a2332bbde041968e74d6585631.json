@@ -1,0 +1,21 @@
+{
+  "id": "385e74f4-66cf-44e1-a4fe-aa609fb23d24",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8747 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph explicitly illustrates the changes in the number of people joining five different activities in Melbourne, Australia, namely film club, martial arts, amateur dramatics, table tennis, and musical performances, in the period of 20 years.\nGenerally speaking, film club was the most popular option among the five while table tennis saw a drastic surge in the number of participants after 2010. In addition, amateur dramatics was the only activity that experienced an obvious overall decreasing trend during the given time.\nSpecially speaking, film club and martial arts remained relatively stable in terms of the number of members, with the former one fluctuating between 60 and 70 people and the latter one between 40 and 30 people. By contrast, the trend of table tennis showed that after 2010, the number of participants skyrocketed culminating at 55 in 2020, making it the second most popular choice.\nAmateur dramatics had an opposite trend to musical performances. In the first 5 years, there was no one taking part in musical performances but slightly fewer than 20 in dramatics. Since 2005, the number of people choosing musical performances gradually grew whilst a constant decline was found in the other one. After meeting each other earlier than 2015, they ended at 19 people for musical performances and 7 for amateur dramatics.",
+  "word_count": 217,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some minor inaccuracies and omissions in the data.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some instances where the flow of ideas could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains some grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

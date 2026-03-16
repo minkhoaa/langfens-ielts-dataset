@@ -1,0 +1,21 @@
+{
+  "id": "b34976d8-836f-4fc7-9fd3-00984c4c9d88",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how rain water is collected and then treated to be used as drinking water in an Australian town. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The above diagram shows the recycling process of drinking water, lets look into each process step by step.\nFirst the rainwater is collected throught the drainage system, as you can see in the image above there is 4 houses with black drainage pipe system which goes through a water filter.\nThe water filter eliminates all unwanted trash as such hair , plastics .ect.Then the water is flows through the pipe to a storage system.The storage system stores all the water from all the house holds before going for the water treatment.\nWater treatment is the most important process where the chemical are imposed to kill all the garms and plurifing the water so that the rainwater can be used for drinking purposes.\nLastly the water is been trasnfered throught the pipe from the water treatment system to each and every house hold. The water used for all the human needs.",
+  "word_count": 150,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the diagram are mentioned, but there are some inaccuracies and omissions in the report. The comparisons between the different stages of the water treatment process are not clearly presented.",
+    "coherence": "The report lacks coherence and cohesion as the information is not presented in a logical sequence. There are issues with paragraphing and the flow of ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions throughout the report. Some technical terms related to water treatment are used incorrectly.",
+    "grammar": "There are several grammatical errors in the report, including issues with verb tenses, subject-verb agreement, and word choice. Punctuation errors also affect the overall clarity of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

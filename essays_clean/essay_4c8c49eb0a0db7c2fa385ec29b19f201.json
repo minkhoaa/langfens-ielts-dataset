@@ -1,0 +1,21 @@
+{
+  "id": "990c3e82-c322-4523-9d3b-8ba10d09e6b4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The diagram illustrates the stages involved in the production and distribution of milk and other dairy products.\nThe process begins with cows grazing on pasture, which are then milked by a machine twice daily. The fresh milk is stored in refrigeration units to maintain its quality before being collected. A milk tanker delivers the milk daily to a dairy for further processing.\nAt the dairy, the milk undergoes pasteurization and packaging. Once pasteurized, it is either packaged as liquid milk or processed into other dairy products, such as cheese, cream, and butter. The packaged products are then distributed to supermarkets and shops where they are made available to consumers.\nOverall, the diagram provides a clear step-by-step representation of milk production, starting from cows grazing, through the milking and refrigeration stages, to the final processing and distribution of various dairy products. This industrial process ensures that milk and its byproducts are efficiently delivered to retail outlets for sale.",
+  "word_count": 157,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the whole process, accurately reflecting all stages.",
+    "coherence": "Logical and clear progression of ideas; excellent use of cohesive devices.",
+    "lexical": "Wide range of sophisticated vocabulary used precisely and naturally.",
+    "grammar": "Error-free and demonstrates a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

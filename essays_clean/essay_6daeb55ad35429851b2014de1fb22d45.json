@@ -1,0 +1,21 @@
+{
+  "id": "c321c479-94f7-4410-a34b-5d949970338c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9642 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the quantity of inquiries received by the Tourist Information office in a single city over a six-month period in 2011. The graph displays three lines: inquiries received in person (orange line), inquiries received by mail or email, and inquiries received by telephone. The horizontal axis represents the months from January to June 2011, while the vertical axis indicates the number of inquiries ranging from 0 to 2000.\nIn January, the number of inquiries received in person was just above 400, as shown by the orange line. The trend then steadily increased to reach 800 in March, with a rapid growth continuing to almost 2000 in June.\nTelephone inquiries in January were just under 1000, and similar to in-person inquiries, the trend grew steadily, with a plateau between March and April, reaching a peak of 1600 in June.\nIn contrast, inquiries received by mail or email declined steadily, starting at just under 800 in January, then consistently dropping to less than 400 in May, remaining stable in May and June.\nOverall, the graph indicates a continuous growth in the number of in-person and mail/email inquiries, while telephone inquiries followed a different pattern with a consistent decrease.",
+  "word_count": 199,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the trends in inquiries received through different methods over the six-month period. However, there are some minor inaccuracies in the specific numbers mentioned.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some improvements can be made to enhance coherence further.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in the graph. However, some inaccuracies and repetitions are present, and more sophisticated vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. Minor errors in sentence structure and word choice are present but do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

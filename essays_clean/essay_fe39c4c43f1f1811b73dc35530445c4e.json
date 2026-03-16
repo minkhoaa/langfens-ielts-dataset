@@ -1,0 +1,21 @@
+{
+  "id": "82056c5a-61e3-48fd-a25d-d016b0117399",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4509 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the changing contributions of agricultural, industrial, and service sectors to the gross domestic product (GDP) in India between 1960 and 2000.\nOverall, the significance of agriculture steadily declined throughout the period, while the service sector experienced a relative increase. A different pattern emerged for industry, which initially saw a slight climb before 1980, but then plateaued for the subsequent 20 years.\nIn 1960, agriculture accounted for the largest share of India’s GDP, peaking at over 60%. However, it underwent a dramatic decline, eventually nosedived to just above 10% in 2000. On the other hand, the service sector, which had a minor impact on the economy in 1960, rocketed from around 20% in 1970 to roughly 28% in 1980 and about 45 % in 1990. In 2000, it matched the high point reached by agriculture in 1960, reflecting a reversal in the dominant trend.\nIndustry sustained its share of the India’s wealth over the observed 50 years. After the modest rise from approximately 16% in 1960 to a quarter in 1980, industrial sector remained stable for the following two decades, maintaining a constant proportion of the overall GDP.",
+  "word_count": 191,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the sector contributions to India's GDP from 1960 to 2000, addressing the key trends and changes over time. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect information and maintain the flow of the report. Some minor lapses in coherence and cohesion are present.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a relatively sophisticated control of lexical features. However, there are instances where more precise and accurate vocabulary could have been employed.",
+    "grammar": "A wide range of grammatical structures is utilized with overall accuracy. The report demonstrates a good command of punctuation and grammar, contributing to clarity and coherence."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

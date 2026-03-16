@@ -1,0 +1,21 @@
+{
+  "id": "5961fa2a-c768-4b6f-a95a-f6fc17d94ed7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The given two pie charts illustrate energy consumption for different sectors and emissions of greenhouse gas by those sectors in an average Australian household.\nOverall, most of the energy consumption was for heating and water heating, where greenhouse gas emissions occur most from water heating and other appliances. Cooling purposes require the least energy, and it also emits the least greenhouse gas.\nAustralian people mainly used energy for heating and water heating purposes, at 42% and 30% respectively. Although greenhouse gas emissions from heating are only 15%, water heating produces an average of 32% of greenhouse gas. Lighting and refrigeration use only 4% and 7% of electricity but produce 2 times the greenhouse gas compared to their usage. The cooling sector only used 2% of total household energy, and it also emits the least percentage of greenhouse gas, at 3% of the total emission. Other appliances are responsible for almost two times the greenhouse gas emissions compared to their usage.",
+  "word_count": 160,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the information presented in the charts. However, there are a few minor inaccuracies and omissions in the content.",
+    "coherence": "The report is mostly coherent and cohesive, making it easy to follow. There is a logical progression of ideas, but some paragraphs could be more effectively linked.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates an attempt at less common vocabulary. However, there are some inaccuracies and awkward word choices.",
+    "grammar": "A variety of sentence structures are attempted, but there are some errors in grammar and punctuation throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8cd194f7-72ac-4a30-b1f4-ee3ce6e6b6c0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of making sugar from sugar cane. Moreover, it reveals how this product appears on super market shelves. In general, there are seven stages of manufacturing before the final product is being delivered to the store.\nThe first operation requires almost 12 to 18 months ,to grow sugar canes. Then the farmers begin to harvest the growing sugar canes by the machines or manually. The fruits of labour are further put into a crushing machine to become sugar cane juice during the third stage. After that, the substance is purified by limestone filter to get rid of impurities. The fifth stage consists of placing the juice into evaporator under heat to turn it into sugar cane syrup. Next, the syrup is undergone the process of centrifuge to separate sugar crystals from the original syrup. The final part of production process is mainly about the drying and cooling. At this moment, sugar cane syrup is dried and then placed it cool to become sugar. As soon as the product is ready to leave the factory, it is shipped to a shopping facility.\nOverall, it takes a considerably long time for a product to get to a super market.",
+  "word_count": 201,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but includes some inaccuracies and omissions. The report mentions seven stages instead of the six shown in the diagram. Additionally, the description of the final stage is not entirely accurate.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically presented. However, there are some issues with paragraphing and the flow of information, affecting overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise vocabulary related to the manufacturing process could enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense consistency, and word choice. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

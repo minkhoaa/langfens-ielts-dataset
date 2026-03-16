@@ -1,0 +1,21 @@
+{
+  "id": "96896f3d-14c7-4bb3-b84c-f72d0476da02",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7771 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the evolution of production of various products in the forest industry of a European country over the 20-year period from 1980 to 2000.\nIn general, the volumes of all products show an increasing trend as a whole, despite fluctuations in the volumes of two of the products, with the exception of paper products.\nIn 1980, the amount of wood products stood at 6 million tonnes and then grew rapidly, reaching a peaking point in 1985 at nearly 9 million tonnes. Following the peak, the volume of wood products declined steadily, from 9 million tonnes in 1985 to just over 6 million tonnes in 1995. At the same time, paper has shown a continuous upward trend in the number of products, overtaking pulp in 1985 and timber in 1992.\nFrom 1995 to 2000, the product numbers for paper and timber rose at almost the same rate, to 10 million tonnes and just under 8 million tonnes, respectively. In contrast, the quantity of pulp products remained relatively unchanged, stabilising in last place at around 6 million tonnes after a slight increase since 1990.",
+  "word_count": 185,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. Some minor issues with cohesion and coherence are present, affecting the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are noted. More sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, showcasing some complexity. However, there are a few grammatical errors and awkward phrasings that impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7ac38808-65c5-446f-9ece-3c7535b4aa35",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given bar charts compared the population in two countries Yemen and Italy in terms of the ages in 2000 and estimated percentage for 2050.\nOverall, people aged between 15 and 59 years have the biggest proportions on each diagram.\nTo start with Yemen, children and adolescents up to 14 years stood at nearly half of the total population in 2000. However, this figure is set to decline to 37% in 2050. The middle-aged group had the second largest share just over 45% in 2000, which is speculated to increase to 57.3% in the future. The most modest percentage was for older people in 2000 and 2050, nearly 4% and 6% respectively.\nIn terms of Italy, the category of 0-14 years had the least percentage in both years, from 11 to 15, while the older generation accounted for almost a quarter in the year 2000 and is projected to reach more than 40% in 2050. In 2000, 61.6% of people were between 15 and 59 years old, but it will rapidly drop to just over 45%.",
+  "word_count": 176,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by comparing the population age distribution in Yemen and Italy in 2000 and 2050. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and accurate vocabulary could be utilized.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

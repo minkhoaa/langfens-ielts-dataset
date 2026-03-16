@@ -1,0 +1,21 @@
+{
+  "id": "aa0e43ff-97cf-4e7b-8507-df8a6c210c02",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7605 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provides a comparison of the percentage of female school-leavers pursuing higher education in five countries in the years 1980 and 2015.\nOverall, all countries witnessed an increase in the proportion of women in higher education in 2015 compared to 1980, with the exception of Australia. Despite maintaining a stable percentage, Australia shared the highest percentage of women in higher education with the USA in 2015. The UK and the USA demonstrated consistent growth in this period, while South Korea experienced a significant incline. Conversely, France displayed the smallest increment among the five nations.\nIn 1980, the UK and the USA both had comparable percentages at slightly above 30%, which rose to just below 60% in 2015. Australia remained constant with almost 60% in both years, sharing the highest percentage with the USA in 2015. South Korea witnessed a remarkable surge with a near doubling of its percentage to approximately 30% in 2015. Conversely, France had the smallest increase from around 50% in 1980 to nearly 60% in 2015.",
+  "word_count": 171,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the main features of the data and making relevant comparisons. However, there are minor inaccuracies in the comparison of percentages for Australia and the USA in 2015.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect information. Some improvements can be made in transitioning between comparisons.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data. The report demonstrates precise vocabulary and good control of lexical features. Some more sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are used correctly throughout the report. The punctuation and grammar are mostly accurate, with a few minor errors present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

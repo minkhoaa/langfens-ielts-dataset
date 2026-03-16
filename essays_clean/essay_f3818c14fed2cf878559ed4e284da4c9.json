@@ -1,0 +1,21 @@
+{
+  "id": "24b0d6fc-1909-4862-bc6e-b5773e532c24",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_2",
+  "topic": "Essay #9439 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The cinema viewing figures for films from four different countries, in millions, are as follows:\nIndia leads with 24.5 million viewers across all film categories, followed by Ireland with 23.3 million, New Zealand with 20.3 million, and Japan with 17.8 million. In terms of action movie viewers, India has 8 million, Ireland has 7.6 million, New Zealand has 7.2 million, and Japan has 7.1 million. For romance viewers, the order is the same as the overall figures, with India having 7.5 million, Ireland with 3.8 million, and New Zealand and Japan tied at 4.5 million. The comedy genre figures follow a similar pattern, with India at 6.5 million, Ireland at 5.5 million, New Zealand at 3.9 million, and Japan at 4 million. In terms of horror movie viewers, India has 2.5 million, Ireland has 6.4 million, New Zealand has 4.7 million, and Japan has 2.2 million.\nOverall, across all countries, action leads with 29.9 million viewers, followed by romance with 20.3 million, comedy with 19.9 million, and horror with 15.8 million.",
+  "word_count": 171,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and concise summary of the main features of the data, making relevant comparisons between countries and genres.",
+    "coherence": "The report is well-structured and easy to follow. The information is presented logically and coherently, with smooth transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The language is sophisticated and natural.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a wide range of grammatical structures effectively. The punctuation is also accurate and appropriate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

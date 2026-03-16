@@ -1,0 +1,21 @@
+{
+  "id": "9093b52a-a8d2-459b-b0c1-9310ce772f4b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of the water cycle in forested and urban areas.\nOverall, it is immediately apparent that, due to the difference in regional development, the levels of the water table and the amounts of transpiration, baseflow, erosion, and so on differ between urban and forested areas, although the amount of precipitation is the same.\nIn forest areas, the rain is subjected to permeable topsoil and infiltrates into a zone called “less permeable subsoil on rock,” then the water seeps into the water table, followed by baseflow. Meanwhile, some water is evaporated or transpired back into the atmosphere. Additionally, some precipitation follows surface runoff.\nOn the other hand, precipitation in urban areas is aligned with a similar process to that in forests. However, the amount of polluted runoff increases. Furthermore, evaporation and transpiration are reduced due to the development of cities. Infiltration and baseflow are reduced as well, while erosion is increased.",
+  "word_count": 154,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features are selected and reported, and comparisons are made effectively. Minor improvements in the level of detail could push this to a Band 9.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is excellent, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a strong command of vocabulary, with a wide range of accurate and appropriate terms. A few more sophisticated choices could elevate this to a Band 9.",
+    "grammar": "The grammar is impeccable. A wide range of structures is used accurately and flexibly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

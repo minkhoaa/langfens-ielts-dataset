@@ -1,0 +1,21 @@
+{
+  "id": "cbe798e5-1359-45e3-80f2-03b41bb004bd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11060 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The presented line graph illustrates the number of overseas students visiting a UK university from four regions (Asia, Africa, Europe, and North America) over a period of 21 years, starting in 1995.\nOverall, there was a consistent increase in the number of Asian students visiting the UK university throughout the entire period, while European student numbers fluctuated slightly. The numbers of students from North America and Africa experienced changes between 2005 and 2015.\nCommencing at 60 in 1995, the number of Asian students steadily rose to 120 in 2015. The quantity of European students showed minor fluctuations over the same period.\nThe number of overseas students from Africa remained constant between 1995 and 2005. However, there was a slight growth from 20 to 30 in the mid-2010s, followed by a marginal decline to 30 in 2015. The number of North American students remained stable from 1995 to 2000. Subsequently, there was a slight decrease from 40 to 38, followed by an increase back to 40, and a substantial rise from 40 to 70 between 2010 and 2015.\nIn summary, the trend shows a consistent rise in Asian student numbers, minor fluctuations in European students, stable figures for African students with a slight decline in recent years, and fluctuations in North American student numbers with a significant increase towards the end of the period.",
+  "word_count": 223,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the trends of international students from four regions at a UK university over a 21-year period. However, there are some inaccuracies in the data presented, such as the numbers of students from Africa and North America, which may slightly affect the overall accuracy.",
+    "coherence": "The report is well-organized with clear paragraphs discussing each region's trends. The overall progression of ideas is logical and easy to follow. Transition words could be used more consistently to enhance cohesion further.",
+    "lexical": "There is a good range of vocabulary used to describe the trends, such as 'fluctuations,' 'substantial rise,' and 'marginal decline.' The report demonstrates a strong command of vocabulary related to describing data trends.",
+    "grammar": "The report showcases a variety of sentence structures and tenses, contributing to a coherent and detailed analysis. Minor errors in subject-verb agreement and prepositions are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

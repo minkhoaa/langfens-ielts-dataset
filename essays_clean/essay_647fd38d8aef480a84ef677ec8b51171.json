@@ -1,0 +1,21 @@
+{
+  "id": "d5a0cc72-dec2-41b9-99c2-1162ca81a370",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7832 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts provide a comparative overview of Turkey’s economic composition in 2000 and 2016. A clear shift in the economic landscape is evident over this period.\nIn 2000, agriculture was the dominant sector, contributing nearly a quarter of the economy, while construction had a minimal impact. In contrast, by 2016, the healthcare and education sector emerged as the largest contributor, surpassing all others. Simultaneously, the contribution of finance, business, and other services remained the smallest.\nA notable trend is the significant growth of the construction sector, expanding from a mere 3% in 2000 to 10% in 2016. While agriculture declined from 24% to 14%, the service sector, encompassing trade, utilities, and transportation, experienced modest growth. Manufacturing and finance also witnessed increases.\nDespite overall economic changes, the healthcare and education sector maintained a steady contribution of 17% throughout the period. Conversely, both government and leisure & hospitality sectors experienced a decline of 3% from their 2000 levels.",
+  "word_count": 157,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and comparisons. It accurately identifies the key changes and trends in the economic sectors. However, there are some minor inaccuracies in the data, such as the construction sector's contribution in 2000 being 8% and not 3%.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and coherently, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. The language is accurate and appropriate for the task.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are well-constructed and varied, and the punctuation is correct."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

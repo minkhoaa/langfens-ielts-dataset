@@ -1,0 +1,21 @@
+{
+  "id": "a48a8de2-a598-4427-86b3-2445f6bc99c7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The process illustrates the production of orange juice. Overall, it entails multiple steps involved in two main stages: cleaning oranges and making juice in different ways.\nThe linear process commences with delivering the newly picked harvest to the factory, where almost all steps take place. Once thoroughly cleaned to remove any impurities, the skin of fruits is extracted by passing through a machine. While the solid waste is disposed of as a source of animal food, the extracted fresh juice is either packaged for sale in supermarkets or loaded in a refrigerated truck to take them for the evaporation process.\nThe second phase of the process is an extensive and labor-intensive one. After having some water removed, the juice is canned and labeled before being stored in warehouses by specific factory vehicles. Subsequently, they are delivered to the factories again to add water and then put into custom-designed packages to sell in markets for consumers.",
+  "word_count": 155,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the process of orange juice production, covering the main stages and steps involved. However, there are some inaccuracies and omissions in the report, such as the lack of mention of the extraction of juice from the pulp and the further concentration through evaporation. Additionally, the description of the second phase of the process is not entirely accurate.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction and overview of the process. The use of cohesive devices helps to link ideas within and between sentences. However, there are some minor issues with coherence and cohesion, such as the lack of clear transition between the two main stages of the process and some repetition of vocabulary.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and accurate use of terminology related to orange juice production. However, there is room for improvement in using a wider variety of vocabulary and more sophisticated lexical features to describe the process in more detail.",
+    "grammar": "There is evidence of a fairly wide range of grammatical structures used, and the majority of sentences are grammatically correct. However, there are some errors in sentence structure and word choice, as well as occasional inaccuracies in the use of verb tenses and prepositions."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

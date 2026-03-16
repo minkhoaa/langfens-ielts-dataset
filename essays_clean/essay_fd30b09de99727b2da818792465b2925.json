@@ -1,0 +1,21 @@
+{
+  "id": "be41c6ea-bf4d-493e-bfcf-9013ec9cb022",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The bar charts illustrate the electricity produced through distinct energy origins such as renewable and non-renewable in the United States of America over a period of 10 years. The generation of energy was tremendous and hence, measured in billion kilowatt-hours.\nIt can be observed that non-renewable energy sources are significantly more popular than their renewable counterpart throughout. Nonetheless, a certain decrease in generation is noted in the non-renewable energy sources over the years, which is not the case for the renewable ones.\nIn 2019, natural gas was greatly preferred with 1582 billion kilowatt-hours of production. Amongst the exhaustive options, coal was utilised the most generating a little over 1755 units of power in 2009. However, from 2009 to 2019, coal suffered a major plunge, nearly halving its production overall.\nWhile numerous replenishable origins have maintained stable usage during the course, solar and wind energy have seen appreciable spikes. The former has produced more than thrice the power in 2019 than it did ten years ago. Furthermore, the latter’s generated has seen an additional 72 billion kilowatt-hours of generation.",
+  "word_count": 178,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the bar graphs, comparing renewable and non-renewable energy generation in the US from 2009 to 2019. The key trends and significant changes are appropriately highlighted.",
+    "coherence": "The report is generally well-organized and coherent, with a logical progression of ideas. However, there are some minor issues with cohesion, such as the transition between paragraphs. Additionally, some repetitive phrases could be avoided for better cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to energy generation and uses it accurately. There is a good mix of technical and general vocabulary, enhancing the overall quality of the report.",
+    "grammar": "A variety of sentence structures are used effectively throughout the report. The grammar and punctuation are mostly accurate, contributing to the overall clarity of the response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

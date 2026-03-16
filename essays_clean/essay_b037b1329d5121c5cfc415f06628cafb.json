@@ -1,0 +1,21 @@
+{
+  "id": "09a58aba-1432-4ab0-a848-3f11ff9aa588",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7523 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph depicts the data regarding the average time allocation for vehicles manufactured by 4 different producers at their US factories from 1998 to 2005.\nOverall, the chart highlights a downward trend shown in the examined figures. However, the most notable key changes are presented in the proportion of General Motor, compared to the others.\nTo commence with, the figure for General Motor led first with 32 hours in 1998, followed by Ford, Toyota, and Honda with 28, above 22, and 22 hours, respectively. Similarly, these figures remained their rank relatively stable in 2005 with 22, under 22, and near 20 hours, in turns.\nMoreover, Toyota and Honda’s statistics had opposite patterns, with the former decreasing to under 20 hours in 2001 after going up to 23 hours in 1999 and Honda increasing to about 22% in 2001 after falling to 20 hours in 1992. This trend continued until 2002 prior to declining together in the end. In addition, while the average time spent of General Motor plunged to 22 hours in 2005, that of Ford soared to around to 29 hours in 2001 prior to going down to near 22% in 2005.",
+  "word_count": 193,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons made are not always clear or accurate.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of ideas. Some sentences are overly complex and could be clearer.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and accurate word choices could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More attention to these details is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

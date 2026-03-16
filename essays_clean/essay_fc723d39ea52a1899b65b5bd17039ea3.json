@@ -1,0 +1,21 @@
+{
+  "id": "8a2e81af-ea38-4f32-982c-a321df171810",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The two line graphs illustrate the changes in ownership of electronic devices, including washing machines, refrigerators, and vacuum cleaners, and the amount of time spent on household chores in one country from 1920 to 2019.\nOverall, there was a notable growth in the ownership of electronic devices, while the time devoted to household chores experienced a significant reduction over the period.\nRefrigerators were owned by just 1% of households in 1920, but this figure surged to 52% by 1940 and reached 90% by 1960. Ownership continued to climb, reaching 100% in 1980 and remaining at this level through to 2019. Similarly, vacuum cleaners were initially owned by 30% of households in 1920. Their ownership grew steadily to 50% in 1940, 70% in 1960, and 90% in 1980. They then saw a dramatic rise to 100% by 2000 and maintained this rate until 2019.\nIn contrast, the adoption of washing machines showed a more gradual progression. Starting at 40% in 1920, ownership advanced to 60% by 1940 and 70% by 1960. However, there was a slight dip to 65% in 1980, followed by a further rise to 70% in 2000 and 72% in 2019.\nThe time spent on household chores diminished considerably over the period. Households began by spending 50 hours per week on chores in 1920, but this figure dropped to 35 hours by 1940, 20 hours by 1960, and further decreased to just 10 hours by 2019.",
+  "word_count": 238,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the information presented in the charts. It effectively highlights the main trends and makes relevant comparisons.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and comparisons.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The use of punctuation is flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

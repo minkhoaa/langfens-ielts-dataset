@@ -1,0 +1,21 @@
+{
+  "id": "c25c5161-d413-4e9f-a0b2-5abf3a6f23da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The linear manufacture of recycled paper is illustrated in the given diagram.\nOverall, the process comprises four main stages, commencing with the production of pulp, followed by stages of industrial parts cleaning and culminating in the completion of recycled paper.\nIn greater detail, the initial phase of making pulp is to transport used paper through a conveyor belt to a processed mixture of water and chemicals, where it is broken down and shredded into small pieces to create unfiltered pulp slurry. Having undergone a filtration stage to get rid of residues and impurities, the materials are then transmitted to a more complex process thereafter.\nAs far as the remaining steps are concerned, the filtered pulp is cleaned entirely by water, soap and air to remove ink and other contaminants before being added to another mixture of water and chemicals. Afterwards, the soaked materials are poured down into a conveyor belt, passing through heated rollers to evaporate the moisture. The manufacture ends with the wounding of dry paper sheets into recycled paper, ready to be consumed.",
+  "word_count": 175,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the entire process. All the stages are mentioned and well-explained.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow of ideas makes the process very clear.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of complex grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "23bede3e-7bc4-4ee4-b3f7-a9f383494314",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The diagram illustrates the process of brick production for the building industry. Overall, the process consists of seven stages, beginning with the excavation of clay and concluding with the delivery of the finished bricks.\nInitially, an excavator is used to dig up clay from the ground. This raw material is then crushed into smaller pieces using a metal grid and roller. Subsequently, sand and water are added to the clay in precise proportions, and the mixture is thoroughly combined until it reaches the desired consistency, neither too thick nor too liquid.\nFollowing this, the mixture is shaped into bricks either by cutting it with a wire cutter or by molding it in a rectangular frame. The newly formed bricks are then transferred to a drying oven, where they remain for 24 to 48 hours to remove moisture.\nOnce dried, the bricks are moved to a kiln for firing, a crucial stage that involves two heating phases: the moderate phase at temperatures between 200°C and 980°C, and the high phase ranging from 870°C to 1300°C. This process ensures the bricks are hardened and durable.\nAfter firing, the bricks undergo a cooling process in a chamber for 48 to 72 hours. Once cooled, the bricks are packaged, stacked neatly to facilitate transportation. Finally, the bricks are delivered to various construction sites by trucks.",
+  "word_count": 221,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate description of the brick manufacturing process, covering all the key stages and details.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between stages and a smooth flow of information.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the process.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a variety of sentence structures, contributing to a sophisticated and fluent style."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "86c564bb-e085-41f1-8901-ebeeabecff0c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1648 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following report analyses the total percentage of films released and ticket sales in a country, specifically comparing the years 1996 and 2006.\nThe trend indicates a general increase in film releases and ticket sales across all genres, with the exception of Romance, which exhibits a declined popularity.\nIn 1996, Drama was the most popular genre, accounting for approximately 35% of total films released, followed by Comedy at around 30%, and Fantasy at roughly 10%. Romance trailed behind, making up only 5% of the total films released. Conversely, in terms of ticket sales, Drama led the way with around 20% of total sales, followed by Comedy at approximately 15%, and Fantasy at around 5%. Romance contributed a meagre 2% to the total ticket sales.\nBy 2006, the distribution of films released had shifted, with Comedy overtaking Drama as the most popular genre, with approximately 25% of total films released, followed by Drama at roughly 25%, and Fantasy at nearly 20%. Romance maintained a steady 5% share. In terms of ticket sales, Comedy again led the way with around 10% of total sales, followed by Drama at approximately 10%, and Fantasy at around 2%. Romance’s popularity continued to dwindle, falling to nearly 1% of total ticket sales.",
+  "word_count": 206,
+  "band_overall": 8.0,
+  "band_task_response": 9.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task, providing a clear and comprehensive analysis of the graphs, with a clear overview and detailed descriptions of the trends and changes between 1996 and 2006.",
+    "coherence": "The report is extremely well-organized and easy to follow, with cohesive linking between sentences and paragraphs, and a logical flow of ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of words and phrases, such as 'general increase', 'declined popularity', 'overtaking', and 'meagre'.",
+    "grammar": "The report exhibits a wide range of grammatical structures, with accurate and appropriate use of verb tenses, clauses, and sentence structures, with no noticeable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

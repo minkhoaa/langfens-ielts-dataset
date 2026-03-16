@@ -1,0 +1,21 @@
+{
+  "id": "33a78748-54ec-4f37-ba70-599e1ab04a8b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9707 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the distribution among workers in four particular countries of three distinct fields in 1980 and 2010.\nOverall, there was an increase in the percentage of workers in the industrial sector, reported in Germany, the USA, and Japan; meanwhile, opposite changes were seen in the figures for those in agriculture and services. In addition, the majority of people in all countries except for China opted to work in industry in both years.\nThe share of industrial workers in Germany started at exactly 60% in 1980, after which it experienced a 21% increase in the next thirty years. Similar changes, but to lesser extents, can be seen in the figures for the US and Japan, which went down noticeably from 52% and 49% in 1980 to 70% and 80% in 2010, respectively; However, the percentage of chinese people in industry remained consistent at 40% in both years.\nOnly 6%, 8% people in Germany and the USA worked in Agricultural field in 1980, with a subsequent decrease to 2% and 6% in 2010. The figures for Japanese and Chinese workers witnessed a reverse trend, reaching 12% and 70% in 2010. Additionally, the proportion of service employees in all countries underwent a downward trend, with Germany and the USA decreasing from 50% and 48% in 1980 to about 41% and 38% in 2010 and Japan and China dropping to 30% and 20%, respectively.",
+  "word_count": 232,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the main features and making relevant comparisons. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and a few instances of repetition.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward constructions throughout the report. More attention to grammar and sentence structure is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

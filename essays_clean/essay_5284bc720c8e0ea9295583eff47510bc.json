@@ -1,0 +1,21 @@
+{
+  "id": "d796e848-3788-4dfa-91c1-e7bb4bfd004d",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that illegal internet download are having a negative effect on the music industry. Others feel that they have little or no impact on artists. \r\n\r\nDiscuss both views and give own opinion.",
+  "essay_text": "People have different views about the effect of people downloading music on pirate sites.While some argue that It is not bad effect on the production of music,I believe that downloading music from illegal websites will cause less music.\r\n\r\nThe major income of musicians has come from the regular websites  selling their music.People download music from other websites that musician",
+  "word_count": 59,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "* The essay is severely under-length. It addresses the prompt partially but fails to develop arguments or discuss both views fully. It cuts off mid-sentence. This is a major failure. Score: <4.5 (likely 3.0 or 4.0 due to length and lack of development).\n    *",
+    "lexical": "* Vocabulary is basic (\"bad effect\", \"regular websites\", \"selling their music\"). \"Pirate sites\" is okay. \"Cause less music\" is imprecise. Score: 4.0 - 4.5.\n    *"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate a specific IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt about illegal internet downloads and the music industry, followed by a partial/incomplete essay response.\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if clearly below basic level.\n        *   Calculate overall score by averaging and round",
+  "_original_topic": "Some people think that illegal internet download are having a negative effect on the music industry. Others feel that they have little or no impact on artists. \r\n\r\nDiscuss both views and give own opinion.\n\nPeople have different views about the effect of people downloading music on pirate sites.While some argue that It is not bad effect on the production of music,I believe that downloading music from illegal websites will cause less music.\r\n\r\nThe major income of musicians has come from the regular websites  selling their music.People download music from other websites that musician"
+}

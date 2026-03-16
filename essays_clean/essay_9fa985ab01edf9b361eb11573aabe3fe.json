@@ -1,0 +1,21 @@
+{
+  "id": "96d23148-9dd3-4421-872b-6eb43cf9ff0b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the stages of the industrial process in sugar is made from sugar cane.\nOverall, it is seven stage, man-made linear process. Full process begins with growing sugar cane in soil and ends up with ready sugar that can be used.\nFirst of all, sugar canes are growing in soil in agricultural area for 12 or 18 months, then sugar canes are harvest by combine harvester or by human with tool, after that harvested sugar canes are crushing to make juice in special machine.\nFollowing that, juice is filtered by Limestone filter for purifying it, then purified juice that was filtered is heating with fire in Evaporator, where juice becomes syrup. Later that, syrup is put into rotated centrifuge for separating sugar from syrup. At final stage, sugar that was separated in centrifuge is cooling and drying in special container for a while and is ready for use.",
+  "word_count": 150,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are identified and compared where relevant. Some minor inaccuracies and omissions in content.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and flow of ideas.",
+    "lexical": "A good range of vocabulary is used, but there are some inaccuracies and repetitions.",
+    "grammar": "There is a variety of sentence structures used, but some grammatical errors and awkward phrasings are present."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

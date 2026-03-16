@@ -1,0 +1,21 @@
+{
+  "id": "e3063062-3da0-47a1-9714-fa403abd6e84",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1110 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of people in the UK over the age of 4 who watched TV and listened to the radio over 24 hours from October to December 1992.\nOverall, a significantly greater percentage of the TV audience watched in the evening while radio had the most listeners in the morning. Over the course of each day and night, more people watched TV than listened to the radio.\nLess than 10% of people watched TV between 1 am and 12 noon but at 4 pm this figure increased rapidly, reaching a peak of almost half the population at 8 pm. After this, the graph records a sharp decline in viewers, reaching a low of only a tiny percentage by 3 am.\nRadio, on the other hand, shows a very different trend. The most popular time for listeners to be tuned in was just after 8 am when around 27% of the population was listening. After a brief peak, the numbers dropped steadily to barely 2%, apart from fluctuations at around 4 pm and 10.30 pm. The percentage of listeners remained low overnight before beginning a rapid ascent from 6 am to the 8 am high.",
+  "word_count": 198,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features of the graph, highlighting the differences in TV and radio audiences throughout the day. The comparisons are made effectively, but there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs discussing TV and radio audiences separately, and a conclusion. The ideas are logically presented, and there is good use of cohesive devices. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in TV and radio audiences. The report demonstrates a variety of vocabulary related to percentages, time periods, and trends. Some minor errors in word choice and expression are present.",
+    "grammar": "The report showcases a mix of complex and simple sentence structures, contributing to a good range of grammatical structures. The majority of the sentences are grammatically accurate, but there are a few errors in sentence construction and tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c4826922-08bb-4cb5-96ba-82986cd44bf8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12603 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph provides data about the possible change in the number of annual visitors after the renovation of the stadium.\nPresumably, the number of attendees at sporting events will grow steadily, meanwhile, the attendance of theater and concerts is expected to skyrocket by 2030.\nBefore the improvements to the stadium occurred, sporting events were much more popular than other events that took place at the stadium (about 150,000 people as opposed to fewer than 50,000 visitors to the theater and concerts). This trend appears to continue even after the renovation, and the attendance of sporting events in 2030 will be approximately 160,000 people per year.\nNevertheless, the number of concert and theater visitors is also on a positive trend. Although it slightly increased relative to 2017 in 2020, the growth seems to be significant in the next decade. By 2030, the number of attendees will at least double for both. The audience of the theater will be around 50,000 people annually, and the attendance of concerts will experience a great boom and exceed the 100,000 mark.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the graph, highlighting the projected changes in attendance for theater, sporting events, and concerts. The comparisons between the different event types are effectively made. However, there are some minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The ideas are logically presented, and there is a good use of cohesive devices. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "The vocabulary used in the report is varied and precise, demonstrating a good range of lexical resources. There is an attempt to use a wide range of vocabulary to describe the trends in attendance. Some minor errors and awkward phrasings are present.",
+    "grammar": "The report showcases a wide range of grammatical structures with mostly accurate and appropriate use of punctuation and grammar throughout. Some complex structures are used effectively, but there are a few errors in sentence structure and tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

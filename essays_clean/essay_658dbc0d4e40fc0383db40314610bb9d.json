@@ -1,0 +1,21 @@
+{
+  "id": "4e209c9b-3899-459c-a210-d4b0e93d465c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9539 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart indicates the various levels of post-school qualifications in Australia in terms of gender in 1999.\nOverall, men had the highest share in three qualifications, while women ranked first in two. The highest percentage of males was reported in skilled vocational diploma, while the lowest was in undergraduate diploma. Conversely, the highest percentage of females was in undergraduate diploma, and the lowest was in skilled vocational diploma.\nThe percentage of females in almost all qualifications was under 50%, except in undergraduate diploma, where it was 70%. For men, three out of five qualifications were higher than 50%, and none of the categories were below 30%.\nThe most significant difference in percentages between males and females can be seen in skilled vocational diploma, with an 80% disparity where males were at 90% and females at 10%. The most notable difference in proportions between males and females was observed in the skilled vocational diploma category, where males accounted for the majority at 90%. The smallest disparity between the two categories was observed in the bachelor’s degree, where the percentage of men (45%) was slightly lower.",
+  "word_count": 185,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it could be improved by including more specific data points and comparisons.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more effectively.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

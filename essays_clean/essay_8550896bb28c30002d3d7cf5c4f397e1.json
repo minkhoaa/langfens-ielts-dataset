@@ -1,0 +1,21 @@
+{
+  "id": "e7f91c03-f8cf-4a2a-b242-2fd184650949",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2822 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table provides key information about underground railroad systems in six separated cities with open date, length of route and number of passengers per year.\nAt first glance, it is obvious that there are two very noticeable features. To begin with, the amount of people who chose to use Tokyo underground railway system was ranked first out of six systems, while that of Kyoto was recorded to hold the lowest figure.\nRegarding the number of passengers of Tokyo subway network appeared as the highest figure among the other indicators, which was exactly 1928 people since 1927, followed by that of Paris and London with respectively 1191 and 775 each year. Meanwhile, from when it started to be put in operation, Washington DC underground railway station didn’t show any big improvement compared to the previous indicators, it was counted for just under 150 travelers per year.\nOn the other hand, Los Angeles and Kyoto subway networks were especially unpopular to people, the number of passengers choosing to travel by the Los Angeles subway system was 50 people, while that of the latter one was reported to be under 50 passengers per year.",
+  "word_count": 192,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some inaccurate statements. For example, it doesn't mention the length of the routes in relation to the number of passengers. It also incorrectly states that Washington DC's passenger numbers were 'just under 150 travelers per year' - the table shows 144 million passengers per year.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of information. For example, the paragraph about Tokyo's passenger numbers is a bit disjointed. The report also uses some awkward phrasing, such as 'Meanwhile, from when it started to be put in operation...'",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language. For example, 'unpopular to people' is not a very precise way to describe the low passenger numbers. The report also uses some unnecessary repetition, such as 'underground railway system' and 'subway network'.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect use of articles, verb tenses, and prepositions. There are also some issues with sentence structure and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5d579699-644d-45da-9ba3-7eca94eb9751",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.",
+  "essay_text": "The two line graphs illustrate the changes in the ownership of three household electrical appliances (washing machine, refrigerator, and vacuum cleaner) and the number of hours spent on housework per week, per household, between 1920 and 2019.\nOverall, the ownership of all three appliances increased over the period, with refrigerators and vacuum cleaners becoming almost universally available by 2019. Conversely, the number of hours spent on housework per week fell dramatically over the same period.\nIn 1920, the ownership of electrical appliances was relatively low. Only around 40% of households had a vacuum cleaner, while approximately 30% owned a washing machine. Refrigerators were completely absent at the beginning of the period. By 1960, refrigerators saw a rapid rise in adoption, reaching 90%, and vacuum cleaner ownership also increased significantly to around 70%. Washing machine ownership also rose, but at a slower pace, climbing to about 60%. By 2019, both refrigerators and vacuum cleaners were present in nearly 100% of households, whereas washing machine ownership saw a more moderate increase, leveling off at around 75%.\nThe second graph reveals a sharp decline in the number of hours spent on housework per household. In 1920, households spent approximately 50 hours per week on domestic tasks. This figure dropped to around 20 hours by 1960 and continued to fall, reaching just over 10 hours by 2019.",
+  "word_count": 223,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the information presented in the charts. It demonstrates a good understanding of the key trends and provides relevant details to support its analysis.",
+    "coherence": "The report is well-structured and logically organized. The paragraphs flow smoothly and the ideas are connected effectively.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, to describe the trends and data. The language is precise and appropriate for the task.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are well-constructed and varied, and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

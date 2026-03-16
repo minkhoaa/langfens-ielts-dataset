@@ -1,0 +1,21 @@
+{
+  "id": "29afbff0-4f60-4cc5-9889-6ee68fcf6548",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11642 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts present data on the percentage of water allocation for industrial use, agricultural use, and domestic use in six regions worldwide.\nOverall, water usage is predominantly allocated to agricultural activities across all regions, with Central Asia demonstrating the highest reliance on agriculture. In contrast, North America and Europe show a greater emphasis on industrial use of water.\nCentral Asia exhibits the highest water usage for agriculture at 88%, with a minimal 7% for industrial use and 5% for domestic use. Similarly, Africa and Southeast Asia allocate 84% and 81% of water resources to agricultural purposes, with limited industrial use at 9% and 12% for Africa and Southeast Asia, respectively. South America also heavily relies on agriculture, utilizing 71% of the water, while 29% is divided between industrial and domestic consumption.\nIn contrast, North America and Europe use the majority of water in industrial activities, accounting for 48% and 63% of water usage, respectively. Agricultural and domestic use make up the remaining 52% in North America, whereas domestic use accounts for 15% and agricultural use for 32% in Europe.",
+  "word_count": 181,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and concise summary of the main features of the data presented in the pie charts. It compares the water usage across different regions as requested in the task. However, there are a few minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs discussing each region, and a conclusion. The ideas are logically presented, and there is a good use of cohesive devices. However, some transitions could be smoother for improved coherence.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the water allocation in different regions. The report demonstrates a good command of lexical resources, but there is room for further enhancement with more varied vocabulary.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. The sentences are mostly error-free, and there is a good range of complex structures. However, minor errors in punctuation and word choice can be improved."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

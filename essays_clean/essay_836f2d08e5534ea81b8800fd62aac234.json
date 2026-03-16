@@ -1,0 +1,21 @@
+{
+  "id": "5f17f190-a583-43dd-a225-7e79beee668c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4655 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph shows data about cost of monthly contract for four mean mobile phones (Alpha, Sim TX, Domo, Lex) in Europe from January to September in 2002.\nOverall, all of these four mobiles phones (Alpha, Sim TX, Domno, Lex) experienced general rise in their cost. While Alpha was on top of that, however it was at the end of span. The least price was Sim TX.\nLooking at the details, In January Domo stood at 15-euro. During 3 month it increased from 15 to 17 euro. In April it declined from 17 to 16 with a gap 1-euro. In may cost for DOMO rose to 20-euro the next one month it leveled of 20. Meanwhile in Jule it reached a peak for 25-euro in the given period. However, the following 3-month it declined to 23 euro. With a lower gap Lex stood at 12-euro. In February and June it fluctuated, and other time it slightly rose from 12 to 17-euro. Alpha from January to June was stable and it increased from 5 to 25-euro and outnumbered Domo.\nFrom January to May it rose from 9 to 14. However it suddenly broken from 14 to 7.",
+  "word_count": 195,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the data interpretation. The overview is somewhat clear but could be more concise.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and organization. Some sentences are overly complex or unclear, affecting the overall flow.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions. More precise and varied word choices would enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors throughout the report. Punctuation and sentence construction could be improved for better accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

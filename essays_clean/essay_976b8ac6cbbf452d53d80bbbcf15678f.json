@@ -1,0 +1,21 @@
+{
+  "id": "bc42b6c4-a5bb-493d-9794-eb07b129464a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6688 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates how the proportion of GDP allocated to government spending on health, education, and transportation infrastructure (road and railroad) changed between 2000 and 2025 in a specific country.\nOverall, the rate of GDP spent on education, which declined steadily during the second half of the period, showed an increase at the beginning of the given years. However, the percentage of GDP that was spent on health experienced a consistent increasing trend. Meanwhile, the total expenditures for transportation infrastructure fluctuated.\nRegarding the government spending on health, it rose steadily during the whole period from about 4.3% to just over 7%, respectively.\nConsidering education, there was also a big increase (from 5% to about 6.8%) between 2000 and 2005, and it continued growing slowly and reached 7% in 2010, but this rate decreased suddenly, reaching just about 4%.\nTurning to the proportion of GDP spent on road and railway, the figure dropped from roughly 4.3% to almost 3.5%, and then it experienced an increase of about 1.3%, reaching almost 4.9%. Finally, the amount of spending on transportation infrastructure began declining in 2015 and continued till the end of the given period and got to just under 4%.",
+  "word_count": 199,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, there are some inaccuracies in the data interpretation, particularly regarding the spending on education and transportation infrastructure.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

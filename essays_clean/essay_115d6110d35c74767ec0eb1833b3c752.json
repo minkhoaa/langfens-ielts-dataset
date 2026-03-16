@@ -1,0 +1,21 @@
+{
+  "id": "20132270-a52a-4cdf-9e34-1835ef610d5e",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think government should focus on reducing environmental pollution and housing problems to help prevent illness and diseas. To what extend do you agree or disagree?",
+  "essay_text": "The line graph above illustrates the average number of passengers which use London Underground Station in a day.\r\n\r\nOverall, the chart indicates that the station is open from 6 am in the morning to 10 pm in the night. There are two peak times that show a considerable number of passengers, whereas some intervals show a few people.\r\n\r\nThe most busy time is at 7 am in the morning. There are around 400 passengers which enter the station at this time. Moreover, another peak time is in the evening. Around 380 people visit the station at 6 pm.\r\n\r\nOn the other hand, 4 pm is a time which displays the lowest number of passengers. Under 100 people use the station at this time. In addition, in the early morning (6 am), around 100 people use the station which only slighly different compared to the lowest point.",
+  "word_count": 146,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "Since the essay does not address the prompt at all (it's a description of a graph, not an opinion essay on pollution/housing), the TR score must be very low. It falls clearly below an acceptable basic level. Score: < 4.5 (likely 1 or 2, but I will label it as < 4.5 per instructions or give a specific low score like 1.0 if appropriate, but the prompt says \"label that criterion as '<4.5'\"). Let's stick to the specific instruction: \"If a criterion falls clearly below an acceptable basic level (e.g., off-topic...), label that criterion as '<4.5'\".",
+    "lexical": "The vocabulary is okay for a graph description (illustrates, average number, passengers, peak times, intervals, considerable). It's not sophisticated, but it communicates the graph's data. However, for a Task 2 essay, the vocabulary is wrong (no topic-specific vocab for environment/health). I will score it based on the text provided, but it's limited to \"graph\" language. Score: ~5.0."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think government should focus on reducing environmental pollution and housing problems to help prevent illness and diseas. To what extend do you agree or disagree?\"\n    *   **Essay Provided:** The user provided a response to a *completely different* task. The essay describes a line graph about the London Underground Station.\n    *   **Issue:** The essay is off-topic (Task Response failure). It answers a Task 1 prompt (des",
+  "_original_topic": "Some people think government should focus on reducing environmental pollution and housing problems to help prevent illness and diseas. To what extend do you agree or disagree?\n\nThe line graph above illustrates the average number of passengers which use London Underground Station in a day.\r\n\r\nOverall, the chart indicates that the station is open from 6 am in the morning to 10 pm in the night. There are two peak times that show a considerable number of passengers, whereas some intervals show a few people.\r\n\r\nThe most busy time is at 7 am in the morning. There are around 400 passengers which enter the station at this time. Moreover, another peak time is in the evening. Around 380 people visit the station at 6 pm.\r\n\r\nOn the other hand, 4 pm is a time which displays the lowest number of passengers. Under 100 people use the station at this time. In addition, in the early morning (6 am), around 100 people use the station which only slighly different compared to the lowest point."
+}

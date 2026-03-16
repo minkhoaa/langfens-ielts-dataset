@@ -1,0 +1,21 @@
+{
+  "id": "424d5a0c-da0f-42a7-a8a1-573972923f99",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that celebrities have a positive effect on society, while others think that their effect is harmful and negative. Discuss both views and give your opinion.",
+  "essay_text": "Someone thinks that superstars have a good effect on communities, but some people think that their effect is dangerous. In my opinion, I agree with both ideas about  positive and negative ways. In this essay will write about this.\r\n\r\nTo being with, good ways in results of celebrities in our society. First, some children can have a great role model by the actress. For example, many countries use the celebrities like football payer, singer and others to communicate with students and shows them how to succeed in their life. So, I believe that famous people can teach most students in the right ways if they a good folk and students will follow them.Second, many nations are crazy about popular people like music branches and sports teams so, celebrities are very effective in many ways ,therefore,many people  a dream to be superstars in the future because they think can earn a lot of money for the job.\r\n\r\nOn other point of view, in the harmful and bad sisutation, some celebrities can be a bad role model to show many person and childern who innocent can imitate",
+  "word_count": 185,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses the prompt? Yes, attempts to discuss both views and give an opinion.\n        *   Position? \"I agree with both ideas.\"\n        *   Development? Very weak. \"Good ways in results of celebrities\" is vague. The example about football players/singers communicating with students is okay but poorly explained. The second point about earning money is a bit off-topic (it's about motivation, but phrased as \"crazy about\"). The negative side is started but not finished.\n        *   *Major Issue:* The essay is incomplete and under length.",
+    "lexical": "*   Range? Very basic. \"good effect\", \"bad sisutation\", \"crazy about\", \"good folk\".\n        *   Errors? \"payer\" (player), \"sisutation\" (situation), \"person and childern\" (people and children), \"folk\" (folk? meant role model?)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay on the topic of celebrities' effects on society (positive vs. negative).\n    *   **Guidelines:** Use 0.5 increments, label <4.5 if necessary, average for overall score.\n    *   **Output Format:** Specific sections (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synon",
+  "_original_topic": "Some people believe that celebrities have a positive effect on society, while others think that their effect is harmful and negative. Discuss both views and give your opinion.\n\nSomeone thinks that superstars have a good effect on communities, but some people think that their effect is dangerous. In my opinion, I agree with both ideas about  positive and negative ways. In this essay will write about this.\r\n\r\nTo being with, good ways in results of celebrities in our society. First, some children can have a great role model by the actress. For example, many countries use the celebrities like football payer, singer and others to communicate with students and shows them how to succeed in their life. So, I believe that famous people can teach most students in the right ways if they a good folk and students will follow them.Second, many nations are crazy about popular people like music branches and sports teams so, celebrities are very effective in many ways ,therefore,many people  a dream to be superstars in the future because they think can earn a lot of money for the job.\r\n\r\nOn other point of view, in the harmful and bad sisutation, some celebrities can be a bad role model to show many person and childern who innocent can imitate"
+}

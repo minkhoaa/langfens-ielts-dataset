@@ -1,0 +1,21 @@
+{
+  "id": "e62effe1-bb86-49cd-9de8-413a707aadde",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The supplied diagram describes the process of manufacturing tomato ketchup.\nOverall, the process of making ketchup can be divided into 3 main stages. The first one is harvesting tomato crops , then ,the second one is preparation them using special methods and finally the process of providing the process on the market.\nFirst of all, matured tomatoes are harvested by farmers and collected together in baskets. Then, all picked vegetables are separated from spoiled ones and once it is selected, the rest of good tomatoes are sent to the factory.\nThe next stage involves preparing the vegetables for further manufacturing processes, which requires removing the stalks and seeds from each tomato. After it is done, peeled tomatoes are put into containers and are crushed to make a liquid mass. Sugar , vinegar and salt are added into crushed tomatoes for improving taste qualities. After container with tomato juice is boiled, it should be left for two hours to cool down. The ready made substance is poured into bottles.\nThe final stage manifests itself in preparation bottles to be distributed. All bottles with made ketchup should be labelled and inspected through the quality control. After the products are checked , they are sent in boxes to supermarkets . Ultimately, ketchup is served and enjoed deliciously with food.",
+  "word_count": 216,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the ketchup-making process, but some details are omitted or inaccurately presented. The three main stages are a good way to organize the information, but some steps are missing or merged.",
+    "coherence": "The report is easy to follow, and the writer uses transitional phrases to connect ideas. However, some sentences are a bit unclear, and the paragraphing could be improved.",
+    "lexical": "The writer uses some precise vocabulary related to the topic, but there are some errors in word choice and collocations. The language is not very sophisticated, and there is some repetition.",
+    "grammar": "The writer uses a range of sentence structures, but there are some errors in grammar, verb tenses, and punctuation. The language is not very precise, and there are some awkward expressions."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

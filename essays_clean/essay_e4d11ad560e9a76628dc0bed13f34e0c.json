@@ -1,0 +1,21 @@
+{
+  "id": "2252ec4f-5b36-414b-b08c-276bbd28a945",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9664 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates details about the date opened, kilometers of route, and passengers per year for the underground railway systems of six cities: London, Paris, Tokyo, Washington, D.C., Kyoto, and Los Angeles.\nOverall, London has the oldest metro while also having the most extensive length of routes. Kyoto, on the other hand, has the least length of rails, around 35 times less than that of London. Tokyo has, by far, the most annual passengers, while Kyoto has the least.\nThe cities of London, Paris, and Tokyo have the oldest underground railway systems, which opened in 1863, 1900, and 1927, respectively. Furthermore, these cities have the most extensive networks of routes, with Tokyo having 155 kilometers of rails, Paris 199, and London almost double that of Paris. On the same note, Tokyo has 1927 million passengers every year, Paris has 736 million less than Tokyo; and London has 775 million.\nOn the other hand, the three remaining cities have the newest stations, with Washington opening in 1976 with 126 kilometers of route, Kyoto 5 years later with only 11 kilometers, and Los Angeles in 2001 with about double the length of Kyoto. Los Angeles and Kyoto have a similar number of annual passengers (50 and 45 million, respectively), while Washington has three times the traffic of Los Angeles.",
+  "word_count": 217,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the main features of the data and makes relevant comparisons. All key aspects are covered.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is excellent, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in lexical precision could elevate the response.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report displays a wide range of grammatical structures with mostly accurate usage. Minor grammatical errors are present, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

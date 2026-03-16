@@ -1,0 +1,21 @@
+{
+  "id": "83b24ada-6578-4cde-85de-7574e7e12a0b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The step by step procedure of violin making with human hands is shown in the given diagram. Overall, the process consists of several steps of making a violin from a thin piece of wood to the final product.\nThe very first step is to cut a thin piece of wood into two equal shapes with the help of a saw, this will be the front part and back part of the violin. Afterwards, through a cutting tool an f-hole will be created followed by a bass bar in the front. Now, unshaped ribs will go through a heating process which will shape the ribs.\nThe ribs will be glued to both the parts. In the next step, a neck and a scroll will be attached to the body of violin to give a semi-final look. last but not the least, strings and other additional parts will in implanted in the assembled violin to give it a final touch and finally the violin is completed.",
+  "word_count": 164,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are well covered, but some details are missing, such as the heating tool used to shape the rib and the varnishing step. Comparisons could be made between the different stages for a more thorough analysis.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is appropriately used to separate different stages of the process. Some minor improvements could be made in linking words and transitions for smoother flow.",
+    "lexical": "A good range of vocabulary is used to describe the process of making a violin. However, there is room for improvement in using more specific and varied terminology related to violin making, such as 'front plate' and 'back plate' instead of 'front part' and 'back part'.",
+    "grammar": "The report demonstrates a good range of grammatical structures and accurate use of punctuation. Some minor errors in sentence structure and word choice are present, but they do not impede overall understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

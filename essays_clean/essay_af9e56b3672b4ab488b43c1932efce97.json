@@ -1,0 +1,21 @@
+{
+  "id": "e52458c8-e533-417d-ae1a-a1d1c7f266cd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6087 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts provide information about the water used for residential, industrial,and agricultural purposes in San Diego, California and the rest of the world.\nOverall, it is evident that household water consumption is higher than that of industry or agriculture in the two American regions.Notably, in terms of worldwide, the agricultural water consumption is the highest figure, while the opposite is true for the residential water consumption.\nIn San Diego and California states, the proportion of water used for residential purposes accounts for 60% and 39% accordingly . In contrast, only 8% of the water is spent on residential aims in the rest of the world. Meanwhile, occupying 69%, the percentage of water consumption for agriculture worldwide is the highest, and the figures for San Diego and California are lower, at roughly 17% and 28 % respectively.\nSuch considerable differences are not experienced when we compare the figure for industrial water consumption. The water spent on industry in San Diego and worldwide is the same, with the figure being 23%, whereas the figure for California is 10% higher, at 33%.",
+  "word_count": 180,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. For example, the report states that the proportion of water used for residential purposes in California is 39%, but the description states that it is 33%. The report also does not mention the industrial water usage in California, which is 39%.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some minor issues with coherence and cohesion. For example, the report jumps back and forth between the different regions, which can make it difficult to follow the main points. The report also uses some awkward phrasing, such as \"occupying 69%\".",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and redundancy. For example, the report uses the phrase \"water consumption\" several times, and it could have used more specific vocabulary to describe the different types of water usage.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. For example, the report uses incorrect tenses and articles, and it also has some problems with subject-verb agreement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fc670f87-5d30-4281-b2c5-fa59dfd74918",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #749 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the area of forested land in millions of hectares in several regions around the globe, namely Africa, Asia, Europe, North America, Oceania and South America.\nOverall, Europe registered the largest forested land over the three studied years. In addition,while Asia and Europe experienced an increase in the area of forested land, other areas witnessed the opposite trend.\nIn 1990, Europe led with 989 million hectares of forested land, about 413 million hectares more than the forest area in Asia. Afterward, the figure increased by nearly 10 million hectares in 2000 before reaching more than 1000 million hectares in 2005. Similarly, the forest area in Asia climbed from 567 million hectares to 584 million hectares in 2005 despite a moderate decrease between the year 1990 and 2000.\nTurning to the remaining regions, the area of forested land in North America was approximately 3.5 times that in Oceania in 1990, 708 million hectares for the former and 199 million hectares for the latter). Then, the figures for these two regions slightly decreased by three and two million hectares respectively in 2005. A similar trend could be observed in Africa, with the forest area in 2005 being more than 50 million hectares smaller than that in 1990.",
+  "word_count": 207,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. There is a minor omission in the report, as it does not mention the trend in South America.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is some repetition of words and phrases, but this does not detract from the overall clarity of the report.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "16dc47ce-f2d4-4a02-ade4-d3584afe4d81",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The provided line chart offers a thorough analysis of the cumulative music sales across various formats over a seven-year period from 2011 to 2018.\nOverall, the acquisition of downloads and CDs displayed a descending pattern throughout the specified timeframe, while the volume of music streams experienced a notable upturn.\nTo elaborate, at the inception of the observed period, CDs represented a significant 55% of music sales, while downloads accounted for 35%. Nonetheless, CD sales faced a drastic downturn, diminishing to a mere 5% by the conclusion of the seven-year span. In addition, downloads exhibited a minimal increase to a 40% share of the aggregate music sales in 2015, before diving markedly to 33% at the end of the period.\nConversely, the proportion of music streams commenced at approximately 5% in the inaugural year, followed by an impressive and unwavering escalation. In 2017, it surpassed CD purchases, representing over 40%, and sustained this level until the cessation of the observed duration.",
+  "word_count": 160,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information in the graph. It accurately describes the trends for each format and uses appropriate vocabulary.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is accurate and appropriate for the task.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy. The sentences are well-constructed and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

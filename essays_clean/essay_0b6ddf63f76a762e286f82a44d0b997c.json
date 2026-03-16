@@ -1,0 +1,21 @@
+{
+  "id": "79c2b4a2-a075-4887-abf4-761f7a528256",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the blueprint of a contemporary landfill designed for the disposal of household waste.\nOverall, the process can be delineated into four stages. These stages commence with the establishment of the landfill and culminate in its closure.\nInitially, a large excavation is undertaken below the earth’s surface, fashioned in the shape of a trapezoidal prism, above a bed of natural rock. Subsequently, a layer of clay is applied, followed by a synthetic covering intended to prevent the infiltration of toxic waste into the earth’s strata. Concurrently, a network of drainage pipes and a drainage bank are installed through these aforementioned layers to segregate liquid effluents from solid waste.\nUpon completion of the landfill’s construction, it is filled with household refuse. As leachate filters through, it settles at the base and collects in a drainage reservoir, subsequently evacuated through the installed pipes. The waste is then compacted into a slurry-like substance, topped with a clay cap, and equipped with a system to vent emitted gases.",
+  "word_count": 166,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the stages and key features of the landfill. It accurately describes the construction, use, and closure phases, highlighting important elements like the clay lining, drainage system, and gas venting. The report could be improved by explicitly comparing the different stages, for example, by mentioning the changes in the landfill's structure and function from stage to stage.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between stages. The use of cohesive devices like 'subsequently,' 'consequently,' and 'upon completion' enhances the flow of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, using words like 'excavation,' 'trapezoidal prism,' 'infiltration,' 'effluents,' and 'leachate' appropriately. The language is precise and academic, suitable for the task.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are complex and varied, demonstrating a high level of control over grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

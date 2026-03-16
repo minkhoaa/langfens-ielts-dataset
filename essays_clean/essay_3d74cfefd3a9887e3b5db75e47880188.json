@@ -1,0 +1,21 @@
+{
+  "id": "a9288a75-89e5-402d-b350-e68c92ead828",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The pie charts illustrate the proportion of various types of energy production in a country for the years 1995 and 2005.\nIn 1995, coal was the largest source of energy, making up 29.80% of the total production. This was closely followed by gas at 29.63%. Petroleum accounted for 21.27%, while nuclear and renewable sources contributed 13.03% and 4.90%, respectively.\nBy 2005, the energy production mix had shifted. Coal remained the dominant source, increasing slightly to 30.93%. Gas production also saw a minor rise to 30.31%. However, the share of petroleum decreased to 19.55%. Nuclear energy’s contribution grew significantly to 10.10%, while renewable energy sources saw a slight increase to 5.01%.\nOverall, coal and gas continued to be the primary sources of energy production over the decade, with both experiencing marginal increases. In contrast, petroleum’s share declined, while nuclear energy became a more significant contributor. Renewable energy sources, despite their slight growth, still represented a small fraction of the total energy mix.",
+  "word_count": 161,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the pie charts, highlighting the key changes in energy production between 1995 and 2005. The report effectively compares and contrasts the data, demonstrating a strong understanding of the task.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences. The report flows smoothly and effortlessly, demonstrating excellent cohesion.",
+    "lexical": "The report uses a wide range of vocabulary, including precise and sophisticated terms related to energy production. The language is accurate and appropriate, demonstrating a high level of lexical control.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, used accurately and flexibly. The grammar and punctuation are flawless, contributing to the overall clarity and fluency of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

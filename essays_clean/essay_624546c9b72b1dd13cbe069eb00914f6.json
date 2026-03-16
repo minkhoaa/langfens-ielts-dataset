@@ -1,0 +1,21 @@
+{
+  "id": "99d47a5e-d6ce-4dba-8aa4-4a451a1d2c59",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process details the steps by which smoked fish is produced. (\nLooking from an overall perspective, it is readily apparent that smoking fish can be divided into three main stages, including catching and transportation, storage, processing, further storage, and transportation to fish shops.\nThe process starts when fish are caught and then brought to a port. Then, they are frozen and undergo a thawing process, reaching fresh water. The next stage is to cut them and put the slices into salt water, where yellow coloring is added. Slices in the salted water are then sent to smoking.\nAfter smoking, fishes are packaged in boxes and then frozen at 0 degrees celsius. The packages are stored in a cold place, so they do not get ruined. Lastly, the boxes are uploaded to trucks to be delivered to fish stores for retail. Trucks are sent to fish shops all over the country.",
+  "word_count": 151,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by describing the process of making smoked fish. Minor details could be more precise.",
+    "coherence": "The report is generally well-organized and easy to follow. The paragraphing could be improved for better flow.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. More precise and sophisticated vocabulary could enhance the description.",
+    "grammar": "While the report demonstrates grammatical competence, minor errors and inconsistencies are present. Improving grammatical accuracy will enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

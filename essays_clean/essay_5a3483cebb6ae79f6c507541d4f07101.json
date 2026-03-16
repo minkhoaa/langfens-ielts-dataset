@@ -1,0 +1,21 @@
+{
+  "id": "e88beb8b-8d47-4e1a-9d7c-d7a95dbc1804",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The chart illustrates the circulation of water in nature.\nOverall, it is clear that there are three primary stages in this process, beginning with water evaporation and the formation of a cloud. The next step shows the water’s journey after falling to the ground, and the process ends with saltwater intrusion.\nAt the first step of the process, water evaporates into the air, as a result of the sun’s heat. It is estimated that 80% of total water vapour is taken from the ocean. Following this, a cloud is formed by the condensation of water vapour.\nIn the next stage, the heavy clouds cause rain or snow. Water from the precipitation partly pours into the lakes or is absorbed into the ground. The surface runoff, which is made from rainwater, creates the groundwater and then flows back to the ocean without reaching the impervious layer. The final stage of the process is saltwater intrusion, where water from the ocean moves to the freshwater aquifers.",
+  "word_count": 164,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the water cycle. It effectively identifies the three primary stages and describes the key processes involved. The report also makes relevant comparisons, such as the percentage of water vapor from the ocean.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the transitions between them are smooth. The report uses cohesive devices effectively to connect ideas and create a coherent flow.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the water cycle. The language is precise and appropriate for the topic. The report uses some sophisticated vocabulary, such as 'impervious layer' and 'saltwater intrusion'.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures. The punctuation is correct and helps to clarify the meaning."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

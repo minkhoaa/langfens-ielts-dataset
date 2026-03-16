@@ -1,0 +1,21 @@
+{
+  "id": "8e327250-6fbb-44bb-aa76-2e49c4d2f74c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10409 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The illustration represents the difference in percentage of families owning vehicles in one of European country from 1971 to 2001.\nThroughout the given time period, there were few fluctuations in percentages of families with and without cars. Families that had no car decreased in every decade and remained same in the last decade.\nIn 1971, there were little less than 50% of population with no car, approximately 35% of individuals with one car and nearly 20% of families with two cars. By second decade, in 1981, there were detected a significant change in percentages such as lessening of households with no car to approximately 42%, diminishing number of families with one vehicle(a little more than 30%), and almost double in number of people with two cars(nearly 30%).\nIn 1991, only 30% of the population had no car, slightly more than 20% of population with two cars and slightly less than 20% of population with one car. In the last decade, in 2001, the number of the households with no car remained the same as last decade, one vehicle owned households doubled its previous percentage(approximately 43%) and the households with two vehicles became slightly more than 30% of the population.",
+  "word_count": 199,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task but contains some inaccuracies in data representation and interpretation. The overall trend is described, but some specific data points are not entirely accurate.",
+    "coherence": "The report's structure is understandable, but the flow could be improved. Some sentences lack smooth transitions, and the organization of information could be more logical.",
+    "lexical": "The vocabulary used is adequate, but there's room for improvement in terms of precision and range. More sophisticated vocabulary choices would enhance the report's quality.",
+    "grammar": "While the report demonstrates some grammatical range, there are several errors that affect the overall clarity and coherence. Improving grammatical accuracy is crucial."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

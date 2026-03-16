@@ -1,0 +1,21 @@
+{
+  "id": "45c94abd-c2d6-46c1-b23a-a9159848693a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The diagram displays how a geothermal power station generates electricity .\nOverall, The electricity is produced in 5 parts. First part of the production starts with pumping down cold water to the injection well. After this part water is heated on hot rocks.In the third part Hot water comes to the production well and pump up to consender. Consender which is the fourth part of the station canalize steam to generator and turbine.\nFirstly, Cold water stored in the container and pumped down there to the injection well. Now the water down to 4.5 kilometer and reach hot rocks. Water is heated is in there. It is called geothermal zone. Water is moved there to the production well for pump up.\nFinally, The hot water is ready. After the pumped up water reach the condenser.Consender use the steam. The last part of the production is ready. Turbine starts working with the steam and generator starts produce electricity.",
+  "word_count": 157,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but lacks coherence and organization. The overview of the process is somewhat clear, but there are significant omissions and inaccuracies in the details.",
+    "coherence": "The report lacks coherence and cohesion. The sequencing of the process is unclear, and there are issues with paragraphing and linking ideas. The report needs better organization and logical progression of ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. The report would benefit from more varied and appropriate vocabulary related to the process of geothermal power generation.",
+    "grammar": "There is an attempt to use a mix of simple and complex sentence structures, but there are numerous grammatical errors and inaccuracies. Punctuation and sentence structure need improvement for clarity and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

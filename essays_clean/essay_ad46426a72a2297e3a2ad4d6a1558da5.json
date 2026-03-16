@@ -1,0 +1,21 @@
+{
+  "id": "18e00a8e-dfe1-4385-960b-88d772c63f95",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #36 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph given illustrates the percentages of goods exported from Australia to four nations from 1990 to 2012. Overall, there were fluctuations in export activities from Australia to Japan, the US, China, and India.\nIn 1990, goods exported from Australia to Japan were the highest compared to other countries at around 28%, but they were experiencing a downward trend in the following decades and reached only below 20% in 2012. On the other hand, export activities to China have increased from 1990 to 2012, starting from just around 2.5% and becoming the highest percentage at 30% in 2012.\nFor goods exported to the US, it started at 12.5% in 1990 and experienced fluctuations. It reached its peak in 2000 at 13%, before decreasing to reach its bottom in 2010 at just above 5%. Export activities to India were mainly following an upward trend, starting at around 1% in 1990 and reaching its peak at around 8% in 2010, before going down to 6% in 2012.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the trends in Australian exports to Japan, the US, China, and India from 1990 to 2012. However, there are some inaccuracies in the specific percentage values mentioned.",
+    "coherence": "The report is well-organized with clear paragraphs discussing each country's export trends. The progression of ideas is logical, and transitions between the countries are smooth. However, there could be a stronger connection between the paragraphs to enhance coherence further.",
+    "lexical": "The report demonstrates a good range of vocabulary related to exports and trends. However, there is room for improvement in using more precise and varied vocabulary. Some inaccuracies in the use of percentages and expressions are noted.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly accurate, but there are a few instances of tense inconsistency and minor errors in sentence construction."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

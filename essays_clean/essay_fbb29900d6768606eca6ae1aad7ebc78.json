@@ -1,0 +1,21 @@
+{
+  "id": "8ffa0491-65e7-416a-9e8f-f04f426ab944",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #923 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the production levels of three main types of fuel—petroleum, coal, and natural gas—in the UK from 1981 to 2000. Overall, petroleum consistently had the highest production levels, while coal production declined and natural gas production increased significantly over the period.\nIn 1981, petroleum production started at approximately 100 million tonnes and quickly rose to about 125 million tonnes by 1986. Although there was a slight dip around 1990, production levels recovered and reached their peak of around 130 million tonnes by 2000, maintaining its dominance throughout the period.\nCoal production, on the other hand, began at about 80 million tonnes in 1981 but saw a steep decline to approximately 40 million tonnes by 1984. Although there was a brief increase to around 60 million tonnes by 1986, the downward trend continued, and coal production fell to about 40 million tonnes by the end of the period.\nNatural gas started at a much lower production level of around 40 million tonnes in 1981 but steadily increased over the years. By 1990, natural gas production had overtaken coal and continued to rise, reaching approximately 120 million tonnes by 2000.\nIn summary, while petroleum remained the dominant fuel in the UK from 1981 to 2000, natural gas production grew substantially, and coal production experienced a significant decline.",
+  "word_count": 218,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the graph, highlighting the trends in production levels for each fuel type and making relevant comparisons. The report effectively addresses all aspects of the task.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences. The use of cohesive devices enhances the flow and clarity of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the trends and data. The language is sophisticated and varied, with no noticeable repetition or misuse of vocabulary.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A wide range of grammatical structures is used correctly and effectively, contributing to the overall clarity and sophistication of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "805a9697-eaf2-4cc1-b6a5-68fdcb40cde3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "This picture demonstrates the technique of sugar production from sugar cane\nOverall,it is clear that ,there vare many stages for sugar production from sugar cane ,which is started from growing and ended in drying and cooling .Among these different stages ,harvesting done by both machine and manual\nThe first step is that ,to cultivate sugar cane plant up to the desired growth likely 12 to 18 months .Then harvesting the plant as 2nd stage with the help of machine or by manually according to the convenience. After that,crushing will start as the 3rd stage of this procedure and the collected sugar cane juice will be purified by a limestone filter as the 4th step .\nTh the 5th phase ,the purified juice will be changed as sugar syrup by the help of an evaporator .Again in the 6 th stage,by using a centrifuge machine ,sugar crystals will separates from sugar syrup.Finally,that separated sugar crystals will be undergone the last process as drying and cooling",
+  "word_count": 164,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the role of molasses in the process or compare the different stages in terms of their importance or complexity.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The use of commas and conjunctions is inconsistent, making it difficult to follow the progression of ideas.",
+    "lexical": "The report uses a range of vocabulary, but some words are used inaccurately or inappropriately. The vocabulary is not particularly sophisticated or precise.",
+    "grammar": "The report contains numerous grammatical errors, including incorrect use of articles, verb tenses, and punctuation. These errors significantly impact the clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

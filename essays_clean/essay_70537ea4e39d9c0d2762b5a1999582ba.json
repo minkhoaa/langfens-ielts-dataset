@@ -1,0 +1,21 @@
+{
+  "id": "e35d9856-c15c-4c31-84b5-51b879f03606",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11996 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart provides information about the pupil’s proportion who passed their exam successfully in 7 lessons between 2010 and 2011 , by gender\nOverall, from the chart , it is noticeable that, over the given period, percentages of girls who passed computer science represented the highest rate; however, the majority of boys who entered the chemistry exam received the least degree.\nReferring to the chart,56.3% of girls passed computer science, making it the highest pass rate among the seven categories. In comparison, boys had a pass rate of approximately 41.1% in this subject. In mathematics, the pass rates for both boys and girls were nearly equal, at around 49.2% for boys and 48.4% for girls. When it comes to foreign languages, both genders had similar success rates, with girls at 47.4% and boys at 46.8%. Girls also passed physics at a rate of about 36.7%, which was higher than the 34.6% of boys who passed.\nIn chemistry, however, the results were more pronounced, with girls achieving a pass rate of 30.2%, which is significantly higher than the boys’ pass rate of just 14.1%. In history, girls passed at a rate of 25.6%, compared to 22.9% for boys.\nThe only subject where boys surpassed girls was geography, where they achieved a pass rate of 30.4%, which is 10% higher than the girls’ rate",
+  "word_count": 224,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. Minor inaccuracies in data reporting do not detract significantly from the overall quality.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. There is evidence of sophisticated control of lexical features.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, there are a few minor grammatical errors that do not significantly impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

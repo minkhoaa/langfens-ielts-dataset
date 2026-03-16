@@ -1,0 +1,21 @@
+{
+  "id": "4f75d39b-0947-4629-8b78-8554b3f1974a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4654 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average monthly contract costs for four distinct mobile phones in a European nation between January and September 2002.\nOverall, the monthly contract costs of all mobile phones experienced a decrease, whether it was small or not. It can be seen that Domo’s contract dominated till the end of the period, while Alpha overtook the other three phones’ contacts, step by step, during the final four months.\nLex and Sim TX remained relatively stable throughout the period. Starting at around €13, the figure for Lex showed little fluctuation by June, while in the next three months, the figure gradually increased to €18, making it the third most expensive contract. The figure for Sim TX was a bit below €10 and slightly increased to €14 in which overtook the contract cost of Lex. Although the contract costs of Sim TX gradually increasing from €9 to about €15, the mobile phone’s figure unexpectedly failed to reach €7, which was placed at the bottom of the list at the end of the period.\nOther types of phones—Domo and Alpha—showed unexpected changes. In January, Domo was making a contract for about €15, and this upward trend was continuously increasing to €25, which reached its peak in July. But this number decreased significantly by September, with an accelerated fall post-July, finishing the period with €22. The figure for Alpha, starting the period at a minor €5 notably, the figure fluctuated around €5. By the end of the period, Alpha had gained huge contract costs, with more than €25, thus becoming by far the most profitable type of product. Interestingly, the figure overtook the other three phone contract costs in three months: July, August, and September.\n300 words.",
+  "word_count": 286,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The task is well-addressed with a clear overview and detailed analysis of the data. However, there are some inaccuracies and deviations from the provided description.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Some minor issues with paragraphing and repetition could be improved.",
+    "lexical": "There is a good range of vocabulary used accurately throughout the report. Some improvements can be made by using more precise and varied vocabulary.",
+    "grammar": "A wide range of grammatical structures is used effectively. Some minor errors in punctuation and sentence structure can be addressed for further improvement."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c673372e-5558-431b-852d-51d9822b34ec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram outlines the various stages involved in the recycling of plastic bottles.\nOverall, the recycling process of plastic bottles encompasses eight main steps, including collection, sorting, crushing, washing, pellet production, heating, compressing, and manufacturing of end products.\nFirst of all, plastic bottles are collected and transported to recycling centers where they undergo sorting and categorization. Subsequently, the materials are compressed into block shapes before being crushed into smaller pieces and washed. Following this, the clean pieces are processed into plastic pellets through grinding. The pellets then undergo a heating process to form raw materials, which are utilized in the production of new plastic bottles, recycled bags, pencils, and various everyday items.\nMoreover, the recycled materials are utilized to manufacture a myriad of products, and once these products reach the end of their lifespan, they are subjected to the same recycling processes, thereby completing the cycle of reusing plastic bottles.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and concise summary of the main features of the recycling process for plastic bottles. It appropriately selects and reports the main stages and makes relevant comparisons where necessary. However, there is a minor lapse in content as the report does not explicitly mention the collection truck depicted in Step 2.",
+    "coherence": "The message is presented in a well-organized and coherent manner. The report is easy to follow, and the use of cohesive devices is effective in connecting ideas. Paragraphing is skillfully managed, contributing to the overall coherence of the report. However, there is a minor lapse in coherence as the report could benefit from a more explicit connection to the collection truck mentioned in Step 2.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the recycling process of plastic bottles. The vocabulary used is precise and accurate, contributing to a clear and sophisticated presentation of ideas. However, there is room for further enhancement by incorporating more specific technical terms related to the recycling industry.",
+    "grammar": "A wide range of grammatical structures is effectively used throughout the report, showcasing flexibility and control. The punctuation and grammar are consistently accurate, contributing to the overall clarity of the report. However, there are minor instances of repetitive sentence structures that could be varied for added linguistic sophistication."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

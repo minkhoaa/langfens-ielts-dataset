@@ -1,0 +1,21 @@
+{
+  "id": "ff0e9f0d-ad75-4395-9d3c-bbb6aa5283c9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10780 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of Brazilian economy distribution in 2009, 2019, and the projected year 2029 according to five separate industries. The data were indicated as percentages.\nOverall, finance depicted a gradual increase, culminating by the estimated period, whereas manufacturing experienced a quick decline toward the expected period. Oil, coal, gas, and food processing showed significant changes over the whole period.\nIn finance sector, the number comprised 31% in 2009, then rose steadily to 36% in 2019. Subsequently, by 2029, it is predicted to peak at 41%. Conversely, manufacturing category accounted for 21% in 2009, then continued to drop considerably to only 5% by 2029.\nOil, coal, gas, and food processing each constituted 10% and 26%, respectively. Oil, coal, and gas category increased slightly in 2019, but then it is projected to settle back to 26% by 2029. Meanwhile, food processing category went up quickly in 2019, but then it is anticipated to return to 10% by 2029.\nThe figures for tourism sector decreased slightly from 2009 to 2019, and it is forecast to level off at 21% by 2029.",
+  "word_count": 182,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some inaccuracies and omissions are present. The report could be improved by providing more specific details about the changes in each industry.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

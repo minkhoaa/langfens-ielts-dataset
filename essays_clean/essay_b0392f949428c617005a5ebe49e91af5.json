@@ -1,0 +1,16 @@
+{
+  "id": "cbbc6bcf-ab8e-4a92-af21-2f8b9f22c43c",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #35 from karanzrk/ielts",
+  "essay_text": "The graph illustrates the process of transforming rainwater into drinking water in a city in Australia.\nOverall, it can be clearly seen that rainwater undergoes five sequential steps to become domestic tap water, ready to be used in the house.\nFirstly, roof drainage is installed for the collection of rainwater. When it rains, the water moves along the roof drainage, and pipes lead into the water filter. Next, the water filter removes basic pollutants, such as leaves and sediments, and begins the first step of water purification. After that, the water flows into a large square water storage tank and then inflows to the next tank for treatment. When enough rainwater enters the treatment tank, chemical substances are injected through a small device on top of the tank to sterilize and ensure the safety of water quality. Once the water is fully purified, it is pumped into the house as a source of drinking water.",
+  "word_count": 155,
+  "band_overall": 2.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

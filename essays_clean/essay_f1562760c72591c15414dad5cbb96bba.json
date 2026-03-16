@@ -1,0 +1,21 @@
+{
+  "id": "eb9bc5c6-4d78-481d-848e-fa0a6ce52f2c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9833 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart demonstrates India’s gross domestic products by sectors of Agriculture, Industry and services and their contributions’ percentages between 1960 and 2000.\nOverall, the agriculture sector’s contributions showed a downward trend while the services sector’s contributions showed the exact opposite trend and industry’s contributions remained the same for the last 20 years.\nLooking into details, In 1960 agriculture sector constituted 63% of contributions in India’s GDP while ındustry and Services sectors constituted around 15%. Between 1960 and 1970 agriculture sector’s contributions decreased by 10% while services sector rose to 23% and ındustry sector’s contributions became 3% less than services.\nBetween 1970 and 1980 agriculture fell to 45% whilst industry and services sectors’ increased by 10%. Between 1980 and 1990 agriculture’s contributions dramatically dropped to 30% while industry’s remained the same and service’s jumped to 45%. At the end of the given period agriculture’s contributions plunged around 15% , industry’s stay steady and Services reached 63%.",
+  "word_count": 156,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the sector contributions to India's GDP from 1960 to 2000. However, there are some inaccuracies and omissions in the data provided.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and linking ideas between sentences.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tenses, articles, and prepositions. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

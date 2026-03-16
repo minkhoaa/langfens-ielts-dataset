@@ -1,0 +1,21 @@
+{
+  "id": "02eb8215-a022-4908-b334-3cb1b92ba54e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4516 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the radio and television audiences in the UK from October to December 1992, measured as a percentage of the population over four years old. The data is represented over a 24-hour period, highlighting trends in media consumption throughout the day.\nOne of the most noticeable trends is the difference in peak times between radio and television audiences. Radio listening experiences a steady increase in the early morning, reaching its highest point at approximately 8:00 AM, with around 25% of the population tuning in. After this peak, radio listenership gradually declines throughout the day, with minor fluctuations, before significantly dropping in the late evening and remaining low overnight.\nConversely, television viewership remains relatively low in the morning and early afternoon. It starts to rise around 4:00 PM, experiencing a sharp increase during the evening hours. The peak for television audiences occurs between 6:00 PM and 10:00 PM, reaching over 50% of the population. After this peak, television viewership declines steeply, dropping to minimal levels after midnight.\nA clear pattern emerges when comparing both media: radio is more popular in the morning, while television dominates the evening. This can be attributed to different audience behaviors and daily routines. People tend to listen to the radio during their commute or morning activities, whereas television is primarily watched after work or school as a form of relaxation.\nIn conclusion, the graph highlights distinct viewing and listening habits among the UK population in 1992. Radio is predominantly consumed in the morning, whereas television peaks in the evening. These patterns reflect the influence of daily routines on media consumption preferences.",
+  "word_count": 268,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the graph are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

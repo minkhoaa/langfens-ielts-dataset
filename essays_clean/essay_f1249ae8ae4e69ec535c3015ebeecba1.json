@@ -1,0 +1,21 @@
+{
+  "id": "ed8af6ed-8219-467a-91bf-04033f9f264d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The plans below show the layout of a university's sport centre now, and how it will look after redevelopment.",
+  "essay_text": "A glance at the diagrams provided reveals the map of current university sport Centre a redevelopment plan with several potential locations to construct in the given area.\nOverall, as it can be clearly seen the proposed redevelopment plan significantly improves the sports centre by increasing indoor facilities, expanding the gym, and introducing new rooms such as dance studios, a sports hall, and a leisure pool, thereby offering a more comprehensive sports experience for users.\nPreviously, the sports centre had a central 25-metre pool, surrounded by a seating area, reception, and a changing room. To the left of the pool, there was a gym, while on the right side, there was another changing room, a small café, and two outdoor courts.\nIn the future, the sports centre will undergo significant expansion. The outdoor courts will be removed and replaced with new indoor facilities. On the left side, the gym will be extended further to provide additional space. A new leisure pool will be constructed where the outdoor courts once stood. Additionally, a larger changing room will be built nearby. On the right side, the café will be retained, but a sports shop will be added next to it. Furthermore, a new sports hall will be built, replacing the right-side outdoor court.",
+  "word_count": 210,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the key changes between the two layouts. Minor details could be more precisely described for a higher score.",
+    "coherence": "The report is well-organized and easy to follow. The transitions between paragraphs are smooth and logical.",
+    "lexical": "The vocabulary used is appropriate and accurate, demonstrating a good range of words. More sophisticated vocabulary could be used for a higher score.",
+    "grammar": "While the report is generally well-written, there are a few grammatical errors that detract from the overall fluency. Improving grammatical accuracy would significantly enhance the score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

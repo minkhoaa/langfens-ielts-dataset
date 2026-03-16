@@ -1,0 +1,21 @@
+{
+  "id": "da585aa5-70a1-49b5-b170-5f07940f22ac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8704 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graph illustrates the most reported living issues among residents in major cities of the UK in 2008, covering health services, education and training, and air pollution.\nOverall, the data reveals variations in the percentages of reported living issues across different UK cities, with health services and education and training showing higher concerns compared to air pollution.\nNotably, Newcastle had the lowest level of air pollution, while Manchester recorded the highest. Concerns regarding education and training, as well as health services, were predominantly high across all cities, with Belfast leading in health services at almost 60% and Cardiff closely following. Moreover, Glasgow and London experienced the highest percentages of issues related to education and training.\nThe data also indicates a trend where cities with larger populations and higher popularity tend to exhibit more significant levels of air pollution but fewer concerns regarding health and education services. Across the board, the cities displayed similar challenges in health and education services, highlighting the pressing need for substantial improvements in these areas.",
+  "word_count": 171,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. It could be improved by including more specific data points to support the general observations.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow logically and the transitions are smooth.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is some repetition of phrases, but overall the language is sophisticated and effective.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with excellent control. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "04aeb1a1-714a-4a07-8794-7ea0a2e98af6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram depicts the structure and operation of a contemporary household landfill. The landfill consists of multiple layers, two drainage systems, and an underground self-degradation process for household waste.\nOverall, the landfill is a sophisticated system that effectively manages household waste through a combination of natural degradation and drainage mechanisms. It provides a sustainable solution for waste disposal, ensuring minimal impact on the environment.\nIn terms of construction, a trapezoid-shaped artificial pit is excavated deep into the ground above a natural rock layer. Subsequently, a thin layer of clay is applied to cover the pit, followed by a synthetic layer containing a drainage tank and a network of pipes.\nAs for operation, once household waste is deposited into the pit, it is sealed with another layer of clay on the surface. Over time, the waste naturally decomposes into a mud-like substance. Meanwhile, the by-product of this process, known as leachate, seeps down into the drainage tank, where it is stored before being converted into gas and released into the environment through the pipe system.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the landfill design and makes relevant comparisons. However, the report could benefit from a more detailed description of all four stages depicted in the diagram.",
+    "coherence": "The report is well-organized and coherent, with clear paragraphing. The ideas are logically presented, and there is effective use of cohesive devices. However, some minor improvements could be made to enhance the overall cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, although some minor inaccuracies and repetitions are present.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. However, a few minor errors are noticeable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

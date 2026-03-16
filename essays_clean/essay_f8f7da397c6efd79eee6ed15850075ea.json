@@ -1,0 +1,21 @@
+{
+  "id": "e64de66f-09af-4161-a35e-69f1e7211b47",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided diagrams illustrate how much energy household needs, such as refrigeration, water heating, cooling, heating, lighting, and other appliances use, and the amount of harmful gas they produce. Overall, it’s evident from the graphs that heating and water heating are the main consumers of energy, with water heating and other appliances dominating in emissions of greenhouse gases.\nFrom the first chart, it can be seen that heating is ranked in first place in terms of energy consumption, accounting for 42%. Next comes water heating, which uses 30% of total energy. Cooling, lighting, and refrigeration use 2%, 4%, and 7% of energy, respectively, while other appliances consume 15%, which is exactly half of the energy used for water heating.\nIt’s shown in the second chart that water heating dominates the carbon dioxide production, being responsible for 32% of the gas produced. Carbon emission produced from other appliances is equivalent to 28%. Refrigeration and heating produce nearly the same proportion of gas, with the former having 14% and the latter making up 15%. Lighting and cooling are the most eco-friendly ones, accounting for 8% and at mere 3%, respectively.",
+  "word_count": 188,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes relevant comparisons. There is a minor omission in the report, as it does not mention the specific percentage of greenhouse gas emissions from lighting and cooling.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and effectively.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c2162b75-38a4-4987-aee5-82150b70e37f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows the life cycle of a modern landfill used for the disposal of household waste. There are three main stages in the life of a landfill; the construction, the use of, and the closure.\nFirstly, a giant hole is dug in the earth above a bed of natural rock. Once the hole has been dug, it is then lined with a thick layer of clay, followed by a layer of synthetic material which helps to stop toxic waste substances from leaching into the surrounding earth. Drainage pipes and a drainage tank are also installed in order to remove the toxic waste liquids from the bottom of the landfill.\nOnce the landfill has been built, it is ready to be filled with household waste. During the usage stage of the landfill, waste liquids will sink to the bottom where they will be held in the drainage tank and removed via the drainage pipes in order to minimize a build-up of gas. Once the landfill is full, it is covered with a thick layer of clay. As the waste degrades over time, waste gases are emitted from the landfill.",
+  "word_count": 189,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the landfill, but it misses some details, such as the purpose of the synthetic material and the role of the gas pipes in the closure stage.",
+    "coherence": "The report is well-organized and easy to follow. The use of cohesive devices is effective, but could be more sophisticated in places.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

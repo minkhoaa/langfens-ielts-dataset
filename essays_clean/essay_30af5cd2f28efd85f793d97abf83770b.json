@@ -1,0 +1,21 @@
+{
+  "id": "d5d87e34-c6e7-42a4-a0e6-3f56592fed9f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13160 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The above chart depicts the amount of rain in Australia in the past year and the average amount during the past 40 years.\nAs shown in the bar chart the rainfall trend of the past year almost follows the average rainfall of the past 40 years with minor differences in April, August, and October.\nFor the past year, the rainfall amount was high at the start of the year with the highest value of 70 mm during January and March, then it took a sharp dip to almost 20 mm in April, after which we see a sudden rise in May. From May to October the rainfall started to declined gradually and finally there was a sudden increase in November, and in October, the rainfall stayed almost the same as November.\nAccording to the line graph, the same general trend happened in the average rainfall values for the past 40 years, the year started with high values of rainfall then rainfall declined until September after which it started to increase again.",
+  "word_count": 171,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it misses some key details and comparisons. For example, it doesn't mention the specific months where the rainfall was highest and lowest in the past year, and it doesn't fully compare the trends in the past year to the 40-year average.",
+    "coherence": "The report is generally well-organized, but the flow of information could be improved. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately. The language is not always precise or sophisticated.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. Some sentences are grammatically incorrect and need to be revised."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b47424da-3581-41ff-a624-ec9de872cab6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #539 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provides a comparison of the enrollment of men and women in further education in the UK over three time periods from 1970/71 to 1990/91, categorized by full-time and part-time education.\nOverall, the numbers of individuals pursuing full-time education increased steadily over the years. Part-time education saw a decline in male students but a rise in female students. Notably, part-time education was consistently more popular than full-time education throughout the period.\nBetween 1970/71 and 1990/91, the number of females engaged in part-time education decreased from just under 800,000 to around 1.1 million, while the number of males dropped from about 1 million to approximately 90,000. Conversely, in full-time education, both genders experienced significant growth, with around 50,000 females and 100,000 males in 1970/71, soaring to about 500,000 for each by 1990/91.\nThe data indicates a noticeable shift in educational preferences, with more women opting for both part-time and full-time education over the period compared to men. Although both genders showed an increasing trend in full-time education, females surpassed males in numbers by the end of the period. Part-time education, on the other hand, displayed a stark contrast, with a substantial decrease in male students and a remarkable increase in female students, making it the favored choice for women throughout the years.",
+  "word_count": 213,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with excellent control. The grammar and punctuation are accurate and appropriate throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

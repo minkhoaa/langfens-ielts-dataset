@@ -1,0 +1,21 @@
+{
+  "id": "74dbed94-4b61-4ab1-b0f7-e7ad145ff5a4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #728 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph reveals the amount of goods shipped in the UK from 1974 to 2002 by four ways of transport.\nOverall, roads remained the primary way of transport during the timeframe. It is also noteworthy that shipments for all means of transport increased except for rail, which was essentially unchanged.\nThe highest number of products was delivered by road, increasing from around 70 million tonnes in 1974 to approximately 100 million tonnes in 2002. In comparison, only about 5 million tonnes of goods were transported by pipeline in 1974. After that the number climbed considerably to approximately 22 million tonnes in around 1995 before staying at this level until 2002.\nThe quantities of goods transported by rail and water were almost the same at the beginning of the timeframe and represented around 40 million tonnes. Such a trend was maintained until 1978, and then the water trend saw growth, which accounted for almost 60 million tonnes in 1982. However, the rail trend decreased and reached the lowest number of transported goods in 1994, at around 27 million tonnes. In 2002, the trend of rail reached a peak which made up more than 60 million tonnes.",
+  "word_count": 196,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are well summarized, but there are some inaccuracies and omissions in the report. The comparisons between the different modes of transport are generally clear.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. Some improvements could be made in linking ideas more smoothly within and between paragraphs.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a satisfactory level of lexical resource. Some inaccuracies and repetitions are present.",
+    "grammar": "A wide range of grammatical structures is attempted, and the majority are used accurately. Some errors in sentence structure and tense consistency are noticeable."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

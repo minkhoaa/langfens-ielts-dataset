@@ -1,0 +1,21 @@
+{
+  "id": "8d0a0971-83a0-42af-96b5-941c1fcf1afb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process diagram details the steps by which liquid chocolcate is produced from cocoa beans.",
+  "essay_text": "The process diagram depicts how cocoa beans proceed to produce different products.\nOverall, the mechanism consists of mainly three stages with several steps which start from havesting and end with final productions used by customers.\nFirst and foremost, the ripe cocoa beans are picked from the cocoa tree. Secondly, the shells of whole beans are removed before being dried to end the initial stage. After that, the second stage of this process is started with the dried beans are pressed. Some of these pressed beans are pressed further to make cocoa cake, and the rest are refined to make industrial chocolate which sugar is added.\nIn the final stage, the cocoa cakes are ground to prepare cocoa powder and liquor. Then cocoa powder is dispatched to the market to be used by consumers, and cocoa liquor is sent to industry to make cakes and drinks. Sugary industrial chocolates are sent for final processing. Eventually, finished chocolate products are consumed by consumers.",
+  "word_count": 161,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the process of cocoa production but lacks specific details mentioned in the description. The stages and steps are not accurately presented, and some information is missing.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information in certain parts.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the process of cocoa production could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. Some grammatical errors and awkward phrasings are noticeable, affecting the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

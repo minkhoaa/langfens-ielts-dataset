@@ -1,0 +1,21 @@
+{
+  "id": "eb642b57-a7aa-4e85-82d0-5f9b7129bdc4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how sugar is produced. Overall, there are seven steps in the process, starting with nourishing sugar canes and ending with making sugar for the utilization of humankind.\nThe first four steps involve the collection and purification of the sugar canes. The process commences with canes being grown over the period of 12-18 months before being harvested through mechanical and manual methods, which then leads to a crushing process. In this stage, machinery is used to grind those sugar canes into bagasse and juice, at which point its by-product is used as fertilizer in order to grow trees. Following this, the sugar-making process continues with the purification of those juices through a limestone filter, in the fourth stage.\nThe remaining steps incorporate the evaporation of juice under the heat for making syrup. Subsequently, crystals are split from those syrups under the force of a centrifugal machine. The process concludes with the sugar being dried and cooled in a container for consumption.",
+  "word_count": 163,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the sugar production process as shown in the diagram. The steps are accurately described, and the overall process is well explained. However, there are minor inaccuracies in the description of some steps.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some improvements can be made to enhance the overall coherence and cohesion.",
+    "lexical": "A wide range of vocabulary is used appropriately to describe the sugar production process. The report demonstrates a good command of lexical resources, but there is room for further enhancement with more sophisticated vocabulary.",
+    "grammar": "The report showcases a variety of grammatical structures that are used accurately. There are minor errors in punctuation and grammar that do not impede understanding. To achieve a higher score, more complex structures could be incorporated."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

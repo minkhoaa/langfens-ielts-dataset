@@ -1,0 +1,21 @@
+{
+  "id": "e0d4bc8b-6c2a-494d-a049-58810086cb74",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11059 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the quantity of overseas students enrolled in a UK university over a 20-year period from 1995.\nOverall, it is clear that the number of Asian and North American students in this university witnessed an upward trend, while the opposite was true for the data of European and African undergraduates. Furthermore, the highest figure can be seen in the quantity of international students that originated in Asia.\nThe figure for international undergraduates from Asia and North America experienced a significant rise, but to varying extents. Asian undergraduates in this university saw the most dramatic increase, from just 60 students to 120 between 1995 and 2015. Likewise, with constant enrollment in the initial 5 years, North American students enrollment grew significantly to over 69 students 15 years later.\nRegarding the figure for African and European students overseas, it is apparent that despite oscillating in a range of approximately 55 to 59 students, ,the quantity of international students from Europe remained unchanged over the period. Similarly, the data for African undergraduates overseas reached a plateau of 20 between 1995 and 2005. This figure then escalated minimally to above 22 in 2010 before dropping to just 20 students five years later.",
+  "word_count": 201,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the chart, highlighting the trends for each region over the 20-year period. The comparisons between the regions are well-presented, with a focus on the changes in student numbers over time. However, there are a few inaccuracies in the data interpretation, such as mentioning the highest figure being from Asia, which is not accurate according to the description.",
+    "coherence": "The report is well-structured with clear paragraphs discussing each region's data. The information is logically organized, making it easy to follow the trends for each group of students. Transition words could be used more consistently to enhance cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the trends, such as 'witnessed an upward trend' and 'experienced a significant rise.' Some minor inaccuracies and repetitions are present, like 'enrollment' instead of 'enrolment' and 'overseas' instead of 'international.' More varied vocabulary could further enhance the lexical resource.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, including complex sentences and accurate verb tenses. However, there are some punctuation errors and minor grammatical inaccuracies that slightly affect the overall fluency and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1ce0dbb0-48c3-4b18-bc94-ba7cad855bab",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The plans below show the site of an airport now and how it will look after redevelopment next year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The plans provide details of a proposal for the one-year renovation of Southwest Airport. Overall, the main new features will be increasing the number of gates together with the addition of a range of new facilities.\nEntrance to the departure and arrival sections will largely go unaltered, although additional doors will be installed in both. At present, departures has just a check-in desk and a café, but the proposal is to move the check-in from the left to the right to accommodate a bag drop area and relocate the café to the left of the main entrance. Arrivals will also see a café added as well as an ATM and a car hire business. To establish the car hire business, an extension will be built to provide adequate space.\nThere will be no changes to airport security, passport control, and customs. Several shops, however, will be opened in the departure zone, located on the left upon entering from security.\nBy far the greatest proposed development involves building two corridors to the departure gates, which will be more than doubled from the current eight to eighteen and replacing the existing walkway with a sky train.",
+  "word_count": 194,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the current layout of the airport and the proposed changes in detail. However, there are minor inaccuracies such as mentioning the addition of doors in both departure and arrival sections, which is not mentioned in the description.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is well-managed. Some minor improvements could be made in linking ideas more smoothly throughout the report.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the current and proposed layout of the airport. Some sophisticated vocabulary is used, enhancing the overall quality of the report.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are only minor errors in punctuation and grammar, which do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

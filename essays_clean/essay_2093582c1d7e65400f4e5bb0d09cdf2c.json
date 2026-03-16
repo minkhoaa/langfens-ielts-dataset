@@ -1,0 +1,21 @@
+{
+  "id": "9799fce5-7705-4621-8a75-5a28e2e24acc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11691 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the distribution of those UK citizens, who used various vehicles regularly, such as cars, buses and trains over the last sixty years (between 1970 and 2030 to be precise).\nTo summarize, the overall upward trend correlated to car drivers and train passengers, whereas for commuters, preferring buses as their main transport, a steady downward was registered during the whole time frame discussed.\nA closer examination of the car and train figures reveals a very similar tendency. Thus, they both experienced a great surge throughout the last three decades of the second millennium: car drivers increased to 7 millions, while train users to 3 at the outset of the XXI century. Then those, choosing the private transport more frequently, as well as the train passengers, reached the plateau and remained the same for at least ten years. Afterwards, there was the sharp growth from early 2010-x, which ended up with the peak of around 9 millions for the car drivers and 4 millions for the train users.\nLooking at citizens who gave the preference to the bus, their statistics, starting from nearly 2 millions in 1970, dropped steadily by around 3 millions in 2030. To compare this figure with two former, it is clear that changes in the bus commuters were rather smoother and substantial, than concerning the train or self-driving proportion.",
+  "word_count": 225,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the information presented in the graph, covering the trends for car, bus, and train commuters between 1970 and 2030. However, there are some minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect sentences and ideas. However, there are a few instances where the coherence could be improved by linking ideas more explicitly.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with some sophisticated and precise word choices. The language used is mostly accurate and appropriate, contributing to a clear and coherent presentation of ideas.",
+    "grammar": "A variety of grammatical structures are used effectively throughout the report. There are only minor errors in grammar and punctuation, which do not hinder overall understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

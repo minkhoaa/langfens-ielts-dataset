@@ -1,0 +1,21 @@
+{
+  "id": "831fbab3-be2f-4865-b8db-7d7aab599656",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The diagram provides a detailed overview of the production process of olive oil, outlining the various stages involved.\nOverall, the olive oil production process consists of seven distinct steps, commencing with the picking of olives from trees and culminating in the storage and selling of the final product in stores.\nThe initial stage of the process involves the manual harvesting of olives from trees, followed by the thorough rinsing of the olives with cold water to remove any impurities. Subsequently, the cleaned olives are subjected to a crushing process using a specialized machine to extract the olive paste from the fruit. Each step in this initial stage contributes to the preparation of the raw materials for oil production.\nMoving on to the next phase, the olive paste is placed in bags with perforations to aid in the extraction of the oil. The extraction process involves pressing the paste using a large container, resulting in the separation of oil and olive stones. Finally, the extracted oil goes through a separation process to isolate it from the water, and is then stored and sold in stores for consumption.",
+  "word_count": 186,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by providing an overview of the olive oil production process and describing the various stages involved. However, the report could have included a specific mention of all seven steps outlined in the description.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas and well-organized paragraphs. However, there are some minor lapses in coherence and cohesion, such as the omission of the rinsing step and the separation of oil from water using a tank, which are important stages in the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary and precise use of language to describe the olive oil production process. The use of specialized terminology such as 'harvesting,' 'rinsing,' 'extraction,' and 'separation' enhances the lexical resource. However, there is room for improvement in the use of more varied and sophisticated vocabulary.",
+    "grammar": "The report exhibits a wide range of grammatical structures with generally accurate and appropriate use of punctuation and grammar throughout. However, there are a few instances where sentence structures could be more varied for added complexity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

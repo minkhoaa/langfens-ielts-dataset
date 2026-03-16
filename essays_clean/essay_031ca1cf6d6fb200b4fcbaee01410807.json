@@ -1,0 +1,21 @@
+{
+  "id": "8054c3a5-d102-46dc-a68f-6b52a3207db5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram exposes the growth of frogs from the eggs stage to the adult frog stage.\nOverall, the process covers 7 main stages, 5 of them taking place underwater and 2 above the ground.\nThe lifecycle of a frog starts as eggs which transform into the embryo later on. In the next stage, the embryo enters its tadpole phase which includes 3 minor similar changes. After this period the tadpole begins to grow its front legs. After this surge, the last stage that happens underwater takes place called the start of pulmonary breathing in which the tadpole grows its respiratory organs.\nAfter its last aquatic period, the half-grown frog proceeds its transformation on land, leaving only one stage for becoming a completely mature frog. Subsequently, the frog becomes a tadpole frog while losing its tail as time passes. Finally, the tadpole frog becomes an adult frog and the cycle continues…",
+  "word_count": 151,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed description of the lifecycle of a frog, covering all the main stages mentioned in the description. However, there are some inaccuracies and omissions in the sequencing of the stages.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect the stages of the frog's lifecycle. Some minor lapses in coherence and cohesion are present.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic. Some terms could be more accurately used, and there is room for improvement in lexical precision.",
+    "grammar": "A variety of grammatical structures are used throughout the report with generally accurate grammar and punctuation. Some errors and awkward phrasings are noticeable."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

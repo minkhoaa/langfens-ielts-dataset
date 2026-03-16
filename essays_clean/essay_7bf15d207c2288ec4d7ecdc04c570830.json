@@ -1,0 +1,21 @@
+{
+  "id": "dfed0750-f0fc-496f-b183-4171dba7f985",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #637 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the number of people falling in 4 different age groups in New Zealand from 2011 to 2012, along with the growth rate.\nOverall, the New Zealand population increased by 0.6% in total. While the figures for the people aged older than 40 experienced a slight increase, the opposite trend was seen in those of the younger age.\nLooking first at the two groups that both slightly declined by 0.2% in 2012, while the number of people who were in the 15-39 category made up the largest portion of the population in both years with 1,577,256 and 1,574,102 respectively, that of people under 15 remained the second least figure in the 2 years with 898,160 in 2011 and 896,634 in 2012.\n1,331,907 people in New Zealand were in the 40-64 age bracket in 2011, after which it saw an increase by 0.6% to 1,339,898 people in 2012. It is also noticeable that the figures of the over 65 group saw a biggest rise by 4% but still end the period with the least portion (573,946 in 2011 and 596,903 in 2012)",
+  "word_count": 183,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data. However, it could be improved by providing more specific comparisons between the age groups.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some sentences could be structured more effectively to improve clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more precisely.",
+    "grammar": "The report contains a few grammatical errors, which could be improved with careful editing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

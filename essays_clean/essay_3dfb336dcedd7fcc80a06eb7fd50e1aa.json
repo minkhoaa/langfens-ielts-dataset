@@ -1,0 +1,21 @@
+{
+  "id": "3d3c3075-bb76-414e-97d8-d5b7fa9d944c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6297 from hai2131/IELTS-essays-task-1",
+  "essay_text": "In the above graphic, the data represents the percentage of people making charitable donation in different age groups in Britain.\nIf we take a look at the data, we understand that there is a difference in the trend for donations before and after the age of 50. For the year 1990 and 2010, we see a rising trend for charity from people aged between 18 to 50. In 1990, roughly 17% of people gave money to a charity for age group 18-25, and this percentage increased to 31% and peaked at 42% for age groups 26-35 and 36-50 respectively. In contrast, people in the same age bracket mentioned have made significantly less contributions in 2010 when compared to 1990. There is a sharp fall in donation made by the younger aged group of 18-25 in the year 2010, nearly 50% less.\nLooking at people aged beyond 50, we see a different set of trends. In 1990, the percentage fell to 35% and bottoming at 32% for ages 51-65 and 65>. However, in 2010, people in the age group of 51-65, there is a rise in charitable contribution which is around 39%. Although, we again observe a fall in the donations for people above 65 year of age.",
+  "word_count": 207,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed comparison of the percentage of British people giving money to charity by age range for the years 1990 and 2010. However, there are some inaccuracies and deviations from the main features of the data.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing and a logical progression of ideas. However, there are some instances of repetition and minor issues with linking words.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use varied expressions. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some complexity. However, there are errors in verb tense consistency and subject-verb agreement that impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

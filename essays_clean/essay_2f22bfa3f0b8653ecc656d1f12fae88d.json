@@ -1,0 +1,16 @@
+{
+  "id": "be9aeceb-6536-490e-b141-5ce37c53c9db",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "**IELTS Writing Task 1:** The diagram below shows how a biofuel called ethanol is produced. \n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the cyclical process of producing ethanol, a type of biofuel. \n\nOverall, the production starts by growing plants using sunlight and carbon dioxide, then entering harvesting and pre-processing stages before chemically processing to extract sugars. After that, microbes are added to ferment sugars in order to produce ethanol, then using this biofuel for transportation releases carbon dioxide into the environment.\n\nInitially, plants and trees consume sunlight and carbon dioxide as energy for developing. When plants fully grow, they are harvested before undergoing pre-processing stage in which they are ground into raw materials called cellulose. \n\nIn the next stage, once cellulose is chemically processed to extract sugars, microbes are added to the sugars to start fermentation process, and successfully collect ethanol afterwards. Subsequently, the produced ethanol is used as fuel for various types of vehicles, including cars, trucks, planes, etc. During the use of ethanol, carbon dioxide is produced and released back into the atmosphere, which becomes energy source for the growth of the plants.",
+  "word_count": 166,
+  "band_overall": 5.5,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.5,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

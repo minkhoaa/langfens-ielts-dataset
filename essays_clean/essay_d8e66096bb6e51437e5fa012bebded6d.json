@@ -1,0 +1,21 @@
+{
+  "id": "2f7ed5b3-2f8e-4cbf-b2d6-69b8f548336a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graphs illustrate the proportion of Australian university graduates who obtained full-time employment following their graduation, as well as the average wage for each of these groups, from 2004 to 2012.\nOverall, other graduates with job experienced an increase followed by a decline, while math graduates with job displayed a relative steadiness. In terms of the average salary, both graduates were same at the beginning while math graduates received higher wage than other graduates after 2008.\nIn 2004, 59% of other graduates possessed a job, marking the lowest proportion over the entire period. However, the percentage of other graduates rose rapidly and reached its peak at 83% by 2006 before a continuous declining. Commencing at 79% at the beginning, the percentage of math graduates fluctuated and reached its highest point at 81% by 2008, which was same with other graduates. Subsequently, the proportion of math graduates and other graduates decreased and fell to 77% and 59%, respectively at the end of the period.\nRegarding their average wage, both groups remained the same at $41,000 in 2004 and continue to increase gradually throughout the period. In 2012, math graduates obtained an average salary of $56,000, which was $5,000 higher than other graduates.",
+  "word_count": 201,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor inaccuracies in data reporting do not detract from the overall response.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some minor grammatical issues affect the flow in places.",
+    "lexical": "A good range of vocabulary is used, although some choices could be more precise and sophisticated.",
+    "grammar": "While a range of grammatical structures is present, some errors affect the overall accuracy and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

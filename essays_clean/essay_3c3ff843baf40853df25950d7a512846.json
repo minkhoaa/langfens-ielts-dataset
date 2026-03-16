@@ -1,0 +1,21 @@
+{
+  "id": "b433a903-06ee-4ab3-bd54-c5c2d372732e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13094 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the figure of students from four countries applying to the universities of one European country from 2004 to 2008. On the left, there are numbers of students applying to the universities, and at the bottom are the years and name of four different countries including China, Japan, USA, and Russian.\nThere were upward trends and downward trends during four years. In 2004, there were over 25000 Chinese students applying to European universities and then decreasing steadily ranging from 25000 to over 20000 in 2005, and then continuing decline to over 15000 in 2006. In 2007, the number of students remained unchanged, the same as the amount of students in 2006, and then going down to about 15000 Chinese students.\nIn 2004, the number of Japanese students applying to the universities were 5000 and still remained unchanged in 2005. In 2006, we see an increase in the following years, ranging from over 5000 to 10000 students.\nThere were about 15000 USA students applying to the universities in 2004. Then, we see an upward trend, ranging from over 15000 students to over 25000 students, increasing by 5000 students per year.\nThe number of students in Russian applying to the universities were under 5000 students in 2004 and remaining unchanged in the following years.",
+  "word_count": 214,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends, but it misses some key details and comparisons. For example, it doesn't mention the overall trend for all countries, or the relative changes between countries.",
+    "coherence": "The report is generally well-organized, but the flow is sometimes disrupted by grammatical errors and unclear phrasing.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used inaccurately or in an unnatural way.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4a5102f0-9787-449c-b7ae-2fd312164047",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram depicts the life cycle of the monarch butterfly. Overall, it is clear that the entire process is a natural cycle divided into four main stages, each of which contains several key steps. It takes over 6 months for the butterfly to transform from an egg to an adult species.\nThe process begins with the egg stage, where eggs are laid on milkweed. It takes about two weeks for the larva to emerge from the egg and start its next step in the adventure of life. This stage is called the larval stage, during which the larva that has just hatched from its egg develops into a caterpillar on the milkweed. Finally, it forms a chrysalis by rolling and hanging down from a branch over the next ten days.\nAfter passing through these two important stages, the pupal stage begins ten days after the chrysalis form, when the fully transformed butterfly emerges from the chrysalis and starts a migration to the south, which lasts six months. The final stage is the adult stage, during which the butterfly migrates to the north to breed. The eggs are then laid in an appropriate location, and the natural cycle repeats once again.",
+  "word_count": 200,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the life cycle, but could be improved by explicitly comparing the durations of the different stages.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between stages.",
+    "lexical": "The report uses a good range of vocabulary, but could be enhanced by using more specific and descriptive terms.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

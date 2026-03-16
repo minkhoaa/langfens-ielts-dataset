@@ -1,0 +1,21 @@
+{
+  "id": "b64893da-1654-4b77-9010-f9df45d581de",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graph shows the amount of students who succeeded in getting full-time jobs after finishing an Australian university, including math and other graduates, from 2004 to 2012. Therefore, the table is illustrating the size of money they earned monthly during the 8 years mentioned above.\nOverall, the chances of finding a full-time job as a math major stayed nearly the same during the time, with the slight increase in 2008. However, other graduates were more successful in 2006, yet the number was slowly decreasing by the end of 2012. The average salary of all students was increasing each year, with the salary of math majors being higher in last 3 years.\nStarting low, with around 65% of students who found full-time jobs, the chances grew by 20% in 2 years, whilst math graduates stayed stable at slightly above 75%. Unfortunately, the percentage was dropping yearly for the first group. An interesting fact is that in 2008 both math and other graduates had equal chances of being hired – 80%, unlikely the amount of money the students would get – $50000 as math majors and only $45000 for those who majored in other fields. In the following years all of workers kept getting increasing in salary.",
+  "word_count": 205,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it could be more precise in its analysis and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and logically connected.",
+    "lexical": "The report uses a good range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

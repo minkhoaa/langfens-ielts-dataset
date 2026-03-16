@@ -1,0 +1,16 @@
+{
+  "id": "5b655e50-7f2c-4693-8084-66832e14e33a",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #483 from karanzrk/ielts",
+  "essay_text": "The diagram illustrates the way how solar energy can be used as a source of household energy. Overall, the process consists of 5 stages, which implies the use of different devices, namely solar panels, the inverter, the electrical panel, the utility meter and the utility grid. The construction needs the sunlight to be converted into energy afterwards.\nFirst of all, solar panels on the roof of the house absorb the sun energy and transform it into DC current. Next, the DC current is converted into the AC current by going through an inverter, which can also be used as the generated electricity controller.\nIt is important to note that the electrical panel is used in several ways. First, it distributes the electricity to your home. Second, it is connected to the utility meter that flows back extra solar energy to the grid. Last but not least, if the amount of sunshine is not enough to supply the house with electricity, the utility grid, that is also wired to the panel, provides it in the usual way.",
+  "word_count": 176,
+  "band_overall": 2.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2ec15ff3-de30-4846-adfa-731a9619018c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The pictures show the steps involved in making ceramic pots. There are 13 stages in the diagram, from taking the raw materials to manufacturing ceramic pots.\nFirst of all, the raw materials are mined by special machine and then they are loaded onto lorries, which transport the materials to factory. The next step is that the raw materials are crushed by two types of special crushing apparatuses. The next step is that they are mixed with water. After the mixing stage, the materials are filled into moulds and then they are dried in moulds.\nWhen the materials have been dried for 4-6 hours, the clay pots are then assembled. The following step is that the half ready pots are put into oven at 1000 degrees celsius. At this point, they are painted with the same colors. After the pots have been painted, they are then put into oven again for color firing. The last step is that one method of manufacturing ceramic pots is finished.",
+  "word_count": 165,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some key details and includes some inaccuracies. The report also includes some unnecessary information.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with the flow of information. The report could be more cohesive and easier to follow.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "40d0d972-ac83-4727-b39e-37222e0ae824",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1911 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the USA’s energy consumption, categorized by six energy sources, from 1980, with projections through 2030.\nIt is evident that petrol and oil have provided the highest amount of the USA’s consumed energy and are expected to continue doing so in the coming years. Moreover, petrol/oil and coal are projected to show an upward trend, while other energy sources are expected to stabilize.\nIn 1980, coal provided around 15 quadrillion units of the USA’s total energy consumption, whereas natural gas contributed 20 quadrillion units. A decade later, coal overtook natural gas in consumption and became the second most significant energy source. Petrol and oil, which produced 35 quadrillion units at the beginning of the timeframe, are expected to reach nearly 50 quadrillion units by 2030.\nNuclear, solar/wind, and hydropower each produced less than 5 quadrillion units in 1980. Over the following decades, the gap between them widened, with nuclear overtaking the other two. By 2030, the figure for hydropower is expected to stabilize, while nuclear and solar/wind are projected to experience a marginal rise, reaching nearly 7 quadrillion units and 5 quadrillion units, respectively.",
+  "word_count": 187,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the key trends and comparisons.",
+    "coherence": "The report flows smoothly and logically, with clear connections between ideas.",
+    "lexical": "A wide range of vocabulary is used accurately and effectively.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

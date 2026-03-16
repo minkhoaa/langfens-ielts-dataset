@@ -1,0 +1,21 @@
+{
+  "id": "cd82f740-aa5d-4f52-8c9a-072cf987f5a5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The columns illustrate the international pineapple exports by three leading producing nations in 2009 and 2019 and the pie chart gives information about the analysis of the consumer price of each pineapple in 2019.\nOverall, country A had the largest total pineapple exports in two studied years; the pineapple exports of country A and country C showed an upward trend. In addition, distribution and retail accounted for the largest share of each pineapple’s consumer cost.\nConsidering the pineapple exports in 2009, country B led with over four million metric tonnes, followed by country A with approximately 1,2 million metric tonnes and country C with about 0,2 million metric tonnes. The yield of pineapple exported climbed dramatically to just over 10 million metric tonnes in country A, as opposed to a slight increase in that of country C. However, the pineapple exports of country B more than halved to below two million metric tonnes in 2019.\nTurning to the cost breakdown, more than one-third of each pineapple’s price was dedicated to distribution and retail, almost twice that to profit (18%). Taxes made up 16% of the price, compared to 10% for import licenses. The proportion of each pineapple’s price for international transport was about two times that for producer, 12% and 5% respectively.",
+  "word_count": 212,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, including comparisons where relevant. There is a minor omission in the report, as it does not mention the producer's share of the cost, which is a significant part of the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow logically. There is a minor issue with the use of cohesive devices, but it does not significantly impact the overall coherence.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The vocabulary is generally used accurately and appropriately. There are a few minor instances of less precise word choice, but these do not detract from the overall quality of the report.",
+    "grammar": "The report demonstrates a good range of grammatical structures. There are a few minor grammatical errors, but these do not significantly affect the overall clarity and accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

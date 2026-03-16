@@ -1,0 +1,21 @@
+{
+  "id": "8341cf56-99a0-421f-a29a-04fe021c265f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9794 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates cash expenditures on books from 1995 to 2005 in four European countries: Germany, France, Italy, and Austria, measured in million US dollars.\nOverall, all countries experienced an upward trend in spending on books during this period. Germany consistently led in expenditure throughout the 15-year span.\nGermany and Italy both showed fluctuations despite their overall increasing trends. Germany, for instance, saw declines in spending between 1997 and 1999 and again from 2001 to 2003. By the end of the period, Germany’s spending stood at approximately 95 million US dollars, while Italy’s expenditure reached about 61 million US dollars.\nIn contrast, France and Austria demonstrated steady growth in spending. France began at around 55 million US dollars and rose steadily to approximately 70 million US dollars by 2005. Similarly, Austria’s spending started at about 30 million US dollars and increased steadily to reach a similar figure of around 70 million US dollars by the end of the period.\nOverall, while Germany consistently spent the most on books, all four countries showed varying degrees of growth in their expenditures over the 10-year period.",
+  "word_count": 184,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the figures. The report also misses some key details, such as the fact that France's spending surpassed Germany's in 2005.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

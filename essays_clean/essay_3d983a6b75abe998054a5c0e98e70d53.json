@@ -1,0 +1,21 @@
+{
+  "id": "29c9ae4a-f73a-4573-9768-931ebd97ee3f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4593 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table presents the prevalence of bicycle use among the population of a particular town in 2011, grouped by five age brackets.\nOverall, females were more inclined to use bicycles than males across all age segments. This difference was most pronounced in the 10-17 age group. Furthermore, bicycle usage generally declined with age, though an uptick was observed in the oldest age category.\nLooking first at the younger cohorts, children below the age of 9 showed the highest bicycle usage, with just over half of them riding bicycles. Among those between 10 and 17 years old, the cycling rate for females was 42.2%, which was about double the figure for the male counterparts, at 24.6%.\nTurning to the older groups, 17.1% and 12.3% of women aged 18 to 39 and 40 to 59 were reported bike users, outranking men, at only 9.7% and 8%, in that order. Interestingly, for those aged 60 and above, bicycle usage saw a minor resurgence: 18.5% of women and 13.2% of men in this age category reported cycling.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the data presented in the table regarding the percentage of the population by age groups who rode bicycles in 2011. The key trends and comparisons are well-analyzed, but there are some minor inaccuracies in the data presented.",
+    "coherence": "The report is well-structured with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect sentences and ideas. However, there are a few instances where the information could be presented more smoothly for enhanced coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of lexical resources. Some sophisticated vocabulary choices enhance the overall quality of the writing. However, minor improvements could be made to further elevate the lexical resource score.",
+    "grammar": "A wide range of grammatical structures is employed with accuracy. The report showcases a variety of sentence structures, contributing to the overall coherence and clarity of the writing. Some minor errors are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

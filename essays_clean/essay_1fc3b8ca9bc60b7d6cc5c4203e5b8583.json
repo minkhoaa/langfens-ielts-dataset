@@ -1,0 +1,21 @@
+{
+  "id": "dfe16497-63cf-4d16-8acf-faae90f0d4e4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9559 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table data delineates how the vehicle preferences of British citizens changed over time by comparing the average distance a Briton travelled using different modes of transport in 1985 and 2000.\nOverall, cars were British citizens’ primary mode of transportation, and taxis were the least used mode of travel for them in the given time period.\nAs the data suggests, a Briton travelled more than 6,400 miles on average in 2000, which was almost 36% higher than the distance travelled in 1985. Car use predominated this total travel, as more than 4,800 miles out of 6,400 in 2000 were travelled using automobiles, and a similar trend could be observed in 1985. The use of personal cars, in truth, increased over time. Reliance on buses was higher than on trains and bicycles. Despite an average of 255 miles walked by a Briton in 1985, it decreased after 15 years.\nMoreover, taxis were perhaps the least preferred mode of commuting, as only 13 miles were travelled by British citizens using them in 1985, which, despite an increase in 2000, was below 50 miles. Train travel increased in 2000, while the distance travelled by British citizens on local buses dropped. All other modes of transportation contributed to 585 miles of travel by a Briton in 2000, an increase over that of 1985.",
+  "word_count": 219,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the data and addresses all parts of the task. Minor inaccuracies in the interpretation of percentage change and total travel distance do not detract significantly from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately. Minor instances of slightly less precise word choices are negligible.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

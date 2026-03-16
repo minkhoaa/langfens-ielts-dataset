@@ -1,0 +1,21 @@
+{
+  "id": "ca35b8ad-e140-4199-b562-ca00e5d3686b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8693 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the growth of annual domestic product in three countries (Tunisia, Japan, and Ecuador) between 2007 and 2010.\nOverall, the GDP output showed significant changes across three countries over the three-year period. In Tunisia, the GDP growth decreased significantly from over 6% 2007 to over 3% in 2009. It plummeted to 3% by 2010. A contrasting trend was observed in Japan, with the rates increasing dramatically from 2% in 2007 to over 5% in 2009, peaking at approximately 6.5% by 2010, the highest number recorded among the three countries.\nThe GDP growth in Ecuador experienced a fluctuation throughout the period. The GDP rose sharply from over 3% in 2007 to reach almost 5% in 2008, and then dropped markedly to over 1% in 2008, before climbing back to over 2% by 2010.\nIn summary, a contrasting trend occurred in the GDP growth between Japan and Tunisia, with the rate of GDP decreasing drastically, and then plunging by 2010 in Tunisia, while GDP in Japan increased significantly, culminating in 2010. Meanwhile, Ecuador’s GDP growth fluctuated over the three-year period.",
+  "word_count": 181,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the data. The report could be improved by providing more specific details about the changes in GDP growth for each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where the language could be more precise.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

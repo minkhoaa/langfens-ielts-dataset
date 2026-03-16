@@ -1,0 +1,21 @@
+{
+  "id": "387b9200-ebc2-405f-b3fc-d14015326b65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The pie charts illustrate the distribution of energy consumption for different purposes and the corresponding greenhouse gas emissions in an average Australian household.\nOverall, while heating is the most significant consumer of energy, water heating contributes the largest share of greenhouse gas emissions.\nHeating accounts for 42% of the energy consumed by an Australian household, making it the most substantial figure in the chart. Water heating follows at 30%. In contrast, other appliances consume only 15% of the total energy, while refrigeration, lighting, and cooling account for 7%, 4%, and 2%, respectively.\nIn terms of greenhouse gas emissions, water heating is responsible for 32% of the total, making it the largest contributor. Energy used by other appliances generates 28% of the emissions. By comparison, the percentages for heating, refrigeration, and lighting are 15%, 14%, and 8%, respectively. Cooling, on the other hand, contributes just 3% to the overall greenhouse gas emissions.",
+  "word_count": 151,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts. All key information is included and presented in a clear and logical manner.",
+    "coherence": "The report is well-structured and flows smoothly. The paragraphs are logically organized and the transitions between them are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including sophisticated and precise terms. The language is accurate and appropriate for the task.",
+    "grammar": "The report is grammatically flawless. The sentences are varied and complex, and the punctuation is accurate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bd3fb9c4-3276-400b-8561-b5e642e6b622",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1156 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graphs illustrate the changes in the employment percentage of men and women aged 60-64 in Belgium, the USA, Japan, and Australia in the years 1970 and 2000.\nOverall, it is evident that the employment rate for men was consistently higher than that of women in both 1970 and 2000. Japan had the highest employment rate for both genders in 2000, while Belgium had the lowest for both men and women in 1970 and 2000.\nIn 1970, Japan had the highest percentage of employed men at 74%, while Belgium had the lowest at 19%. However, in 2000, Japan’s employment rate for men increased to 85%, while Belgium experienced a significant rise from 19% to 79%. The USA also saw an increase in the employment rate for men, rising from 55% in 1970 to 73% in 2000. Meanwhile, Australia had a 29% increase in the employment rate for men from 1970 to 2000, reaching 76%.\nAs for women, Japan had the highest employment rate in both years, with 43% in 1970 and 40% in 2000. Belgium had the lowest percentage of employed women in both 1970 and 2000, with 7% and 36% respectively. The USA and Australia had higher employment rates for women in 1970 compared to the other countries, but by 2000, their rates had only marginally increased.",
+  "word_count": 220,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the visual information, highlighting the changes in employment percentages for men and women in the four countries over the two different years. The comparisons made are relevant and contribute to a comprehensive overview. However, there is a minor lapse in content as the report does not explicitly mention the curved shape that links the 1970 and 2000 data points for each country, which is a key feature of the visual inform",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and comparisons are effectively made. Paragraphing is skillfully managed, contributing to the overall coherence. However, there is a minor lapse in cohesion as the transition between the discussion of men's and women's employment rates could be smoother.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of language. The candidate effectively conveys the information using sophisticated and natural language. However, there is room for even more flexibility and control in the use of lexical features, particularly in expressing the trends and comparisons in a more varied manner.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are consistently accurate, contributing to the overall clarity of the report. However, there are a few instances where more complex structures could be incorporated to enhance grammatical range and variety."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3d34063e-9bd5-4d19-95be-674ca93fe869",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The provided diagram illustrates how a simple water filter system turns dirty water into drinking water.\nIn general, the system consists of two main parts, the filter and the storage drum. Dirty water goes through several filter layers before becoming clean water, which is stored in the storage drum.\nThe system is a cylinder-shaped object with a plastic lid on top. Inside the filter, there are three layers, including gravel at the bottom, charcoal in the middle, and sand on top. These layers take up the bottom half of the filter part, while the top half holds dirty water that needs filtering. After being filtered, water goes through a pipe, which is located at the bottom of the filter, to the storage drum. People can take water using a faucet on the side of the storage drum.\nCompared to more complex filtration systems, this method is simple and cost-effective, though it may be less efficient for heavily contaminated water due to its reliance on basic materials.",
+  "word_count": 166,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All elements are covered, and the information is accurate and well-organized.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally. The language is highly effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

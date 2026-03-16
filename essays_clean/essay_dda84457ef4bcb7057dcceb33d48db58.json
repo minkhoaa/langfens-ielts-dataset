@@ -1,0 +1,21 @@
+{
+  "id": "cc0df0bd-6b59-4a03-ac53-be33da8ba642",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process in which olive oil is made.\nOverall, it is clear from the diagram that the process includes 8 stages, beginning with the olives are collected from the oilve trees and finishing with oil is bottled and transported to store.\nTo begin with, the olives are collected from the oilve trees by using a rake to shake them off the plant. Next, the olives are stored in vat from 2 to 3 days. At the following stage, the olives are placed on conveyor belt to wash with cool water. Once the olives are washed has finish, those is abe to start crushed by hammer in the machine. After this stage is complete, olive paste is produced and transfered to the next machine, while olive stones are stored in the container. This step involves flowing through the pipe to machine use a hydraulic press, then filtered to remove other material. After the oil is producded, they are tranfered to centrifuge machine to spin and separate water from the original mixture. After this, the oil is poured into bottles. Finally, the bottles of oil are transported to store for sale to consumers.",
+  "word_count": 194,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but there are some minor inaccuracies and omissions. The report could be more concise and focused on the main features of the process.",
+    "coherence": "The report is generally coherent, but there are some grammatical errors that affect the flow of the text. The use of cohesive devices could be improved.",
+    "lexical": "The report uses a range of vocabulary, but there are some errors in word choice and collocation. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

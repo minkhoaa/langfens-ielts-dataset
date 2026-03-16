@@ -1,0 +1,21 @@
+{
+  "id": "046b50c0-55e6-45a1-a6dc-b8a643e7ed3c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1932 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the energy consumption by different fuel sources in the USA from 1980 to the present, with projections until 2030.\nOverall, the graph depicts a significant increase in energy consumption across all fuel sources over the years. Petrol and oil have consistently been the primary energy source, while coal and natural gas have also shown substantial growth. Additionally, sustainable energy sources, such as nuclear power, solar/wind, and hydropower, contributed insignificantly to the overall energy consumption.\nPetrol and oil have been the dominant energy source in the USA, with consumption increasing from 35 quadrillion units in 1980 to approximately 45 quadrillion units in 2024. This upward trend is projected to continue, reaching a peak of 50 quadrillion units by 2030. In contrast, coal and natural gas consumption fluctuated over the years. Coal surpassed natural gas in 2015, reaching over 25 quadrillion units in 2024, and is projected to further increase to 30 quadrillion units by 2030, while natural gas is expected to remain at 25 quadrillion units since 2015. Furthermore, sustainable energy sources, including nuclear power, solar/wind, and hydropower, accounted for a consumption of just under 5 quadrillion units in 1980. Nuclear power steadily increased to 7 quadrillion units in 2024 and is projected to rise to 10 quadrillion units by 2030.\nIn addition, the usage of solar/wind and hydropower also demonstrated a slight increase, but both remained below 5 quadrillion units throughout the observed period. Notably, all sustainable energy sources collectively contributed a small proportion to the overall energy consumption. It is evident that while the consumption of traditional energy sources, particularly petrol and oil, coal, and natural gas, has prominently escalated over the years, sustainable energy sources have played a relatively minor role in the energy landscape of the USA.",
+  "word_count": 295,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response effectively summarizes the main features of the graph and makes relevant comparisons. However, there are a few minor lapses in accurately reporting the specific data points, such as stating 'approximately 45 quadrillion units in 2024' for petrol and oil consumption, which should be 47 quadrillion units according to the graph.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices to connect ideas. However, there are a few instances where the use of cohesive devices could be more varied and sophisticated to enhance coherence further.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, particularly in the description of the energy sources and their consumption. However, there is room for even more varied and nuanced vocabulary to further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits a high level of grammatical accuracy, with only minor errors that do not impede understanding. Additionally, punctuation is used correctly and appropriately throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

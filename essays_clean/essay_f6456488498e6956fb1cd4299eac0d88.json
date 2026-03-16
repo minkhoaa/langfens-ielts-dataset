@@ -1,0 +1,21 @@
+{
+  "id": "5785377b-185d-4b28-907d-ccddf6750f39",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6773 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the information of car owners in the UK from 1951 to 2007. Overall, it is clear that car ownership increased significantly for households with more than one car during this period, while the percentage of households without a car declined.\nAt the beginning of the period, car ownership was not popular in the UK; only 10% of the population had one car, and approximately 2% of households owned two cars. No one had three or more cars. However, over the next 16 years, near to 45% of citizens owned a car and remained at the same level, while the percentage of owners of multiple cars continued growing until the end of the period, at under 30%. The trend for three or more car ownership reached its peak at approximately 9% in 2007.\nIn 1951, nearly 85% of households did not have a car. However, it continued to fall slightly to over 20% towards the end of the period, corresponding with increases in the ownership of multiple cars.",
+  "word_count": 171,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in car ownership, but there are some inaccuracies in the data. The report should be more precise with the data and avoid generalizations.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

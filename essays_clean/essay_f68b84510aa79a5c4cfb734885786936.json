@@ -1,0 +1,21 @@
+{
+  "id": "bea0ce0e-c435-4657-8049-2fe9413d8191",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the percentage of water used for different purposes in six areas of the world",
+  "essay_text": "The pie charts below illustrate the distribution of water usage across different sectors in six regions of the world.\nOverall, the largest part of the water is used for agricultural purposes in Central Asia, South East Asia, Africa, and South America, while in North America and Europe, it is aimed mainly at industry. Meanwhile, water used for domestic reasons constituted a negligible amount in all six parts of the world.\nIn detail, the amount of water used for household purposes in Central and South East Asia is equal, comprising only 7% of the total water consumption in these areas. In Central Asia, Africa, and South East Asia, the proportion of water utilization for agriculture was higher than 80%, with 88%, 84%, and 81% of the total, respectively, while the number that represents it in South America is only about 10% lower than those areas, making 71% of the total.\nFurthermore, the percentage, which depicts water consumed for industry in Europe and North America, made the highest contribution to the water consumption in these zones, constituting almost half of it (53% and 48% respectively), whilst it is the smallest part of the water utilization in South America, at 10%. Meanwhile, the proportion, which represents the water that is utilized in households, is 15%.",
+  "word_count": 212,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by including more specific details about the differences in water usage across the regions.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but could be improved by using more precise and sophisticated language.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

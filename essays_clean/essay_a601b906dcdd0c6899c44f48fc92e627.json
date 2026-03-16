@@ -1,0 +1,21 @@
+{
+  "id": "462947d5-b819-4cd8-9f3a-c13d09b1b21e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5045 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table demonstrates the percentage of domestic income spent on four different types of categories in five European nations, on a monthly basis.\nFrom an overall perspective, people significantly prioritize spending on housing, food, and drinks. On the flip side, they spend minimally on clothing and entertainment.\nTo commence with food and drinks, Tukey takes the lead with 36% of the expenditure after Spain, France, and the UK with 31%, 25%, and 27% in the given order; while Germany is on the bottom with a percentage of 22. For housing, the public from the UK allocates the highest amount of their monthly wage on housing at 37% while Spain and Turkey have the lowest proportion of 18% and 20% in this category.\nIn terms of clothing, the ratio lies between 8% to 15% in all the five countries. For entertainment, Germany culminates the list with 19%, while Turkey ends up with 10% of expenses allocated for this category. The remaining nations—France, Spain, and the UK, have measures of 13%, 15%, and 11% for entertainment, respectively.",
+  "word_count": 176,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. There is a minor omission in the report, as it does not mention the specific order of the countries in terms of clothing expenditure.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, and the language is generally accurate and appropriate. There are a few instances where more precise vocabulary could be used.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that detract from the overall clarity and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "75124eb0-c2b7-4216-8b4c-c32664e3acc6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The illustration explains how sugar cane is used to produce sugar.\nOverall, the linear process of manufacturing sugar involves 7 major stages, beginning with growing sugar canes and culminating with drying and cooling the end product.\nAt the start of the process, sugar canes are grown for approximately 12 to 18 months. The following step is to harvest the sugar canes, which can be done both manually and with the use of specialized machines. Once the sugar canes have been collected, they are crushed in order to squeeze out the juice.\nDuring the fourth stage of the process, having collected the juice, it then goes through a limestone filter in order to purify the juice. Then, the heat is applied to purified juice, consequently the excess water evaporates and juice turns into syrup. As soon as the evaporation stage has been completed, received syrup is put into a centrifuge where sugar crystals are separated from the syrup. Finally, the separated sugar crystals are dried and cooled down in a tank which brings the process of manufacture to a close.",
+  "word_count": 179,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by providing a detailed description of the manufacturing process of sugar from sugar cane. The key stages are clearly outlined and explained.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Transition words are effectively used to connect ideas, making the process easy to follow.",
+    "lexical": "The vocabulary used is precise and varied, demonstrating a wide range of vocabulary related to the topic. The terminology is accurate and enhances the overall description.",
+    "grammar": "There is a wide range of grammatical structures used accurately throughout the report. The sentences are complex and well-structured, showcasing a high level of grammatical control."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

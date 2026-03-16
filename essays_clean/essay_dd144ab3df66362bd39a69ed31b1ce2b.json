@@ -1,0 +1,21 @@
+{
+  "id": "7a8b45b3-92c6-4a41-9e2d-52c98b1c32c6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "There are two different ways are illustrated in picture about how orange juice is produced.\nThe first of all, fresh oranges are delivered to factory by truck and then before the exrtaction process they need to bewashed. After the extraction solid wastes are used for feeding animals and fresh juice can be send to market in two ways.\nFirst, juice from orange is packagedin special boxes and then product is ready to put on shalves of the supermarket.\nThe second way is much harder and longer. Process begins when fresh juice delivered to special factory by truck which supplied with refrigerator. in evaporation process which happens in factory, uice is removed from water in order to make consentrated uice the juice which canned into special cans are sended to warehouse where they can be saved a long time. In order to remake the orange juice product in cans need to be mixed with water again and be packaged into boxes. Finally, the product is fully ready to be sended to markets.",
+  "word_count": 171,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is difficult to follow due to grammatical errors and unclear sentence structure.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

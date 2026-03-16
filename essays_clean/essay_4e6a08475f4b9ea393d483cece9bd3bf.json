@@ -1,0 +1,21 @@
+{
+  "id": "a736d2e5-7eee-4ad9-873b-0eb306d0ec54",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagrams illustrate the process of electricity generation harnessing wave ener energy, utilizing a specific structure.\nOverall, two distinct precesses are represented in the diagrams, involving series of steps to generate electric power via wave flow.\nThe structure is built against the sea wall or cliff and possesses a chamber, a turbine and column. As the sea wave enters the chamber , the air present in the chamber is forced through the column exerting huge pressure. The air pressure thus exerted rotates the turbine. The motion of turbine convent the wind energy into electrical energy. Then, the produced electricity is distributed to the consumers.\nContrastingly, as the waves recedes, vaccum is created in the chamber of the structure. The air from column descend down to the chamber, while also rotating the turbine in the same direction as previous precess. Thus, the electricity is again generated. In this way, there is continuous electricity generation through the cyclical precess of ascending and receding sea waves in the electricity-generating structure.",
+  "word_count": 167,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could benefit from more specific details about the differences between the two systems.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by grammatical errors and unclear phrasing.",
+    "lexical": "The report uses a good range of vocabulary, but some terms are used incorrectly or in an awkward way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

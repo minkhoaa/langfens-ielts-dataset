@@ -1,0 +1,21 @@
+{
+  "id": "2350138e-eb1c-4002-bc25-4156184eb7e8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The diagram illustrates the process of electricity generation in a hydroelectric power station.\nOverall, the hydroelectric power station functions by harnessing the energy of flowing water to generate electricity. This is achieved through the operation of reversible turbines and a generator, which are driven by the flow of water from a high-level reservoir to a low-level reservoir.\nDuring the day, the intake of the power station is open, allowing water from the river to flow into the high-level reservoir through a dam. The water then passes through reversible turbines, which spin as a result of the water pressure, driving a generator to produce electricity. Subsequently, the generated electricity is transmitted through power lines to the national grid for distribution.\nConversely, at night, the intake is closed, and the reversible turbines now function in reverse, acting as pumps to transfer water from the low-level reservoir back to the high-level reservoir. This process is essential for replenishing the high-level reservoir during off-peak periods when electricity demand is low, ensuring a continuous supply of water for electricity generation in the power station.",
+  "word_count": 179,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a thorough summary of the main features of the hydroelectric power station diagram, explaining the process of electricity generation during both day and night. The comparisons between the operations during the day and night are clearly outlined.",
+    "coherence": "The report is well-structured with clear paragraphing, making it easy to follow the flow of information. Cohesive devices are effectively used to connect ideas and maintain coherence throughout the report.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the process of electricity generation in the hydroelectric power station. The report demonstrates precise vocabulary use and a sophisticated control of lexical features.",
+    "grammar": "A variety of grammatical structures are employed with full flexibility and accuracy. The report is free from grammatical errors and punctuation is correctly used to enhance clarity."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

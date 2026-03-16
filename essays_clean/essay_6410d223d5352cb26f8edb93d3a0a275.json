@@ -1,0 +1,21 @@
+{
+  "id": "ad0c1eb4-1265-4744-8ea1-5aec7ed0a9fc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11341 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph shows the average cost of the metals in 2014 in percentages. Overall, we can clearly see that the monthly changes are enormous, there are some significant depths in July and October, boosts in January.\nComparing, copper, nickel and zinc sales we spectating their prices changing depending on seasons. From January to March there is dramatically fall in each market, but the most was on nickel about 5% and copper in 1,5% and stayed stable April, while zinc showed up and down trend from February to July loosing 3%, Nickel also showed same trend and stayed at -3%. Next half of the year, their prices increased and remained nickel at -1%, zinc at -0,5%, copper 1%. Then, there was stable demand from June to September; after this, all of them showed about -0,5% in October, that consequently was ended by growth of the prices in range of 0,5 and 1,5% each. Last month was also stable, and mostly showed slight increase.\nIn conclusion, I would say that the market prices of these metals remained at the same price as in previous year except Nickel which actually showed decrease in 5% in a year",
+  "word_count": 196,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but lacks clarity and coherence. The writer attempts to identify the main features, but the comparisons and descriptions are not well-organized and lack precision.",
+    "coherence": "The report lacks cohesion and coherence. The writer jumps between different time periods and metals without a clear logical flow. The use of transitional phrases and linking words is minimal, making the text hard to follow.",
+    "lexical": "The vocabulary is limited and lacks precision. The writer uses simple vocabulary and phrases, and there are some inaccuracies in word choice (e.g., 'spectating' instead of 'observing').",
+    "grammar": "The grammar is inaccurate and limited. There are numerous errors in verb tenses, subject-verb agreement, and sentence structure. The writer struggles to express complex ideas clearly and accurately."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

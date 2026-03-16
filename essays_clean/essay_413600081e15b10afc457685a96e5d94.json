@@ -1,0 +1,16 @@
+{
+  "id": "17a61ac5-3c33-4696-9266-cf9588081cf1",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the comparison of time spent, in minutes per day, by UK's males and females on household and leisure activities in 2008. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The table and bar chart provide a breakdown of the average time spent daily by men and women in the UK on leisure and household activities in 2008.\n\nOverall, there was a clear gender division in how time was allocated. Men spent more time on leisure activities, particularly consuming media, whereas women dedicated significantly more time to domestic chores. The only household task where men exceeded women was repair work.\n\nRegarding leisure time, watching TV, video, and listening to the radio was by far the most popular pastime for both genders. Men spent 137 minutes per day on this activity, which was notably higher than the 118 minutes spent by women. The other two categories showed much lower engagement: reading figures were nearly identical (18 minutes for men and 19 for women), while men spent slightly more time on sports (15 minutes) compared to women (11 minutes).\n\nIn terms of household duties, women bore the majority of the workload. The largest disparity was seen in cooking and washing, where women spent approximately 75 minutes daily—more than double the 30 minutes spent by men. A similar gap was evident in clothes washing and ironing, with women spending about 30 minutes versus just 10 minutes for men. Shopping also occupied more of women's time (roughly 35 minutes) compared to men (25 minutes). Conversely, men spent nearly 20 minutes on repair work, which was twice the amount of time women dedicated to that specific task.",
+  "word_count": 242,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

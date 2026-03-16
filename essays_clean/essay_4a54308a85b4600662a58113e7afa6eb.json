@@ -1,0 +1,21 @@
+{
+  "id": "a3c04048-dea8-4810-bec6-edc4edaef1c4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10730 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the changes in the birth and death rates in New Zealand since 1901 and then forecasts their tendencies until 2101.\nOverall, these opposing trends show that the death rate will probably overtake the birth rate in around 2041. The birth rate occupied a much higher position than the death one; however, the large gap between the two levels will be reversed in the later part of this century.\nLooking at the details, between 1901 and the present day, the birth rate has been consistently soaring. It stood at 20,000 at the start of this period and reached its peak at nearly 70,000 in 1961. After this time, it fluctuated and is anticipated to gradually decrease its number, remaining at around 45,000 in 2101.\nIn contrast, the death rate started below 10,000 and has increased steadily until the present time. This increase is expected to be more dramatic between 2021 and 2061 when the rate will probably plateau at around 60,000, before dropping negligibly in 2101.",
+  "word_count": 168,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the data. Minor inaccuracies in data interpretation do not significantly detract from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. Minor improvements in the use of cohesive devices could enhance the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated word choices. Minor inaccuracies in the use of some vocabulary items do not significantly affect the overall lexical resource.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, minor grammatical errors, as noted by the grammar checker, prevent a higher score in this criterion."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

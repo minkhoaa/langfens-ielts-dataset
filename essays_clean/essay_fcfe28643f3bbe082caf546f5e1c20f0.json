@@ -1,0 +1,21 @@
+{
+  "id": "69828355-b9de-41d2-87fd-c08b048d16dd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6357 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate the mean percentages in particular meals of three types of nutrients, which might have an unhealthy impact on person if consumed a lot.\nOverall, a dinner dominated over the other meals of both with nutrients like sodium and saturated fat, however snacks took 1st place with added sugar. It is also visible that the breakfast share is around the same with all three nutrients.\nMeals like dinner and lunch in nutrients like sodium and saturated fat share 1st place with around 40% and 2nd place with around 27%, respectively. However, these two meals don’t really have as much added sugar in them as in snacks, only 23% in breakfast and 19% in lunch.\nRegarding the food types like breakfast and snacks they contained the same amount of sodium 14%, but the share of saturated fat differed in both at 16% and 21% respectively. Moreover, the aditional sugar in snacks with 42% is considerably higher than in breakfast which has litterally the same amount as in other nutrients",
+  "word_count": 171,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the report. The key features of the charts are identified, but there are some errors in the interpretation of data.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with sentence structure and word choice that affect the flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions. Some sentences are awkwardly phrased, affecting the overall lexical resource score.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense, and agreement. Punctuation is also inconsistent in some places."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

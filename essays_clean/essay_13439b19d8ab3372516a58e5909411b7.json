@@ -1,0 +1,21 @@
+{
+  "id": "cda78fdd-aa86-42c4-bedd-99b89298286b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9654 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph gives information about the feedback which the Tourist Information in one city was received in one city from January to June in 2011\nOverall, the number of enquiries madesent by telephone and inby person experienced had a considerable increase, while the number of enquiries which were sent by letter/email decreased gradually.\nIn January, sending enquiries by telephone was the most popular, sending about 900 texts in a month, however, apart from a brief drop to 800 texts in February. Immediately, It had a slight climb to 1000 texts in March before leveling off at the number of texts from March to April. Through three months last, the number of texts sent by telephone climbed significantly to 1600 texts. Cần từ nối ở đây The number of enquiries made sent inby person increased sharply. It took turns overtaking the number of enquiries by letter/email and by telephone in the middle of February and March, reaching a peak of 1900 feedbacks in June.\nIn the first month of the year, enquires sent via letter/email were the second most common popular sent enquiries were by letter/email with about 760 feedbacks. However, But from January to May there was a gradual decline to 360 and then the figure remained stable between May and June.–> chỗ này nên thêm là: đến giữa năm, số lượng câu hỏi gửi qua hình thức này là thấp nhất (để logic với câu đầu của em là nó đứng thứ 2)",
+  "word_count": 244,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the graph, but there are some inaccuracies and omissions in the details. The trends in the number of enquiries received through different methods are mentioned, but there are some errors in the specific figures and the sequencing of events. Additionally, the report should have included a summary of the data rather than a detailed description of each month.",
+    "coherence": "The report has some coherence and cohesion issues. There are instances of unclear sequencing of events and some inaccuracies in the information provided. Additionally, there are some abrupt shifts in the discussion, and the use of cohesive devices is inconsistent.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasing throughout. Additionally, there are some instances of repetition and word choice errors that affect the overall lexical resource.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are numerous grammatical errors, including subject-verb agreement issues, tense inconsistencies, and awkward phrasing. Additionally, there are punctuation errors that affect the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

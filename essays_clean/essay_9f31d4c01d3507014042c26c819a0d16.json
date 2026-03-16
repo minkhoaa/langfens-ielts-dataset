@@ -1,0 +1,21 @@
+{
+  "id": "d8a13144-48d8-4517-a440-ff9d12d7d2cc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The diagram illustrates the process of olive oil production.\nOverall, the process is divided into seven distinct steps, starting with olive harvesting and ending with the storage and sale of the finished product.\nThe first step in the production of olive oil is the manual harvesting of olives from trees, after which they are transported on a belt to be cleaned with cold water to remove any impurities, and then they are crushed with a machine to form a paste, which is then placed in bags with holes so that the oil can be extracted from the paste.\nThe next crucial step is to press the olive paste with a mechanical press to extract the oil and olive stones. The mixture of water and oil is then treated in a tank that is intended to keep the two substances apart. As the production process comes to an end, the pure olive oil is stored until being made available for purchase in stores.",
+  "word_count": 162,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the provided diagram are accurately described in a logical order.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and smooth.",
+    "lexical": "The vocabulary used is largely precise and sophisticated. Minor improvements in lexical range could elevate the response further.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

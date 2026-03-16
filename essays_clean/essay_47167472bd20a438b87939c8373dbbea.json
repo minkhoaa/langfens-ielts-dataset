@@ -1,0 +1,21 @@
+{
+  "id": "53ce107f-3ccb-4841-96ca-bba29e314c51",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8892 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided chart presents data regarding the average yearly salary of doctors and that of other professions in seven nations during the year 2004.\nOverall, it is clear that doctors had higher annual earnings than other workers across all the countries surveyed. Of the seven countries, the United States showed the highest remuneration for both doctors and other occupations.\nFor doctors in the United States, the typical annual earning was 145 thousand US dollars, the highest figure presented in the chart. This was followed by Germany, Switzerland and Canada, where doctors’ average pay ranged from around 105 to 115 thousand dollars per year. Doctors’ yearly salaries in the remaining countries all stood below 100 thousand dollars, with the Czech Republic at the bottom position.\nRegarding annual pay in other occupations, the United States and Switzerland ranked the highest, as annual salaries in these places exceeded 40 thousand dollars, still not nearly as high as the aforementioned doctors’ pay. Canada, Finland, France and Germany showed remarkably similar yearly earnings in jobs other than doctors, at exactly 30 thousand dollars on average. Among them, Finland stood out as the country with the least drastic difference between doctors’ salaries and those of other workers. Finally, the Czech Republic continued to have the lowest pay for its labor, barely reaching 20 thousand dollars per year.",
+  "word_count": 221,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart, highlighting the differences in annual pay between doctors and other workers in the seven countries. However, there are some inaccuracies in the specific data presented, such as the figures for annual earnings in some countries.",
+    "coherence": "The report is well-organized with clear paragraphs discussing the annual pay of doctors and other workers in each country. The overall progression of ideas is logical, but there are some issues with accuracy and consistency in the data presented.",
+    "lexical": "There is a good range of vocabulary used to describe the information in the chart. However, there are some inaccuracies and imprecise use of vocabulary, which slightly affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a variety of sentence structures and the majority of the grammar is used accurately. However, there are some errors in sentence construction and tense usage that impact the overall score slightly."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

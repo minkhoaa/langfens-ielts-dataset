@@ -1,0 +1,21 @@
+{
+  "id": "0780bc28-434d-46e8-9389-3a0714597987",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The charts provide information on global pineapple production by the top three producing countries over the specified period, as well as a detailed breakdown of consumer costs for each pineapple in 2019.\nOverall, in 2019, Country A was the largest exporter of pineapples, a title that Country B held in 2009. Conversely, Country C had the lowest pineapple exports in both years. The global pineapple exports from these three countries saw a decline during the observed period. In terms of consumer cost breakdown, the largest portion went to distribution and retail, while the smallest percentages were for producer and export costs.\nNotably, the number of pineapples exported was around 1 million tonnes at the beginning of the period, and this figure increased sharply to over 10 million tonnes in Country A by 2019. Conversely, Country B’s exports declined from approximately 4 million tonnes to around 1.5 million tonnes during the same period. In comparison, Country C maintained its exports at roughly under 1 million tonnes in both years.\nRegarding the second chart, in 2019, the largest portions of the cost breakdown for each pineapple fell on producer and retail costs, profit, and taxes, making up 35%, 18%, and 16% respectively. International transport accounted for 12%, while export costs comprised 10%. The lowest percentages in the cost breakdown were 5% for producers and 4% for export costs at the end of the period.",
+  "word_count": 232,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the charts. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

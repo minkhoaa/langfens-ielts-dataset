@@ -1,0 +1,21 @@
+{
+  "id": "2c2a6f27-b4c4-4942-9e10-94068a736242",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The given diagram depicts the process of manufacturing instant noodles.\nOverall, it can be seen that the production consists of eight steps, which begins with flout stored in silos and ends with labeling and sealing cups with noodles.\nThe production process commences with flour that is stored in large silos, which is then transported via a conveyor system to a mixer. In the mixer, the flour is combined with precise quantities of water and oil to form a dough. This dough is subsequently rolled out into thin sheets and cut into narrow strips. These strips are then carefully shaped into noodle discs and cooked in hot oil. Following this, the noodles undergo a drying process to ensure they achieve the desired texture and shelf life.\nAfter the cooking and drying phases, the noodles are mixed with a variety of dehydrated vegetables and a blend of spices to enhance flavor. These flavored noodles are then methodically placed into individual cups in preparation for the packaging process. The final stage involves accurately labeling and securely sealing the cups, ensuring they are airtight and ready for distribution to retailers. This comprehensive and meticulous production process ensures that the instant noodles maintain high quality and taste when they reach the consumer.",
+  "word_count": 207,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of all the stages in the process, demonstrating a strong understanding of the visual information.",
+    "coherence": "The report is well-organized and flows smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report uses a wide range of vocabulary, including precise and sophisticated terms, to describe the process effectively.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency, with a wide range of grammatical structures used correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

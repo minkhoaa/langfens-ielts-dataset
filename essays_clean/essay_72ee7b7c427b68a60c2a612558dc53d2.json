@@ -1,0 +1,21 @@
+{
+  "id": "3d4f27a0-a28b-4271-b30d-6583fd97b424",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the manufacturing process of olive oil.\nOverall, there are 8 main steps in the process, starting from ingredient gathering and ending with delivery to the retailers.\nFirstly, the farmers collect the fresh olives by using rake in the plantation. before congregating the olives in the vat for 2 to 3 days. Next, the olives will be transferred to the pre-production stage. Here, the olives are cleaned under cool water through the washing step, preparing for the crushing process. During this stage, the factory utilizes a special machine attached with some hammers to remove olive stones from olives to a container, then the processed olives are conveyed to pressing and filtering step by olive paste.\nSubsequently, the hydraulic press squeezes the olives, refining them by passing through layers of filters. As a result, the oil is produced, which is then taken to the centrifuge, where the spinning and separating process take place, creating purified olive oil and by-product water. In the final stage, the olive oil is bottled up, packed and transported to different retailers.",
+  "word_count": 178,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and comparisons. For example, it doesn't mention the separation of olive stones from the paste, or the use of filters in the pressing stage. The report could also benefit from more explicit comparisons between the different stages.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used as accurately as they could be. There are also a few instances of repetition that could be avoided.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. Some sentences are grammatically incorrect, and there are also some issues with punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

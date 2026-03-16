@@ -1,0 +1,21 @@
+{
+  "id": "9dd761c5-593e-4e88-a4aa-978c683c2142",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1056 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two maps illustrate how to get to a city hospital in 2007 and 2010.\nAccording to the first map, the city hospital is situated near a ring road, north of Hospital Road, which has six bus stops alongside it. A car park for both staff and the public is located near the bus stops, east of Hospital Road. Additionally, there are two intersections: one between the ring road and Hospital Road, and another between Hospital Road and City Road.\nIn 2010, significant changes were made to the area. The car park was restricted to staff only, while a new public car park was built east of the city hospital. All bus stops were removed, and a new bus station was constructed west of Hospital Road. Notably, both intersections were replaced with roundabouts to improve traffic flow.\nIn summary, the changes made in 2010 aimed to make transportation easier and more convenient for the community.",
+  "word_count": 155,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview of the changes between the two maps. However, some minor details, such as the relocation of the bus stop, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the maps. However, some cohesion devices could be used more effectively to link the paragraphs together.",
+    "lexical": "The report uses a range of vocabulary, including some precise words like 'restricted' and 'convenient'. However, there is some repetition of words like 'car park', and more nuanced vocabulary could be used to describe the changes.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as the use of the passive voice in the first paragraph."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

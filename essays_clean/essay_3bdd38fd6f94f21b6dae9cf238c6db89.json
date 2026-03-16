@@ -1,0 +1,21 @@
+{
+  "id": "66b8772c-3204-4e25-b616-2c29baefe550",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8872 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average consumption of fish and some different types of meat (chicken, beef, and lamb) in a European country from 1979 to 2004.\nOverall, the consumption of the chicken showed a significant rise over the period, while the grams of consumption in the beef and lamb experienced a downward trend.\nIn 1979, the consumption rate of chicken was nearly 150 grams per person, respectively. Then chicken feeding rates increased dramatically throughout the period, reaching 250 grams in 2007. In the meantime, the rate of consumption of meal fish was almost 60 grams per person, although it remained unchanged in the last two decades.\nIn early 1979, the feeding rates of beef and lamb were nearly 150 and 225 grams, respectively. Both meals declined dramatically throughout the period,and beef rates outpaced chicken in 1989. But lamb feeding rates were the lowest at the end of the period.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the graph, discussing the consumption of fish, chicken, beef, and lamb over the given period. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with accuracy and clarity in presenting the data, affecting the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasing are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tenses, word forms, and prepositions that impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

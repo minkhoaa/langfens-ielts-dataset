@@ -1,0 +1,21 @@
+{
+  "id": "d8aaf20a-7b04-4eec-9300-60a220194813",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10570 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the changes in three different areas such as burglary, car theft and robbery in Manchester city center between 2003 and 2012.\nOverall, the number of burglary reports declined significantly over these years, whereas, the rate of car theft experienced a gradual increase. At the same time no visible change was observed on robbery.\nInitially, the highest number of cases were filed for burglary (approximately 3400) peaked in 2003 then declined dramatically into 1100 by 2008. This figure slightly rose to 1500 by next year and then remained the same in the following years. In contrast, the amount of people lost their cars fluctuated until 2009, which rapidly inclined to 2600 by 2010 and stayed constant in coming year then reached first place with 2800 cases.\nAccording to the diagram, robbery was least reported during this period which had only 600 records in 2003 then rose to 900 after two years then reduced to 500. there was no change detected until 2012 except in 2010.",
+  "word_count": 168,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends, but there are some inaccuracies in the data. The report also misses some key details, such as the fact that car theft decreased consistently over the period.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of information and the use of transitions. The grammar errors also affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

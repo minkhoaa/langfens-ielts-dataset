@@ -1,0 +1,21 @@
+{
+  "id": "5c3a9941-c9f3-418e-99f3-35d430775918",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #208 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of three kinds of spreads(margarine, low fat and reduced spreads and butter) which were consumed over 26 years from 1981 to 2007. Units are measured in grams.\nOverall, the consumption of margarine and butter decreased over the period given, while for low fat and reduced spreads, it rose. At the start of the period, butter was the most popular spread, which was replaced by margarine from 1991 to 2001, and following that low fat and reduced spreads became the most widely used spread in the final years.\nWith regards to the amount of butter used, it began at around 140 grams and then peaked at 160 grams in 1986 before falling dramatically to about 50 grams in the last year. Likewise, approximately 90 grams of margarine was eaten in the first year after which the figure fluctuated slightly and dropped to a low of 40 grams in 2007.\nOn the other hand, the consumption of low fat and reduced spreads only started in 1996 at about 10 grams. This figure, which reached a high of just over 80 grams 5 years later, fell slightly in the final years to approximately 70 grams in 2007.",
+  "word_count": 200,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the consumption of three spreads from 1981 to 2007. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized. However, there are some issues with accuracy and consistency in presenting the data.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a relatively high level of lexical resource. Some inaccuracies and repetitions are present.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar throughout the report. Some minor errors are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

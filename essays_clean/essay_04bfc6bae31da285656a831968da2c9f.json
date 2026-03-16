@@ -1,0 +1,21 @@
+{
+  "id": "3d60af79-071b-4d10-baff-6bdfea7874ec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram demonstrates the process of paper recycling.\nThis is a four-step synthetic process that turns used paper into new recycled paper through processing and purification.\nFirst, used paper is gathered in boxes, which are carried on a conveyor belt, and dumped into a container of water and chemicals in order to yield pulp. Then, the pulp is filtered through a sieve-like apparatus to make filtered pulp that is ready for further processing.\nAfter that, the filtered pulp is put in a container of water and soap, and in which air is pumped. This process allows ink to be extracted from the pulp, where it flows through a tube. Next, the pulp is passed through water and chemicals to finalize its cleaning before being put on a second conveyor belt.\nFinally, the pulp passes via the conveyor belt through heated rollers where it is shaped into its final product: the recycled paper.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the visual information. There is a minor omission in the description of the cleaning process, but overall, the report is well-written and informative.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth and natural. The use of cohesive devices is effective and contributes to the overall clarity of the report.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, which are used accurately and appropriately. The language is clear and concise, and the report demonstrates a good command of English vocabulary.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is correct and contributes to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

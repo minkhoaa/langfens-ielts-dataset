@@ -1,0 +1,21 @@
+{
+  "id": "41d82ac0-3a13-4bf9-826d-d0e429b09974",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6833 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information on the birth rates of China and the USA from 1920 to 2000.\nOverall, the birth rates of both nations experienced a general decrease over the 80-year period, with China exhibiting more significant fluctuations. The birth rate of the USA remained higher than that of China throughout most of the period.\nInitially in 1920, the birth rate in the USA was approximately 11%, surpassing China’s rate by 1%. Both countries experienced erratic patterns until around 1930, when China’s birth rate surged to 15% and the USA’s to 12%. Subsequently, birth rates for both nations declined over the next 15 years, with China reaching a notable low of 5% and the USA dropping to 6%. However, in the late 1950s to early 1960s, China’s birth rate quadrupled to over 20%, followed by a steady downturn with minor fluctuations, ending at around 10% by 2000. In comparison, the birth rate of the USA rose less significantly to approximately 14% and experienced a more gradual decrease, finishing at 7% in 2000.\nTo summarize, the birth rates of both nations followed similar trajectories, but China’s birth rate exhibited more dramatic fluctuations, including a significant increase in the late 1950s to early 1960s, followed by a steep decrease. In contrast, the birth rate of the USA showed a more consistent pattern with a gradual decline over the entire period. Additionally, the birth rate in the USA was consistently higher than that of China throughout the 80-year period.",
+  "word_count": 247,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the main features of the graph and makes relevant comparisons between the birth rates of China and the USA. The overview is clear and supported by specific data from the graph. However, there are a few minor lapses in accurately representing the data, such as the specific percentage values mentioned, which could have been more precise.",
+    "coherence": "The report is well-organized with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices to link ideas. Paragraphing is skillfully managed, contributing to the overall coherence of the report. However, there are a few instances where the use of cohesive devices could be more varied and sophisticated.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is precise and accurate. There is evidence of sophisticated control of lexical features, contributing to the overall clarity and coherence of the report. However, there is room for even more varied and nuanced vocabulary to further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits a high level of grammatical accuracy, with correct and appropriate use of punctuation and grammar throughout. However, there are a few instances where more complex structures could be incorporated to elevate the grammatical range and add further sophistication to the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

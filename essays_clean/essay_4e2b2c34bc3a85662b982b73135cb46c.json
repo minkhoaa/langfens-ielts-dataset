@@ -1,0 +1,21 @@
+{
+  "id": "a7c6a835-eacc-4f0c-8b04-1dc38df12a2d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11672 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of travelers using 3 categories of transportation in the United Kingdom between 1970 and 2030.\nOverall, the total number of individuals driving a car increased throughout the given period. Despite the majority riding the bus initially, this was surpassed by those arriving on train in the final two years.\nThe total number of commuters driving a car in 1970 started at 5 million. This figure witnessed a steady annual rise to reach approximately 7 million in 2000. It plateaued at this level in 2010 before experiencing its largest increase between 2010 and 2030, soaring dramatically to its peak of 9 million.\nIn 1970, most travel was by bus, with around 4 million. This slightly decreased the amount of people riding the bus in 2020 at 3 million and hovered around that level for the remainder of the period. The number opting to take the train slowly increased to 3 million between 1970 and 2000. In 2010, there was a sharp escalation in train travel, a trend which continued year on year, reaching 5 and a half million in 2030. The car had the highest of number of travelers in any year.",
+  "word_count": 197,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some minor inaccuracies in the data interpretation, particularly regarding the exact figures for each year. The report could benefit from a more precise analysis of the trends and a clearer explanation of the overall changes in transportation patterns.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly. The use of cohesive devices is effective and contributes to the overall clarity of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some instances where more precise and sophisticated language could be used. The use of synonyms and varied sentence structures could enhance the overall lexical richness of the report.",
+    "grammar": "The report is grammatically accurate and demonstrates a good range of grammatical structures. The use of punctuation and sentence construction is appropriate and contributes to the overall clarity and fluency of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

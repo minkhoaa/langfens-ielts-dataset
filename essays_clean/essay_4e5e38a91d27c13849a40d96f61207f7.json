@@ -1,0 +1,21 @@
+{
+  "id": "9f038e50-af05-4d7c-856b-c5088837c78e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of producing ethanol from biofuel sources. The main stages include harvesting, grinding, cooking, fermentation, distillation, dehydration, and storage.\nThe process begins with the harvesting of raw materials, typically corn or other biomass rich in carbohydrates. These harvested materials are then ground into a fine powder to increase the surface area for the subsequent processes.\nNext, the ground biomass is mixed with water and cooked at high temperatures. This cooking process, known as liquefaction, breaks down the complex carbohydrates into simpler sugars. The cooked mixture is then cooled and transferred to fermentation tanks, where yeast is added. During the fermentation stage, the yeast converts the sugars into ethanol and carbon dioxide, a process that can take several hours to days.\nAfter fermentation, the mixture contains a low concentration of ethanol, which is then subjected to distillation. Distillation separates ethanol from the remaining water and other components, increasing its concentration. However, the distilled ethanol still contains some water, which is removed in the dehydration stage to produce anhydrous ethanol, suitable for use as fuel. Finally, the ethanol is stored in tanks until it is ready for transportation and use as a biofuel.\nIn summary, the ethanol production process involves several key stages that transform raw biomass into ethanol through mechanical, chemical, and biological methods. The efficiency of each stage, particularly fermentation and distillation, is crucial for optimizing the yield and quality of the final product.",
+  "word_count": 238,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the ethanol production process, highlighting all the key stages and their functions. It also makes relevant comparisons between the different stages, demonstrating a good understanding of the information presented in the diagram.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences. The information flows smoothly and effortlessly, making it easy for the reader to follow the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the different stages of the ethanol production process. The language is sophisticated and natural, with no signs of repetition or redundancy.",
+    "grammar": "The report is grammatically accurate and uses a wide range of complex sentence structures. The punctuation is correct and contributes to the clarity and flow of the text."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

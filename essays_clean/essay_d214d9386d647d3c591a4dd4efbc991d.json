@@ -1,0 +1,21 @@
+{
+  "id": "0b741a5a-3393-4897-a1d4-7cf527b1da23",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The following report analyzes data depicted in a line graph and a pie chart showcasing crime statistics in the UK over the past year.\nThe line graph illustrates the connection between age groups and crime rates, ranging from 0 to 90 crimes and ages 0 to 64, peaking at age 20 with over 80 crimes before gradually declining. The pie chart displays the distribution of crime types, with violent crime at 46%, property crime at 23%, drug crime at 22%, and public order crime at 9%.\nIn the pie chart, violent crime is the most prevalent type, accounting for nearly half of all crimes. Property crime and drug crime follow closely behind at around 23% each, with public order crime being the least common at 9%. These findings indicate a concerning prevalence of violent crimes in the UK, underscoring the urgency for proactive measures.\nAnalyzing the line graph reveals that individuals aged 20 exhibit the highest crime rate, exceeding 80 crimes. The graph depicts a steep increase in crime from ages 8 to 16, a significant decrease post-age 20, reaching a low by age 60, and no instances of crime above age 60. Young adults and teenagers are more inclined towards violent, drug, and property crimes, while individuals above 28 tend to engage more in public order offenses. This data underscores the crucial connection between age demographics and prevalent crime types, aiding law enforcement agencies in devising targeted preventive strategies.\nWord Count: 240",
+  "word_count": 243,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared effectively.",
+    "coherence": "The report flows smoothly and logically, with clear connections between ideas.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately, demonstrating a sophisticated command of language.",
+    "grammar": "The report is grammatically flawless, with a wide range of structures used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

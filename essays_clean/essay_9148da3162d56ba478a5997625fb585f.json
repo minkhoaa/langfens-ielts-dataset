@@ -1,0 +1,21 @@
+{
+  "id": "cd7b76a0-3878-4971-abaa-fe48b2cde999",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graph gives detailed information about the process in which sugar is manufactured from sugar cane.\nOverall, it is clear that there are seven steps in the production of sugar, starting with growing sugar cane and ending cooling sugar.It is also worth mentioning that advanced methods are utilized in the process to produced sugar.\nLooking at the details, the process requires manual labor and machine driven jobs. It begins when the sugar cane is grown for about 12 to 18 months. After growing, sugar cane is harvested by special machine or by manual labor. Next, the processed sugar cane is crushed by machine to extract the juice. After that, extraction juice is sent to next step where it is purified by a limestone filter.Then, the purified juice is heated in an evaporator to transform juice into syrup. Being drided and cooled the sugar crystals are separated from syrup with help of a centrifuge. Having been delivered, sugar products are ready to be purchased",
+  "word_count": 163,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and the order of some steps is not accurate.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information difficult to follow.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

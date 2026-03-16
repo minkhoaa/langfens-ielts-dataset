@@ -1,0 +1,21 @@
+{
+  "id": "bafc52b6-8e1f-4ea0-8989-97ad6754e2e1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The provided picture illustrates the cycle of water situated on different positions compared to the surface of the earth.\nOverall, it is evident that there are a total of three main stages in the process shown. Additionally, it is also noticeable that this process is cyclical, initiating from the evaporation of water from the ocean to the running back of water to the ocean eventually.\nLooking at the diagram in more detail, about 80% of vapor water is attributed to the ocean. After the evaporation of the condensed vapor water, the clouds are formed. Water from the precipitation will then become rain or snow. Following that, these water will fall into lakes or runoff down the surface of the earth.\nIn the third stage of the process, the water will flow under the earth, which will become underground water, continuing to go more deeply until reaching the imperious layer. Eventually, these water will flow back to the ocean after the salt water intrusion.",
+  "word_count": 163,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the water cycle and its components. However, there are some inaccuracies and omissions in the report, such as not mentioning all the labeled components in the description.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of ideas, which affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and there is room for improvement in using more precise and varied vocabulary.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings that impact the overall accuracy. More attention to grammar and sentence structure is needed for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

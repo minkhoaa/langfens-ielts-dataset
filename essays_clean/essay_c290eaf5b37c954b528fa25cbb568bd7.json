@@ -1,0 +1,21 @@
+{
+  "id": "8422dfbe-2fb6-45ba-88a2-4dadc8260268",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4959 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart gives information about average consumption of 5 portions of fruit and vegetables among men women and children in the UK from 2001 to 2008.\nOverall, it is evident that women consistently had the highest fruit and vegetable intake throughout the period while men and children had the same levels of consumption, athough males consumed slightly more than children.\nStarting with women, figures for consumption increased significantly from 2001 to 2004, with a growth of approximately 10℅ each year. However, between 2005 and 2008 level of fruit and vegetable intake remained relatively stable at around 30%, except for a peak in 2006 when it reached about 40%.\nFor males and children, their consumption patterns were quite different in the initial years. In 2001, around 16% of men comsumed 5 portions of fruits and vegetables , whilst about 11% of children did so. However, from 2006 to 2008, both groups experienced a rise in consumption. In 2007, the quantity of youth and males reached about 30% which is the largest share experienced over the period.",
+  "word_count": 176,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data. However, it could be improved by providing more specific details about the changes in consumption for each group.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with the flow of ideas and the use of linking words.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

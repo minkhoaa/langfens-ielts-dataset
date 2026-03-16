@@ -1,0 +1,21 @@
+{
+  "id": "5ef4c1bb-6cea-4538-b615-fcc9e8126893",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9491 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the percentage of hospital admissions in five different European countries between 2004 and 2018.\nIt is clear that the proportion of hospital admissions in Bardley, Adlin and Stanton increased considerately, while the figure for Fortsmith and Oxley experienced a downward trend over the period shown.\nIn 2004, the highest of hospital admissions in Oxley just under 250%, then the quantity of hospital admissions in Bardley and Fortsmith was lower at 200% and approximately 190%, respectively. The smallest of hospital admissions in Adlin and Stanton, with well under 100% and around 90%.\nDuring 14 years, there was a significant rise of 50% in the percentage of hospital admissions in Bardley. In contrast, before declining dramatically around 100%, the proportion of hospital admissions in Oxley fluctuated moderately. Similarly, the figure for hospital admissions in Fortsmith witnessed a slight fall, after a high of well over 200% in 2010, whereas there was a upward trend in the percentages of hospital admissions in Adlin, followed by 200%. Likely, the proportion of hospital admissions in Stanton shown a substantial grow by roughly 160%",
+  "word_count": 182,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data, but it misses some key details and makes some inaccurate statements about the data.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of ideas and the use of transitions.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inaccurate or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors that affect the clarity and accuracy of the message."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ce983cec-9669-4a03-8269-daaabe835d31",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The shown graph illustrates the method by which electricity is generated in a hydroelectric power station. Overall, it can be observed that there are seven steps to be occurred to generate electricity.\nTo begin with, the water of the river reaches the dam which is a high-level reservoir. During the day, the dam is opened and the water is taken, while it is closed at night. Then, while the flow of the water plays a role in generating electricity during the day, it pumps water at night to the high-level reservoir.\nAfter that, in the power station, there are reversible turbines that have two important tasks; they operate as a generator during the day and at night they pump water into the high-level reservoir. The next step is the power lines which are linked to the generator inside the hydroelectric power station leading to the last location, the national grid.",
+  "word_count": 150,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the process of electricity generation in a hydroelectric power station. However, there are some inaccuracies and omissions in the description of the process, and the comparisons between day and night operations are not clearly presented.",
+    "coherence": "The report is generally coherent and the progression of ideas is mostly clear. However, there are some issues with paragraphing and the organization of information, leading to some lack of clarity in the presentation of the process.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetition are present. The report would benefit from a wider range of vocabulary and more precise use of terminology related to the process of electricity generation.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are some errors in sentence construction, tense usage, and word choice, which occasionally hinder communication."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

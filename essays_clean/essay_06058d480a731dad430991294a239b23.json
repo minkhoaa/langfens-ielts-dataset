@@ -1,0 +1,21 @@
+{
+  "id": "427b9f3e-f263-4ae9-9246-be5ef30ac8d4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10579 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph compares the changes among three individual crimes including burglary, car theft and robbery of Manchester city center from the year of 2003 to 2012.\nOverall, it is clearly seen that the line graph reached it’s peak in 2004 in the case of burglary and it is round about 3750 in numbers. In contrast, in the case of robbery it is only 500 in number and it happened in 2014.\nThe graph illustrates a negative trend for burglary from the year of 2004 to 2008 and it diminished significantly. Then after a little rise it remains almost stagnant from 2009 to 2012. In the case of robbery it has a increasing trend from 2003 to 2005 and after that it decreased in 2006. But from 2006 to 2012 there are seen slightly changes in this particular case. Lastly, there is seen a fluctuation trend in car theft. From 2003 to 2006 there is a slight fall but next year it started to surge and again in 2008 it returned to the same number and it is near about 2000. However, from next year it started to rise dramatically and stopped in 2010 and finally it peak in 2012 which is a litter below from 3000 in numbers.",
+  "word_count": 210,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by discussing the changes in burglary, car theft, and robbery in Manchester City center from 2003 to 2012. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "There are some coherence and cohesion issues present in the report. The organization of ideas could be improved for better clarity and flow. Additionally, there are some repetitive phrases that affect the overall coherence.",
+    "lexical": "While there is an attempt to use a range of vocabulary, there are inaccuracies and repetitions that hinder the lexical resource. More precise and varied vocabulary could enhance the quality of the report.",
+    "grammar": "There is a mix of complex and simple sentence structures used, but there are several grammatical errors throughout the report. More attention to grammar and sentence structure is needed for better accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3a7e9b51-9c16-4157-b2e3-37cecfeb1349",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The graph illustrates the sales of bathing suits in Newyork, and how this changed with temperature rise over the first half of 2012.Overall, there was no specific link between the weather and the rate of swimming clothes purchasing, with the latter being higher in the first months.\nAt the beginning of the year when the temperature stood at an average of 30 F, the bathing suit market was making 10 million dollars. This has experienced a steady growth until March with sales of 15 million as the weather started to get warmer. Interestingly, the numbers had jumped in April, nearly doubling the rate of purchase.\nAlthough the temperature kept getting more and more higher as the year progressed, the demand for bathing suits experienced a massive decline at only around 7 million in May. In June, when the temperature was the highest reaching over 65 F, the swimming suit market was disproportionally reaching its lowest value of less than 2 millions.",
+  "word_count": 161,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features are identified, but there are some inaccuracies and omissions in the report. The comparisons between sales and temperatures are not consistently made.",
+    "coherence": "The report lacks overall coherence and cohesion. The ideas are not logically organized, and there are issues with paragraphing.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report.",
+    "grammar": "While a variety of structures are attempted, there are several grammatical errors and awkward constructions present."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

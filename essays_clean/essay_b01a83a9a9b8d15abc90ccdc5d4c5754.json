@@ -1,0 +1,21 @@
+{
+  "id": "bb84b742-6b36-4bb2-afc3-a55119aee48f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8527 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how many women were represented in parliament in five European countries between 2000 and 2012.\nOverall, there was an increase in the proportion of female members of parliament in Germany, Italy, France, the UK and Belgium. In addition, Germany had the highest figures throughout this period, while the UK consistently had the lowest.\nIn Germany, the number of parliamentary members who were female began at approximately 34% in 2000 and gradually went up to around 36% by 2012. Similar changes can be seen in the figure for Italy, which had slightly increased from 26% in 2000 to just under 40% by 2012. There were exactly 25% women in parliament in France, with a subsequent growth to about 29% in 2008 and a final rise to roughly 33% in 2012.\nBelgium started with around 16% female representation in parliament in the first year, followed by a remarkable increase to 24% in the final year. The UK experienced similar changes, with the percentage of female members rising·considerably from nearly 4% in 2000 to 24% in 2012.",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but some details are inaccurate and the comparison between countries is not fully developed.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or precise.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with excellent accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

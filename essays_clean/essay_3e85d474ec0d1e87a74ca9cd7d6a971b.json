@@ -1,0 +1,21 @@
+{
+  "id": "548ca478-bc11-4de1-94f3-5e73caf52fc5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7520 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average time taken by different car manufacturers in producing vehicles at their factories which were located in the US from 1998 to 2005. Overall, it can be clearly seen that all four car fabrications displayed a dropping trend in the number of hours producing vehicles. General Motor hit the highest point at the beginning.\nIn 1998, General Motor reached a peak at 32 hours which was around twice as much as Toyota. In the next 7 years, there was a significant decline in the amount of time from 32 to approximately 22 hours in General Motor. The year 2001 witnessed a remarkable growth with Ford which rose to nearly 32 hours. Afterwards, a dramatic decrease in it was recorded.\nThe amount of time spent on producing Toyota vehicles reached a fluctuation from 1998 to 2002 around 23 hours. Until 2005, it fell to a low of 20 hours. After the decline from 1998 to 1999 in Honda, the amount increased markedly, before falling moderately to 20 hours in 2005.",
+  "word_count": 174,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, but there are some inaccuracies and omissions in the specific data mentioned. For example, there are discrepancies in the hours mentioned for General Motor, Ford, Toyota, and Honda. Additionally, the report should focus more on the trends over the years rather than specific data points.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs, and conclusion. There is a logical progression of ideas, but some sentences could be more concise for better coherence. Additionally, there are minor issues with pronoun reference and word choice that slightly affect cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are instances of inaccuracies and awkward phrasing that hinder the overall lexical resource score. Some terms could be more precisely used to convey the intended meaning effectively.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are noticeable grammatical errors, especially in subject-verb agreement and tense consistency. Punctuation is generally accurate but could be improved for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

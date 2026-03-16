@@ -1,0 +1,21 @@
+{
+  "id": "91c23528-da99-4f14-9c8a-d5f6025e29b1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9910 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the proportion of people going to cinemas in one European country during the seven days of the week from 2003 to 2007.\nIt is clear that there were relatively small fluctuations in people’s preferences of which day to go to the cinema over the examined period. People in this country tended to visit cinemas more on weekends rather than working days.\nIn 2003, Saturday accounted for the highest percentage of movie-goers, amounting 40 percent, whilst Sunday and Friday accounted for 30 percent each. Only 10 percent of people preferred to go to the cinemas on Monday, which is the lowest compared to other days. Between Tuesday and Thursday, the number decreased slightly from 20 to around 12.5 percent.\nFrom 2005 to 2007, the overall proportion of cinema-goers dropped slightly, approximately from 45 to 42.5 percent on Saturdays and around 34 to 32.5 percent on Sundays respectively. While the number of people visiting the cinemas on Friday remained the same during all three years, the percentage fluctuated a bit from about 14 percent on Monday to 9 percent on Thursday, in 2005. Regarding the year of 2007, the number also witnessed small changes from around 12 to 14 percent between these days",
+  "word_count": 204,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the bar chart, describing the trends over the years and days of the week. However, there are some inaccuracies and omissions in the specific data values mentioned.",
+    "coherence": "The report is well-organized with a clear structure and logical progression of ideas. There is good use of cohesive devices to connect sentences and paragraphs. Some minor coherence issues arise from inaccuracies in data representation.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words and phrases. However, there are inaccuracies in the use of specific terms related to data values and trends.",
+    "grammar": "There is a variety of sentence structures used throughout the report. However, there are some grammatical errors and inaccuracies in sentence construction that affect the overall clarity and precision of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

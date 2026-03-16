@@ -1,0 +1,21 @@
+{
+  "id": "e6f85479-0cdc-4f6b-9af5-85a1e215390c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5705 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table gives information about the proportions of the people aged 65 and more in the years 1988 and 2000 in addition to a prediction for the year 2030. the three represented country are Canada, Germany and UK.\nOverall, the proportion of the elderly was increasing in a different rates over the three country which, according to the forecast, will continue to increase.\nIn 1988, the proportion of old people in the Canada and Germany was 16.32% and 20.45% to increase by almost 5% in 2000. In the other hand , The elderly’s percentage in the UK was 14.23 in 1988 and stood under 15% in 2000.\nBy 2030, the forecast indicated that the proportion of old people in Canada and Germany will increase by over 5% in both countries to reach respectively 26.35% and 30.42% . Similarly, it is expected that this percentage will rise in the UK to hit 20.62%",
+  "word_count": 152,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes a few inaccuracies. It would be helpful to include more specific information about the changes in each country, such as the exact percentage increase or decrease. The report also makes a minor error in the predicted percentage for the UK in 2030.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by grammatical errors and awkward phrasing. The use of commas and conjunctions could be improved to create smoother transitions between sentences and paragraphs.",
+    "lexical": "The report uses a range of vocabulary, but some words are not used accurately or appropriately. The report could benefit from more precise and varied language to express the information more effectively.",
+    "grammar": "The report contains several grammatical errors, including incorrect verb tenses, subject-verb agreement issues, and misuse of articles. These errors affect the clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "92772499-0d14-4da7-ac31-7007dc049966",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the procedure for manufacturing sugar from sugar cane. Overall, there are seven steps carried out in the process: growing, harvesting, crushing, purifying juice, evaporating, centrifuging, and, lastly, drying and cooling.\nFirstly, the sugar cane is grown for 12 to 18 months when this period ends, the crops of the sugar cane are harvested and collected for further processing. In the next step, the harvested sugar canes are passed through a crushing machine that generates sugar cane juice.\nFurthermore, the sugar cane juice is purified, particularly using a limestone filter. The filtered juice is transferred to the evaporator, where, with the help of heat, the juice transforms into syrup. The syrup is passed to a centrifuge, which separates the sugar crystals from the syrup. In the last step of sugar preparation, the sugar crystals formed in the previous stage are stored for drying and cooling, resulting in usable sugar.",
+  "word_count": 151,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the manufacturing process for making sugar from sugar cane. However, the report mentions seven steps instead of the six steps shown in the diagram. It would have been better to stick to the information provided in the visual.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, making it easy to follow. Paragraphing is appropriately used to separate different stages of the process.",
+    "lexical": "There is a good range of vocabulary used throughout the report. The student demonstrates a precise choice of words and conveys the information effectively. Some minor improvements could be made to enhance the sophistication of the language used.",
+    "grammar": "A wide range of grammatical structures is employed with accuracy. The report is mostly free from grammatical errors, and punctuation is correctly used. To enhance the score, more complex structures could be incorporated."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dafd3d01-8981-4d3e-8279-686cc1a481a7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram illustrates the process in which a biofuel named ethanol is produced\nOverall, it is apparently that the manufacture of ethanol involves three essential stages including the pre-processing step, then the processing stage and finally the usage of ethanol.\nTo start with, plants and trees require energy to grow, which they obtain from sunlight and carbon dioxide. After these crops are harvested, they are moved to the pre-processing phase where cellulose is extracted. This chemical is used in the main processing stage to produce sugars that we usually eat. Once microbes are added to that sugars, it becomes ethanol for further use.\nThe cycle continues with ethanol becomes fuel which is used by three different means of transprort including private vehicles, lorries and planes. Although they serve various purposes, they are all emit carbon dioxide into the environment. This CO2 is then absorded by plants and trees, restarting the process.",
+  "word_count": 152,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing, and it doesn't compare the different uses of ethanol in terms of their carbon emissions.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. The use of 'it is apparently that' is awkward and unnecessary. The final paragraph is also a bit disjointed.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language. For example, 'sugars that we usually eat' is not accurate. The report could also benefit from more specific vocabulary related to the process, such as 'fermentation' and 'biomass'.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. There are issues with subject-verb agreement, tense consistency, and article usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

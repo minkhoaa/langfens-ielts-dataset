@@ -1,0 +1,21 @@
+{
+  "id": "c982672d-636f-4b2f-b1dd-79ce3833cbef",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8694 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the annual GDP growth of three nations from 2007 to 2010.\nOverall, the GDP of Tunisia was at the top in the starting period but in the ending period, Japan’s GDP made a significant place in all three countries. The GDP rate of each country changed every year and made a specific growth, Ecuador was the only exception.\nIn 2007, Tunisia’s GDP was higher than the other two countries, such as more than 6%. This number decreased by 33% in the next year while Japan’s GDP grew by 200% compared to last year. In the next two years, in 2009 and 2010, the GDP growth of Tunisia decreased by 25% and was stable at 3% in both years.\nThe GDP growth of Ecuador fluctuated in all four years, 5% was the top growth of that country in 2008 and the least was more than 1% in 2009. The GDP of Japan made significant growth each year, starting from 2% in 2007 and at the end of the period, it was 6.5%",
+  "word_count": 175,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but some details are inaccurate or missing. The report could be improved by providing more specific data points and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and logically connected.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

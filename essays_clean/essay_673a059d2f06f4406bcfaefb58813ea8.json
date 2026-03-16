@@ -1,0 +1,21 @@
+{
+  "id": "7ee1a836-87d3-4dc6-ac65-7b4da8fe3753",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8682 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates the annual GDP growth rates for Tunisia, Japan, and Ecuador between 2007 and 2010.\nOverall, Japan experienced a steady increase in GDP over the three years, while Tunisia saw a significant decline. Ecuador, in contrast, exhibited fluctuating growth rates during this period.\nIn 2007, Tunisia had the highest GDP growth rate at 6%, surpassing both Japan (2%) and Ecuador (3.2%). However, in 2008, Tunisia’s growth rate decreased slightly by 2%, while Japan and Ecuador saw moderate improvements to 4.2% and 4.9%, respectively.\nBy 2009, Japan’s GDP growth rate surged by over 5%, reaching 5.5%, while Tunisia’s growth fell further to around 3%. Ecuador’s growth rate also experienced a significant drop to 1.2%.\nIn 2010, Japan’s GDP reached its peak at 6.5%, the highest among the three countries. Meanwhile, Tunisia’s GDP continued to decline, and Ecuador’s growth showed a modest recovery but remained relatively low compared to earlier years.",
+  "word_count": 153,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by summarizing the main features and making relevant comparisons. While the overview is good, some minor inaccuracies in data interpretation could be improved for a higher score.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. The transitions between paragraphs could be slightly more refined.",
+    "lexical": "The report uses a range of appropriate vocabulary. More precise and sophisticated vocabulary choices could enhance the overall impact. The language is generally clear and accurate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

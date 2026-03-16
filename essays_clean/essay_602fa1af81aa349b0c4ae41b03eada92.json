@@ -1,0 +1,21 @@
+{
+  "id": "84134b70-2901-4c58-99ac-a70699964e3d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11671 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the Australian export volume to four countries, namely Japan, the US, China, and India, between 1990 and 2012.\nOverall, there were increases in the export proportions to China and India over the period, while the opposite was true for those to Japan and the US. Additionally, China experienced the most significant growth, becoming the largest importer at the end of the period, while Japan was the largest importer for most of the given timeframe.\nRegarding India and China, in 1990, among the four destinations, these two countries were the smallest exporters of Australia, with negligible figures of 1% and 2%, respectively. Thereafter, China’s importance rose over the period, as the export rate to this country had grown steadily to 5% by 2000, before quintupling to just under 30% over the next 12 years. Likewise, India’s share experienced similar changes, albeit to a much lesser extent, stabilizing at around 1% until 2000, followed by a steady incline to peak at approximately 7% in 2009 before ending the period with a marginal fall of 2%.\nConcerning the remaining countries, initially, Japan was the leading destination shown for Australian goods, with more than a quarter of total exports going there, twice the figure for the US, at 11%. In the following years, while the share of exports to Japan fell to 17% and remained relatively unchanged at this level towards the end of the period, that of the US fluctuated wildly, bottoming out at 5% in 2010 before recovering slightly to 7% in the final year.",
+  "word_count": 257,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the main features of the line graph, highlighting the trends in Australian exports to the four countries over the period. However, there are some inaccuracies and omissions in the data presented, such as the percentages of exports to the countries in specific years. The response could benefit from a more accurate representation of the data provided in the description.",
+    "coherence": "The report is well-structured with clear paragraphs discussing the trends in Australian exports to each country. The information is logically organized, and there is good use of cohesive devices to connect ideas. However, there are some minor issues with coherence and cohesion, such as the inaccurate representation of specific data points and the lack of direct comparisons between the countries in some instances.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to describing trends and percentages in the line graph. There is a good variety of vocabulary used accurately, enhancing the overall quality of the report. However, there is room for improvement in using more precise and specific vocabulary related to economic terms and data analysis.",
+    "grammar": "The report showcases a good range of grammatical structures, including complex sentences and appropriate use of verb tenses. The majority of the sentences are grammatically correct, contributing to the overall clarity of the report. However, there are a few instances of awkward phrasing and minor grammatical errors that could be improved."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

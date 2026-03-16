@@ -1,0 +1,21 @@
+{
+  "id": "f948990e-10c9-45ef-acee-eee2e21221b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #775 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph indicates the average emission of carbon dioxide per person in four European countries from 1967 to 2007.\nOverall, it is evident that the average carbon dioxide emissions per individual in the UK and Sweden experienced a downward trend, while Italy and Portugal showed an upward trend.\nTo compare the UK and Sweden, the emissions of carbon dioxide in the UK were almost 11 metric tonnes in 1967, while Sweden was nearly 9 metric tonnes that year. However, Sweden’s emissions increased marginally by less than two metric tonnes in 1977, subsequently dramatically declining to around 5 metric tonnes in the penultimate year. Meanwhile, average carbon dioxide emissions in the UK slightly decreased from around 11 metric tonnes to nearly 9 metric tonnes between 1967 and 2007.\nIn contrast, in 1967, the average carbon dioxide emission in Italy was almost 4 metric tonnes. However, it gradually surged and reached 8 metric tonnes, stabilizing in the following years. A similar trend was noted in Portugal, which stood at approximately 1 metric tonne in 1967. Portugal’s emissions grew significantly to around 5 metric tonnes in 1997, afterward leveling off in 2007.\n—",
+  "word_count": 191,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the graph, highlighting the trends in each country and making relevant comparisons. All key information is included and presented in a logical and well-organized manner.",
+    "coherence": "The report flows smoothly and logically, with clear transitions between paragraphs and sentences. The use of cohesive devices is sophisticated and contributes to the overall clarity and readability of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the trends and comparisons. The language is sophisticated and natural, with no signs of repetition or redundancy.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and flexibly. The grammar is error-free, and the punctuation is used correctly and effectively to enhance clarity and readability."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

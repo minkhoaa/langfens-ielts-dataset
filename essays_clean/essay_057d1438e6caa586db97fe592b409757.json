@@ -1,0 +1,21 @@
+{
+  "id": "87ba685b-ecc8-4e09-8c9b-8aa73e7c117a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6038 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given charts highlight the range of temperatures as well as the hours of sunrise and sunset in two cities: London and Sydney at the end of December 2018.\nOverall, it is immediately apparent that Sydney had a long daylight period and also high temperatures compared to London at the same time.\nLooking at the data for Sydney, we can observe that the temperatures experienced a modest increase over the three days. The lowest temperatures rose from 17 degrees Celsius to 19 degrees Celsius, while the highest one grew dramatically to 31 degrees Celsius on the final day. Meanwhile, the sun rose and set at almost the same time for three days, roughly at 5:45 and 20:07, respectively.\nOn the other hand, the temperature range in London was much lower, varying between 3 and 5 degrees for the lowest temperature, as well as between 9 and 13 degrees for the highest one. Furthermore, the sunrise and sunset times went up gradually per day, which was nearly one minute slower than the previous day.",
+  "word_count": 173,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the tables, making relevant comparisons between London and Sydney. However, some minor details, such as the exact sunrise and sunset times in London, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the data. However, some transitions between sentences could be smoother, and cohesion could be improved with more linking words and phrases.",
+    "lexical": "The report uses a good range of vocabulary, including some precise and sophisticated words (e.g., 'modest', 'dramatically'). However, there are some minor errors in word choice and collocation, and more nuanced vocabulary could be used to describe the data.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical forms, with only minor errors in punctuation and verb tense consistency. However, some sentences could be more concise and grammatically complex."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

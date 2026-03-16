@@ -1,0 +1,21 @@
+{
+  "id": "c63a508b-6cad-4c45-9aa9-cd717d0a5ac3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10474 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the figure of food consumed per person per week in an European country from 1992 to 2012.\nIt is clear that there was an upward trend in the amount of food consumption per person weekly in an European with the exception of meat. In addition, person ate the most vegetables while cheese was consumed in the smallest quantities in all years.\nIn 1992, the number of vegetables consumed started at 2140 grams compared to 1148 grams of meat, 837 grams of wheat, 532 grams of bean and 113 grams of cheese. The figure of meat consumed rose significantly to 1211 grams in 2002 but later dropped sharply to 1132 grams in 2012. The 2012 witnessed a dramatic increase to 2220 grams in the amount of vegetables consumed.\nThe number of wheat consumed grew considerably to 977 grams in 2012 while the figure of bean consumed rose slowly to 590 grams at the end of the period. The amount of cheese consumption per person increased slightly to 125 grams, followed by a period of stability at 12 grams until 2012.",
+  "word_count": 182,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed and specific in its analysis. For example, it could mention the specific changes in consumption for each food type over the three years.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of repetition and unnecessary phrases could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately. The use of synonyms and more precise language could be enhanced.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The use of correct tenses, articles, and prepositions could be improved."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

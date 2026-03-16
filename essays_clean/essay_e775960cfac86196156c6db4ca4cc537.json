@@ -1,0 +1,21 @@
+{
+  "id": "556837e2-c1cf-43e2-9104-80e99b389bc4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided charts illustrate the distribution of energy usage and greenhouse gas emissions in an average Australian household.\nOverall, heating and water heating account for the majority of energy consumption and greenhouse gas emissions in Australian households, with other appliances also playing a significant role.\nIn terms of energy use, heating emerges as the largest contributor at 42%, followed by water heating at 30%. Other appliances and refrigeration constitute 15% and 7% of energy consumption, respectively. Lighting and cooling have relatively smaller shares at 4% and 2% each. This indicates a heavy reliance on heating systems and water heaters in Australian households, highlighting the importance of energy-efficient solutions in these areas.\nMoving on to greenhouse gas emissions, water heating leads the way, responsible for 32% of emissions. Other appliances follow closely behind at 28%, while heating and refrigeration contribute 15% and 14% to the total emissions, respectively. Lighting and cooling are responsible for 8% and 3% of greenhouse gas emissions. The data underscores the significant environmental impact of water heating and other household appliances, necessitating a focus on reducing emissions from these sources through sustainable practices and technologie",
+  "word_count": 188,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the charts. However, there are minor omissions in the data comparison between the two charts.",
+    "coherence": "The report is well-organized and coherent, with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively, but there are a few instances where smoother transitions could enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the charts and their implications. The report demonstrates a sophisticated control of lexical features, but some repetition of phrases could be avoided for a higher score.",
+    "grammar": "A wide range of grammatical structures is used with overall accuracy. The report is mostly free from grammatical errors, but minor improvements in sentence structures could lead to a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bc57f3bc-401a-4967-b509-7b7c77c053d9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8871 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph depicts the weekly needs of fish and the other three types of meats which consist of lamb, beef and chicken in Europe from 1979 to 2004.\nOverall, it can be seen that while the consumption of chicken rose considerably, the other types of meat experienced a decline in consumption.\nTo begin, in 1979, the consumption of chicken stood at 150g/person/week. After it fluctuated in four years, chicken consumption experienced a significant rise by 60g/person/week from 1984 to 1994. Finally, a slight rise happened/took place whereby a person consumed 220g of chicken in a week in 2004.\nOn the other hand, consumption of three types of meat experienced different degrees of decline. Beef consumption dropped from 210g/person/week in 1979 to 180g/person/week in a year. After rising slightly, the consumption remained unchanged in the next four years, before it took a dive to 110g/person/week in 2004. Another decline happened in the consumption of lamb in 1979 which was recorded at 150g/person/week . This number went down with a slight fluctuation throughout the period, before reaching 60 g/person/week. Finally, the consumption of fish indicated a slight fall from 60 g/person/week to 50 g/person/week within the period.",
+  "word_count": 196,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the graph, highlighting the changes in consumption of different types of meat over the specified period. However, there are some inaccuracies and omissions in the data presented, such as incorrect values and missing details.",
+    "coherence": "The report is mostly coherent and easy to follow. There is a logical progression of ideas, but there are some issues with cohesion, such as inconsistent referencing to the data points and some awkward phrasing.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some inaccuracies and repetitions in word choice. More precise and varied vocabulary could enhance the overall quality of the report.",
+    "grammar": "There is a variety of sentence structures used throughout the report, but there are some grammatical errors and awkward phrasings that affect the overall clarity and accuracy of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

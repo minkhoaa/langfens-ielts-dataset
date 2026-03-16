@@ -1,0 +1,21 @@
+{
+  "id": "6d7238bb-7569-49ea-9148-65b5ea4a7c99",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram above illustrates and compares two sets of tunnels in two Australian cities based on construction time, cost, depth, and materials used. Looking at the diagram, it can be seen that the lower tunnel is deeper, more expensive, and was built faster than the upper tunnel. In addition, the lower tunnel is built from rock and clay while the upper tunnel is made from sand only. Although the length of the tunnels is not mentioned, but the diagrams suggest a difference in scale.\nFirstly, in terms of the comparison between construction time and construction costs, the construction of the first tunnel began in 1986 and was completed in 1998, a total of 12 years of construction at a cost of $555 million. On the contrary, the second tunnel took just four years to complete (from 2002 to 2006) at a total cost of $1.1 billion USD. So, although the second tunnel was built faster, it cost twice as much as the first tunnel. Secondly, in terms of depth and materials used, the First Tunnel is 1.5 meters underground and is made of sand. The Second Tunnel is 2.5 meters underground and is made of rock and clay. Therefore, the Second Tunnel was built deeper and with more durable materials. Finally, in terms of structure and scale, both tunnels have 2 lanes running in both directions and the diagram shows that the second tunnel has a larger traffic volume, reflecting better service capacity.\nIn conclusion, the second tunnel is more modern with higher cost but shorter construction time, while the depth and construction materials are different, suggesting that the second tunnel may be more durable. In addition, the traffic volume in the second tunnel appears to be higher.",
+  "word_count": 288,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor inaccuracies are present but do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas is excellent, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor lexical inaccuracies are present but do not significantly impact the overall quality.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While the report displays a good range of grammatical structures, minor errors are present. These errors are not frequent enough to significantly lower the score, but improvement in accuracy is recommended."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

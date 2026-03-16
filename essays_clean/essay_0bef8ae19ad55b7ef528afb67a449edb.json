@@ -1,0 +1,21 @@
+{
+  "id": "40189e33-f53e-4a65-9d7c-a9adb9e5b3b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1100 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph depicts the percentage of the UK population aged over 4 who engaged with television and radio at different times from October to December 1992.\nOverall, television viewing was most common in the evening, whereas radio listening was more common in the morning.\nIn the morning, radio listening experienced a significant rise starting from 6:00 AM, peaking at around 8:00 AM with approximately 25% of the population tuning in. Following this peak, the proportion of radio listeners gradually declined, reaching its lowest level near 6:00 PM before experiencing a slight increase later in the evening.\nConversely, television viewers remained low in the morning, below 10% until about noon. Views increased progressively throughout the afternoon, peaking at nearly 50% around 8:00 PM. After 8:00 PM, television viewership fell sharply, continuing to drop after 10:00 PM and into the early hours of the following day.\nIn summary, television was predominantly watched in the evening, especially during peak hours, while radio was predominantly listened to in the morning. These observations highlight distinct patterns in media consumption throughout the day.",
+  "word_count": 177,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately identified and compared.",
+    "coherence": "The report is very well-structured and easy to follow. The information is presented logically and coherently.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

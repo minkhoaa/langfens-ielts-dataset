@@ -1,0 +1,21 @@
+{
+  "id": "49712a54-8bdf-4c1c-8378-38cea048cd88",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The charts compare the rates of marriages and divorces from 1970 to 2000, as well as the marital status among grown-ups in 1970 and 2000. Both surveys were conducted in the USA.\nOverall, marriages were more prevalent than divorces despite their downward tendency over the course of time. Meanwhile, a rising number of people appeared to be reluctant towards getting married.\nIn 1970, there were 2.5 million couples deciding to tie the knot, which gradually dropped by 1.5 million until 2000. In contrast, the figure of divorced couples started at 1 million. After a mild increase in 1980, it returned to the initial number during the final year, which was half of the marriage rate.\nAt the same time, seven out of ten adults were married in 1970, outnumbering bachelors by nearly 7 times. However, the year 2000 witnessed a decline of 10% in married inhabitants, whereas one-fifth of American adults preferred staying single. The figure for other modes of status, including those who lost or split up with their partners, remained below 10% in both examined years.",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more detailed in its analysis of the trends.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and transitions.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise and sophisticated in its language choices.",
+    "grammar": "The report demonstrates good grammatical control, with only minor errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

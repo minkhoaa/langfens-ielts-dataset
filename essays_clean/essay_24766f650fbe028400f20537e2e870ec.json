@@ -1,0 +1,21 @@
+{
+  "id": "e674fdae-7199-4d3d-bfed-b495ec6f7c21",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8947 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph delineates the proportion of wheat exports among three various places (Australia, Canada and European Community) over a 5 year time span between 1985 and 1990, measured in millions of tons.\nOverall, what stands out from the graph is that there are both upward and downward trends which demonstrate the wheat exports in Canada and European Community witnessed an increase, whilst the reverse was true for Australia.\nLooking at the details, in initial year of the graph, Canada exported just under 20 million tons of wheat, after which it soared and reached its apex of 25 million tons in 1998. Consequently, the figure showed a fluctuant trend until the end of the time given, standing at just under the 20 million tones. Likewise, the trend for European Community’s wheat exports experienced a gradual decrease to just under 15 million tons in 1986, before it increased negligibly to 15 million tons in a 2-year period. It is noteworthy that the figure then hit its peak of approximately 20 million tones and become the highest proportion among featured countries.\nBy contrast, despite increasing slightly to about 15 million tons, the wheat exports in Australia decreased steadily and reached its trough of approximately 10 million tones in 1990.",
+  "word_count": 207,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the wheat exports of Australia, Canada, and the European Community from 1985 to 1990. However, there are some inaccuracies in the data mentioned, such as the year 1998 instead of 1990 for Canada's peak exports. Additionally, the report could have provided a more concise overview of the trends observed.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of awkward phrasing and repetition that slightly affect the overall flow of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of terms to describe the trends in wheat exports. Some phrases could be more precise, and there are a few errors in word choice and collocations.",
+    "grammar": "There is a wide range of grammatical structures used in the report, showcasing flexibility and control. However, there are some errors in verb tense consistency and preposition usage that slightly impact the accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

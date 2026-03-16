@@ -1,0 +1,21 @@
+{
+  "id": "4e92d83d-8478-44f5-b55a-57ad56bb6724",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagrams illustrate the process by which geothermal energy is harnessed to generate electricity.\nOverall, the process consists of five distinct stages where in cold water is transformed into steam, ultimately yielding electrical energy for use.\nInitially, cold water is introduced into the system via an injection well, descending to a depth of 4.5 kilometers where it reaches the geothermal zone, characterized by hot rocks that elevate the water’s temperature. Upon absorption of heat, the water transitions into a heated state and is subsequently pumped up through the production well. In this stage, the now heated water transforms into steam, which is a critical component in the electricity generation process.\nThe steam generated from the heated water then powers a turbine, effectively converting thermal energy into mechanical energy. This turbine is connected to a generator, which is responsible for producing electricity. Following this, the steam is cooled in a condenser, reverting back to cold water, which is then reinjected into the geothermal reservoir, thereby completing the cycle and ensuring the sustainability of the geothermal energy production process.",
+  "word_count": 177,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the process are clearly described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately.",
+    "grammar": "The grammar is impeccable. A wide range of structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

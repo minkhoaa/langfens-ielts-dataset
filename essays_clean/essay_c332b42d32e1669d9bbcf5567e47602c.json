@@ -1,0 +1,21 @@
+{
+  "id": "d31ce73d-81fe-4131-9b43-dbb4174c7daf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "A glance at the graph provides information about the production process of instant noodles in a manufacturing factory. Overall, it can be clearly seen that there are 8 distinct stages that lead to turning flour into noodles, such as keeping flour in silos, mixing, making dough sheets, dough strips and noodle discs, cooking and drying, adding vegetables and spices, packaging in cups, and labelling and sealing.\nMoving on to the details, the very first stage is keeping flour as the main raw material in silos. The next stage is transporting flour to mixers in order to combine with water and oil, followed by being rolled with roller machines to make dough sheets. After which, dough strips are made, and subsequently, turned into noodle discs.\nThe immediate next stage is cooking the discs with oil and then drying them in order to make them ready to get packaged in cups. Later, Vegetables such as carrots and beans, and different spices are added to the process to flavor the product. As the final stages, all cups containing instant noodles are labeled with necessary information about cooking introduction or the nutrition, and finally, the product is sealed and get ready to dispatch.",
+  "word_count": 199,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the main features of the manufacturing process of instant noodles as shown in the diagram. The key stages are accurately identified and described, with relevant comparisons made where necessary. However, there could have been a more explicit comparison between the stages or more emphasis on the comparisons to enhance the response further.",
+    "coherence": "The report is well-structured with clear paragraphing that effectively organizes the information. The progression of ideas is logical and easy to follow. Cohesive devices are used appropriately to connect sentences and ideas. However, some minor improvements could be made to enhance the overall coherence and cohesion, such as more varied transition signals.",
+    "lexical": "There is a wide range of vocabulary used accurately throughout the report. The language is precise and effectively conveys the information. Some sophisticated vocabulary is employed, enhancing the overall lexical resource. To improve further, more varied and nuanced vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used accurately in the report. The sentences are mostly error-free, demonstrating a good command of grammar and punctuation. To enhance grammatical range and accuracy, more complex structures could be included."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

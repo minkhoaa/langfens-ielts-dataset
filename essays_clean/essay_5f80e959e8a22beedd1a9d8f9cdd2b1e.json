@@ -1,0 +1,21 @@
+{
+  "id": "6b6aa809-2d8e-4fff-98f0-3eaedec478cb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how to make sugar from sugar cane. Overall, it can be clearly seen that the production process is categorized into seven distinct stages, which show the whole manufacturing procedure. It begins with growing sugar cane and ends with the drying and cooling stage.\nTo begin with, sugar canes are grown between 12 and 18 months. After sugar canes are stretched enough, they are harvested with the help of a digger and manpower. Subsequently, they are crushed by using a wheeler to produce juice. After the squeezing procedure, Juice is placed into the purifying stage to clear juice. A limestone filter is used for the purifying stage to separate dirty items from sugar cane juice.\nIn the next stage, purifying juice is heated by using an evaporator. After the water is evaporated, the juice is became syrup. Next, the syrup is placed into a centrifuge to separate sugar crystals from syrup. In the final stage, sugar is dried in the cooling tank to make sugar.",
+  "word_count": 167,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and detailed summary of the main features of the manufacturing process for making sugar from sugar cane. The comparisons are made where relevant, covering all seven stages mentioned in the description. However, there are a few minor inaccuracies and omissions, such as not mentioning the use of a limestone filter in the purifying stage and missing details about the drying and cooling process.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs, and conclusion. The information is presented logically, and there is a good use of cohesive devices to connect ideas within and between sentences. Paragraphing is effectively managed. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The student demonstrates good control of lexical resources and uses a variety of terms related to the sugar-making process. Some minor improvements could be made by using more specific vocabulary related to the manufacturing process.",
+    "grammar": "A wide range of grammatical structures is used with accuracy. The student demonstrates a good command of grammar, punctuation, and sentence structures. However, there are a few instances of awkward phrasing and minor grammatical errors that could be improved for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

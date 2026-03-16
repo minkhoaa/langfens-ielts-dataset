@@ -1,0 +1,21 @@
+{
+  "id": "8de03af2-48c0-40aa-9530-92a5bc4b7e47",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13169 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the visitor numbers to London museums from June to September in 2013.\nOverall, the British Museum was the most popular destination, while the Natural History Museum and Science Museum received fewer visitors. Although the British Museum had a strong decrease, and the Natural History Museum slightly rose, at the end of the period, the British Museum took the lead.\nIn June, the British Museum led in the number of visitors, at about 600,000 visitors, followed by the Natural History Museum and Science Museum, which had figures of about 550,000 and 400,000 visitors, respectively. In July, while the British Museum continued to increase and reached its highest point at nearly 750,000 visitors, the Natural History Museum and Science Museum fell to about 380,000 and 370,000 visitors, respectively.\nFrom July to September, the number of people coming to the British Museum had a strong decline and bottomed out at approximately 500,000 visitors in August. However, the visitor numbers saw a gradual increase again with a number of about 650,000 in September. At the same time, the number of visitors to the Natural History Museum steadily rose to 390,000 people and continued to increase to about 470,000 people at the end of the period. Conversely, the number of people visiting the Science Museum continued to decrease, reaching a low point of about 300,000 people in August before experiencing a gradual rise and reaching its highest point at about 460,000 visitors in September.",
+  "word_count": 243,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features are well-summarized and comparisons are made. Minor inaccuracies in data points do not detract from the overall quality.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is clear and well-structured. Paragraphing is effective in guiding the reader through the data.",
+    "lexical": "A good range of vocabulary is used, although some words could be more precise or sophisticated. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

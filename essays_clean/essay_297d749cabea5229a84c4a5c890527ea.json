@@ -1,0 +1,21 @@
+{
+  "id": "4f70e14b-b5c4-489a-abd6-2ab1822b8f09",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts depict the proportion of population categorized into three different age group in 2000, and future forecast for 2050, in Yemen and Italy.\nOverall, a brief analysis reveals that age group of 15-59 years were the most of the proportion in both country in 2000 and predicted year 2050. 60 plus year age group will increase while 0-14 age group will experienced a downward trend by 2050.\nTo begin with, in Yemen 2000 percentage of 0-14 years age group were about half but the age group predicted to decline by 13% by 2050. Additionally, the age group of 15-59 years and 60 plus estimated to rise just over 45% and 3.5% in 2000 to nearly 60% and 6% in 2050.\nOn the other hand, 0-14 and 15-59 year age group predicted to decries by 3% and 15% by 2050 from 14.3% and 61.6% in 2000 in Italy. Moreover, 60 plus age group forecasted to experience double proportion from just around 25% in 2000 to 43% by 2050.\nIt can be seen in the anticipated year 2050 15-59 years age group will lead most of the proportion in both country while 0-14 years group will experience a least of percentage.",
+  "word_count": 201,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. For example, the report states that the 15-59 age group was the most proportion in both countries in 2000, which is not true according to the data. Additionally, some data is not accurately reported, such as the percentage of 60+ age group in Italy in 2000.",
+    "coherence": "The report is generally easy to follow, but there are some cohesion issues. The transitions between paragraphs are not always smooth, and some sentences are not clearly linked to the previous or next sentence. Additionally, some sentences are a bit hard to understand due to grammatical errors.",
+    "lexical": "The report uses a range of vocabulary, but there are some errors in word choice and collocation. For example, 'experienced a downward trend' is not a common way to express the idea, and 'decries' is not the correct word in this context. Additionally, some sentences are a bit simplistic and lack precision.",
+    "grammar": "The report uses a range of sentence structures, but there are some grammatical errors throughout the report. For example, subject-verb agreement errors, incorrect use of articles, and punctuation errors. Additionally, some sentences are a bit hard to understand due to grammatical errors."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

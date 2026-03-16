@@ -1,0 +1,21 @@
+{
+  "id": "0b13a3eb-1575-4e86-934a-875ab1453a6a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The graph below demonstrates how milk and milk containing goods are manufactured.\nOverall, production of milk products is cyclical process which repeats every day, which includes milking of cows couple times a day and using this milk to produce goods for sale. Process is in 7 stages and main part of it is executed in Dairy.\nFirts of all, cows, after their grazing, are milked by machine several times a day, this milk is stored in refrigeration storage. Product is subsequently taken to Dairy: substance are delivered to this place by special tanker on daily basis. There, milk and milk related products are produced and prepared for pasteurizing and packaging.\nProduced good, such as cheese, cream, butter and milk itself, are sent to packaging machine. At this stage, they are pasteurized and set into packages. Final step is delivering products to markets and shops, where they are ready for sale and consumption.",
+  "word_count": 152,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are identified and summarized, but some key details are missing or inaccurately reported.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure and tense consistency."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

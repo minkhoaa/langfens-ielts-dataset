@@ -1,0 +1,21 @@
+{
+  "id": "e9be40c1-661c-470b-89e1-cdf823d08189",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8794 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate the comparisons on the predicted outputs by six different sectors across the globe between 2040 and 2060. The measurements were made in percentage. Overall, it is evident from the charts that there were slight increase and decrease trend in each sector over the time frame.\nIn detail, Service sector percentage far exceeded those of other five sectors, at 40% of the total chart proportion in 2040. This figure only slightly rose to 41% in the following twenty years. Similarly, Manufacturing sector only experienced a small rise by 2% from 31% in 2040 to 33% in 2060. Followed by Info-Com Tech sector, wihich represented only 15% in 2040, before increasing to 16% in the next twenty years.\nThe remaining sectors, such as Agriculture, Energy, and Materials accounted for 4%, 7%, and 3% respectively in 2040. With the exception of an upward trend by Materials sector at 4% in 2060, there was a drop by 1% for Agriculture and 5% for Energy in the next two decades.\nIt can be understood that over the time frame, Service, Info-Com Tech, and Manufacturing sector remained the major representation of the global outputs. However, other sectors experienced a corresponding fall, although the proportion for Materials sector proved the opposite.",
+  "word_count": 208,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed and specific in its analysis. For example, it could discuss the reasons for the changes in each sector.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The grammar errors also affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

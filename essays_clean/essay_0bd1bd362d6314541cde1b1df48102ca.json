@@ -1,0 +1,21 @@
+{
+  "id": "792d005b-a4a7-4edc-a0e5-1406dee1287f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram gives detailed information about the process by which Sugar is manafactured from Sugar cane .\nOverall, it is clear that there are two main stages in the productio of Sugar, in which the tasks are either Labor-intensive or accomplished with the help of speacial machines. However it is also worth mentioning that the manual jobs accounted for the most of the work in the process.\nLooking at the details, the process begins when Sugar canes are grown within 12 to 18. it is followed by Harvesting them by hand. After the Sugar canes are harvested, it is sent to crush, in order to making juice. Having been crushed, the Juice is sent to Purifying.\nIn the next stage the purified juice sent to evaporator. In this process the product is turned into Syrup. After that followed by Contrifuge. In this phase the Syrup is sorted, in order to seperating the sugar crystals from Syrup. Having been sorted, the sugar crytals is sent to drying and cooling process.",
+  "word_count": 169,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the process of sugar production from sugar cane. However, there are some inaccuracies and omissions in the content, such as missing details about the limestone filter and inaccuracies in the description of the centrifuge process.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some awkward transitions between ideas.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency, article usage, and prepositions. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "91239a26-8a43-487a-b98b-cc67c8fada2a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8504 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the cost of bananas in four distinct nations which are Japan, France, Germany, the USA from 1994 to 2004.\nOverall, it can be seen that Japan had the highest banana price throughout the decade. Also, all other countries experienced fluctuations in prices, except the USA, which saw a steady increase by the end of the period.\nIn 1994, Japan, had the highest banana price at $1.80, Followed closely by France at $1.70. In contrast, Germany and the USA had lower prices, at $1.40 and nearly $1.00 respectively. From 1991 to 1999, Japan saw a slight increase in banana prices, whereas France’s prices remained stable at $1.70. Germany and the USA were increased, and reach approximately $1.50 and $1.20 respectively.\nOver the last decades from 1999 to 2004, the cost of banana from Japan and the United States went up, while the prices in France and Germany decreased. By 2004, the cost of bananas in Japan had reached $2.50 and in France, it was $1.60. Both Germany and the USA had prices of $1.30.",
+  "word_count": 177,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but there are some inaccuracies in the data. The report also misses some key details, such as the peak prices in Germany and the USA.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with the flow of information. The use of paragraphs could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains a few grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

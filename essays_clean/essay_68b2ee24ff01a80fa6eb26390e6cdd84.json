@@ -1,0 +1,21 @@
+{
+  "id": "aa9ebc63-90e2-4fc1-90c5-8c24865de8eb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The given diagram provide information how recycled paper is made through several steps.\nOverall, four stages are required to manufacture and recycle paper: making pulp, filtering, cleaning, and making paper with four main materials such as ink, cleaned, unfiltered and filtered pulp.\nTo begin with, used paper is gathered up in many containers and put on a conveyor to have water and chemical treatment in order to get ready for the next step. When making pulp is done, filtered pulp will be made when unfiltered pulp going through a step call filtering in a specific machine. Moving to the cleaning stage, filtered pulp is cleaned again with water and soup, and air is bumped in in order to remove ink. After ink is removed, pulp is had water and chemicals treatment again before moving to making paper with heated rollers. Finally, cleaned pulp is rolled aroung rollers and recycled paper is made.",
+  "word_count": 152,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the process of making recycled paper, including the four main stages and the materials involved. However, there are some inaccuracies and omissions in the description of the process, such as the use of soap instead of soup, and the lack of mention of the drying stage. Additionally, the comparison of the stages is not clearly presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear introduction and overview of the process. However, there are some issues with paragraphing and the organization of ideas, leading to some repetition and lack of clarity in the presentation of information.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary related to the process of making recycled paper. However, there are some inaccuracies and awkward phrasing, such as 'water and soup' instead of 'water and soap.' Additionally, there is a need for more precise and varied vocabulary to describe the stages and materials involved.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, demonstrating some flexibility and control. However, there are instances of grammatical errors, such as 'soup' instead of 'soap,' and some awkward phrasing that affect the overall accuracy and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

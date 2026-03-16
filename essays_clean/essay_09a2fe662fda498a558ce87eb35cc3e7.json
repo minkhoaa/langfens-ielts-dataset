@@ -1,0 +1,21 @@
+{
+  "id": "23d02c63-2e4e-469e-981d-e1bb59db96f1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10645 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of unemployed young individuals aged 15 to 24 in five different Eurooean nations and the overall unemployment rate.\nFrom an overall perspective, the percentage of jobless of young people among the 15-24 age group was higher than the overall population in all five European countries. Poland had the highest youth unemployment rate, while Denmark had the lowest rates for both youth and overall unemployment.\nAs can be seen, the percentage of unemployment in 15-24 age group was the highest rate among five different European countries, at 38%, while the overall employment was 23% lower than the overall unemployment. Italy ranked the second place with the jobless young individuals rate of 24%, and an overall unemployment rate of 8%. Notably, the propotion of overall unemployment in Hungary stood out at 7%, while the figure for youth unemployment was over two time as much as overall unemployment, at 17%.\nIn contrast, Germany showed a smaller gap between youth and overall unemployment rates, with 14% youth unemployment and 10% overall unemployment. Denmark had the lowest rate among the five countries, with youth unemployment at 7% and overall unemployment at 4%. Additionally, Denmark was the only country where youth unemployment was lower than the European average.",
+  "word_count": 208,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but there are some minor inaccuracies in the data. The report also misses the opportunity to make more detailed comparisons between the countries.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with the flow of information and the use of cohesive devices.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains a few grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

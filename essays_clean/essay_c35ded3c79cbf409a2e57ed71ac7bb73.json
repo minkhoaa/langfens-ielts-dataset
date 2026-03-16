@@ -1,0 +1,21 @@
+{
+  "id": "33b021de-0da6-4b7c-a211-ec504ddd7a3c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The following diagram illustrates the recycling process of plastic bottles.\nOverall, the recycling process is a cyclic process. This process is consists of 9 different parts such as collecting plastic bottle, taking them to the recycle center, shorting, compressing, grinding up, washing, making plastic pellets, heating, producing raw material, converting into new products.\nFirst of all, people throw plastic bottles in recycle bin. After that, those used bottle go to the recycle center where they are kept in two different box by manual process. between those two boxes, one will go for recycling and another will be discarded. After this process is finished, they compress those chosen bottles into blocks. Later, they grind up those blocks into small particles.\nAfter washing them in a water-filled container, they go through a machine which turn them into plastic pellets. Then plastic pellets undergo through a heating process so that it can transform into raw material. At the end of the process, by using raw material, other materials are produced such as cloths, bottles, tiffin box, plastic bag and pen.",
+  "word_count": 177,
+  "band_overall": 5.0,
+  "band_task_response": 4.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the recycling process, but there are several inaccuracies and omissions. The report mentions 9 parts instead of the 8 steps shown in the diagram. Additionally, the description of the process is not entirely accurate, as it includes some irrelevant details and misses key stages such as the production of pellets and the compression into cubes. The comparisons are minimal.",
+    "coherence": "The report is generally coherent and the message is understandable. However, there are some issues with cohesion and paragraphing. The organization of the information could be improved for better clarity and coherence. Additionally, there are some repetitive expressions and the use of linking words could be more varied.",
+    "lexical": "There is a reasonable range of vocabulary used, but there are inaccuracies and some imprecise word choices. The report would benefit from a wider range of vocabulary and more precise use of terminology related to the recycling process. Additionally, there are some awkward expressions and wordy descriptions that could be improved.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including tense inconsistencies, subject-verb agreement issues, and awkward phrasing. Punctuation is generally accurate, but there are some errors in sentence structure and word forms."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

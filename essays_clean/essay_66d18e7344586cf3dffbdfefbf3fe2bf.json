@@ -1,0 +1,21 @@
+{
+  "id": "4e91198e-651c-4707-b3a7-cbae8fd36a6b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6286 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the proportion of British people who give money to charity by age group in 1990 and 2010.\nOverall, among age groups between 18 and 50, there was a decline in charitable giving, while the trend was the opposite for those aged over 51. In 1990, the 36-50 age group had the highest donation rate, whereas the 18-25 age group had the lowest.\nRegarding adult groups aged younger than 50, the rate of money given to charity exhibited higher numbers in older age groups than younger counterparts. However, in this age group, people started giving less money after 20 years. Notably, people aged 36-50 had significantly higher rates than those of others listed in 1990 (around 41%), although the number dropped, this group managed to keep the lead among people younger than 50 by the end of the period. Similarly, the 26-35 and 18-25 age groups almost mirrored that trend, dropping from about 31% to roughly 25% and declining from approximately 18% to only 6%, respectively.\nIn contrast, the age groups from 51-65 and older than 65 showed an opposite trend, climbing from 35% to around 38% and increasing from 30% to almost 35%, respectively.",
+  "word_count": 198,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the data presented in the chart. It effectively identifies the key trends and provides relevant details to support its analysis.",
+    "coherence": "The report is well-structured and logically organized. The paragraphs flow smoothly, and the ideas are presented in a clear and coherent manner.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The language is sophisticated and natural.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are varied and complex, demonstrating a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

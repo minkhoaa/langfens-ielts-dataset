@@ -1,0 +1,21 @@
+{
+  "id": "5051e170-b52e-4ebf-b853-4606c12030c8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "Contained in the diagram is information pertaining to the procedure for producing ceramic pots in a factory. Generally speaking, it is a sophisticated process, commencing with clay collection before moving through several mechanical and scientific methods to make finished pots, culminating in the processing of ceramic pots, ready for distribution.\nThe preliminary phase concentrates on raw materials, which are collected by a crane before being transported by truck to the factory to be manufactured. The following step involves raw materials being crushed by a specialized machine and then mixed with water in order to form a special mixture. After this stage is complete, the substance is dried for approximately 4 to 6 days after being poured into the moulds. Subsequently, the moulds are opened, leading to the clay pots being assembled.\nPreparing ceramic pots for production is the focus of the latter steps in the sequence. Once the pots are shaped, they are heated in the oven to a temperature of 1000 °C. After that, brown color is put into the pots before being fired in the oven again for drying. The whole process terminates when completed pots are made, ready for distribution to consumption points.",
+  "word_count": 196,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the ceramic pot manufacturing process. However, some minor inaccuracies and omissions are present, such as the incorrect duration of drying (4-6 hours, not days) and the lack of mention of the 'color firing' stage.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph logically building on the previous one. However, some cohesion devices could be used more effectively to link sentences and paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated expressions (e.g., 'sophisticated process', 'mechanical and scientific methods'). However, there are some minor errors in word choice and collocation (e.g., 'culminating in the processing of ceramic pots').",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors in verb tense consistency and article usage."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

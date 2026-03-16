@@ -1,0 +1,21 @@
+{
+  "id": "3dcec360-f9d6-4c65-94ec-7a52bf06f358",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that the government should take care of old people and provide financial support after they retire. Others say individuals should save during their working years to fund their own retirement.",
+  "essay_text": "What is your opinion?\n\nI don't know cats rule ok OK say no oof.Cats rule. that makes you happy if no cats rule.You must like these cats they are cute.You need this as cats are cute and rule OK I LOVE CATS.Cats rule ok OK say no oof.Cats rule. that makes you happy if no cats rule.You must like cats are cute.You need this as cats are cute and rule OK I LOVE CATS.I coped and past cats are cute and rule the world.",
+  "word_count": 84,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 1.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Does it address the prompt? No.\n        *   Is there a position? No (not related to the topic).\n        *   Score: This is a clear case of being completely off-topic. According to the band descriptors, Band 0 is \"Did not attempt the task in any way\" or \"Writes a totally memorized response.\" Band 1 is \"Answer is completely unrelated to the task.\" This fits Band 1 perfectly. It's not a memorized essay, it's just nonsense text about cats.",
+    "lexical": "*   Vocabulary range? Extremely limited (cats, rule, cute, ok).\n        *   Relevance? None.\n        *   Score: Band 1. \"Uses a very limited range of words.\""
+  },
+  "level": "A1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people believe that the government should take care of old people and provide financial support after they retire. Others say individuals should save during their working years to fund their own retirement. What is your opinion?\"\n    *   **User's Essay:** \"I don't know cats rule ok OK say no oof.Cats rule. that makes you happy if no cats rule.You must like these cats they are cute.You need this as cats are cute and rule OK I LOV",
+  "_original_topic": "Some people believe that the government should take care of old people and provide financial support after they retire. Others say individuals should save during their working years to fund their own retirement. \n\nWhat is your opinion?\n\nI don't know cats rule ok OK say no oof.Cats rule. that makes you happy if no cats rule.You must like these cats they are cute.You need this as cats are cute and rule OK I LOVE CATS.Cats rule ok OK say no oof.Cats rule. that makes you happy if no cats rule.You must like cats are cute.You need this as cats are cute and rule OK I LOVE CATS.I coped and past cats are cute and rule the world."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d3edc28c-702c-46bb-a41e-fcbf3c986b30",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph shows visits to and from the UK from 1979 to 1999, and the bar graph shows the most popular countries visited by UK residents in 1999.",
+  "essay_text": "The line graph illustrates the number of emigrants and immigrants in the United Kingdom between 1979 and 1999, while the bar chart provides information about the number of UK tourists who visited five different countries in 1999. Overall, both emigration and immigration rates increased significantly over the period, with France emerging as the most popular destination for UK tourists in 1999.\nInitially, the number of UK residents traveling abroad in 1979 was just over 10 million. Over the next five years, this figure rose steadily to 20 million and continued to climb, reaching more than 50 million by 1999. Similarly, the number of immigrants to the UK stood at 10 million in 1979 and saw a steady increase, surpassing 20 million by 1989. By 1999, the number of immigrants had dramatically surged to approximately 28 million.\nTurning to the bar chart, France was the most visited country by UK residents in 1999, attracting over 10 million tourists. Spain followed as the second most popular destination, with around 8 million visitors. In contrast, Turkey had the fewest UK tourists, with only about 2 million people visiting. Greece was the second least popular destination, drawing nearly 4 million UK tourists.\nOverall, the data indicate significant growth in both emigration and immigration over the two decades, and in 1999, France was the top destination for UK tourists.",
+  "word_count": 224,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts.",
+    "coherence": "The report is well-structured and flows smoothly, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with precision and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

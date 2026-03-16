@@ -1,0 +1,21 @@
+{
+  "id": "4d742316-559a-4e81-aa1a-25b2607ba5c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12626 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates how the number of international students varied based on their home country, recorded at an European nation from 2004 to 2008.\nOverall, while most countries showed a positive trend, China was the only country that demonstrated a significant drop in the number of students. Moreover, although China ranked first in beginning, the number of USA students ended being the most by the end of the time period.\nThe data gathered from students of China and USA reported a contrasting trend. The USA’s numbers steadily increased throughout the years, starting at roughly 14,000 students and skyrocketed to nearly 30,000 in the final year, making the USA the country where the most international students came from among the four. Whereas for China, with around 30,000 students starting in 2004, the numbers showed a downward trend, ending with approximately 15,000 in 2008, completely surpassed by the USA’s figure.\nJapan and Russia experienced similar trends, with a slightly higher growth rate observed in Japan’s statistics. In 2004, Japan and Russia were consecutively the 3rd and 4th country on the chart, starting off at around 5,600 and 2,500 students respectively. Through the years, the numbers of Japanese saw steady growth and reached the 10,000 mark in the last year. As for Russian students, they decreased slightly in 2005, 2006 and 2007, but recovered their numbers at roughly 3,000 students in the year 2008.",
+  "word_count": 232,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

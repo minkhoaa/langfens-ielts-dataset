@@ -1,0 +1,21 @@
+{
+  "id": "65d47efb-a19b-417a-bf46-6db874c2d6c8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9103 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares information about how many rubber ducks were exported to the USA, the UK, and UE during the 5-year period.\nLooking from an overall perspective, it is readily apparent that the quantity of export to United Europe and the United Kingdom increased at the end of the given time span, whereas Northern America hit the lowest point.\nInitially, the most number of rubber ducks were sold to the EU at almost 30,000 units in 2013. After a year, there was a slight change. Then, the trend dropped by almost 10,000 units in the year 2015. However, trading to the EU went up 40,000 units significantly in the period of 2017.\nThe figure for the UK, the British purchased fewer ducks around 20,000 in the initial given year. The figure doubled to 40,000 units, similarly with the UE at the end of the year.\nConversely, Americans consumed the least amount of duck at only 10,000 in 2013. It rose to about 15,000 units in 2014 and leveled off by 2018. Finally, the USA population almost stopped buying rubber ducks at around 1,000 in 2017.",
+  "word_count": 186,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the line graph, highlighting the trends in rubber duck exports for the USA, UK, and EU over the 5-year period. However, there are some inaccuracies and omissions in the data presented, such as incorrect figures and years mentioned.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas within and between paragraphs. However, there are some issues with cohesion, such as inconsistent referencing to the countries and some awkward transitions.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some grammatical errors, such as tense inconsistencies and subject-verb agreement issues. More attention to grammatical accuracy would improve the score in this criterion."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

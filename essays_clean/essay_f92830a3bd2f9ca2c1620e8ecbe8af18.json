@@ -1,0 +1,21 @@
+{
+  "id": "b0f4c40d-1c24-4f24-9531-2b968799c52a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9497 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph below provides information on the weekly admissions for five different hospitals located in Europe between 2004 and 2018.\nOverall, Bardley has the highest weekly admissions, while Stanton has the lowest, and Adlin, Oxley and Fortsmith fluctuating in the middle.\nStarting in 2004, Bardley had 200 admissions per week and this number increased, followed by a dip, hitting a high of approximately 260 admissions a week in 2018. In contrast, despite following roughly the same trend as Bardley, Stanton still has the lowest number of admissions overall. Stanton reached its peak of 160 admissions in the year 2018.\nMeanwhile, Oxley was the only hospital to see a decline in admission, and it decreased significantly over the years. Oxley started with a brief dip followed by a more significant decline, eventually hitting the low of 120 admissions each week. On the other hand, Adlin experienced the largest growth amongst the other hospitals. Adlin had the second lowest weekly admissions in 2004,but later experienced a gradual increase, and became the hospital with the second highest admission in 2018.\nUnlike the above, Fortsmith went through several small fluctuations between the time period, but consistently remained third place in weekly admissions.",
+  "word_count": 199,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not accurately describe the trends for all hospitals.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is accurate and the sentences are well-constructed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "75b4f4e5-1270-42c5-80b5-086ceec44137",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram provides a visual representation of the plastic bottle recycling process.\nThe recycling process involves nine steps, from depositing plastic bottles in specific bins to transforming them into various end consumer products.\nInitially, individuals place plastic bottles into designated recycling bins. Subsequently, these bottles are collected and transported to recycling centers where materials are sorted to isolate the recyclable plastic bottles. The selected bottles are then compressed into large blocks before being crushed into smaller pieces, which are washed and transformed into plastic pellets. These pellets are subjected to heat to form raw materials for manufacturing a range of plastic-based consumer goods. Finally, the raw materials are refined and processed to create products like t-shirts, pens, plastic bottles, and containers.\nAfter use, the end products are placed back in designated bins to continue the recycling cycle. This comprehensive process ensures that plastic items are consistently recycled, contributing to a sustainable and environmentally friendly approach to waste management.",
+  "word_count": 158,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the recycling process are well-summarized, covering the steps from depositing bottles to manufacturing end products. Relevant comparisons are made where necessary. The response is detailed and addresses the key points effectively.",
+    "coherence": "The report is logically organized with clear progression of ideas. Cohesive devices are used effectively to connect sentences and paragraphs. The information is presented in a coherent manner, making it easy to follow.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the recycling process. The language is precise and demonstrates a good command of lexical resources. Some sophisticated vocabulary is employed to convey the information effectively.",
+    "grammar": "There is a variety of sentence structures used appropriately throughout the report. Grammar and punctuation are mostly accurate, contributing to the overall clarity of the response. Minor errors do not hinder understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c828177c-9f76-4ace-ab86-bb32704163fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2125 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares the number of international travelers from 5 regions from 1990 to 2005.\nOverall, the total number of people going for international travel increased during the given period, with Europe being the most prevalent destination. Additionally, the figure for America fluctuated over these years.\nIt can be seen clearly from the table that between 1990 and 2005, the total number of international travelers experienced an upward trend from 448.9 to 693.7. The same picture can be seen in the case of Africa. Despite starting at 18.2, this figure increased slightly to 28.7 in the final year. In America, the number of individuals going for international travel climbed significantly and reached a peak of 118.2 in 2000, but after 5 years, this number saw a decline to 113.2.\nMeanwhile, Europe is the most attractive destination with 280.2 people visiting in 1990. During the remaining years of the period in question, this figure increased gradually and ended at above 400 in the final year. Likewise, the figures for Asia and the Pacific, and the Middle East witnessed a rise from around 60 and 10 in 1990 to 135.8 and 15.8 in 2005, respectively.",
+  "word_count": 193,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive overview of the data, accurately describing the overall trend and key changes in each region.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures, making the writing clear and fluent."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

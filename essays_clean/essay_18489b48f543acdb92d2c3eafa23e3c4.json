@@ -1,0 +1,21 @@
+{
+  "id": "31f3a8b9-daf5-48fc-84bd-d9ffadf96149",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5782 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of books read by male and female visitors at Burnaby Public Library between 2011 and 2014, expressed in thousands of books.\nOverall, there were significant differences in the number of books read by both genders throughout the period. The proportion of books read by female readers expressed a steadily downward pattern. It rose slightly from 5,000 in 2011 to 8,000 in 2012, reaching a peak of 10,000 books in 2013. However, it dropped significantly to its figure in 2012, at 8,000.\nIn comparison, the figure for boos read by male readers depicted a dramatic upward trend. It started lower than that of women, at 3,000 books in 2011, growing slowly to 4,000 in 2012, and then increased quickly to match the number read by women at 10,000 in 2013. It peaked at 14,000 books in 2014, the highest number recorded.\nIt can be understood that there was a contrasting trend between men and women over the 4-year period, with women’s interests in books peaking in 2013, and then declining, while men showed a steadily increasing enthusiasm for reading, culminating in 2014.",
+  "word_count": 187,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the numbers. The report also misses some key details about the trends.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not quite accurate or precise.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

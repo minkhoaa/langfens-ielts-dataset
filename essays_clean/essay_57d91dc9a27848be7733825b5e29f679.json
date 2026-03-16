@@ -1,0 +1,21 @@
+{
+  "id": "c8e71f23-9a24-4bbb-9fcd-47efa076c645",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #790 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of emissions of carbon dioxide in four countries from 1967 to 2007.\nOverall, Italy and Portugal had upward trend all over the period. In UK and Sweden there was a downward trend. Despite of the high initial rates of Sweden, by the end of the period, it equaled to rates of Portugal.\nIn 1967 the number of emissions of carbon dioxide in Italy stood at just over 4 tonnes while in the same year Portugal rates were about over 1 tonnes per person. Both countries rates gradually rose until 1997 exceeding their initial numbers up to over 2 times, then remained steady last years.\nHighest rates were in UK at about just over 10 tonnes per person. Although over the 4 decades this country experienced decreasing of emission rates, in 2007 it remained a country with high pollution.\nSweden started at about just over 8 tonnes in 1967 and experienced significant rise up to 10 tonnes in first decade. From 1987 to 2007 Sweden saw sharply decreasing of rates of carbon dioxide emissions.",
+  "word_count": 179,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph, but there are some inaccuracies and omissions. The trends and specific data for each country are not consistently and accurately described. The overall trends are mentioned, but the specific details are not fully addressed.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of the report is somewhat unclear, and there are some abrupt shifts between discussing different countries. Additionally, there are some inaccuracies in the use of cohesive devices, which affects the overall flow of the report.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices throughout. There are also some repetitive expressions and a lack of variety in vocabulary, which limits the sophistication of the language used.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are numerous grammatical errors and awkward phrasing. There are issues with subject-verb agreement, tense consistency, and word form. Punctuation is also inconsistently used."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

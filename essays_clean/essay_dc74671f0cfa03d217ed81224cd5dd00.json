@@ -1,0 +1,21 @@
+{
+  "id": "c6180eb8-e310-4126-b069-65e4f18f36b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The diagram illustrates the process of manufacturing instant noodles.\nIn general, it is obvious from the picture that the manufacturing noodles process consists of 8 stages, which begins with delivering the flour to a factory and ends with labelling and sealing the noodles before selling them.\nIn the first step, flour stored in silos is brought to the mixer where it is incorporated into water and oil. Then, the mixture and make it into dough sheets and finally, these sheets are converted dough stips.\nNext, the dough strips are shaped into noodle discs and go through a cooking and drying phase. In this stage, the spaghetti are cooked with oil and then dried. These dried noodles are now ready to be put into cups where vegetables and spices have been already added. At the final stage, the cups are labelled and sealed. After that, they are ready to be sold.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of manufacturing instant noodles. However, there are some inaccuracies and omissions in the report, such as not mentioning all the stages shown in the diagram.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some ideas could be more logically linked.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary related to the manufacturing process could be utilized.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More complex structures could be used with greater accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

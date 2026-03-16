@@ -1,0 +1,21 @@
+{
+  "id": "8581fa7e-1587-48ff-a2b8-8694fddd5176",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The pie charts show the amount of revenue and expenditures in 2016 for a children’s charity in the USA. Calibration of data is done in percentage.\nOverall, the total amount of income was just enough to cover the expenditures. Moreover, donated food made the highest share of total income while the maximum money was spent on program service.\nTo begin with, donated food provided the most of the revenue for the charity, at 86%. Similarly, with regard to expenditures, program services, were calculated for nearly all of the outgoings, at 95.8%. The other categories were much smaller. Community contributions were the second largest revenue source, bringing in 10.4% of overall income, and this was followed by program revenue, at 2.2%. on the other hand, investment income, government grants, and other income were very small sources of revenue, accounting for only 0.8% combined.\nThere were only two other expenditure items, fundraising and management, and general, with a slight difference accounting for 2.6% and 1.6% respectively.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the pie charts, discussing the revenue sources and expenditures. However, there is a minor omission of the total amounts mentioned in the description. Additionally, the overview could be more specific by mentioning the actual total amounts of income and expenditures.",
+    "coherence": "The report is generally well-organized and coherent. There is a good use of paragraphing, and the information is presented in a logical sequence. However, there are some minor issues with cohesion, such as the abrupt transition between discussing revenue and expenditures. Additionally, some repetitive language could be avoided for better cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is an attempt to use some less common terms. However, there are a few inaccuracies and some imprecise word choices that affect the overall precision of the language used.",
+    "grammar": "There is evidence of a wide range of grammatical structures used accurately. The report generally demonstrates good control of grammar and punctuation, although there are a few minor errors and awkward phrasings."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

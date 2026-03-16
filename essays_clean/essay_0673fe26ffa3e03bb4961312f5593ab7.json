@@ -1,0 +1,21 @@
+{
+  "id": "dcc10eca-520c-4141-ace7-15c48869834a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pictures show how the horse has evolved over the course of 40 million years.\nOverall, the size of the horse has increased significantly with the emergence of new features such as manes and hooves.\nForty million years ago, the Eohippus, which was the first in its lineage, had a short neck and tail, and it had four similar-sized toes on each foot. Ten million years later, the Eohippus had evolved into the Mesohippus, which was almost double its ancestors in terms of size, tail, and neck length. The foot structure of the later creature had also changed as it had only 3 toes, with the middle one being bigger than the side ones.\nAbout 15 million years ago, the Merychippus, which had evolved from the Mesohippus, had a discernible mane and the tail was a bit thicker and longer than that of the Mesohippus. Its body size and other features were similar to those of its closet ancestor, but the toes of the Merychippus had become much bigger, with the size of the middle one doubling that of the other toes. Finally, the present-day horse had become a bit taller and larger than the Merychippus. It had lost its side toes and developed a large hoof. Its tail and mane are distinctively longer than those of its ancestors.",
+  "word_count": 219,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of horse evolution, but could be more detailed in its comparisons. For example, it could mention the changes in the horse's teeth and the development of a single hoof.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its descriptions. For example, instead of saying 'almost double its ancestor in terms of size,' it could use more specific terms like 'increased in size by 50%.'",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

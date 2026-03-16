@@ -1,0 +1,21 @@
+{
+  "id": "cf89307f-2fc0-47e9-8f0e-cc2b0e638f83",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1723 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This graph shows the proportion of four different materials that were recycled from 1982 to 2010 in a particular country.\nIn General, the recycling rate of glass and paper fluctuated over 28 years, while the recycling rate of aluminum cans and plastics increased over the same period.\nAs has been noted, from 1982 to 1994, the recycling percentage of paper and cardboard fluctuated between 65% and 80%. Then the rate reduced from 80% (which was the peak) to 70% in 2010. Moreover, the proportion of glass containers that were recycled decreased from 50% in 1982 to 40% in 1990, but then it increased to 60% in 2010.\nHowever, the recycling rate of aluminum cans expanded from 0% in 1982 to 45% in 2010, increasing by approximately 5% every five years. In addition, the recycling rate of plastics increased by 10% over 28 years, starting at 0% in 1982 and reaching 10% in 2010.",
+  "word_count": 153,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, highlighting the trends and changes in recycling rates over the 28-year period. However, there are some inaccuracies in the reporting of specific data points, such as the recycling rate of glass containers in 1990 and the peak recycling rate of paper and cardboard. Additionally, the comparison of the recycling rates could be more explicit.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas. However, there are a few instances where the coherence could be improved, such as the transition between the overview and specific details of each material's recycling rate.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to describing trends and changes, such as 'fluctuated,' 'reduced,' 'expanded,' and 'increased.' Additionally, there is effective use of vocabulary to express proportions and percentages. The language used is generally precise and accurate.",
+    "grammar": "A wide range of grammatical structures is used with a good level of flexibility and control. The report exhibits accurate use of verb tenses to describe changes over time and the use of complex structures, such as 'increasing by approximately 5% every five years.' There are only minor errors in punctuation and grammar."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "48fd21e1-2187-4eab-aa65-221cac4b875a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9700 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given charts show the proportion of employees in the three sectors across four nations between 1980 and 2010.\nOverall, in 1980, the proportion of employees working in industry was highest in Germany, the US, and Japan, but in China it was agriculture. In 2010, the percentage of industry in Germany, the USA, and Japan increased, while the percentage of agriculture in China decreased.\nIn 1980, the proportion of people employed in agriculture in China was the highest at 70%. However, in the remaining 3 countries, this rate was the lowest and no more than 10%. The highest percentage of workers employed in industry in Germany, the US, and Japan was 60%, 51%, and 49%, respectively. The rest all ranked second as the proportion of services. In Germany, the US, and China, the services proportion was the same, at 50%. Japan had the lowest proportion of services among the four countries at 40%.\nIn 2010, the proportion of people choosing agriculture in four countries decreased significantly, in China decreased remaining 50%, and the remaining three countries it no more than 10%. The percentages of people choosing industry in Germany, USA, and Japan significantly increased. In China, that ratio remains unchanged. And finally, the proportion of citizens employed in services decreased. In Germany and USA were the highest with 40%, in Japan was 30%, and the lowest was China with 20%.",
+  "word_count": 230,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate or missing. The report could be improved by providing more specific data points and comparisons.",
+    "coherence": "The report is generally coherent, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which affects the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or inappropriately.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

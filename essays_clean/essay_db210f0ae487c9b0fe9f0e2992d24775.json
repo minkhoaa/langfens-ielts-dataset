@@ -1,0 +1,21 @@
+{
+  "id": "eb915af7-d1a8-4f99-ae9a-73373c957ef9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagrams illustrate how a wave-energy generator converts the motion of sea waves into electricity.\nIn the first diagram (A), as a wave approaches the chamber from the sea, it causes water levels inside the chamber to rise. This movement compresses the air inside the chamber, forcing it upwards through a narrow passage. As the air travels through this passage, it spins a turbine located in the column above. The rotation of the turbine then powers an electricity generator, converting kinetic energy into electrical energy.\nThe second diagram (B) shows the reverse airflow process when the wave recedes. As water levels fall in the chamber, air from outside is drawn downwards, flowing through the column and spinning the turbine in the same direction as before. This consistent rotation of the turbine ensures a continuous generation of electricity, driven by the cycle of incoming and outgoing waves.\nOverall, the system effectively captures wave energy by utilizing air pressure changes within the chamber, allowing the turbine to produce a steady flow of electricity. This method highlights a sustainable way to harness natural wave motion for energy production.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the diagrams are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows smoothly and logically.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The language is natural and fluent.",
+    "grammar": "The grammar is impeccable. A wide range of structures is used accurately and flexibly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

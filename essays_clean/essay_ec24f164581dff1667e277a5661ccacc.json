@@ -1,0 +1,21 @@
+{
+  "id": "e6c16801-271a-48e9-8948-223ec5bdead4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the formation of a biofuel known as ethanol.\nThe perusal of the layout shows the cycle of a biofuel production. Firstly, the process starts with growing plants and trees in the field and the energy is produce by sunlight and CO2. These plants and trees are harvested by farmers in a process called pre-processing. Furthermore, these plants and trees produce cellulose after its been harvested.\nHowever, cellulose has been further processed into sugars and then microbes were added to produce ethanol. Then ethanol is used in the transport system such as cars, trucks, airplanes etc., which forms carbon dioxide in the air. Additionally, this carbon dioxide is consumed by trees and plants, which is again harvested and processed.\nTo sum up, the ethanol is formed by a biofuel, which is used in transportation. The vicious cycle is repeat and the whole process of production starts again.",
+  "word_count": 150,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing or the transportation of ethanol.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by awkward phrasing and unclear connections between ideas. The use of paragraphs could be improved.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not entirely appropriate or accurate. There is room for improvement in the use of more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. There are issues with subject-verb agreement, tense consistency, and article usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

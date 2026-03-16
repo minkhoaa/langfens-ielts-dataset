@@ -1,0 +1,21 @@
+{
+  "id": "da302ead-8679-4cc3-a719-4dbace199c58",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6378 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the trends of the US and Japan unemployment percentages, which limits were between 2% and 7.5%, starting form March 1993 to the same month in 1999. Overall, the US share excperienced a fall over the period, while Japan’s endured a considerable rise.\nIn March 1993, the US rate was much higher than the Japanese one at 7% unemployment of work force. However, the percentages continued to remarkebly fall in the years after. It hit 5.5% in 1995 as well as in 1996. On the other hand, Japan percentage demonstrated the opposite fashion and reached about 4.5% in 1996.\nIn the upcoming years, the figures started to get closer to each other. As a result, they both leveled in March 1998 at about 5.2% after a relative rise in Japan’s numbers and a slight decline in the US’s numbers. Finally, they remained almost in the same range untill March 1999.",
+  "word_count": 152,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

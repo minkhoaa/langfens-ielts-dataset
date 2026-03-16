@@ -1,0 +1,21 @@
+{
+  "id": "80fade61-f974-4506-ac3c-cb9ad1dd22a4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of plastics. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram depicts the process of recycling plastic bottles.\nOverall, the circular proccess consists of six distinct stage of recycling plastic material. Initiating with selling products, using and discarding plastic materials, ending with newly recycled products entering the market again.\nTo begin with, the shop sells displayed plastic products, which are then bought and used by the consumers. Afterward, plastic bags, alongside other garbage, are sent and thrown away into an unspecific place. These plastic products are then buried in the landfill before being collected.\nThe collected products is then transferred to a sorting house for being categorized different types of products. These materials is thereafter loaded onto a truck, which delivers to a manufacturing factory. This factory then process the transported products and making it a new one. Once this process finishes, the recycled products will finally distributed to the retail shop, where they are sold, bought, and discarded again.",
+  "word_count": 152,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the recycling process, but could be more concise and focus on the key stages.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less clear.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

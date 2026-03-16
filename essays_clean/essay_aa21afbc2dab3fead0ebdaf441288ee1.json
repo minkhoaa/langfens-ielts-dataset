@@ -1,0 +1,21 @@
+{
+  "id": "edec43e0-a93d-48f8-a843-4e222cb1901c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10369 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the proportions of tourists visiting four prominent attractions in Scotland from 1980 to 2010.\nIt is clear that the percentage of visitors to both the castle andt the zoo were on an upward trend throughout the period, while the aquarium and the festival saw a decline in tourist numbers. In addition, the castle was a prominent place often visited by tourist.\nThe festival was the most popular attraction in 1980, attracting 30% of visitors to Scotland, about three times the proportion of people visiting the zoo. The proportion of visitors to the festival fell dramatically from 30% to just 17% between 1980 and 2010, while the zoo saw its proportion of visitors double, from 10% up to 20%.\nIn 1980, 23% of visitors visited the castle, reaching a peak of 45% in 1995 before falling slightly to 33% in 2010. The proportion of visitors to the aquarium increased from 20% to 35% in the first 5 years but then dropped sharply to less than 10% in the last year of this period.",
+  "word_count": 176,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the graph but lacks some key details and accurate comparisons. The trends are not consistently described, and there are inaccuracies in reporting the data.",
+    "coherence": "The report is somewhat organized but lacks coherence and cohesion. The ideas are not consistently linked, and there are issues with paragraphing. Some information is repetitive, and the overall flow could be improved.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. Some inaccuracies and awkward phrasings are present, affecting the overall lexical resource score.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense consistency, and word choice. More attention to grammatical accuracy is needed to improve the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c0213b5d-8f65-4f7f-ab9a-3b890ad2f4dd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagrams illustrate a structure that is used to produce energy from the power of waves.\nOverall, the mechanism generates energy with the help of the waves’ upward and downward movements, as well as air and machine parts.\nAccording to the diagrams, the machine is located on a cliff or sea bank and connects with the seawaves. To facilitate the turbine to produce energy, the framework includes a column located at the summit of the generator. Additionally, the power station includes a chamber that helps the machine release the air out of the chamber.\nFirstly, the wave enters inside the chamber and forces the air to rise, and as a result, the air pressure enables the turbine to rotate, therefore producing electricity. Secondly, as the wave goes down, air comes through the column into the chamber simultaneously. This continuous cycle of air movement within the chamber allows for a consistent generation of electricity.",
+  "word_count": 153,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the diagrams and explains the process of generating electricity from wave power. However, there is a lack of specific details and comparisons between the two diagrams as requested in the task.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Transition words are used effectively to connect sentences and ideas. However, some repetition of words and ideas could be avoided for better coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the process of generating electricity from wave power. However, more technical vocabulary related to wave energy conversion methods and turbine operation could enhance the lexical resource. Some inaccuracies in word choice are present.",
+    "grammar": "The report demonstrates a variety of sentence structures and tenses, showcasing a good command of grammar. However, there are minor errors in subject-verb agreement and preposition usage that slightly affect the accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

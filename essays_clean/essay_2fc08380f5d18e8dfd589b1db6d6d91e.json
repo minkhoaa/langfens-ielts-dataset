@@ -1,0 +1,21 @@
+{
+  "id": "beb3ecde-8b30-4b64-bd31-31939c41275d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5714 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table presents data and predictions about the population of individuals 65 years old and older in three different countries. Looking from an overall perspective, according to projected future numbers, Germany had the largest percentage of the older countries, while the UK had the lowest percentage.\nNow, turning to detail, in 1988, approximately 20 percent of the German population was aged 65 and older. Canada and the UK had similar ratios, with 16 and 14%, respectively. All countries had increased by 2000. Germany recorded the highest rate at 25%, followed by Canada at a little more than 20 percent and the United Kingdom at around 15%.\nAll countries are expected to go further, and by 2030, 30 percent of Geramnya is likely to be 65 years old or older. Additionally, it is predicted that the other two nations ( Canada and the United Kingdom) will rise by 5%. It is crystal clear that the population of all countries aged 65 and above will increase.",
+  "word_count": 165,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task to some extent by providing an overview of the data and making comparisons between the countries. However, there are some inaccuracies and omissions in the specific data presented, and the predictions for 2030 are not fully addressed.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and good paragraphing. However, there are some issues with accuracy and precision in the use of data, and the progression of ideas could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used, and the language is generally precise. However, there are some inaccuracies and imprecisions in the use of data-related terms, and a few awkward expressions affect the overall lexical resource.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, and the majority of the language used is accurate. However, there are some errors in subject-verb agreement and word choice, which affect the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

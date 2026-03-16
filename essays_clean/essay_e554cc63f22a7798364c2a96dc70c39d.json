@@ -1,0 +1,21 @@
+{
+  "id": "7fcdbdf6-9cd8-44de-abf6-42dbb1d736ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #889 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the number of adult participants of various major sports in 1997 and 2017. Overall, some sports saw significant increases in the number of participants, one sport a sharp decline and two sports hardly any movement at all.\nWhen compared to 1997, the number of tennis players and golfers in 2017 has increased slightly from 50 thousand to 55 thousand and from 31 thousand to 32 thousand, respectively. At the same time, the number of adult participants in Basketball, Football and Rugby saw a significant increase. The number of basketball players more than doubled (from nine thousand to 21 thousand) and the number football and rugby players increased in parallel from roughly 31 thousand to around 49 thousand.\nBoth Golf and Swimming saw hardly any movement in the number of participants over this period of time, with the number of adult golfers and swimmers staying steady at around 31 thousand for golfers and 33 thousand for swimmers. The only sport that saw a sharp decline in the number of participants during this time is Cricket, with the number of participants decreasing from 25 thousand to 6 thousand.",
+  "word_count": 190,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by summarizing the main features and making relevant comparisons. However, there are some inaccuracies in the data, such as stating the number of tennis players in 2017 as 55 thousand instead of the actual 20 thousand. Additionally, the comparison of basketball players from 9 thousand to 21 thousand is inaccurate.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and good paragraphing. However, there are some instances of repetition and awkward phrasing that slightly affect the flow of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary and generally accurate word choice. However, there are some inaccuracies and imprecise use of vocabulary, such as 'doubled' and 'parallel' in the context of the data presented.",
+    "grammar": "There is evidence of a wide range of grammatical structures used with flexibility and control. However, there are some errors in subject-verb agreement and inaccurate verb tenses that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

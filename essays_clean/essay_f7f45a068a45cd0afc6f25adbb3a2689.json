@@ -1,0 +1,21 @@
+{
+  "id": "978116a0-99c9-498b-a9c6-a8619c9754cd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9024 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts compare six types of electricity in terms of their energy production in the years 1985 and 2003.\nOverall, it is clear that the proportion of natural gas, coal, and other renewable sources saw a carrying level of increase, while oil, nuclear, and hydrogen decreased noticeably over an 18-year period. It is worth noting that, despite a noticeable drop, the most energy was produced from oil all over the period.\nIn 1985, oil was the primary energy source (52%), nuclear (22%), and natural gas (13%) accounted for the vast majority of total energy production. By contrast, coal, hydrogen, and other renewable sources stood at 8%, 4%, and 1%, respectively.\nBy the year 2003, the percentage of energy coming from both natural gas and coal had grown, with the former rising by 10% and the latter by only 5%. Unlike these two, there had been marked declines of 13% and 5% in the generating energy of oil and nuclear. While other renewable sources saw a slight rise of 3%, hydroelectric power remained the same throughout the period.",
+  "word_count": 178,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear comparison of the energy production from different resources in a country for 1985 and 2003. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent. There is a logical progression of ideas, and paragraphing is effectively used. Some minor issues with cohesion and coherence are present.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words. However, there are instances of inaccuracies and awkward phrasing that affect the overall lexical resource.",
+    "grammar": "There is a variety of sentence structures used in the report, showcasing some flexibility. However, there are errors in grammar and punctuation that impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

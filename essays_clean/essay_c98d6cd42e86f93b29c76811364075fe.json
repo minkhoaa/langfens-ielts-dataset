@@ -1,0 +1,21 @@
+{
+  "id": "829c10b7-0671-461f-b2e7-3d7f20ae168b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph compares the employment rates of math graduates and other graduates in Australia from 2004 to 2012, while the table displays their average salaries over the same period.\nOverall, math graduates consistently earned higher salaries than other graduates, though the employment rates for both groups followed similar patterns. Both groups saw an initial increase in employment, followed by a decline by the end of the period.\nIn 2004, both groups had employment rates of around 75%, but other graduates saw a significant rise to 90% in 2006, before dropping to 75% by 2012. Math graduates experienced a more gradual increase, peaking at 85% in 2008, then falling slightly to just below 80% by 2012.\nRegarding salaries, both groups earned $41,000 in 2004. By 2012, math graduates’ salaries rose steadily to $56,000, while other graduates’ salaries increased more modestly, reaching $51,000.\nIn summary, math graduates had higher earnings, though their employment rates were similar to those of other graduates over the period.",
+  "word_count": 163,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features are clearly identified and compared effectively.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is excellent, and the paragraphs are well-structured.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the report.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is largely accurate and demonstrates a good range of structures. Minor errors are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

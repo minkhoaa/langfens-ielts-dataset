@@ -1,0 +1,21 @@
+{
+  "id": "e23fafe1-9a41-4c46-8a89-09b428400724",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #430 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides information about the production levels of the main kinds of fuel in the UK between 1981 and 2000.\nThere are two basic general trends : upward, downward. As for the first trend, the production levels of petroleum rose dramatically between 1981 to 1984 ending the year at 139 energy units. Next, it steady to 1987. But then dropped suddenly between 1987 to 1990 ending the year at 100 energy units. Furthermore, the trend increase fluctuatingly between 1990 to 2000 ending the year at 140 energy units. Additionally, the production levels of natural gas rose steadily betwwen 1981 to 1991 ending the year at 44 energy units. And then, the trend increase gradually betwwen 1991 to 2008 ending the year at 100 energy units.\nRegarding the second trend, the production levels of coal decrease slightly between 1981 to 1983 . But then, the trend dropped wildly between 1983 to 1984 ending the year at 39 energy units. Furthermore, the trend rose sharply between 1984 to 1986. And then dropped fractuately in 2000 ending the year at 37 energy units.",
+  "word_count": 181,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a basic overview of the main trends in fuel production in the UK between 1981 and 2000. However, there are several inaccuracies and omissions in the data presented.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat confusing, and there are abrupt transitions between different points.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions. Some technical vocabulary related to fuel production is used, but not consistently.",
+    "grammar": "There is a mix of simple and complex sentence structures. However, there are several grammatical errors, including tense inconsistencies and word choice issues."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

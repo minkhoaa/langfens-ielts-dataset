@@ -1,0 +1,21 @@
+{
+  "id": "0f5d4ab4-cc35-43f9-b04a-c8b73054ddad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of producing instant noodles.\nOverall, the manufacture consists of eight stages, beginning with the storage silos of raw material and ending up with the labeling and sealing of the final product.\nFirst of all, flour is delivered to the factory and filled into storage silos. After that, this flour is transportated to the mixer, where it is combined with water and oil. The mixture is rolled out by using rollers into dough sheets. Next, moving along the conveyor belt, these sheets are cut into dough strips.\nThe strips of dough are then molded into noodle discs, which are cooked in oil and dried to achieve the desired texture and longevity. Following the cooking and drying process, the noodle discs are placed into cups. Following this, vegetables and spices are added to enhance flavor.\nThe final stage involves sealing and labeling the cups, preparing them for distribution and sale.",
+  "word_count": 153,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the process, highlighting the main features and making comparisons where relevant. The report demonstrates a good understanding of the information presented in the diagram.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, with clear transitions between stages. The use of cohesive devices is effective and contributes to the overall coherence of the report.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, to describe the process. The vocabulary is used accurately and appropriately, demonstrating a good command of the language.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy. The sentences are well-constructed and varied, and the grammar is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

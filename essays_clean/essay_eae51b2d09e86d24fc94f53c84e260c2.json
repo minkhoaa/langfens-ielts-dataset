@@ -1,0 +1,21 @@
+{
+  "id": "f0fcbc07-9cf5-4268-a491-ec1552a01810",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9677 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates data for the subway systems in six major cities of the world.\nOverall, the underground railway system constructed prior to 1950s operates over longer routes and are used by a huge number of travellers. Whereas systems bult post 1950 cover shorter length and carry fewer passengers.\nThe London underground railway was commensed in 1863 and has a operational length of 394km, it carries around 775 million passengers a year. On similar lines, Paris and Tokyo started their subways in 1900 and 1927 respectively. Tokyo’s system covers a length of 155km which is just 44km short of Paris, but carries approximately double the number of passengers.\nOn the other hand, Washington DC, Kyoto and Los Angeles have opened their underground metro systems in 1976, 1981 and 2001 respectively which is fairly recent compared to others. Washinton DC’s system covers a length of 126 km which is far more than Kyoto’s 11km and Los Angeles’s 28km, also it handeles approximately tripe the number of passengers per year with respect to Kyoto and Los Angeles which stand around 50 million.",
+  "word_count": 180,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the underground railway systems in the six cities. However, there are some inaccuracies and omissions in the data presented, such as the comparison of passenger numbers between Paris and Tokyo. More specific data comparisons could have been included.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas. However, there are some minor issues with coherence, such as the comparison of passenger numbers between Paris and Tokyo, which could have been clearer.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated vocabulary choices and good control of lexical features. However, there are a few instances where more precise vocabulary could have been used, and some minor errors are present.",
+    "grammar": "A variety of grammatical structures are used throughout the report, showcasing flexibility and control. The majority of sentences are grammatically correct, with only a few minor errors present. Punctuation is generally used accurately, contributing to the overall clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

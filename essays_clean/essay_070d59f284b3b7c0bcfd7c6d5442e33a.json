@@ -1,0 +1,21 @@
+{
+  "id": "e5cdb787-91a1-48e0-ad74-5e0c52a9840f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10775 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table depicts the median annual distance that grown ups traveled, alongside with the means of transportation they used between 1977 and 2007.\nOverall, the distance that could be approached by emission-free types of travel and motorcycle declined marginally whereas this trend for buses was more dramatic. However, this number fluctuated conversely when it comes to trains, taxis and private cars, out of which cars could be used to travel the most distance in both time points.\nLooking at the table more closely, one can see that over the distance traveled by train went up minimally from 900 to 1000 miles while cars roughly doubled over the 30-year period, yet this upward trend was not as considerable compared to taxis, since their distance fourfolded from 200 to 800 miles during this timespan. On the other hand, while walking, bicycle and motorcycle slightly decreased by 10 to 100 miles, bus travel distance went down by 300 units. In comparison, cars dominated greatly over the others with 3,500 miles at the beginning and 7,100 miles at the end. On the contrary, the least used method was the bicycle in both years.",
+  "word_count": 190,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed in its analysis. For example, it could mention the specific percentage changes in distance traveled for each mode of transport.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of commas and conjunctions could be improved for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not entirely accurate or appropriate. For example, 'emission-free types of travel' is not a standard term.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few errors that affect the overall clarity and fluency. These errors could be addressed with careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

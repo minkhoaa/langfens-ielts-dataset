@@ -1,0 +1,21 @@
+{
+  "id": "31444c16-4f31-4ea6-9cd1-f4d81a8ac817",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The picture displays the process of producing recycle paper.\nOverall, there are four main stages in the process, including making pulp, filtering, cleaning and recycling, which begins with pulps being produced and ends with paper being recycled.\nAt the beginning of the process, used paper is piled into packs and delivered to a small tank by the conveyor belt. After that, water and chemicals are added to soften and remove bacteria, with the subsequent output is unfiltered pulps. Those pulps are then filtered and ready for the cleaning stage.\nThe process continues with filtered pulps being taken into another tank, which was already had water and soap to tidy unnecessary ink. This ink is extracted out to a pile. Air is also pumped to the tank. Next, tidy pulps are transferred through a hot pile to shape as paper rolls and extract water. Finally, recycled paper is ready for sale and contribution.",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are identified and reported, but some key details are missing, such as the specific use of chemicals and the date mentioned in the description. More comparisons could also be made between the different stages of the process.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. However, there are some instances of repetition and awkward phrasing that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used to describe the process, but some inaccuracies and lack of precision in terminology are present. More sophisticated vocabulary could enhance the overall lexical resource.",
+    "grammar": "A variety of grammatical structures are used, demonstrating some flexibility and control. However, there are instances of grammatical errors and awkward sentence constructions that could be improved."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0f42da6d-6403-4fd3-8e7b-831a9faf3f34",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #411 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the production trends of three primary fuel sources in the United Kingdom between 1981 and 2000, with energy units measured as equivalent to one million tons of oil.\nThe overall pattern reveals a significant shift in the dominance of fuel sources over the two-decade period, with natural gas experiencing a substantial surge, coal production dwindling, and petroleum production fluctuating.\nNotably, natural gas production exhibited a dramatic increase from approximately 40 energy units in 1981 to over 100 units by 2000, demonstrating a steady upward trend. In contrast, coal production declined steadily from 120 units in 1981 to below 40 units by 2000, with brief periods of increase. The fluctuations were minimal, but the overall trajectory was unmistakable.\nPetroleum production, on the other hand, displayed a volatile pattern. Although it began at 90 units in 1981, it peaked at 140 units between 1984 and 1987, before dropping to 100 units in 1990. Subsequently, it regained momentum, reaching 140 units once more by 2000. This oscillation underscores the inherent instability in petroleum production levels.",
+  "word_count": 175,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph, making relevant comparisons and highlighting the significant shift in fuel sources over the two-decade period.",
+    "coherence": "The report is extremely well-organized, with each paragraph logically building on the previous one, and cohesion is expertly used to link ideas and create a seamless flow.",
+    "lexical": "The report showcases a wide range of vocabulary, using precise and sophisticated language to describe the trends and patterns in the graph, with a high degree of accuracy and control.",
+    "grammar": "The report demonstrates a masterful command of grammar and punctuation, with a wide range of sentence structures used correctly and appropriately throughout, making it a pleasure to read."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

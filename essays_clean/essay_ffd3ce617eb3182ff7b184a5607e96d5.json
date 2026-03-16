@@ -1,0 +1,21 @@
+{
+  "id": "56ada2f1-fb2e-4b2f-b471-e653bea38430",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6065 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The drawing demonstrates two different designs of the public park named Grange Park, located in Arnold avenue, from the first appearance in 1920 to the present.\nA closer look at the map reveals the fact that some facilities in the park have been renovated to offer people more opportunities than it used to have, but several of them remain stable.\nIt can be seen that in 1920, there were five seats and three rose gardens placed around Grange Park but now it has been removed, only keeping one garden in the northwest. Furthermore, the area of the stage for musicians was also used to build an amphitheatre for concerts. Additionally, in the northeast, the rose garden and Pond for water plants have been replaced by the café and the children’s play area. Moreover, opposite the café and children’s playground is the water feature, which used to be a glasshouse in the past. Besides, the two entrances stay the same but they have included a new way to the underground car park at the right corner. Finally, in the middle, there used to be a fountain but now it is filled with a rose garden covered around four seats.",
+  "word_count": 198,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes in the park, but it misses some details and makes a few inaccuracies. For example, the report mentions that the rose gardens were removed, but the map shows that one remains. Also, the report states that the fountain was replaced with a rose garden, but the map shows that the fountain is still there.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with coherence and cohesion. For example, the report jumps back and forth between different areas of the park, making it difficult to follow the changes.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

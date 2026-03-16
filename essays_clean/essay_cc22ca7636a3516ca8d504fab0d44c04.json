@@ -1,0 +1,21 @@
+{
+  "id": "3b4c8013-e034-419b-b8c7-d1e3e36b2b13",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4871 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates data on the fast-food consumption of Australian youngsters, specifically focusing on the yearly intake of pizza, fish & chips, and hamburgers between the years 1975 and 2000.\nOverall, it is apparent that the consumption of fish and chips experienced a marked decline over the years. In contrast, the consumption of pizza and hamburgers demonstrated a significant increase, with the latter maintaining its position as the most popular item during the latter half of the period.\nFish and chips were consumed a maximum of 100 times annually during the first 25 years. Despite experiencing a minor dip and rise in the following decade, it held the top spot until 1987. However, the demand for fish and chips continued to decrease thereafter, plummeting to approximately 40 times per year by the end of the period.\nOn the other hand, the yearly consumption of pizza and hamburgers was at its lowest in 1975, with only a slight increase of 5 and 10 times, respectively. In contrast to fish and chips, the intake of hamburgers rose the most, increasing by roughly 10 times by the end of the period. Pizza continued to rise until 1995, after which it plateaued and remained parallel to hamburgers for the remainder of the 25-year duration.",
+  "word_count": 211,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the graph, making relevant comparisons and highlighting the changes in fast food consumption over time. However, there are some minor inaccuracies, such as the statement that hamburgers maintained their position as the most popular item during the latter half of the period, which is not entirely accurate.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some sentences could be rephrased for better clarity, and there are minor issues with sentence structure and word choice.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated word choices. However, there are some minor errors in word choice and collocation, and the language could be more nuanced and varied.",
+    "grammar": "The report exhibits a good range of sentence structures and grammatical forms, with only minor errors in punctuation and grammar. However, some sentences could be rephrased for better clarity and concision."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

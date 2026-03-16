@@ -1,0 +1,21 @@
+{
+  "id": "f3abe0cd-f3d3-4007-b284-7f93581cb48a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #501 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the number of households in the United States categorized by annual income, for the years 2007, 2011, and 2015.\nOverall, upon analyzing the data, it is evident that there is no clear trend in the number of households across various income brackets. Notably, the category with the lowest number of households consistently falls within the $75,000 to $99,999 income range.\nIn 2007, approximately 25 million households earned less than $25,000 in the United States. This figure experienced a slight increase to around 29 million in 2011, followed by a marginal decrease to 27 million in 2015. A similar pattern emerged for the $25,000 to $49,999 income bracket, which saw an increase from roughly 26 million to 30 million between 2007 and 2011, before dropping to approximately 28 million in 2015.\nThe number of households within the $50,000 to $74,999 and $75,000 to $99,999 income ranges remained relatively stable across all three years, hovering around 20 million and 15 million respectively. Lastly, households with an annual income exceeding $100,000 declined from just under 30 million in 2007 to approximately 27 million in 2011, only to experience a significant rise to around 33 million in 2015.",
+  "word_count": 198,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the chart, effectively highlighting key trends and comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The language is natural and appropriate for the task.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and flexibly. The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

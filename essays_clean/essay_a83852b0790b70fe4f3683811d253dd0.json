@@ -1,0 +1,21 @@
+{
+  "id": "288abbdc-d043-40f0-b748-922cca32a417",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4803 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The infographic illustrates the proportion of men, women, and children who consumed five servings of fruit and vegetables daily over 8 years between 2001 and 2008 in the United Kingdom. The measuring unit of people is shown in percentage.\nOverall, it can be seen that the highest amount of fruit and vegetables was consumed by the women, whilst the children ate the lowest quantity of fruit and vegetables over the given period.\nThe percentage of women increased consecutively in the first 5 years from approximately 22% to just above 30%, while it was at its peak in 2006 which was more than 30% and then it started to decrease steadily from above 30% to just below 30%.\nOn the other hand, the proportion of men and children was constant in the first 3 years between 2001 to 2003 which was about 12% for children, whereas, 17% for men. Similarly, in the next four years, the percentage started to increase for both, men and children, from about 22% to 25% for men, likewise, for children it was about 13% to 27% between 2004 and 2007 and then both were a decline in 2008 which were 23% for children and 25% for men.",
+  "word_count": 201,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the chart, addressing the main trends and making comparisons between the different groups over the specified period. However, there are some minor inaccuracies in the data mentioned, such as the percentages for men and children in certain years.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs discussing each group, and a conclusion. There is a good use of cohesive devices to link ideas. However, there are some issues with paragraphing and a few instances where the progression of ideas could be smoother.",
+    "lexical": "The report demonstrates a good range of vocabulary related to describing trends and making comparisons. Some less common vocabulary could enhance the lexical resource. There are a few instances of repetition that could be avoided with more varied word choice.",
+    "grammar": "A wide range of grammatical structures is used, including complex sentences. The majority of the sentences are grammatically correct, but there are some errors in verb tense consistency and subject-verb agreement that slightly affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

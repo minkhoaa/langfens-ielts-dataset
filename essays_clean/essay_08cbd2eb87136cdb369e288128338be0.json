@@ -1,0 +1,21 @@
+{
+  "id": "d1aaffa2-2b89-4a4e-aeff-f409e070b6b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11012 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the percentage variation in the number of international graduates from universities across various Canadian provinces from 2001 to 2006.\nOverall, international graduates of all Canada provinces, except Alberta, increased rapidly between 2001 and 2006. New Brunswick is the province with the highest percentage during both years.\nIn 2001, New Brunswick had approximately 7% of international graduates, followed by Nova Scotia, Quebec, and Alberta, which were close to 6%. British Columbia reached 4.5%, and the other provinces showed lower percentages, around 2.5%, of international students graduated this year.\nBy 2006, the proportion of international student graduates in Canada’s provinces had increased, except for Alberta, which dropped to almost 4%. There was a significant increase for the other universities, but New Brunswick led the way with around 12%. Nova Scotia and British Columbia both achieved a rate of around 10.5%, with the latter increasing double between both years. Quebec still achieved 8% of international student graduates, while other provinces achieved around 6%.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it could be improved by including more specific comparisons between the provinces.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but some of the word choices could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

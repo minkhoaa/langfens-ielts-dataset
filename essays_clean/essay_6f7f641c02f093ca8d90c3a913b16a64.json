@@ -1,0 +1,21 @@
+{
+  "id": "13e9031b-2889-4109-9394-68be5f6a9dd8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the method of producing carbonated drinks. Overall, it involves 5 stages, ranging from Water cleaning (stage 1) to Packaging (stage 5). It requires specialised equipment to convert raw water into carbonated drinks.\nFirstly, water goes through a filteration process in a filter machine. In this stage, water softeners as well as chemicals are added to purify water. The filtered water is then pumped into electric heaters for the second stage, which is called Heating, evaporation and carbonation stage. As the name suggests, there are three sub-steps within this stage. The water is heated and then the hot water from the heaters is pushed into a cooling pipe, which is further attached to a carbon dioxide tank. This tank is responsible for the process of carbonation. In other words, carbon dioxide is added to water at this point. Carbonated water travels through a long pipe to reach the mixing tank.\nStage 3 of the procedure involves mixing. Hence, it is called the Mixing stage.Required amounts of colour, sugar syrup and flavour are added to carbonated water in the mixing tank. For instance, for an orange drink, appropriate orange colour and fruit flavour is mixed in water along with sugar syrup. Next, the carbonated drink is filtered once again and consequently, filled in bottles and cans in the fourth stage which is the Filtering and filling stage. Finally, the carbonated drinks are ready to be packed (Stage 5 – packaging) and sent to the supermarkets for sale.\nIn summary, this 5 stage long process converts water in flavoured carbonated drinks.",
+  "word_count": 261,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the process of making carbonated drinks, covering all five stages as described in the visual information. The comparisons are made where relevant, and the word count exceeds the minimum requirement.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. There are minor lapses in coherence and cohesion, but they do not significantly affect the overall understanding.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the process of making carbonated drinks. The report demonstrates a good command of technical and descriptive language related to the topic. Some minor inaccuracies and repetitions are present, but they do not hinder comprehension.",
+    "grammar": "The report showcases a variety of grammatical structures with mostly accurate and appropriate use throughout. Complex sentences are effectively used to convey information. There are a few punctuation errors and minor grammatical mistakes, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "717c23b4-23d4-4d7d-add4-e95e285fb440",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3943 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates how much accommodation in England and Wales was rented and owned by households from 1918 to 2011.\nOverall, although renting accommodation was initially the biggest percentage, it was overtaken by owning accommodation towards the end of the survey. Besides, the figures for households owning and renting accommodation remained at the same level in the middle of the years.\nAt the beginning, the share of rented accommodation stood first with more than 75% of households, while owning accommodation was the least significant (approximately 20%) in 1918. After around 30 years, renting and owning accommodation saw similar percentages, with the former having a remarkable decline and the latter increasing remarkably at 68% and 23%, respectively. This was followed by an unchanged level in 1953.\nThere was a dramatic growth in owning accommodation from 1961 to 1981, before it was the same as renting accommodation, which decreased steadily throughout the last years. However, in 2001, owning reached the highest level of accommodation, at nearly 70% of households, by a narrow margin in 1991. After which, owning shares experienced a 5% decrease at the end of the year.",
+  "word_count": 187,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more precise in its description of the trends. For example, the report mentions that owning accommodation reached the highest level in 2001, but it doesn't specify the exact percentage. It also doesn't mention the slight decrease in owned accommodation and the corresponding increase in rented accommodation in the final years.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly. However, there are a few instances where the language could be more concise and precise.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where the language could be more sophisticated. For example, the report uses the phrase \"remarkable decline\" and \"remarkable increase\" which could be replaced with more specific and descriptive language.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

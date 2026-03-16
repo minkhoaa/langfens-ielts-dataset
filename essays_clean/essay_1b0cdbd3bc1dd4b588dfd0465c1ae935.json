@@ -1,0 +1,21 @@
+{
+  "id": "abb36ea1-603b-4b4f-970f-9206ec92b2c2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how drinking water is made using solar power.",
+  "essay_text": "Given is the picture describing the process of making drinking water with solar power.\nOverall, there are four steps in this process, beginning with collecting sunlight from the sun, and ending with pure water contained in a movable container.\nIn the first steps, a solar panel is used to absorb the heat of the sunlight during the day. After which, the heat of the sunlight is transformed and delivered to a converter which turns it into electricity. Subsequently, by using electricity, a pump water is operated to flow water to a water tank placed on a wooden platform.\nFollowing that, the water is purified in the water tank so that it has the removal of dirt and other chemical substances. It is noticeable, there is tape attached to a tap, by which the water can be control. Finally, the clean water is placed in a movable container so that it can be preserved for a long time, and it is convenient to water consumers simultaneously.",
+  "word_count": 165,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the process of producing drinking water using solar power, covering the key steps involved. However, there are minor inaccuracies and omissions in the description of the process.",
+    "coherence": "The report is generally well-organized and coherent, with a logical flow of information. Paragraphing is mostly effective, but there are a few instances where the connection between sentences could be improved for better cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic. However, there is room for improvement in terms of using more precise and varied vocabulary to describe the process in more detail.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control. Some minor errors in sentence structure and word choice are present, but they do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

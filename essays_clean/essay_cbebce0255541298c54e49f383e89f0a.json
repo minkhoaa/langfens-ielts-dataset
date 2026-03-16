@@ -1,0 +1,21 @@
+{
+  "id": "ea9ac0ba-d3e4-4c6b-a3f8-886121cd1339",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9790 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph provides information about the amount of expense on books in four nations, namely Germany, France, Italy, and Austria over a 10-year period starting from 1995.\nIt is clear that there was an increase in the amount of spending on books in all four countries examined, with the most dramatic rise in the figure for Austria. In addition, the money spent on books in Germany consistently had the highest figures throughout the period.\nThere were $80 million in expenditure on books in Germany, with a subsequent moderate rise to $90 million in 1999, and a slight decrease to $83 million in 2003, before ending the period at $96 million. Similarly, the data for Italy was in the range from $50 million in 1995 to $56 million in 1997, followed by a small drop to $49 million in 1999, and a gradual growth to $63 million in the last year of the period.\nMeanwhile, the budget for books in France started at $58 million, after which it experienced a small rise to $60 million in 1999, before ending the period at $75 million. The consumption on books in Austria saw a similar change between 1995 and 1999, growing markedly from $30 million in 1995 to $40 million in 1999, remaining unchanged at $40 million from 1999 to 2001, and increasing noticeably to $72 million in the final year of the period examined.",
+  "word_count": 234,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, it could be improved by focusing more on the overall trends and less on specific data points.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. However, there are a few instances where the language could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are well-constructed and varied."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e9337e80-5b9f-4c3c-9550-21e74cea15a4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #928 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the production levels of the main types of fuel in the UK from 1981 to 2000.\nOverall, petroleum had the highest production levels in 1981 and maintained this position throughout the period. Initially, natural gas had the lowest production level among the three fuels, but by 1992, it surpassed coal production and secured the second position by the end of the period.\nIn 1981, petroleum production levels started at around 90 energy units, sharply increasing to approximately 140 units within 3 years. It then plateaued for some time before decreasing to around 100 units by 1990. Subsequently, there was a year-on-year increase in production levels, peaking just above 140 units and remaining around that level until the end of the period.\nCoal production started as the second highest at around 80 units. It experienced a dip in 1984, dropping below 40 units. Despite a recovery, there was a declining trend in coal production over time. In contrast, natural gas production hovered around 40 units before surging past coal production in 1992 and peaking just above 100 units by the end of the period.",
+  "word_count": 187,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features of the graph, highlighting the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. The comparisons between the fuels are well-presented, with a focus on the changes in production levels over time.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas. The information is presented in a coherent manner, making it easy to follow the trends in fuel production.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a precise choice of words to describe the data. The terminology related to fuel production is accurate and appropriate. Some more sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is employed with accuracy. The report demonstrates control over sentence structures, tenses, and subject-verb agreement. Minor errors are present but do not impede overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

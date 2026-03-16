@@ -1,0 +1,21 @@
+{
+  "id": "0315966f-9ad4-4c1e-80ed-90b5383350e8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided charts offer an overview of energy consumption and associated greenhouse gas emissions in an average Australian household.\nOverall, the majority of energy consumed in the household is used for heating, followed by water heating, accounting for more than 70% of the total energy use. In terms of greenhouse gas emissions, water heating and other appliances represent a significant proportion, while heating constitutes a smaller percentage of the emissions compared to its share in energy use.\nLooking at the energy use chart, heating is the largest consumer at 42%, followed by water heating at 30%. Other appliances contribute 15% of energy consumption, while refrigeration, lighting, and cooling represent 7%, 4%, and 2% respectively.\nIn the greenhouse gas emissions chart, water heating has the largest share at 32%, followed closely by other appliances at 28%. Heating contributes to 15% of the emissions, while refrigeration accounts for 14%. Lighting and cooling have relatively smaller impacts, at 8% and 3% respectively.",
+  "word_count": 159,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features of the charts and makes relevant comparisons. However, it could have included a more explicit comparison between energy use and greenhouse gas emissions, as well as an overall conclusion.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is good use of cohesive devices. However, some repetition of language and ideas could be avoided for a more varied and sophisticated expression.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, but some repetition of words and phrases could be minimized for a more varied expression.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. However, a more varied use of complex structures could further enhance the overall quality of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

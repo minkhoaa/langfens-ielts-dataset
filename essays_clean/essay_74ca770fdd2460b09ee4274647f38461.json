@@ -1,0 +1,21 @@
+{
+  "id": "a295f7bf-0cfc-42ed-b7c3-dfd04c314f7a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9569 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart demonstrates the difference between the average distance travelled by a person in numerous transportation modes in Netherland in 2001 and 2006.\nOverall, residents of Netherland commuted more in 2006 than in 2001. Cars presented unmatched statistics among the provided categories. Excluding walking, bicycles and local buses, most of the remaining categories displayed overall growths in the distance travelled.\nIn detail, in 2001, a person covered 3,199 miles on average while driving his own car. And this average distance increased to 4,806 miles in 2006. Apart from this mode of conveyance, taking trains, using long-distance buses and taxis also had significant growth in their figures, which went from 289 miles to 366, from 54 miles to 124, and from 13 miles to 42 respectively.\nOn the contrary, walking and riding bicycles were not much favoured. Both of these categories showed a modest decline in their figures. Meanwhile, the number of people who used local buses also dropped significantly as the average distance experienced a dramatic fall from 429 miles in 2001 to 274 miles in 2006.",
+  "word_count": 177,
+  "band_overall": 6.5,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it does not fully address the task. It focuses on the average distance travelled, which is not mentioned in the task. The report also does not mention the 'Other' category.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

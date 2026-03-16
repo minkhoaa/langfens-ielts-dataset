@@ -1,0 +1,21 @@
+{
+  "id": "4e65f6f6-5f35-46e8-9eb2-6446199649b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #789 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average amount of carbon dioxide emitted per person in metric tonnes in four different countries such as the United Kingdom, Sweden, Italy and Portugal between the years 1967 and 2007.\nOverall, it is clearly evident that both the UK and Sweden experience a downward trend whilst Italy and Portugal experience an increase in carbon dioxide emissions.\nThe United Kingdom, over the period of four decades remain as the country that emits the highest amount of carbon dioxide despite the decline from around 11 metric tonnes in 1967 to around 9 metric tonnes in 2007. Meanwhile, Sweden experienced a slight peak from around 7 metric tonnes in 1967 to around 11 metric tonnes in 1997 and thereafter fell steadily to around 5 metric tonnes in the year 2007.\nOn the Contrary, both Italy and Portugal showed an overall upward trend. Whilst Italy had a steady increase from around 5 metric tonnes in 1967 to around 7 metric tonnes in 2007. Portugal rocketed from around 1 metric tonne in 1967 to around 5 metric tonnes.",
+  "word_count": 178,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the graph and makes relevant comparisons between the countries. However, there are some minor inaccuracies in the data presented.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. Some improvements could be made in transitioning between ideas for better cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in carbon dioxide emissions. Some minor errors and inaccuracies are present.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. Some minor errors in sentence structure and tense consistency are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

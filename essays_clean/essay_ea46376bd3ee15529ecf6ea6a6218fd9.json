@@ -1,0 +1,21 @@
+{
+  "id": "4bee0f2d-246f-41b6-bf9c-3f9d08e6c7ce",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7111 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the percentage of Australian males and females in six age groups who did regular physical activity in 2010.\nOverall, the proportion of female experienced a downward trend, while the rate of male showed an upward trend throughout the period. Both age groups rates had some fluctuations. Although male initially had the highest rate, it experienced a decline from female at the end of the period.\nThe 15 to 24, the Australian’s male percentage was 52.8, being higher than female rate was about 5.2%. Then, it experienced a decline at 48.9% in the 25 to 34. Then, it has also decreased about 39.5% in the 35 to 44. However, the figure for male dramatically increased at 43.1% in the 45 to 54. In contrast, it has also increased about 45.1% and at 46.7% between 55 and 65.\nOn the other hand, the proportion of Australian’s female was 47.7% in the 15 to 24. However, it has increased dramatically at 48.8%, and 52% from 25 to 44. In contrast, it has also increased at 53.3% in the 45 to 54. Moreover, it has also experienced a decline about 53% and 47.1% from 55 to 65.",
+  "word_count": 197,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some inaccuracies. The report should focus on the overall trends and not just individual data points.",
+    "coherence": "The report is difficult to follow due to numerous grammatical errors and unclear sentence structure. The report needs to be more cohesive and logically organized.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or inappropriately. The report could benefit from more precise and varied vocabulary.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and coherence of the message. The report needs to be carefully proofread and edited for grammatical accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

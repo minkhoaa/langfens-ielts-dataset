@@ -1,0 +1,21 @@
+{
+  "id": "f8a0f815-a13a-48ad-b9b6-e73eb38e14f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graphic illustrates the steps involved in the process of recycling aluminium cans.\nOverall, the process consists of six steps, starting from collecting used aluminium cans, going through a series of processing procedures, and ending with recycled cans being used in England.\nThe first step involves used cans being collected by big trucks in order to transport the used products to the factories. This is followed by cleaning and sorting process, which helps choose suitable cans for recycling based on the criteria. After that, standard cans are shredded and compressed, which helps minimize the size of aluminium cans.\nSubsequently, the small pieces of cans is subject in high temperature for melting. Following this, the aluminium liquidification is rolled in shape, maintaining the thickness of 2 – 5 milimeters to 6 milimeters. The next process is recycling the resulting products after rolling shape. Ultiminately, 74% recycled products is reused by citizens in the United Kingdom.",
+  "word_count": 154,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the recycling process, but it misses some key details and comparisons. For example, it doesn't mention the specific type of aluminum used (alu 41) or the cyclical nature of the process.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by grammatical errors and awkward phrasing. The use of transition words could be improved to enhance the flow of ideas.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The vocabulary is not always precise or sophisticated.",
+    "grammar": "The report contains several grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

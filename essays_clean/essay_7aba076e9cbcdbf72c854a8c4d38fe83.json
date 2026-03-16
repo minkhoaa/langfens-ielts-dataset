@@ -1,0 +1,21 @@
+{
+  "id": "44466655-0fe3-426e-9cc7-8d91536a6f1d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The chart exhibits the regular temperatures and sales of summer suits that New York City had during the period between January and June of 2012.\nOverall, during the hottest month of the analyzed period, there were fewer sales, while the highest revenue from selling bathing suits was obtained during April.\nAccording to the graph, the first four months were characterized by an upward trend, both in terms of revenue and of temperature. Between January and March, as the temperatures arose, the earnings from the beginning of the year increased in a half by March, with revenues of 150 hundred thousand dollars. Moreover, in April the profits gained from the swim clothing industry almost doubled, reaching a peak of near 300 hundred thousand dollars.\nHowever, it can be seen from the data, that the numbers dramatically decreased by May, with a revenue of less than a million of dollars. This downward trend continued during the hottest month, June, reaching a low of less than a quarter of million dollars of proceeds.",
+  "word_count": 170,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately identifies the main features of the data, but it misinterprets the sales figures for April and May. The report also fails to mention the positive correlation between temperature and sales.",
+    "coherence": "The report is generally well-organized, but the flow of ideas is sometimes disrupted by grammatical errors and unclear phrasing.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not entirely appropriate or accurate.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

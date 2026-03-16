@@ -1,0 +1,21 @@
+{
+  "id": "008a5ad1-7c9c-4c95-8151-04e4707a1eab",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Nowadays families move to different countries for work. Some people think it has a negative effect on children, while others disagree. Discuss both views and give your own opinion.",
+  "essay_text": "It is widely acknowledged that working in a foreign country has an effect on the child development. Despite this negative belief, i totally agree that the children can improve new survival skill for their future lives. This essay aims to discuss both agreement and will provide supporting examples to arrive at an reasonable conclusion.",
+  "word_count": 54,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 5.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks to \"Discuss both views and give your own opinion.\"\n        *   The text states the opinion (\"i totally agree...\").\n        *   It mentions discussing \"both agreement\" (awkward phrasing).\n        *   It does *not* discuss the views. It does not explain *why* people think it's negative or *why* the author thinks it's positive (beyond a vague \"survival skill\").\n        *   Score: <4.5 (Clearly below acceptable basic level because the task is not addressed).",
+    "lexical": "*   \"widely acknowledged\", \"foreign country\", \"child development\", \"survival skill\".\n        *   Errors: \"an effect\" (should be *an* effect, but usually *an* effect *on*), \"the child development\" (no article needed), \"improve new survival skill\" (improve *skills*? acquire *skills*?), \"both agreement\" (both views/sides), \"an reasonable\" (a reasonable).\n        *   Range is limited.\n        *   Score: 5.0 (Uses a limited range of vocabulary, but this is minimally adequate for the task. Noticeable errors in spelling/word formation)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short introduction paragraph (only) for the prompt: \"Nowadays families move to different countries for work. Some people think it has a negative effect on children, while others disagree. Discuss both views and give your own opinion.\"\n    *   **Constraint Checklist & Confidence Score:**\n        *   Use 0",
+  "_original_topic": "Nowadays families move to different countries for work. Some people think it has a negative effect on children, while others disagree. Discuss both views and give your own opinion.\n\nIt is widely acknowledged that working in a foreign country has an effect on the child development. Despite this negative belief, i totally agree that the children can improve new survival skill for their future lives. This essay aims to discuss both agreement and will provide supporting examples to arrive at an reasonable conclusion."
+}

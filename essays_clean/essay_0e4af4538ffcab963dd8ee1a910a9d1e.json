@@ -1,0 +1,21 @@
+{
+  "id": "11708dc1-d6d3-4de5-91a9-38e668566371",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The diagram presented elucidates the meticulous process involved in crafting a violin by hand.\nThis process, which encompasses six distinct stages, showcases the transformation of raw materials into a finely-tuned musical instrument.\nInitially, the procedure commences with the careful cutting of the front and back sections from a selected piece of wood, utilizing precise saw techniques. Following this, an F-hole is skillfully carved into the front piece, which is essential for sound projection. The next stage involves the positioning of the bass bar, which is adhered at the center of the violin body using high-quality glue. Subsequently, rib strips, which form the sides of the violin, are meticulously shaped using a heating tool, ensuring that they conform to the desired curvature and aesthetic.\nAfter all components have been crafted, the assembly of the violin takes place, integrating the neck and scroll with the previously formed body. In the final stages, the strings and additional parts, such as the tailpiece and chin rest, are affixed to the assembled structure. To complete the process, the violin undergoes a thorough polishing, which enhances its visual appeal and protects the wood. Ultimately, this intricate craftsmanship results in a hand-made violin, primed for musical expression.",
+  "word_count": 200,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate description of all the stages in the process.",
+    "coherence": "The report is well-structured and flows smoothly, with clear transitions between stages.",
+    "lexical": "The report uses a wide range of vocabulary, including precise and sophisticated terms, to describe the process.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

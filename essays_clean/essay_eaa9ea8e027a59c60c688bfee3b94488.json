@@ -1,0 +1,21 @@
+{
+  "id": "09f7bc9e-0a8d-4a32-8d3e-790f69fd9e8b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9515 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The map shows the road access to a hospital in city ‘I’ in 2007 and 2010.\nOverall, the map shows that the traffic problem was reduced around the city hospital by improvements in infrastructure.\nIn 2007, the city road from East to West crossed the hospital road, and there was a bus stop along the hospital road which was used for transportation. The City Hospital was surrounded by a single road. In the south direction, there was the same car park for staff as well as for the public (above the city road). Bus stops caused traffic jams because they were in front of the main entrance of the hospital.\nAfter three years, development took place in the infrastructure. There was a roundabout which was installed at the junction of the City road and the hospital road, and another one was built between the ring road and the hospital road. A bus station was built in the direction of the west, which was connected with both roundabouts. Moreover, the car park for the public was built separately from the staff car park. The public car park was also made in the direction of the East.",
+  "word_count": 195,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes to road access, but it misses some details, such as the specific location of the bus station and the fact that the public car park was moved to the east.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

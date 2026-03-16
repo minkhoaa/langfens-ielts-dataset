@@ -1,0 +1,21 @@
+{
+  "id": "083c7c7d-ff96-4af4-852d-9cf921835c2e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1640 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graphs compare the percentage of films released and the percentage of cinema ticket sales in a country for the years 1996 and 2006, across four genres: Drama, Comedy, Fantasy, and Romance.\nIn 1996, Drama was the most released genre, accounting for about 25% of films, followed by Comedy at roughly 20%. Fantasy and Romance had the least releases, with each genre contributing around 10%. By 2006, the release patterns shifted significantly. Drama releases increased to about 35%, making it the dominant genre. Comedy releases also saw an increase to 25%, while Fantasy more than doubled to around 15%. Romance releases, however, remained almost unchanged.\nRegarding ticket sales, Comedy was the most popular genre in both years. In 1996, it accounted for nearly 25% of ticket sales, a figure which increased slightly by 2006. Drama ticket sales remained stable at around 15-20% across the decade. Fantasy saw a significant increase in ticket sales, from about 5% in 1996 to nearly 15% in 2006. Romance ticket sales decreased slightly from around 5% to just above 0% over the same period.\nOverall, while the number of Drama and Comedy films released increased, ticket sales showed that Comedy remained the most popular genre. Fantasy saw a notable rise in both releases and ticket sales, whereas Romance remained the least influential in terms of both metrics.",
+  "word_count": 222,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and effectively.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f4630b44-2fcd-4717-8182-9c1297e85b1b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1113 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrated the percentage of radio and television audiences in the United Kingdom from October to December in 1992.\nOverall, the number of TV viewers, starting from 0%, reached its peak at 8 pm while radio listeners remained under 30% during the day.\nNo person over 4 years old watched TV at 6 o’clock in the morning but the percentage started to go up until 8 am but it went down again until 10:30 am after which the number of viewers continued to increase until 2 pm reaching its peak at approximately 45% at 8 in the evening. At 10 pm, it started to decline sharply to about 3% at 2 pm, and then it went on at the same level until the end of the period.\nAt 6 am, the percentage of radio listeners comprised 7% and reached its peak at about 28tween 8 am and 10 am. Then it declined gradually until 3 pm when it comprised 10%, after a slight rise, at 4 pm, the figure started to decrease minimally until 2 am when it consisted of 1% and then it saw an insignificant fluctuation until 6 am.",
+  "word_count": 193,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are identified, but there are some inaccuracies and omissions in the report. The comparisons between radio and TV audiences are mentioned, but there are some discrepancies in the details provided.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with the organization of information and the flow of ideas. Paragraphing could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and accurate vocabulary could enhance the report.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structures, verb tenses, and prepositions. More attention to grammar accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

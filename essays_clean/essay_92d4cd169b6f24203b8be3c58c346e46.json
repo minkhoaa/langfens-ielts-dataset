@@ -1,0 +1,21 @@
+{
+  "id": "e7a9e230-c07d-4c2c-a0cb-b17d43655cc9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The progress diagram illustrates the stages a butterfly undergoes during its lifespan. Overall, there are a total of five phases in the cycle, starting from the egg to the adult phase, and it takes around seven to eleven weeks for the entire progression.\nAt the beginning, a butterfly egg develops for two to three weeks before hatching. After that, the larva emerges from the egg and enters its growth phase, with its size continuing to increase throughout the time period. Three to six weeks later, it is fully grown as a larva and ready for pupation.\nThe entire pupation process usually takes two weeks, during which the entire body is encased inside the pupa. After its body structure has completely transformed, it emerges as a butterfly and leaves the pupa. Finally, the female butterfly searches for a mate to reproduce and restarts the growth cycle when it produces eggs of its own.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the butterfly life cycle, but it misses some key details from the visual information, such as the specific timeframes for each stage and the migration patterns of the adult butterfly.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow smoothly and logically, and the information is presented in a clear and concise manner.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more specific and accurate terms could have been used.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and control. The sentences are well-constructed and varied, and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

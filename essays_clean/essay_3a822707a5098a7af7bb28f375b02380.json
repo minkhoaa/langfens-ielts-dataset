@@ -1,0 +1,21 @@
+{
+  "id": "46d10ece-e85b-4a12-b612-4ed8701c60be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11591 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the expenses incurred by people in the UK in 2004, further classfied by their age, mainly for food, entertaintment and dining.\nOverall, it is readily apparent that people aged 60 and above spent mostly on food and recreation. In contrast, people under 30 allocated their expenses for dining in restaurants and hotels. Lastly, the middle-aged population mostly distributed their expenses evenly among all the three categories.\nAs depicted in the graph, senior citizens spent considerably on food and leisure activities. For people aged 61-75, their food cost around 20%, whereas, they spent nearly 23% on enjoyment. On other hand, people aged 76 and above, their grocery expenses were equal to what the prior group spent for entertainment, at 23%, and they spent almost half for recreation, approximately 13%.\nIn contrast, the young population spent noticeably on dining, almost 15%. Conversely, they used one-third of their expenditures on entertainment and only 5% on food and drink. Finally, individuals aged 31-45, allocated estimately 13% on food and dining, and merely 7% for leisure.",
+  "word_count": 175,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the chart and makes relevant comparisons. However, some details are inaccurate, such as mentioning people aged 60 and above when the highest spending was among the 76+ age group. Additionally, the word count is slightly below the recommended minimum.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas within and between paragraphs. However, there are some issues with cohesion, such as the abrupt transition between discussing different age groups.",
+    "lexical": "There is a good range of vocabulary used, and some attempts at less common vocabulary. However, there are instances of inaccuracies and awkward phrasing that affect the overall lexical resource score.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward constructions throughout the report. More attention to grammatical accuracy is needed to improve the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

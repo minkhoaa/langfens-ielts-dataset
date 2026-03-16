@@ -1,0 +1,21 @@
+{
+  "id": "cae49861-7d42-4a65-8df7-4e5d3dfcd37d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7759 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graphs compares the production rates of timber, pulp, and paper in the forest industry of an unspecified European country from 1980 to 2000. Overall, all three products saw an increasing trend, albeit to varying degrees, with paper becoming the dominant product on the chart.\nIn 1980, 6 million tonnes (mt) of timber were produced in this country – the largest volume in that year. Over the ensuing five years, this figure reached its peak of 9 mt, after which there was a steady decline to around 6.5 mt. From 1995 onward, timber production picked up again, closing at nearly 8 mt.\nThe volume of pulp production also rose by 2 mt over the study period. It started off lower at 4 mt and, despite a period of slight decline between 1985 and 1990, gradually went up to 6 mt, making it the least produced product in the country’s forest industry.\nPaper, though comparable to the previous two products, was something of an outlier. Its production started at a chart low of 3 mt in 1980 and, rising steadily, closed at 10 mt: the largest volume in the study.",
+  "word_count": 190,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview and detailed comparisons of the production rates of timber, pulp, and paper from 1980 to 2000. However, there are some inaccuracies in the data presented, such as incorrect production figures and missing specific years mentioned in the description.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Some improvements can be made in linking ideas more cohesively throughout the report.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of terms. However, there are instances where more precise and accurate vocabulary could have been used to describe the data.",
+    "grammar": "There is a wide range of sentence structures used in the report, showcasing grammatical flexibility. Some minor errors in grammar and punctuation are present, which slightly affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

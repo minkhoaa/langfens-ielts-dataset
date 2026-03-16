@@ -1,0 +1,16 @@
+{
+  "id": "64ac29ee-37de-4bec-ad53-3d5f2d8a88f4",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #477 from karanzrk/ielts",
+  "essay_text": "The diagram below illustrates the way of solar panels work to produce the electricity for domestic use. It is clear from the diagram how to convert the heat which people do not like usually to something very useful to them as electricity.\nThere are many ways to designed solar panel array depend on direction of sunlight and should place in a wide area with face the sun rays most time of the morning, so the panel could collect the big amount of sun rays to convert to DC current. Then, the DC will pass during the inverter, which this device able to converts the DC to AC current, because this type of current more safety for human use, after that the controller can control the electricity and production.\nThird step, the current feed the electricity panel as the unit needs and any excess solar electricity will feedback the grid through the utility meter. Which the grid also can provide the necessary electricity when the unit needs exceed the amount produced by the solar panel.",
+  "word_count": 174,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

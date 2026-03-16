@@ -1,0 +1,21 @@
+{
+  "id": "00a2a29b-59a6-4cd6-b57d-bc2f0808d9a7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The illustration displays how the carbonated drinks are produced in plants.\nOverall, It is a man-made process and include 5 linear stages, beginning with the step of water cleaning, and ending with the being packing at the plant.\nFirst of all, the raw water pass into the filter to remove any other residues, and is transferred to a big container where the water goes through certain process so that the water can be softener and clean by using chemicals. After that, the water pass to the electric heaters to transform steam and the water is transferred to the another machine by cooling pipe to produce carbonated water by using carbon dioxide.\nFollowing that, in mixing tank the carbonated water is mixed with certain ingredients such as syrup in order to give a colour and flavour. From this, the drink is passed into the another filter, and is filled to the bottles or cannes before being packing by using boxes. Finally, the packeges are delivered to supermarkets by lorries.",
+  "word_count": 168,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of making carbonated drinks, covering the main stages. However, there are some inaccuracies and omissions in the details provided. The comparisons between stages are somewhat limited.",
+    "coherence": "The report is somewhat coherent and cohesive, with a basic use of paragraphing. However, there are some issues with clarity and organization, leading to occasional difficulties in following the information.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but it is not always accurate or precise. Some terms are repeated, and there are errors in word choice and collocations throughout the report.",
+    "grammar": "While a range of grammatical structures is attempted, there are noticeable errors in sentence structure, verb tense consistency, and prepositions. Punctuation and word form accuracy also need improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "815fdd40-1ad9-4266-9289-a209499b1eef",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #439 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart displays three kinds of fuel’s level of production from 1981 to 2000 in the UK.\nOverall, there was an upward trend for petroleum and natural gas. Coal, though started as the second highest used source of energy in 1981, ended as the lowest kind of fuel being used in 2000, while the highest point of the graph belonged to petroleum.\nAs can be seen from the table, petroleum has a, though fluctuating, rise. The year 1981 witnessed the energy from around 90 million tons of oil being manufactured from petroleum, climbing up to the level of 140 units until 1986. In the next 5 years, the energy being generated dropped to 100 units, then gradually increased to 60 units in 2000. Natural gas maintained an upward trajectory, though is the lowest source of energy being used, only 40 units, but steadily climbed up to 100 units in 2000, and ended as the second highest used energy source.\nThe production levels of coal were double the level of natural gas in 1981. The United Kingdom used around 80 units of energy generated from coal in the beginning, but had a sudden drop around 1983. In the next 2 years, it had climbed up a little, but gradually decreased over the next 14 years, hit the lowest point of only almost 40% in 2000.",
+  "word_count": 224,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main features of the fuel production in the UK between 1981 and 2000. It adequately summarizes the trends for petroleum, natural gas, and coal, and makes relevant comparisons. However, there are some inaccuracies in the data, and the comparison of the production levels could be more detailed.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is a good use of cohesive devices to link ideas. However, there are some minor issues with paragraphing and a few instances of repetition.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, and there is an attempt to use some less common terms. However, there are inaccuracies in the use of vocabulary, and some phrases are awkward or unclear. Additionally, there is a need for more precise and varied vocabulary to describe the trends.",
+    "grammar": "There is evidence of a range of grammatical structures, including complex sentences. However, there are some errors in verb tense consistency, word choice, and prepositions. Punctuation is generally accurate, but there are issues with sentence structure and word forms."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

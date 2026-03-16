@@ -1,0 +1,21 @@
+{
+  "id": "ed65efdb-799d-4e6f-8bac-6b3e98814e79",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6387 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrate the percentage of unemployed individuals in two countries from March 1993 to March 1999.\nIt is noticeable that the rate in America decreased through the years , as it peaked at 7 in 1993 and had a trough of approximately 5.5 in 98, however in Japan it is possible to notice how it dramatically increased through the period given, in addition it peaked at approximately 5 in 1998 and had a trough of 2.5 in 1993.\nFollowing the dense line which represent Japan, we could see an increase in 93 to 94 then it went in an unstable trend to 95, and there was a rapidly increase between 95 and 96 however it dropped in the middle of 96 but went high again to nearly 4.5 in 97 , we could see that it was stable for a short period then kept rising to the first third of the year 98 where it stopped and started to go down.\nMoving to the dots representing the USA , it stood at 7 then decreased 6.5 between 93 and 94 , it kept rising and falling in a pattern until the year of 96 where it had a dramatic decrease , after that it rose little and went on an unsteady pattern to the end of the years given.",
+  "word_count": 220,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph, but there are some inaccuracies and omissions in the data interpretation. The trends in both countries are described, but there is a need for more precise and accurate details.",
+    "coherence": "The report is mostly coherent and organized into paragraphs, but there are some issues with clarity and cohesion. Some sentences are overly complex and lack clarity, affecting the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices throughout the report. More sophisticated and accurate vocabulary could enhance the quality of the writing.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, subject-verb agreement, and word form. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

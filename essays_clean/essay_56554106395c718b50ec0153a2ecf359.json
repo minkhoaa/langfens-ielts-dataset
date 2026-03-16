@@ -1,0 +1,21 @@
+{
+  "id": "54f9086c-a55d-4801-80b4-853f524b714b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6088 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts provide data on water usage for residential, industrial, and agricultural purposes in San Diego County, California, and on a global scale.\nIn general, in San Diego and California, homes consume more water than industry or agriculture, whereas globally, agriculture is the largest user of water. Additionally, San Diego and the world both use a similar amount of water for industrial purposes.\nIn detail, in San Diego County and California State, residential water consumption represents 60% and 39% of the total water use, respectively. In contrast, only 8% of global water is used for residential purposes. Conversely, water usage for agriculture constitutes a substantial 69% of global consumption, while it makes up only 17% and 28% of the water used in San Diego and California, respectively.\nIndustry uses 23% of water in both San Diego and globally, whereas in California, the figure is 33%, which is 10% higher.",
+  "word_count": 150,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate analysis of the data presented in the pie charts.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a wide range of vocabulary, which is used accurately and appropriately.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

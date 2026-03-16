@@ -1,0 +1,21 @@
+{
+  "id": "a2d84eba-ee36-43b3-af8f-f3c7947289e9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11110 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The Line chart compares the recycling rates for paper & cardboard, glass containers, Alumininum and plastics from 1982-2010.\nOverall paper & cardboard and glass containers were recycled more as compared to Almuninum and plastic materials. However though Almuninum and plastic were least recycled, there was a progress raise in recycling of Almuninum towards the end year period.\nInitially in 1982 between 50% to less than 70% of glass containers and paper &cardboard were recycled respectively. This rate of recycling made a downward trend of 5%-10% drop in the 1990s for both materials. Then they picked up the rate of recycling in which paper &cardboard were recycled most at the highest rate of 80% in 1994 but from then on gradually decreasing in the to 70% by the end of the period. Glass containers however its rate of recycling steadily rose to 60% in 2010.\nOn the other hand Recycling of Almuninum only started in 1986 and plastic started later in 1990s. Almuninum was progressivly recycled over the period making an upward trend to almost 50% by 2010. Plastic however was recycled less than 10% overall over the years to 2010.",
+  "word_count": 190,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it misses some key details and comparisons. For example, it doesn't mention the sharp rise in aluminum recycling in the early 1990s, and it doesn't fully compare the recycling rates of the four materials over the entire period.",
+    "coherence": "The report is generally well-organized, but the flow of information could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the message.",
+    "lexical": "The report uses a good range of vocabulary, but there are some errors in word choice and collocation.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

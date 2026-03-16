@@ -1,0 +1,21 @@
+{
+  "id": "7a90c127-c722-4508-8716-73c728257bd2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8506 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the price of bananas in four countries, namely Japan, France, Germany, and the USA, between 1994 and 2004. Overall, Japan had the highest price for bananas, while the USA had the cheapest. In addition, the prices of bananas in Japan, France, and Germany all fluctuated, whereas the price in the USA remained quite stable.\nFirstly, in 1994, Japan had the highest price at around $2/kg. In 1995, it experienced a peak at nearly $3/kg, after which, from 1995 to 2004, it had dramatic fluctuations and ended at around $2.50/kg. France’s prices remained relatively stable, starting just over $1.50/kg and ending at $1.10/kg.\nMoreover, Germany’s prices began at almost $1.50/kg, and the price of bananas leveled off just over $1/kg in 2004. The USA’s prices started at $0.60/kg, followed by gradual fluctuations from 1995 to 1999, after which the USA maintained a stable price at $1.10/kg until 2004.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features of the graph, highlighting the price trends in the four countries between 1994 and 2004. The comparisons are made effectively, but there are some minor inaccuracies in the data, such as the starting prices of France and Germany.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. However, there are a few instances where the information could be presented more smoothly for enhanced coherence.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the price trends. The report demonstrates a good command of lexical resources, but there is room for improvement in using more varied and sophisticated vocabulary.",
+    "grammar": "A variety of grammatical structures are used appropriately throughout the report. The majority of sentences are grammatically correct, but there are a few instances of minor errors in sentence structure and word choice."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

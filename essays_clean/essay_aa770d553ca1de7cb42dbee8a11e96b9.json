@@ -1,0 +1,21 @@
+{
+  "id": "2dc02d1a-2ee0-4723-96b5-d7c5c7180f3e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how olive oil is made.\nOverall, it is clear that this linear process consists of 8 steps, commencing with collecting the ripe olives and culminating with transporting the finished products to store.\nTo commence, the process begins when the olives are harvested manually with a rake. These harvested olives are stored in a vat for 2 to 3 days before being put onto a conveyor belt, where these are rinsed with cool water. The olives then are moved to a crushing machine, including three hammers, which apply a force onto them to split olive stones and olive paste.\nThe former then pass through a pipe and stored in a container while the latter enter another pipe to a pressing and filtering machine, which has filters and hydraulic press to release oil from these olive paste, following this, the oil goes through a process called spinning and separating when transported to a centrifuge, aiming to remove water. The qualified oil then is bottled before being delivered to the store.",
+  "word_count": 171,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and comparisons. For example, it doesn't mention the use of a conveyor belt for transporting the olives after washing. It also doesn't compare the different stages of the process in terms of their importance or complexity.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. For example, the sentence 'The former then pass through a pipe and stored in a container while the latter enter another pipe to a pressing and filtering machine' is a bit awkward and could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used. For example, 'apply a force' could be replaced with 'exert pressure' or 'crush'",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. For example, there are some issues with subject-verb agreement and the use of articles."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

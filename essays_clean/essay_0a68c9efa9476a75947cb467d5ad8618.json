@@ -1,0 +1,21 @@
+{
+  "id": "0c10d047-126d-4d0e-8985-6f5db67d1326",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #74 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the proportion of individuals across various age groups engaging in different online activities.\nOverall, email usage remains consistently high across all age demographics, while activities such as online gaming and downloading music or videos are significantly more popular among younger generations. Conversely, older age groups show a greater tendency to utilize the internet for travel reservations.\nA closer look at the data reveals that email is the most ubiquitous online activity, with usage rates exceeding 90% in almost every age group. The 50s age bracket reports the highest usage at 95%. Online gaming, however, exhibits a sharp decline in popularity with age. It is most prevalent among teenagers (80%) and those in their 20s (88%), plummeting to 36% in the 30s age group and continuing to decrease thereafter. A similar trend is observed for downloading music and videos, with over half of teenagers (52%) and nearly half of those in their 20s (46%) engaging in this activity, compared to a mere 6% of those aged 70 and above.\nIn contrast, travel reservations show a different pattern. While negligible among teenagers, this activity gains traction in the 20s (51%) and peaks in the 30s (74%). Although there is a slight decrease in subsequent age groups, the percentages remain relatively high, with over 60% of individuals in their 40s, 50s, 60s, and even those over 70 using the internet for travel arrangements. Online purchasing follows a similar trend to travel reservations, with the highest proportion of users being in their 30’s (69%) and remaining popular across the 40’s, 50’s and 60’s age groups. Searching for people online shows a moderate level of engagement across all adult age groups, from 20s to 70+, with usage ranging from 25% to 33%.",
+  "word_count": 290,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an excellent summary of the main features and comparisons in the data. All key trends are accurately identified and discussed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices enhance the clarity and precision of the writing.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor inaccuracies are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

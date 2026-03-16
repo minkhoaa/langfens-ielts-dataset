@@ -1,0 +1,21 @@
+{
+  "id": "d989382d-09c9-4c94-9f6a-4e72c16354a6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #521 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provides data on the number of US households’ annual income in millions from 2007 to 2015.\nFrom an overall perspective, the individuals’ earning 50,000 – 74,999 witnessed dramatic increase with households number reaching above 30 in 2015, whereas those ones who earn 50,000-74,999 and 75,000 – 99,999 did not change at all.\nWith regards to the number of people’s income less than 25,000 it began at around 25 million, whereas it peaked at just under 30 before falling to about 28. For ones who’s income is ranging from 25,00 to 49,000, in 2007 was approximately 27. By 2011, it experienced a growth, reaching to 30. However, four years that followed it dipped to around 28.\nIn terms of earners 50,000-74,999 and 75,000 – 99,999 stayed stable throught the period, each accounting for about 21 and 14, respectively. In contrast, people who earn at least 100,000 and more was 30 in 2007, whereas it decreased by around 5. At the end, it reached the highest number, becoming approximately 33.",
+  "word_count": 171,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main features of the bar graph and makes relevant comparisons. However, there are some inaccuracies and omissions in the data presented, and the report is under the word count requirement.",
+    "coherence": "The report is somewhat challenging to follow due to the lack of clear organization and coherence. There are issues with paragraphing and the flow of ideas, which affects the overall coherence and cohesion.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices throughout the report. Additionally, there are grammatical errors that impact the overall lexical resource.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are numerous grammatical errors, including subject-verb agreement, tense consistency, and sentence construction issues. Punctuation errors also affect the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "006874de-85ad-4027-ad52-bc1299318622",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graphs illustrate proportion of math graduates and other graduates from a particular university in Australia who secured full-time position after graduating , as well as their average income, between 2004 and 2012.\nOverall, it is apparent that math graduates experienced relatively higher amount of salary as compared to other graduates, started from the year 2008.\nTo begin with, graduates majoring in math witnessed relatively stable proportion throughout the tracking period, initially starting with over 75% in 2004, and ending with much lower than the initial rate (just above 75%) in 2012. However, proportion of the other graduates seems to fluctuate over the years, with spike increment from approximately above 50% to slightly higher than 75%, between the year of 2004 and 2006.\nMoreover, regarding the income, both type of graduates starting with the same amount of $41,000 in 2004 until 2006, with $43,000. In spite of that, salaries for math graduates rose more significantly, reaching $56,000 in 2012. On the other hand, other graduates’ income growth generally lower, peaking at only $51,000 in 2012.",
+  "word_count": 175,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of the data and makes relevant comparisons. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some grammatical errors and awkward phrasing affect the overall flow and coherence.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a range of grammatical structures, but several errors affect the accuracy and fluency. Improved grammatical accuracy would enhance the overall quality."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

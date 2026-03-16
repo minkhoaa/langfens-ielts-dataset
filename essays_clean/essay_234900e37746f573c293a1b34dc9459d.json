@@ -1,0 +1,21 @@
+{
+  "id": "667fe2f4-8e28-42f7-9e7f-c022c4fd3461",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram vividly outlines the sequential phases involved in brick manufacturing for the construction industry. This process can be delineated into seven essential steps, encompassing soil excavation, sorting, mixing, molding, drying, cooling, packaging, and delivery.\nTo commence, the initial step necessitates excavation of the soil surface to procure the requisite material, typically clay. Upon arrival at the factory, the clay must undergo segregation from other soil components. This segregation process entails the utilization of specialized machinery, including metal grids and rollers. Subsequently, the extracted clay is amalgamated with water and sand to create a uniform mixture, subsequently shaped into brick forms utilizing a wire cutter.\nFollowing the molding stage, the bricks are subjected to a drying period within an oven, lasting between 24 to 48 hours. Thereafter, they are transferred to a moderate kiln, with temperatures ranging from a minimum of 200°C to a peak of 980°C. Additionally, a high-temperature kiln, ranging from 870°C to 1300°C, is employed to further solidify the bricks before they undergo cooling and tempering in a designated chamber.\nOnce fully solidified, the bricks are meticulously packaged atop wooden pallets. Upon completion of the packaging process, they are prepared for delivery, catering to the demands of the construction industry.",
+  "word_count": 204,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the brick manufacturing process, covering essential steps accurately. However, the report should have focused on the provided information about the recycling process of plastic bottles instead.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are effectively used to connect the steps of the brick manufacturing process.",
+    "lexical": "There is a wide range of vocabulary used appropriately to describe the manufacturing process. The report demonstrates a good command of lexical resources.",
+    "grammar": "A variety of sentence structures are used accurately throughout the report. Grammar and punctuation are handled well, contributing to the overall clarity of the response."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

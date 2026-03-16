@@ -1,0 +1,21 @@
+{
+  "id": "a5980829-3210-4c10-9d57-8e2e0b972c45",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graphs describe the last year criminal situation. While the line graph provides us with numbers of cases depending on the criminal’s age, the pie charts shows the proportions of different kinds of crime for the given period.\nLast year’s information presented in the line graph below reveals that people between 12 and 28 were more prone to commit a crime. The growth started from the age of 8 and sored dramatically by the age of 16, from approximately 50 000 cases up to 70000. This rise had its peak at the age of 20 with 80000 crimes then, but after that it significantly fell till the criminal’s 27 age. From that point the figures were steadily falling.\nThe pie chart depicts how the types of crimes varied last year. `The biggest number of cases included violence, a little smaller than a half of all. Additionally, there were 2 types of crimes that were twice less popular last year with percentage of about 23%. Those were crimes connected with drugs and property. The rarest kind presented was breaking public order law, 9%.\nOverall, the peak age of committing a crime was between 16 and 28 and after that period the number of crimes is falling. In the same time the most widespread type of crime was committed with violence.",
+  "word_count": 219,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graphs, highlighting the age groups with higher crime rates and the distribution of different types of crime. However, the report could be more concise and focused on key details. Some inaccuracies in data are present, such as the misinterpretation of the peak age for crime in the line graph.",
+    "coherence": "The report is mostly coherent and organized logically with clear paragraphing. However, there are some issues with cohesion, as some sentences lack clarity and coherence. Additionally, there are minor errors in referencing the graphs, affecting the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances of inaccuracies and awkward phrasing that hinder the overall lexical resource score. Some repetition of words and phrases could also be improved.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including subject-verb agreement issues, incorrect verb tenses, and punctuation errors. These impact the overall grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

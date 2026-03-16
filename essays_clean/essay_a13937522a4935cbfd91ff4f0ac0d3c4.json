@@ -1,0 +1,21 @@
+{
+  "id": "a44f9eb9-9a8b-4e50-b734-31ed8a4d6339",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The two pie charts depict the correlation between energy consumption and greenhouse gas emissions in an average Australian household.\nThe data indicates that water heating and heating are the top two energy-consuming services utilized by Australian families, accounting for almost half of the greenhouse gas emissions released by a typical household. The remaining appliances may represent a smaller portion of the energy usage, but they contribute to the other half of the greenhouse gas emissions.\nHeating is the most energy-consuming service, accounting for 42% of an Australian family’s energy use, followed by water heating at 30%. Although these two services are the most demanding in terms of energy consumption, they generate only 47% of the greenhouse gas emissions, with individual contributions of 15% and 32%, respectively.\nIn contrast, cooling, lighting, refrigeration, and other appliances account for 2%, 4%, 7%, and 15% of the energy consumed by Australian households, respectively. However, the contribution of greenhouse gas emissions for each of these services varies. Other appliances are responsible for 28%, refrigeration for 14%, lighting for 8%, and cooling for 3% of the greenhouse gas emissions, indicating that four of the six services studied have a combined contribution of 53%.",
+  "word_count": 197,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response appropriately addresses the task by summarizing the information presented in the pie charts. The overview provided is clear and covers the main features of the visual data. However, there are some minor inaccuracies in the specific data mentioned.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs, and conclusion. The information is presented logically, and there is effective use of cohesive devices to link ideas. Paragraphing is skillfully managed, contributing to the overall coherence of the report.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the energy consumption and greenhouse gas emissions. The report demonstrates precise vocabulary use and a good level of flexibility in language. Some sophisticated lexical features are evident, enhancing the overall quality of the writing.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. There are only minor errors that do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

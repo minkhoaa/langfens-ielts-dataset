@@ -1,0 +1,21 @@
+{
+  "id": "232fd731-58d0-4cb5-971c-75b05b27c2a1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5654 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart depicts the number of shop openings and closures in a specific country over an eight-year period, from 2011 to 2018. Overall, it is evident that the number of shops closing was consistently higher than those opening, with exceptions in the initial year and in 2015.\nIn 2011, slightly more than 6,000 new stores were launched, while 8,500 were closed. Despite closures outnumbering openings, there was a significant reduction in closures to 4,000 in the subsequent year, which is over half the figure from the first year. Following this, the number of store closures saw a gradual increase, reaching around 6,000 by 2014. Meanwhile, the number of new shops opened experienced fluctuations, ending up at similar levels in 2011 and 2014.\nDuring the latter half of the timeframe, the number of new shops opening stabilized at 4,000 annually from 2015 to 2017, before slightly declining to 3,000 in 2018. Conversely, closures dramatically fell to just below 1,000 in 2015, then surged to approximately 5,000 the next year, maintaining this level through to the end of the period.",
+  "word_count": 179,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the main features presented in the graph, highlighting the trends in shop openings and closures over the specified period. The exceptions in 2011 and 2015 are appropriately mentioned. However, there could have been a more direct comparison between the two sets of data to enhance the analysis further.",
+    "coherence": "The report is well-structured with clear paragraphing and a logical flow of information. Cohesive devices are effectively used to connect ideas and maintain coherence throughout the report. Some minor improvements could be made in transitioning between different time periods for smoother coherence.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the trends in shop openings and closures. The report demonstrates a good command of lexical resources with precise word choice. To enhance further, more varied vocabulary could be incorporated to add depth to the analysis.",
+    "grammar": "A variety of sentence structures are effectively used to present the information, showcasing grammatical range and accuracy. The report is mostly free from grammatical errors, with punctuation used appropriately. To reach a higher band score, more complex structures could be integrated."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

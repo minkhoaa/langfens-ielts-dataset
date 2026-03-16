@@ -1,0 +1,21 @@
+{
+  "id": "969b20dd-c64c-4700-a79f-d953b632d4df",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams illustrate an air turbine and its potential locations for generating electricity.\nInitially, the body of the machine features a tall steel tower designed to withstand the ground’s pressure. Atop the tower is a generator capable of producing 1.5 megawatts of energy. Additionally, the turbine has blades made of fiberglass or wood, which are connected to the generator to capture the wind’s energy. A sensor receives data from a computer to adjust the speed and direction of the blades.\nAccording to the diagrams, there are three possible placements for the turbine, each with its own benefits. A turbine mounted on a hill will harness stronger winds, while one situated below sea level may lack this advantage, though it minimally impacts the landscape. There is also a domestic location option; however, this configuration only achieves a yield of 100 kilowatts.\nOverall, it is evident that there are three turbines in different locations, and their efficiency in capturing wind energy varies based on their placement.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by summarizing the main features of the wind turbine and comparing its potential locations. However, some details are missing or slightly inaccurate, and the comparison could be more explicit and detailed.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, and the paragraphs are well-structured. The use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a good range of vocabulary, but some terms could be more precise and sophisticated. The language is generally accurate and appropriate.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

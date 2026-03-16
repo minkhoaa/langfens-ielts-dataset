@@ -1,0 +1,16 @@
+{
+  "id": "8ed9eeb5-0f6d-450c-81b2-105c9a088866",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages required to produce coffee products from coffee beans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pictorial chart illustrates the sequential steps involved in the commercial production of coffee goods from raw coffee beans.\n\nOverall, the manufacturing process is comprised of eight distinct stages, commencing with the manual harvesting of the crop and concluding with the final purchase of the product by consumers. The procedure requires a combination of human labor and industrial machinery, with specific timeframes required for the drying and roasting phases.\n\nThe process begins with harvesting, which takes place once per year. In this stage, workers pick the coffee beans by hand. Following this, the beans undergo an initial processing stage using industrial equipment. The third step involves drying the beans, a phase that takes between 24 and 72 hours to complete and utilizes natural sunlight. Once dried, the beans are put through a hulling machine to remove their outer shells.\n\nThe second half of the production line starts with roasting, a relatively quick process lasting only 10 to 20 minutes. After they are roasted, the beans are packed into paper or plastic bags on a conveyor belt system. Subsequently, the packaged goods are loaded onto trucks for delivery. Finally, the process concludes when the various coffee products—ranging from bagged beans to prepared beverages—are purchased by customers.",
+  "word_count": 205,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

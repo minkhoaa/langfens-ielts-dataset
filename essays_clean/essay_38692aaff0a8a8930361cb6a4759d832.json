@@ -1,0 +1,21 @@
+{
+  "id": "ff1688c4-1e32-4a9a-b71b-ee111c12a691",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "The pie charts illustrate France’s energy production in the years 1995 and 2005, outlining the percentage contribution of various energy sources. Overall, gas, coal, and petro have consistently accounted for the majority of utilization over the past two years.\nIn 1995, gas accounted for 26.93% of energy production, followed by coal at 20.89%, petro at 29.27%, nuclear at 6.40%, and other sources at 9.40%. However, by 2005, there were noticeable shifts in the energy production landscape. Gas production increased significantly to 30.31%, surpassing petro, which saw a substantial decline to 19.55%. Coal production also experienced a notable increase to 30.39%, making it the leading energy source in 2005. Nuclear energy production witnessed a slight rise to 10.10%, while other sources decreased to 9.10%.\nIn conclusion, the data reveals a significant transformation in the energy production mix in France over the ten-year period. The rise of gas and coal as primary energy sources, coupled with the decline of petro, indicates a shift towards cleaner and more sustainable energy options. Nuclear energy also played a more prominent role in the country’s energy production in 2005. These trends highlight the evolving energy landscape and the importance of transitioning towards greener energy sources to meet future energy demands sustainably.",
+  "word_count": 205,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by comparing France's energy production in 1995 and 2005 as shown in the pie charts. The overview provided is clear and covers the main trends observed in the data. However, there could have been a more direct comparison of the data presented in the charts.",
+    "coherence": "The report is well-structured with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect sentences and paragraphs. The overall coherence and cohesion make the report easy to follow. However, some minor improvements could be made to enhance the overall coherence further.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The language is precise and demonstrates a good command of lexical resources. Some more sophisticated vocabulary could be incorporated to enhance the lexical resource further.",
+    "grammar": "A variety of grammatical structures are used accurately in the report, showcasing a good range of sentence structures. Punctuation and grammar are handled well overall. However, a few minor errors are present, such as 'gas, coal, and petro' where 'petro' should be 'petroleum'."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

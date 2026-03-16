@@ -1,0 +1,21 @@
+{
+  "id": "43eaae94-1b59-42ff-a6c8-59e5066ffa89",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates the collection of rainwater and used as drinking water in the town of Australia.\nOverall, as the rain is accumulated on the roof top of a building it is collected in the storage through the drain and is treated with chemicals in the water treatment and made utilized for drinking.\nInitially as the rain starts to pour the rooftop space above the building collects the water and send it through the drain. The water through the drain will encounter the water filter where the large particles like leaf rocks etc will be filtered out and will be collected in an water storge to go next process.\nIn the second process the water from the storage is sent to water treatment tank, where the water is treated with chemicals, as the water is treated with chemicals the invisible particles like bacteria, fungus like elements will be removed and will be passed through the pipe for drinking.",
+  "word_count": 158,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but lacks some key details and accuracy. The overall process is described, but there are inaccuracies in the explanation.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive language use.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and some awkward phrasing that affect the overall lexical resource.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense, and word choice that impact the accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

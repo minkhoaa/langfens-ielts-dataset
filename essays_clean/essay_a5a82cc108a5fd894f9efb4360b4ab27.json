@@ -1,0 +1,21 @@
+{
+  "id": "909d41f3-5574-467c-a1c5-056872326e89",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagrams highlight the differences between two road tunnels constructed in separate cities of Australia.\nOverall, it is evident that both tunnels were built to improve passage of traffic through unusual situations. The first diagram illustrates a tunnel that passes beneath a bridge over water, while the latter illustrates a tunnel that passes below the surface in order to avoid heavy traffic.\nThe costs involved in the establishment of both tunnels are high. The second tunnel required an expenditure of approximately twice the cost of the first. Consequently, the second tunnel was constructed in a quarter of the time it took for the underwater tunnel to be completed. In addition, the tunnel passing beneath the traffic extends for a distance of 3.6 km, almost twice as long as the tunnel beneath the bridge.\nFurthermore, the tunnel in the second image is wider and is able to accommodate a greater amount of vehicles passing through it. This tunnel also had to be dug deeper than the first which likely contributed to the higher cost of 1.1 billion dollars.",
+  "word_count": 177,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of both tunnels and making relevant comparisons. While some details are inferred rather than explicitly stated in the diagrams (e.g., the purpose of the tunnels), the response demonstrates a good understanding of the visual information. Minor inaccuracies or omissions do not significantly detract from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and ideas. The use of cohesive devices is effective in creating a smooth flow of information.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While the vocabulary is generally accurate and precise, there is room for more sophisticated word choices in certain instances to enhance the overall impact. The language is clear and generally effective.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, the presence of minor grammatical errors, as noted by the grammar checker, prevents a higher score in this criterion. While the errors are not significant enough to impede understanding, improving grammatical accuracy would enhance the overall quality of the writing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

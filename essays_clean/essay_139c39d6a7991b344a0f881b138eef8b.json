@@ -1,0 +1,21 @@
+{
+  "id": "2519cacd-051a-49e7-9fd8-2708f9995087",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8750 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows data about the difference in the numbers of participants involved in 6 different activities in Melbourne, Australia over a period of 20 years, from 2000 to 2020.\nOverall, film club was the choice of most residents in Melbourne over the period shown. The number of people participating in table tennis and musical performances saw a great upward trend during the later decade, whereas amateur dramatics were less and less popular among Melbourne inhabitants.\nIt is explicitly observed that joining in the film club remained so popular and only saw a negligible change in the first 2 decades in the 21st century, with the figure of about 65 people. In contrast, amateur dramatics only witnessed a small rise of about 10 people in the first 5 years, then it rapidly plummeted from 30 people in 2005 to only about 8 people by the end of the stage.\nMartial arts had a relatively stable number of members throughout the period, about 40 people., which doubled the figure for table tennis in the first decade. The quantity of participants of table tennis soared dramatically to a high of about 50 people by the end of the period shown. Musical performances attracted almost no one in the first 10 years, but they saw a steady leap afterward with about 20 people in 2020.",
+  "word_count": 223,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph. However, it misses some details and comparisons, particularly regarding the initial years of the data.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some sentences could be structured more effectively for better clarity and flow.",
+    "lexical": "The report uses a good range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "The report contains some grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

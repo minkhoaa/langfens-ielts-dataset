@@ -1,0 +1,21 @@
+{
+  "id": "3c618a9c-9e91-40d8-9937-807a17cdbba8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The graphs provide information about the volume of pineapple exports by top three of the largest pineapple-producing countries across the world over a decade from 2009 to 2019. Overall, the number of pineapple exports grew significantly in a certain country, with several things contributed to the cost of each pineapple to the costumer.\nIn 2009, Country A stood out about a million tonnes of pineapple exports, then had significantly peaked in 2019, with approximately 4,2 million tonnes. In contrast, Country B experienced a dicline in pineapple production, by almost 3 million in 2019 compared to 2009 levels.\nRegarding the cost split of each pineapple to the consumer, profit, taxes, distribution and retail were the dominant aspects, controlling two-third of the cost. Distribution and retail had the largest cost to each pineapple (35%), followed by profit (18%), and taxes (16%). However, Other aspects – Such as producer, export costs, international transport, and import licences – each contributed less than 13% in the breakdown of the cost.",
+  "word_count": 165,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the pineapple exports and the breakdown of costs to the consumer. However, there are some inaccuracies in the specific details, and the comparisons between the countries' exports are not clearly presented. Additionally, the report should have included the comparison of the export volumes of the top three countries in 2009 and 2019 as well as the breakdown of the cost to the consumer for each pineapple in 2019.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and the organization of ideas. The information could be better structured to enhance coherence and cohesion. Additionally, there are some language errors that affect the overall clarity of the report.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices throughout. The report would benefit from a wider range of vocabulary and more precise language use to convey the information more effectively.",
+    "grammar": "While the report attempts to use a variety of sentence structures, there are numerous grammatical errors and inaccuracies present. Additionally, there are issues with punctuation and sentence construction that impact the overall accuracy and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

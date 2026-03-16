@@ -1,0 +1,21 @@
+{
+  "id": "298df3ed-4304-43e9-925f-6c74d05e45da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2664 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table demonstrates the major of employees and factories producing silk in England and Wales from 1851 to 1901, measured in person.\nFrom an overall perspective, the number of females outweighs males during this period. Both genders follow the same decreasing trend, showing a decline in total employees each year, while the quanity of factories increases significantly.\nAccording to the data, it can be seen that some of the underlying causes of the reduction in total employees stem from a drop in both male and female workers. In 1851, males and females contributed about 53,964 and 76,786 persons to the total workforce, respectively. In the next year, the numbers of males and females dropped dramatically to approximately 41,936 and 67,933 persons. By 1871, 38,102 males and 53,310 females were part of the total labor force. This trend continued until 1901, by which time there were only 13,375 males and 25,567 females making up the total workforce.\nOn the other hand, while the above figures decreased over time, the number of factories was the only figure to follow an increasing trend. In 1851, there were about 272 workshops. However, in the following years, this number grew significantly to 761 in 1861, 693 in 1871, 702 in 1881, 663 in 1891, and 623 in 1901.",
+  "word_count": 213,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by providing more specific details about the trends and making more direct comparisons between the different categories.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and the flow between paragraphs could be smoother.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more effectively and there are a few instances of repetition.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

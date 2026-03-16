@@ -1,0 +1,21 @@
+{
+  "id": "dc5a3462-6815-4dee-9e92-2686a9fbafbb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11154 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The image shows a bar graph with sales revenue for four different digital games from the year 2000 to 2006.\nOverall, the most popular global sale over the period given was handheld games, reaching the market sales earned up to $17 billion in 2006. Console Games had the lowest revenue in 2006 with a market value just under $6 billion.\nOnline Games globally started to increase slowly over the last period given in 2001-2002 with continuous growth until the year 2006 with total global sales around $4 billion. Following with mobile phones in the mid of 2001-2002 that gradually increased until 2006 with more than $6 billion of market price.\nIn 2004, mobile phones and online games had the same market sales around $5 billion.\nConsole Games in 2000-2004 are the second biggest world sale after Handheld games; however, it has decreased gradually year on year from 2000 until 2006, with the market sale just under $6.",
+  "word_count": 157,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the sales revenue of different digital games from 2000 to 2006. However, there are some inaccuracies and omissions in the data presented, such as incorrect figures and missing details for certain years.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information, making it slightly challenging to follow in some parts.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in the language used, which slightly affect the overall lexical resource score.",
+    "grammar": "A variety of grammatical structures are attempted, but there are some errors in sentence structure and tense consistency. More attention to grammatical accuracy would improve the score in this criterion."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

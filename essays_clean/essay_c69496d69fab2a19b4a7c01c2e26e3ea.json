@@ -1,0 +1,21 @@
+{
+  "id": "5418fbd5-4bc7-4fef-b0d7-0d211e5aff6a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1915 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the information about consumption of energy in the USA from 1980 to 2030.\nIt is clear that Petroil and Oil is incrediably high compare wwith other energy. However, Hydropower energy has the lowest consumption, Nuclear and Solar/wind power has nearly the same unit as Hydropower.\nPetroil and Oil energy has the highest energy consumption all the time since 1980 untik 2030 and increased by 10 units from 35 to 45. Coal start at the lower unit than Natural gas energy but after 2015, Coal is gradually increased higher than Natural gas. Natural gas energy has the second highest units until 2015, stayed at 25 units after all.\nBy contrast, renewable energy such as Nuclear, wind/solar and hydropower energy is the lowest energy consumption ranges from 2 to 8 units. These renewable energy have the same unit (4) in 1980 and gradually chang in 1985. After 1985, Nuclear energy has the highest unit compare with solar/wind and hydropower energy. After Nuclear is Solar/wind energy (5 units) and the lowest energy consumption in USA is hydropower (2 Units) in renewable and unrenewable energy.",
+  "word_count": 184,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the graph, but there are some inaccuracies and omissions. The writer could improve by providing more precise data and making clearer comparisons.",
+    "coherence": "The report is mostly coherent, but there are some issues with cohesion. The writer could improve by using more cohesive devices and transitional phrases to connect ideas between sentences and paragraphs.",
+    "lexical": "The writer uses a range of vocabulary, but there are some errors in word choice and spelling (e.g. 'incredibly', 'Petroil', 'untik'). The writer could improve by using more precise and accurate vocabulary.",
+    "grammar": "The writer uses a range of sentence structures, but there are some errors in grammar and punctuation. The writer could improve by using more accurate and varied sentence structures."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

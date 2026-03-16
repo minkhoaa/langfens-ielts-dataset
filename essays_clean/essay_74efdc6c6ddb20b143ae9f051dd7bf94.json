@@ -1,0 +1,21 @@
+{
+  "id": "4cc9e3ff-73cc-4366-a099-2a1f15ef5517",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12681 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph displays alterations for burglary, car theft and robbery in the centre of Manchester between 2003 and 2012. The most noticeable trend is that burglary fell dramatically over the period. Car theft fluctuated until 2008, upon which it rose steadily; whereas the number of robberies remained relatively stable between 2003 and 2012.\nBurglaries started at just below three and a half thousand in 2003 and apart from a small rise of around five hundred offences in 2004, fell drastically to just over one thousand incidents in 2008. 2009 saw a slight rise to just below fifteen hundred and it remained in and around this figure until the end of the time period.\nFrom 2003 to 2008 the number of car thefts shifted between just below two thousand five hundred and just over two thousand, before rising steadily to nearly three thousand in 2013. Over the entire period robbery never rose above one thousand and did not go under five hundred.",
+  "word_count": 162,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by discussing the changes in burglary, car theft, and robbery in Manchester city center from 2003 to 2012. However, there are some inaccuracies in the data mentioned, such as stating that robbery did not go under five hundred, which is not supported by the description.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas. Some minor lapses in coherence and cohesion are present, such as the inconsistency in referring to the years as 2013 instead of 2012.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the student demonstrates a strong command of language. However, there are a few inaccuracies and repetitions in the use of data, such as mentioning 2013 instead of 2012.",
+    "grammar": "The student shows a wide range of grammatical structures with mostly accurate and appropriate use of punctuation and grammar. Some errors in verb tense consistency and data inaccuracies slightly affect the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

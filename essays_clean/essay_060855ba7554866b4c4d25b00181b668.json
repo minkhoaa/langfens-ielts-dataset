@@ -1,0 +1,21 @@
+{
+  "id": "03d34736-3fca-43c0-a1b5-a96d0ade5812",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1122 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given diagram depects the daily british audience of radio and television in the year 1992.\nOverall, the television has not much audience at noon. It starts very low, but faces a sharp rise at evening and midnight. Then, it starts to go low by early morning. The opposite happens for the people who listen to radio, the numbers start high, and gradually give their place to the TV audience. Regarding television at 6 am no one watches TV. Then, the numbers rise up by almost 2 pm. It is almost more than a tenth at that hour, and a rocket change accures at 4 pm untill midnight. The numbers in this time-line go as high a approximately half of the UK. After that hour forward, the numbers decline to a low as about 0.\nTurning to radio listeners less than a third of the UK have their radio on by 10 am, the numbers fall to almost one out of ten at 2 pm. At that time of the day television takes the place of radio. The numbers try to rise at 4 pm by about 5%, but the decline continues by midnight. The number is now under 10%, after midnight almost no one has their radio on, maybe only a few.",
+  "word_count": 213,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, including the peak times for both TV and radio audiences. However, there are some inaccuracies and omissions in the reporting of specific data points, and the comparisons between TV and radio audiences could be more detailed.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and the organization of ideas. Some information is presented in a confusing manner, and the overall structure could be improved for better clarity and coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies, repetition, and imprecise word choices throughout the report. Additionally, there are some grammatical errors that affect the overall lexical resource.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are numerous grammatical errors, including tense inconsistencies, subject-verb agreement issues, and awkward phrasing. Punctuation is also inconsistently used."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

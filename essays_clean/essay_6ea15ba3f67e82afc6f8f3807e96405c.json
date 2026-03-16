@@ -1,0 +1,21 @@
+{
+  "id": "0e8d9e83-f237-4200-a712-5c346763571e",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people claim that many things that children are taught at school are a waste of time. Other people argue that everything that children study at school is useful at sometime. Discuss the both views and give your opinion.",
+  "essay_text": "Being a parent, our priority is to give our children the best education that they can learn from school in order for them to have a good life. However, some issues are rising these days that children are being stressed out too much at school due to too much studying. Children are being focused on subjects that are not important. It came to arguments too that most of the subjects that being taught in school is just a waste of time. \r\n\r\nAt a certain point, we would be thinking that those subjects are not beneficial for our children but as they grew up these subjects are needed as a  foundations in order for them to analyzed certain subjects. They will need these subjects to solve problems, issues and come up with a solution. These subjects will be their guides to create solutions for their reasearch.",
+  "word_count": 145,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses the prompt? Partially.\n        *   Discusses both views? No. It mentions View A (waste of time) in the intro but doesn't develop it. It develops View B (useful).\n        *   Gives opinion? No explicit opinion statement (e.g., \"I believe...\").\n        *   Word count penalty: Significant. The response is severely underdeveloped.",
+    "lexical": "*   Range: Limited. \"good life\", \"issues are rising\", \"stressed out\", \"too much studying\".\n        *   Errors: \"foundations\" (plural used as singular), \"analyzed\" (wrong tense/infinitive), \"reasearch\" (spelling)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate a specific IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt (\"Some people claim that many things that children are taught at school are a waste of time...\") and a user's response (a short, two-paragraph essay).\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if clearly below basic level.\n        *   C",
+  "_original_topic": "Some people claim that many things that children are taught at school are a waste of time. Other people argue that everything that children study at school is useful at sometime. Discuss the both views and give your opinion.\n\nBeing a parent, our priority is to give our children the best education that they can learn from school in order for them to have a good life. However, some issues are rising these days that children are being stressed out too much at school due to too much studying. Children are being focused on subjects that are not important. It came to arguments too that most of the subjects that being taught in school is just a waste of time. \r\n\r\nAt a certain point, we would be thinking that those subjects are not beneficial for our children but as they grew up these subjects are needed as a  foundations in order for them to analyzed certain subjects. They will need these subjects to solve problems, issues and come up with a solution. These subjects will be their guides to create solutions for their reasearch."
+}

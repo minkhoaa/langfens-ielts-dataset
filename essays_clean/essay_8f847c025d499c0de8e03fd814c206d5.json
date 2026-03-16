@@ -1,0 +1,21 @@
+{
+  "id": "bc2d716f-757f-4c40-b737-e038b4af8d7e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8754 from hai2131/IELTS-essays-task-1",
+  "essay_text": "These two pie charts demonstrate the amounts of energy sources contributing to supply usage in the US in the two decades following the 1980s.\nOverall, it can be seen that while oil remained the main source of energy, natural gas lost its second place and was replaced by coal. Also, the figure for hydroelectric power witnessed no change, and nuclear power saw an increase.\nFocusing on fossil fuels, oil contributed 42 percent to the USA’s power usage in the first decade, and this amount decreased to 33 percent in the 1990s. Natural gas saw a small fall from 26 percent to 25 percent while, in contrast, coal’s figure increased by 5 percent, starting from 22 percent in the 1980s.\nRegarding other power sources, energy production based on hydro systems did not change between the two decades and remained at 5 percent. However, nuclear power started at 5 percent and its amount doubled in the 1990s.",
+  "word_count": 155,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and comparisons in the data. Minor improvements in the precision of data description would elevate the response.",
+    "coherence": "The report is well-organized, with clear paragraphing and a logical flow of information. The comparisons are smoothly integrated.",
+    "lexical": "The report uses a range of appropriate vocabulary, demonstrating good control of lexical features. More sophisticated vocabulary choices could further enhance the response.",
+    "grammar": "While the grammar is mostly accurate, minor errors are present. Improving grammatical accuracy will enhance the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

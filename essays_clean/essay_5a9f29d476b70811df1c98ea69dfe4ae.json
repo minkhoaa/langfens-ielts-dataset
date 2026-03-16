@@ -1,0 +1,21 @@
+{
+  "id": "04fde89a-204c-412a-89d1-69e1a7e340a2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3346 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph displays the percentages of households that owned and rented their accommodation in England and Wales from 1918 to 2011.\nOverall, while the percentage of households renting their accommodation went down, the percentage owning theirs went up over the course of this 93-year period. Before 1971, there were more households renting than owning. After that, the reverse was true.\nIn 1918, approximately 75 percent of households lived in rented accommodation. However, this number dropped significantly to just over 30 percent in 2001 before climbing slightly to about 35 percent in 2011.\nOnly around a quarter of households were owner-occupied in 1918. Nevertheless, this proportion started to increase and became the same as the proportion of households that were renter-occupied in 1971, at 50 percent. Ownership then continued to rise and reached its peak in 2001, at just under 70 percent. After that, it only experienced a small fall to roughly 65 percent in 2011.",
+  "word_count": 156,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the chart, making relevant comparisons and highlighting the overall trend. However, some minor details, such as the exact percentages in certain years, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and paragraphing could be more skillfully managed.",
+    "lexical": "The report uses a range of vocabulary accurately and appropriately, with some sophisticated expressions. However, there is room for more precise and nuanced vocabulary, particularly in describing the trends and changes.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors. However, there is room for more complex and varied sentence structures to enhance cohesion and coherence."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

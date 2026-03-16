@@ -1,0 +1,21 @@
+{
+  "id": "a34e8b86-789c-4341-ad3c-a5ce261aa346",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line chart illustrates the percentage of households that had an electrical appliances, and also depicts the average time spent in doing housework in a week, in a particular country between 1920 and 2019.\nOverall, we observe that, since 1920, the number of houses with electrical equipment has been increasing. Conversely, the amount of hours utilized for washing clothes, preparing meals, and cleaning has been dropping significantly. In addition to this, the sales of Refrigerators have increased drastically.\nOn closer examination, we find that in 1920 almost none of the houses owned a fridge. However, later the demand was so high that by the start of 1980, every house owned this appliance. In the beginning, the families that had a vacuum cleaner or a washing machine was 40% and 30% respectively. Moreover, in 1960, this was close to 60%, for both products. In 2000, Vacuum cleaners were nearly seen to be present in every home.\nIn 1920, out of 168 hours in a week 50 hours was used to do housework. After this interestingly, there has been a drop in this figure. As a result, in 1960 it was 1200 minutes, and in 2019 it was exactly half of it.",
+  "word_count": 200,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts, but misses some key details and comparisons. For example, it doesn't mention the specific percentage of households owning washing machines and vacuum cleaners in 2019, and it doesn't compare the rate of change in ownership of different appliances.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphs and transitions. However, there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

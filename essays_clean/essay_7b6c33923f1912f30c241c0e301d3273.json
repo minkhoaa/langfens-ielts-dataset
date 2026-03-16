@@ -1,0 +1,21 @@
+{
+  "id": "c3bc467e-c2db-4f91-9f6d-f94cc1d94cdd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6296 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart shows the number of British citizens per age group who donate money to a charitable organization during two years: 1990 and 2010.\nOverall, we can see that people between the age of 36 and 50 made a higher contribution, whereas the 18-25 age group donate less money to charity. It is also clear that across the two years, the patterns changed before and after the age of 50.\nIn 1990, 42% of the 36-50 age made charitable donations, and this figure is the highest on the chart. The 18-25s contributed the least at just 17%. By 2010, these figures had fallen significantly to 35% and 7% respectively. The levels of donations from the 26-35 age group also experienced a decrease in 2010 from 31% to 24%.\nEven though donations made by individuals up to 50 declined across the two years, they rose among the 51-65 age group from 35% to almost 40%, which was the highest percentage for 2010. The figure for those over 65s was lower, at 35%, but it was still a little higher than the 1990 figure of 32%.",
+  "word_count": 186,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. Some improvements could be made in linking ideas more effectively.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used with mostly accurate grammar. Some errors in sentence structure and tense consistency are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

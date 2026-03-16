@@ -1,0 +1,21 @@
+{
+  "id": "22bf3bf1-3d06-4b56-a68e-3d4e0bfef62c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "The two pie charts compare types of French energy generation in 1995 and 2005. Units are measured in percentages.\nOverall, it can be seen that gas, petrochemicals, and coal produced the greatest amount of energy over the given period, while nuclear and other kinds of resources produced the least. However, the use of nuclear and other materials increased.\nFirstly, coal was the most popular resource in French energy production in both periods; its usage in 1995 was 29.80%; after a decade, this grew slightly to 30.93%. In contrast, Petro saw a dramatic decline from 29.27% to 19.55%. Regarding gas, this substance experienced weak growth in energy production (29.63%–30.31%).\nSecondly, in contrast with petrochemicals, the usage of other resources in power generation rose slightly from 4.9% to 9.10%. The same tendency can be noticed in the popularity of nuclear as a resource for energy generation; this unit faced an increase from 6.40% to 10.10%.",
+  "word_count": 153,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the percentages. The report also could have been more specific about the changes in energy production, for example, by stating the percentage increase or decrease for each type of energy.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could have been used.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

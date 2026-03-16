@@ -1,0 +1,21 @@
+{
+  "id": "11d79ceb-10b6-4491-bef2-ee7731450689",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The pictures illustrate the process by which frozen fish pie is generated from potatoes and fresh salmon together with some necessary ingredients.\nOverall, there is a dual process, which is named Potatoes and Fresh salmon, starting at different junctures. Notably, an automatic method is applied to the potato process, whereas the other combines manual labour and technology.\nPotatoes are the first ingredient to be prepared on the production line. They are delivered to the factory up to a month before the process begins, and they must be cleaned, peeled and sliced. Potato peelings are thrown away, and the sliced potatoes are boiled, then chilled and stored.\nWhen fresh salmon arrives at the factory, lemon juice and salt are added, and the fish is cooked in a steam oven within 12 hours of delivery. Next, factory workers remove and dispose of the skin and bones, and the fish is inspected. Following this, pre-prepared peas, sauce and potatoes are added. The resulting products are wrapped, frozen and then stored or dispatched.",
+  "word_count": 169,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it could be more detailed in some areas.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with flow and clarity.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains some grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c6510cd3-cbb5-423e-96e5-6e9c260c5f36",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7511 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram delineates how much time on average it takes four different car manufacturers to produce at their US factories.\nOverall, general motor and Ford witnessed a reduced trend over years. However,\nTo begin with, 32 hours of producing cars is a general motor, as opposed to the second vehicle, which is Ford, with slightly lower by 28 hours. Nevertheless, general motors experienced a gradual decline to 28 hours after two years, similar to the initial figure of Ford. Then this number peaked at 24 hours in 2004, which was reduced significantly than initially, and remained this trend in the following years. Additionally, Ford showed a moderate increase of 31 hours respectively, followed by the same trend with general motors at 26 hours, and stopped at 22 hours.\nOn the other hand, Toyota and Honda demonstrated a fluctuation trend throughout eight years. Both vehicles began within 22 hours, then witnessed an opposite trend, Toyota surged by 23 hours and Honda declined by 20 hours, respectively. This trend continued to 2005, when they stranded at 20 hours.",
+  "word_count": 176,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data but misses some key details and makes some inaccuracies.",
+    "coherence": "The report lacks clarity and logical flow in some parts, making it difficult to follow the trends.",
+    "lexical": "The report uses a range of vocabulary but some choices are not precise or appropriate.",
+    "grammar": "The report contains numerous grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

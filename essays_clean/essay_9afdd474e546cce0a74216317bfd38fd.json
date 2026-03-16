@@ -1,0 +1,21 @@
+{
+  "id": "bbf08a79-4c98-44cc-a681-894f054afd17",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7751 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presents data on the producing of three tree manufacturing products – timber,pulp and paper – in a specific European nation between 1980 and 2000.\nOverall,all the three materials witnessed an upward trend throughout the given period.However,pulp and timber productions fluctuated sharply,while paper producing rised gradually.\nIn 1980, pulp production started inrcreasing dramatically,from around 5 millions to 10 millions by the1985.After, it faced substaintial rise until 1985 and reached 7 millions, and fluctuated marginally to just below 10 millions, by the 2000. In contrast,timber manufactoring began steadily dropping from just below 6 millions to little above 2 millions, by approximately 1983.But after 1985, timber manufactoring decreased sharply and set around 6 millions by the 1995.\nIn the other hand,paper production rised vitally from 4 millions to about 9 millions by the 1995,however faced slightly decline to 8 millions by the 1997. After, it showed rose and reached its maximum a 12 millions by the 2000.",
+  "word_count": 157,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report presents an overview of the main trends, but some details are inaccurate and the description of the fluctuations is not always clear. A more precise and concise summary of the data would improve the score.",
+    "coherence": "The report's structure is generally logical, but the flow is disrupted by grammatical errors and inconsistencies in the description of trends. Improving grammatical accuracy and sentence structure would enhance coherence.",
+    "lexical": "The vocabulary used is adequate, but more precise and varied language would improve the overall quality. The use of synonyms and more sophisticated vocabulary would enhance the lexical resource score.",
+    "grammar": "Numerous grammatical errors significantly affect the clarity and accuracy of the report. Improving grammatical accuracy is crucial for achieving a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

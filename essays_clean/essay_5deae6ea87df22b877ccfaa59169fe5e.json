@@ -1,0 +1,21 @@
+{
+  "id": "cc03f3f0-82d6-4572-bc29-28b60166cfc8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8769 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two graphs depict five fuel sources used for energy production in the USA in 1980 and 1990.\nOverall, it is obvious that in both years, oil was the fuel source that was used the most to produce energy, and we can see a slight change in the rate of the other fuel sources used in 1980 and 1990.\nIn 1980, oil accounted for 42% of total energy production, but then during the 10-year period, the figure saw a dramatically decrease at 33%. In addition, natural gas proportion remained stable at 26% in 1980 and 25% in 1990 while the figures for coal recorded a significant increase in both years (22% compared to 27%).\nMoreover, while the rate of hydroelectric power used to manufacture energy stayed unchanged over the period, standing at 5%, the proportion of nuclear power used went up twice, from 5% in 1980 and reached 10% in 1990.",
+  "word_count": 151,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the changes in energy sources between 1980 and 1990. The report effectively highlights the key trends and provides sufficient detail.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the transitions between them are smooth.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few minor grammatical errors, but these do not significantly hinder comprehension."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

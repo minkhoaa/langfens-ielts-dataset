@@ -1,0 +1,21 @@
+{
+  "id": "53ee4659-97e3-4d7b-a1aa-f15731254839",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #487 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provides data on the total number of minutes spent on phone interactions in the UK across three different categories from 1995 to 2002. The figures are in billions.\nIt is evident that local phone calls were the most popular form of communication. Mobile phones accounted for the lowest minutes of phone usage. The most significant change was seen in the figures for mobile phone usage, which stood at around 45 billion minutes.\nLocal communication accounted for 70 billion minutes in 1995, with local phone calls steadily increasing to 90 billion by 1999. During the same period, mobile phone calls increased from 3 billion to 13 billion minutes. National and international phone interactions also saw a gradual rise to 50 billion by 1999, compared to approximately 37 billion minutes in 1995.\nBy 2002, national and international phone interactions had increased to 60 billion minutes, while mobile phone calls rose significantly to 47 billion minutes. Local communication surged to 73 billion minutes.\nWord Count: 163",
+  "word_count": 166,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the data presented in the chart, covering all three categories over the specified time period. However, there are some minor inaccuracies in the data interpretation, such as stating that local phone calls were the most popular form of communication, which is not supported by the data.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical progression of ideas. However, there are some coherence and cohesion issues, such as the lack of clear transitions between some sentences and paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses appropriate terminology for describing the data. However, there is room for improvement in terms of more sophisticated vocabulary choices and expressions.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control. Some minor errors in sentence structure and word choice are present but do not impede overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

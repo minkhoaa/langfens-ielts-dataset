@@ -1,0 +1,21 @@
+{
+  "id": "621c26f7-5a6a-4e93-8adf-f79e0f391e40",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given picture describes the process of generating a biofuel known as ethanol.\nOverall, this process is comprised of ten key steps, beginning with the absorption of energy into vegetation and ending with carbon dioxide being emitted into the air.\nInitially, the energy from sunlight and carbon dioxide helps facilitate the growth of plants and trees. Once these plants are fully grown given the absorbed energy, they are harvested for production. Thereafter, garnered plants experience a pre-processing stage wherein they are converted into small segments before being turned into cellulose.\nThe process continues with the processing phase, in which cellulose is transformed into sugars via chemical reactions. The newly-made product is fed with microbes to create the desired compound, ethanol. This biofuel is then utilized to fuel different types of transportation, mainly cars, trucks and planes. These three typical vehicles discharge carbon dioxide back into the environment. The released gas subsequently starts the new cycle of the process over again.",
+  "word_count": 160,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing and transportation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

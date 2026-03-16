@@ -1,0 +1,21 @@
+{
+  "id": "6c8f815f-5497-47ff-85ab-3dd02ac00c52",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The pie charts compare pie chart compares the proportion of electricity production sources in Germany and France in 2009.\nOverall, electricity in France mainly came from nuclear power, whereas the share of conventional thermal was the highest in Germany. In addition, renewable energy accounts for a small rate in both countries, with different sources of renewables.\nLooking into the details, conventional thermal accounted for about two thirds of electricity in Germany; however, the figure for France was the least popular at 10.3%. Of equal importance, 76% of electricity in France was created by nuclear energy, while it only took 23% in the total German generation of electricity.\nTurning to the remaining data, hydroelectric dominated renewable energy production in France with 80.5%, and nearly 40% of renewable sources was from biomass in Germany. Meanwhile, wind energy was the second-highest source of renewables in Germany and France, responsible for 36.9% and 10.5% respectively. Additionally, the figures for solar and geothermal were negligible in both countries.",
+  "word_count": 163,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by mentioning the total electricity generation for each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

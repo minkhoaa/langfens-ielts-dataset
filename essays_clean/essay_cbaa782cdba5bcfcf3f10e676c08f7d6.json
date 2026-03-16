@@ -1,0 +1,21 @@
+{
+  "id": "f95d932f-6be9-4c6b-b822-8f696212015d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #730 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph throws the light on the commodity transported from 1994 to 2002 in U.K. On y axis amount is mentioned in terms of million tones and years are mentioned on x axis. It can be observed that goods transported by road had highest shear where as pipeline had lowest.\nIn 1974 the commodity transported by using road was almost 70 million tones it remained same till year 1982 then it had shown some increase and became almost 80 million tones and in year 2002 it touched almost 100 million tones. Water and rail were equally used in 1974 and that was almost 40million tone further use of water for transportation had increased and use of rail was decreased.\nFrom 1978 to 1982 use of water for goods transportation was gained by almost 15 million tones and became almost 55million tones and remained same till year 1994 and by year 2002 it was 65millon tones however rail transport use was decreased and it was almost 30 million tones and again increased and touched 40million tones. On other hand pipeline was used for transportation of almost 4 million tone goods I 1974 but it showed major gain and touched almost 29 million tones and remain same till year 2002\nThus, use of road for goods transport had maximum shear and pipeline had least.",
+  "word_count": 223,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the graph but contains inaccuracies in the years mentioned and lacks specific details about the fluctuations in the amounts transported by different modes of transportation over the years.",
+    "coherence": "The report is somewhat organized but lacks clear paragraph structure and coherence. Some ideas are presented in a confusing manner, affecting the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions throughout the report. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are several grammatical errors present, such as subject-verb agreement issues, tense inconsistencies, and awkward phrasing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

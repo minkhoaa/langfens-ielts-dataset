@@ -1,0 +1,21 @@
+{
+  "id": "47b22411-3c24-4f35-8c28-fd6a3bc6de2c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram depicts numerous stages engaged in the process of making ketchup.\nOverall, there are a total of fifty steps, commencing with picking tomatoes and putting them in the basket and culminating with using ketchup at every meal. It can be seen that the stages mentioned are quite simple, although the process went through many steps.\nIn the initial stages of the process, ripe tomatoes are picked and put in the basket before they are classified to remove rotten ones. Following this, the premium tomatoes are transported to a factory where their stalks, seeds, and skins will be eliminated. Then, the tomatoes are put into a large container before being crushed. Subsequently, the crushed tomatoes are combined with a variety of ingredients, such as sugar, vinegar, and salt, in order to enhance the attractiveness of the flavor. In the next step, this mixture is boiled and left to rest for two hours in a pot.\nAfter this stage is completed, this mixture, now called ketchup, will be poured into bottles. The process continues with labeling, and then ketchup bottles are scrutinized by quality controllers to make sure the products are safe to be consumed. Next, the ketchup bottles are packed into large carton boxes before being delivered to supermarkets. The final ketchup is ready for consumption, and customers can serve it with hamburgers and fries.",
+  "word_count": 225,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of making ketchup but includes inaccuracies such as mentioning fifty steps instead of the actual fourteen steps. The key features are not accurately summarized.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and relevance to the task.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some attempt at less common vocabulary. However, there are inaccuracies and some awkward phrasing present.",
+    "grammar": "A variety of sentence structures are attempted, and the majority of the sentences are grammatically correct. However, there are some errors in sentence structure and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

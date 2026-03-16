@@ -1,0 +1,21 @@
+{
+  "id": "12de0dad-2587-4776-a469-a7def44dcf1e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "The pie charts illustrate the comparison of different kinds of energy production in France in 1995 and 2005.\nIt is clear that the percentage of energy production by coal, gas, nuclear, and others went up, while the amount of energy produced by petrol went down. Also, the proportion of energy production by coal stood at the top, and others stood at the bottom.\nIn 1995, Coal had the highest energy production with 29.8%, while both gas and petrol were lower than at 29.63% and 29.27%, respectively. In 2005, the proportion of energy production by coal and gas increased, on the contrary, petrol decreased by 19.55%. At the end of the period, the percentage of energy production by coal reached the top.\nMeanwhile, in 1995, the percentage of energy production by nuclear and other was below 10%. However, during the following 10 years, nuclear production had reached 10%, and others had yet to reach and were less than nuclear 1%. Others fell to the bottom in 2005.",
+  "word_count": 166,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by comparing the different kinds of energy production in France in 1995 and 2005. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas could be improved for better clarity and flow. Additionally, there are some repetitive statements that affect the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are grammatical errors throughout the report. More attention to grammar and sentence structure is needed for better accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

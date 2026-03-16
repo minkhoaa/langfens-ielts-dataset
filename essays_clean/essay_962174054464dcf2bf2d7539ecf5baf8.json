@@ -1,0 +1,21 @@
+{
+  "id": "90f3957e-6fdf-4d86-b3ba-5bc11eac098c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1669 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the proportion of films published with its sales in ticket in the two years 1996 and 2000.\nOverall, the number of films produced increased for all genres except for Romance films. A similar trend was also being seen in the figure for ticket sales throughout the period.\nIn 1996, Drama and Comedy were the two genres with the highest proportion of production at above 25 percent and 20 percent. The number for Drama was almost double the date for Fantasy and even 5 times Romance films. After four years, the numbers of Drama, Comedy, and Fantasy films rose to 35, 25, and 15 percent respectively while the number of Romance genres remained unchanged.\nLooking at the statistics for ticket sales, it is the Comedy in which to be sold the most at 20 percent in 1996 and about 23 in 2000. Drama was the second best-seller genre of the four types and only rose negligibly. Fantasy and Romance films witnessed a contrasting trend in which the figure for Fantasy in 2000 doubled the 1996 one, and Romance film sale declined sharply in 2000.",
+  "word_count": 187,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the bar charts and makes relevant comparisons between the two years. However, the report should have included specific percentages from the charts to support the comparisons made.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some minor issues with paragraphing and the flow of ideas in a few places.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and awkward phrasings are present, affecting the overall lexical resource score.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward constructions that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

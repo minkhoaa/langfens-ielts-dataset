@@ -1,0 +1,16 @@
+{
+  "id": "a3d83bfb-6cc4-4559-a50e-06a66529fc0c",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1181 from karanzrk/ielts",
+  "essay_text": "The graph shows us the number of passengers in London underground trought the day from 6.00 AM to 10.00PM.\nWe can see that from early morning unitl 8.00 AM the number of passengers rises till its maximum which are 400. Afterwards, the number decreases rapidly until 10.AM reaching almost 200 passengers. Then we see a more steady rising comparing with the early morning rising until 2.PM. At this time there are 300 passengers in underground. After 2.PM we see a great fall in the number of passengers until 4.PM when 100 passengers are in underground. Again after 4.PM we see a great climb in the number of passengers until 6 PM when there are again almost 400 passengers taking the underground. We see then a decrease until almost 8 PM reaching almost 100 passengers. Finally after 8.PM we see a small increase and subsequent decrease in the number of passengers reaching almost 150.",
+  "word_count": 153,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

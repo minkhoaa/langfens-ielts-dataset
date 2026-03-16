@@ -1,0 +1,21 @@
+{
+  "id": "8c39b94f-7158-41f3-9ad1-61d60156e8b4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "These two pie charts show a comparison between the Australian household energy use and its greenhouse gas emissions respectively.\nIn general, from the first graph we can clearly see that heating accounts for the most substantial proportion of the household energy use in Australia, while the water heating is the biggest ratio regarding to the greenhouse gas emission in the second picture\nIt is evident that heating and water heating add up to 72% of the total consumption in Australian family energy, which represent the biggest ratio, on the contrary, the least part is cooling, which only contributes to 2% proportion. Following the cooling, lighting is seldom used in Australia, merely with 4%\nWith the second pie chart, the water is the biggest ratio and is more than 2% compared with the first graph. Similarly, the proportion of cooling in the greenhouse gas emission is as least as household energy use, only have 3%.",
+  "word_count": 154,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by providing an overview of the main points in the charts. However, there are some inaccuracies and the comparison between the two charts could be more detailed.\nThe report falls short of the required 150 words.",
+    "coherence": "The report is somewhat coherent, but there are issues with cohesion and organization. The ideas are not consistently linked, and there are some abrupt shifts between the two charts. Additionally, there are some repetitive expressions and incomplete sentences.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. Some words are used incorrectly, and there are instances of awkward phrasing. More sophisticated and varied vocabulary could be used to improve the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are issues with accuracy. There are errors in subject-verb agreement, verb tense, and word choice. Punctuation is also inconsistent, and there are some run-on sentences."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

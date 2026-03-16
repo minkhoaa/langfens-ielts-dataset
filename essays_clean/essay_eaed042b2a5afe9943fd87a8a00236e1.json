@@ -1,0 +1,21 @@
+{
+  "id": "e1523d43-357a-43b2-b9cf-9b6a3f7d9fc8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1891 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart gives an overview of coffee and tea bought and consumed by people in 5 Australian cities. They are generally categorized into 3 categories, as given below the table. Let’s understand the information given.\nThe first category is people who bought fresh coffee in the last 4 weeks, which seems quite interesting given that in the main cities such as Sydney, Melbourne, and Hobart the percentage of buying fresh coffee rises is approximately 45%.But while comparing them to other cities such as Brisbane and Adelaide, it falls to 35%.\nSecond option is people buying instant coffee has a slight difference in the percentage, as people from cities such as Brisbane, Adelaide, and Hobart mostly prefer to buy instant coffee. Also, cities such as Sydney and Melbourne shows 46.3% and 57.6% respectively.\nLast bar represents the people who are interested in having a coffee or tea in a cafe more than each of the three categories. The highest of all percentages is shown by Melbourne where people who went to cafes for coffee and tea.In comparison to the other cities with a higher percentage, Hobart and Sydney with percentage of 61.5% and 63.8%",
+  "word_count": 195,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the coffee and tea buying and consumption habits in the five Australian cities. However, there are some inaccuracies in the specific percentages mentioned, and the comparison of the data is not consistently maintained throughout the report. Additionally, the report lacks the required word count.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of the information is not consistently clear, and there are some abrupt shifts between the different categories. Additionally, the report lacks proper paragraphing, affecting the overall coherence.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are some inaccuracies and repetitions. There is also an effort to use some complex sentence structures, but they are not always used accurately.",
+    "grammar": "There is evidence of a range of grammatical structures, but there are also several grammatical errors throughout the report. Additionally, there are issues with punctuation and sentence construction that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3ffa9490-3605-459c-81ea-17e88fe9a8f4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "These two line graphs show the subscriptions to mobile and fixed phones in four different countries between 2005 and 2015. Eritrea, India, UK, and Uruguay are the countries that have been compared in these two graphs.\nIt is evident that compared to the mobile phone subscription chart, the fixed telephone subscription chart shows a much more stable data. In the mobile phone chart, UK has been the most consistent, while maintaining over 100 subscriptions over the 10 years. Uruguay has shown a dramatic increase in mobile phone subscriptions over the 10 years. While India has increased its mobile phone subscriptions from 0 to well above 50 over the years, they have dipped a bit when it comes to fixed telephone subscriptions. In the fixed telephone chart, each country hasn’t fluctuated as much.\nAfter observing and evaluating these two line charts, a common conclusion that we could make is that countries are stepping towards mobile phone subscriptions more and stepping away from fixed telephone subscriptions. This might be mainly because of the technology advancements.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data. However, it could be improved by providing more specific details about the trends in each country.",
+    "coherence": "The report is well-organized and easy to follow. However, some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more precisely.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

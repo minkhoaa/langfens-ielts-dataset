@@ -1,0 +1,21 @@
+{
+  "id": "f257d559-c1e2-46b6-9dbf-745498cb9b3f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram illustrates the process of how used paper is recycled.\nOverall, it can be seen that the manufacturing of reused paper consists of four stages, mainly starting with the preparation of pulps, cleaning and ending with the production of papers.\nTo begin with the preparation in a recycling factory, used paper is transferred by a conveyor belt and is, then, mixed in a container with a mixture of water and chemicals to produce unfiltered pulp. Next, the pulp is filtered by a specially designed filter, and at this stage filtered pulp is produced. The cleaning process starts here where the filtered pulp is put in a sink containing water and soap, equipped with an airflow system and a pipe for draining an excess of ink from the pulps. Following this, the pulp is mixed in a container with water and chemicals, again, before being transferred to the last stage of making papers.\nThe process ends with cleaned pulps being flattened by special rollers with a heating system in order to get rid of excessive water. Lastly, recycled papers are made and ready to be used again.",
+  "word_count": 187,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and detailed summary of the main features of the process of how recycled paper is made. The comparison is not explicitly mentioned, but the main stages are well-described.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs describing each stage of the process, and a conclusion. Transition words are used effectively to guide the reader through the process.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the process of making recycled paper. Some technical terms related to the paper-making process are used appropriately.",
+    "grammar": "There is a good mix of simple and complex sentence structures used accurately throughout the report. Minor grammatical errors are present, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

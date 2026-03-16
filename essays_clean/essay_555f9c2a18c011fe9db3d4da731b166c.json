@@ -1,0 +1,21 @@
+{
+  "id": "3e73c0a3-1eae-4126-a861-1f048b5c0d2b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #524 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares how much a family earns United States during an eight-year period. Overall, changes were marginal over the years except a significant increment was evident in the households which earned more than a hundred thousand dollars annually.\nFirstly, the number of families with a yearly income of less than 25 thousand dollars began at 25 million in 2007, then rose to 29 million and 27 million in 2011 and 2015, respectively. A similar trend was observed in the families which earned between 25 thousand dollars to less than 50 thousand dollars, which the figure started at 27 million families, then hovered around 28 to 30 million households during the following eight years.\nNon-differently, the number of families in the salary bracket of 50 thousand dollars to less than 75 thousand dollars remained plateau at 21 million from 2007 to 2015, while there were only marginal fluctuation of approximately 1 million among the families that received an annual pay of 75 thousand dollars to less than 100 thousand dollars. As stated earlier, the only marked difference in the proportion of families’ income occurred in the salary range of more than 100 thousand dollars. In this outlier’s group, there were initially 30 million families in 2007 earning the aforementioned pay, which the number of families then declined to 27 million in 2011 but spiked to 33 million at the end of the study period.",
+  "word_count": 235,
+  "band_overall": 6.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the reporting of specific data points. The overview provided is adequate, but there is room for improvement in accurately presenting the details from the visual information.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with accuracy and precision in the use of data, and the paragraphing could be more effectively managed for clearer presentation of information.",
+    "lexical": "There is evidence of a wide range of vocabulary used with reasonable precision. The language used is generally clear and appropriate, although there are some inaccuracies and imprecisions in the choice of words and expressions.",
+    "grammar": "A wide range of grammatical structures is attempted, and there is evidence of control and flexibility in the use of grammar. However, there are some errors in sentence structure, verb tense, and word choice that affect the overall accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

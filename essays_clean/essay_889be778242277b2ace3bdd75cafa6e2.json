@@ -1,0 +1,21 @@
+{
+  "id": "b2c80df9-58ab-4455-8e34-2255fc72f2bb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2217 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the top ten countries for the production and consumption of electricity in 2014, presented in billions of kilowatt-hours.\nOverall, Germany showed a contrasting value, with electricity consumption being higher than production compared to the other nine countries, where production was higher than consumption.\nIt is clearly seen from the figure that China ranked first in both producing and consuming, with electricity being generated at about 5,398 billion kilowatt-hours while being used at around 5,322 billion, followed by the United States in second place, with no significant difference from China. Surprisingly, Russia ranked third, with 4,099 billion in production and 3,866 billion in consumption, showing a considerable difference from the United States. Furthermore, Japan was recorded in fourth place, followed by India, Canada, France, and Brazil.\nThe least amount of electricity production and consumption was illustrated by South Korea, where electricity was produced at around 485 billion and used at about 450 billion kilowatt-hours.\nIn summary, from third place to tenth place, similar values were presented, with production between 618.9 and 485.1 and consumption between 499.9 and 449.5, but the first and second rankings reached higher than 3,500 billion kilowatt-hours.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the top ten countries for electricity production and consumption in 2014. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some minor issues with the flow of information and the organization of ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses it with precision. There is a good attempt at using varied and sophisticated language.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are only minor errors in punctuation and grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

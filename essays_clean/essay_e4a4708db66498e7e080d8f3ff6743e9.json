@@ -1,0 +1,21 @@
+{
+  "id": "2a66ef94-84b3-47f9-9012-b34f491793d7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1586 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graph illustrates the number of trips taken by children in a specific country for traveling to and from school using various modes of transport in 1990 and 2010.\nOverall, in 1990, walking was the most popular mode of transportation for school journeys, while in 2010, car travel surpassed it.\nIn 1990, walking accounted for over 12 million trips, with cycling being the next preferred mode at around 6.1 million trips. The bus was used for approximately 7 million trips. Walking and bus combined accounted for nearly 6 million trips, and car passenger trips were the fewest at 4.5 million.\nIn contrast, 2010 saw a shift where car passenger trips rose to around 11 million, surpassing walking trips which amounted to 6 million. Cycling trips decreased significantly to 2 million, while bus trips remained stable at 5 million. Trips involving walking and bus decreased to 3 million, making it the least used mode of transport in 2010.",
+  "word_count": 159,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features and makes relevant comparisons between the two years. However, there could have been a more detailed comparison of all modes of transport in both years to fully address the task.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made to enhance the overall coherence.",
+    "lexical": "A wide range of vocabulary is used appropriately to describe the data. The report demonstrates good control of lexical features, but there is room for further enhancement with more varied vocabulary.",
+    "grammar": "There is a variety of sentence structures used accurately throughout the report. Grammar and punctuation are generally correct, with only a few minor errors present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

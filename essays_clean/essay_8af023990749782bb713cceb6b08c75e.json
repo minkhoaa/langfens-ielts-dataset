@@ -1,0 +1,21 @@
+{
+  "id": "e3cd17cb-b6e0-42e7-a4c1-4f9f5aa73f2c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5660 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chat illustrates the information about the number of closed and newly opened shops from 2011 to 2018. Overall, the number of shop closures saw a decreasing trend while that of shop openings fluctuated over time. Additionally, although the number of shop openings exceeded that of shop closure in the beginning of the period, the opposite was observed in 2018.\nThe number of shops that are newly opened was at its peak in 2018, with the figure being approximately 8,500 shops. It then experienced a significant drop to around 4,000 shops in the following year. Despite a fluctuation throughout the year 2013 and 2015, it remained at the same level for three consecutive years at around 4,000 shops. Finally, the number of opening shops finished at 3,000 shops in 2018.\nMoving on to the number of shop closures, the trend fluctuated during 2011 to 2014, ranging from 6,000 shops to 7,000 shops. Interestingly, the figure drastically dropped by around 7 times, to less than 1,000 shops in 2015, and then jumped back to well above 5,000 shops in the next year. It then stayed stable at that level until the end of the period.",
+  "word_count": 195,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the trends in the number of shop closures and openings over the given period. However, there are some inaccuracies in the reporting of specific data points, such as the peak number of shop openings in 2018 and the number of shop closures in 2015. Additionally, the overview could be more concise and focused on key trends.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. Paragraphing is well managed, and the information is presented in a way that is easy to follow. However, there are some instances of repetition and the use of overly complex sentence structures, which could be improved for better cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, and the candidate effectively conveys meaning with a varied choice of words. However, there are a few instances of awkward or inaccurate word choices that slightly affect the overall lexical resource.",
+    "grammar": "The report exhibits a wide range of grammatical structures, including complex sentences and varied tenses, showcasing flexibility and control. The majority of the grammar and punctuation are used correctly and appropriately, contributing to the overall clarity of the report. However, there are a few errors in subject-verb agreement and tense consistency that slightly impact the accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

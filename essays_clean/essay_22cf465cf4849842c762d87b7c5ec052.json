@@ -1,0 +1,21 @@
+{
+  "id": "016b1cc7-0069-4ca3-9ffb-ebedd7811ea9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11365 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph outlines the variations in recycling rates in the U.S.A. during 1960-2011.\nBy analyzing the graph, we can deduce that overall recycling rates have been quite consistent, despite increments in the figures of waste recovery.\nIn 1960, total waste recovery stood at 5.6 million tons, which continued to grow to 16.7 by 1985. However, the recycling percentage of the acquired waste was considerably fair with 6.4% at the starting year to 10.1% until 1985. This also marked the shift in the figures, making the recycling percentage drop to half of the total waste recovery in each subsequent year, contributing to widening the gap.\nBy the year 1990, waste recovery continued to encounter a surge in its figures with 33.2 million tons to an alarming digit of 86.9 million tons in the year 2011 with the recycling percentage dipping from 16.0% in 1990 to 34.7% in 2011. Indicating a significant loss in the efforts put into recycling the waste produced.",
+  "word_count": 161,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it could be more detailed in its analysis and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more effectively and precisely.",
+    "grammar": "The report contains some minor grammatical errors, which could be improved with careful editing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

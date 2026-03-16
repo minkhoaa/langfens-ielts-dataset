@@ -1,0 +1,21 @@
+{
+  "id": "cd5683f5-9525-4800-9021-fade116a925a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The two displayed figures show the mobile phone subscriptions as well as the fixed telephone subscriptions per hundred people for Eritrea, India, UK and Uruguay over a period of 10 years.\nOverall the number of fixed telephone subscriptions remaind relativly constant in the mentioned countries. However the numbers of mobile phone subscriptions in India and Urugay increased constantly.\nAs mentioned above India and Uruguay had an increase in smartphone subscriptions, meanwhile the landline subscriptions remaind constant. Nowadays Uruguay has the most mobile phone subscriptions out of those countries with roughly 150 subscriptions per hundred people, it surpased the UK in 2009. Although the UK had since the beginnig of the dataset until now the most landline subscriptions with a slightly decrease over the decade. In both cases, landline as well as mobile phone subscriptions, Eritrea and India have the lowest numbers.\nIn conlusion landline subscriptions of all countrys remaind constant, with the lowest numbers in Eritrea and India. India and Uruguay had an upward trend of mobile phone subscriptions.",
+  "word_count": 169,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features are identified, but there are some inaccuracies and omissions in the report. The comparisons are somewhat limited.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of ideas.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary could enhance the report.",
+    "grammar": "A variety of structures are attempted, but there are noticeable grammatical errors and awkward phrasings throughout the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

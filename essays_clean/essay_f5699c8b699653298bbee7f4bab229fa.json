@@ -1,0 +1,21 @@
+{
+  "id": "009045a0-ee67-454f-b6de-96744d54e0c6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The two line charts illustrate the number of people in four countries (Eritrea, India, UK, and Uruguay) subscribing to mobile phones over a 10-year period compared to that of fixed telephone subscribers.\nAll four countries saw an increase of mobile phone subscriptions, although Eritrea and UK shows only a slight increase over the period. On the other hand, Uruguay and India shows a significant increase over the period. The former have less than five thousand subscriptions in 2005 which then grows to a notable fifteen thousand subscriptions in 2015, which made it a country with the highest mobile phone subscriptions in 2015 compared to the other three. The latter also shows a major rise of over six times the initial amount in 2005.\nInterestingly, it seems that the mobile phone subscriptions growth does not have any impact to the number of fixed telephone subscriptions over time. The four countries have a steady trend of fixed telephone subscriptions throughout the 10 years, with UK and India having a small decrease while Uruguay saw a minor increase over time. UK has the most number of subscriptions throughout the period, while Eritrea and India alternately being the country with the lowest number of fixed telephone subscriptions.\nThe trend between mobile phone subscriptions and fixed telephone subscriptions does not seem to have any correlation. In general, fixed telephone subscriptions remain steady while mobile phone subscriptions for all countries increases in 10 years.",
+  "word_count": 238,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the data and makes relevant comparisons between the countries. However, there are some minor inaccuracies and omissions in the reporting of specific data points, such as the actual numbers of subscriptions and the comparison of fixed telephone subscriptions between the countries.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence with clear paragraphing. Cohesive devices are used effectively to connect ideas. However, there are a few instances where the comparison between fixed telephone subscriptions in the countries could be clearer.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses it with precision. There is a good attempt to use a variety of sentence structures, and the language used is generally accurate and appropriate. However, there are some minor errors and awkward phrasings that affect the overall fluency.",
+    "grammar": "A wide range of grammatical structures is used with a good level of flexibility and control. The majority of sentences are grammatically correct, and punctuation is generally used appropriately. However, there are a few instances of errors in subject-verb agreement and awkward phrasing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

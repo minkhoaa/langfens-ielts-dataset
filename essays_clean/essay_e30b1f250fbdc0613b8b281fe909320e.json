@@ -1,0 +1,21 @@
+{
+  "id": "f71d1fdc-9626-4bfb-ab6d-71ffee9a51c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows the stages involved in production of making carbonated drinks\nOverall, there are 5 stages in the process, beginning with preparing the water for the drinks, and culminating with the packaging and delivery of the finished product.\nFirst of all the water is put through a filter before the water softener and some chemicals are added into it. once water has been proccessed through this it will pumped in stage 2 where it evaporation and carbonation has been done. During this stage water has been heated by electric heaters and run through cooling pipe before carbondioxide added , creating carbonated water.\nIn third stage of proccess carbonated water goes into the mixing tank where they mix colouring,syrup and flavour,the resulting of mixture got filtered before it packed in bottles and cans finally, once the cans and bottles have been packaged into boxes,they are transported to supermarkets where they are ready to be sold",
+  "word_count": 155,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main stages of the process of making carbonated drinks, but there are some inaccuracies and omissions in the description of the stages. The report should include more specific details and make relevant comparisons as per the task requirements.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some lack of clarity in the presentation of information. Additionally, there are some inaccuracies in the use of cohesive devices.",
+    "lexical": "There is a range of vocabulary used, but it lacks precision and accuracy. The report would benefit from more varied and appropriate vocabulary related to the process of making carbonated drinks.",
+    "grammar": "The report demonstrates some variety in sentence structures, but there are numerous grammatical errors, including issues with verb tenses, subject-verb agreement, and word choice. Punctuation is also inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

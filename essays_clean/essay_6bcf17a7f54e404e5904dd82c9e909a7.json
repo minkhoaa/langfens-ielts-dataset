@@ -1,0 +1,21 @@
+{
+  "id": "e5324552-b477-4b83-93d0-efaecd5ba243",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The charts provide information on the expenses held by a British school in 1981, compared to 1991 and 2001. The five elements taken into account are Insurance, Salaries of teachers, Furniture and equipment, Resources and other employees salaries.\nOverall, it appears clear that the most substantial expense was the one on teachers’ salary, which took more than 40% in all the considered years. Insurance, on the other hand, between 1981 and 2001, never reached 10%, and was always the least financed aspect, although it did slightly increase, from 2% to 8% in the most recent in 2001.\nIn both 1981 and 1991, school significantly invested in resources as books, spending in the former year 15% of their balance, and 20% in the latter. However, in 2001 this sector faced an abrupt fall, not even reaching 10%.\nAlso forniture presents a fluctuating trend, as in 1991 funds were curbed of two thirds, taking the percentage from 15 down at 5%.\nIn the end, the most stable spending trend was maintained on others employees’ wage. Although, even here a gradual decrease can be registered.",
+  "word_count": 182,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and makes relevant comparisons. However, there are some inaccuracies and omissions in the data, and the report could have included more specific details from the visual information.",
+    "coherence": "The message is generally coherent and cohesive, but there are some instances of unclear or awkward phrasing that affect the overall flow. Additionally, the paragraphing could be improved for better organization of ideas.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are inaccuracies and imprecise word choices throughout. Some sentences lack clarity and precision, and there is room for improvement in the use of more sophisticated language.",
+    "grammar": "There is evidence of a range of grammatical structures, but the report is marred by several grammatical errors, including verb tense inconsistencies, subject-verb agreement issues, and awkward phrasing. Punctuation is also inconsistently applied."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

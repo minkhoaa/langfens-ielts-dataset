@@ -1,0 +1,21 @@
+{
+  "id": "ba9c0c58-4da9-4e47-843f-44e02d589ade",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11019 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart presented illustrates the change in the share of international tertiary education graduates in various Canadian provinces between 2001 and 2006.\nOverall, it is noticeable that the percentage of international students who graduated rose in all provinces from 2001 to 2006, and that New Brunswick recorded the highest proportion of foreign-nationality graduates in both years.\nIn 2001, the included provinces had similar proportions of international graduates, but while the percentage in New Brunswick, Nova Scotia, and Quebec reached 6% or more, the figure for other territories stood below 5%, with Ontario having the lowest share of just over 3%.\nLooking at the year 2006, the data shows a distinguishable increase in all the places mentioned, where the lowest-recording provinces saw their proportion almost doubled to around 6% in five years, and British Columbia experienced the most dramatic surge of more than 5%. The exception of this is Quebec which had only a marginal increase of around 2% between the two observed years.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview of the chart and highlighting the main trends and features. However, some minor details, such as the exact percentage changes, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph building on the previous one to provide a clear picture of the chart. However, some sentence structures are a bit complex, and cohesion could be improved with more transitional phrases.",
+    "lexical": "The report uses a good range of vocabulary, including some precise and sophisticated terms like 'distinguishable' and 'marginal'. However, there are some minor errors in word choice, and more nuanced vocabulary could be used to describe the data.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical forms, with only minor errors in punctuation and verb tense consistency. However, some sentences are a bit long and convoluted, which affects clarity."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1faa0b95-6c78-412a-9c96-a0709b2bb15f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "There was a line graph illustrating the data on the criminal case rate according to age, and also a pie chart describing how this crime occurred in the United Kingdom in one year.\nOverall, the amount of crime remained steady over the year; however, there were three ages in which these crimes obtained their peak. On the other hand, crime cases mostly show in violent situations.\nChildren who, live in the UK, are almost not involved in crime. But, after 12 years old, young people showed an upward trend and reached their peak (80) amount of guilt at the beginning of their twenties. crime numbers after the age of twenty, decreased dramatically, at 20, from 20 to 28. On the final note for the line graph when during getting older for people the crime rate did not change significantly and became nearly 5 (tens of thousands).\nThe pie chart has four various kinds of crime, the highest one was violent while the lowest one was a crime in public order, 46% and 9%, respectively. Another type of crime, drug and property crime presented similar rates during the year.",
+  "word_count": 188,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graphs are identified, but there are some inaccuracies and omissions in the report. The comparisons between the two sets of data could be more detailed.",
+    "coherence": "The report lacks overall coherence and cohesion. There are issues with paragraphing and the flow of ideas. The progression of information is not always clear.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. More attention to sentence structure and accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

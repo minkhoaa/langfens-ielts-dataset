@@ -1,0 +1,21 @@
+{
+  "id": "9bd6f5a7-11c3-4fa2-a95b-86b9a2eff907",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6676 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the variations in government expenditure as a percentage of GDP allocated to health, education, and road & railways in a specific country from the years 2000 to 2025.\nOverall, the data reveals a projected increase in government spending on health throughout the period, while expenditures on education are anticipated to decline markedly. Notably, road and rail infrastructure investment remains consistently the lowest among the three categories, exhibiting minimal fluctuations.\nIn terms of health expenditure, the percentage of GDP allocated began at approximately 4.8% in 2000 and demonstrated a steady upward trajectory, reaching an estimated 6.4% by 2010. Although a slight decrease ensued, with spending projected at around 5.6% in 2020, it is expected to stabilize at roughly 5.2% by 2025, thereby indicating a general upward trend over the entire period.\nConversely, government spending on education was initially recorded at approximately 5.8% in 2000, peaking at nearly 6.0% by 2005 before experiencing a significant downturn. By 2010, funding for education had decreased to around 4.8%, and it is projected to continue its decline, reaching a mere 2.6% of GDP by 2025. Meanwhile, expenditures on road and railways began at 3.2% in 2000, showing some volatility as it fluctuated between 3.8% and 6.8% over the years, with an anticipated increase to 7.2% by 2025, thereby positioning it as the category with the most pronounced growth among the three",
+  "word_count": 230,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph. It effectively addresses all aspects of the task, demonstrating a clear understanding of the information and its implications.",
+    "coherence": "The report is exceptionally well-organized and cohesive. The information flows smoothly from one paragraph to the next, with clear transitions and logical connections between ideas. The use of paragraphs is skillful and enhances the overall clarity and readability of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and patterns in the data. The choice of words is accurate and appropriate, contributing to the overall clarity and effectiveness of the report.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A wide range of grammatical structures is used correctly and appropriately, demonstrating a strong command of English grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

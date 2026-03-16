@@ -1,0 +1,21 @@
+{
+  "id": "c9c32ec2-024c-4247-9667-6f9efb84a270",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2479 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts compare the proportion of water used for agriculture, industrial, and domestic purposes in six regions of the world: North America, South America, Europe, Africa, Central Asia, and South East Asia.\nOverall, it is evident that industrial water use dominates in North America and Europe, whereas agricultural consumption is the primary use of water in South America, Africa, Central Asia, and South East Asia.\nIn North America and Europe, 48% and 53% of water, respectively, is used for industrial purposes, while less than 40% is allocated to agriculture. Moreover, domestic water usage in these regions accounts for approximately 13-15%.\nIn contrast, Africa, Central Asia, and South East Asia use more than 80% of their water for agriculture, with South America slightly lower at 71%. Industrial use in these regions remains below 15%. Domestic water consumption in Africa and Central Asia is around 7-10%, whereas South America has the highest domestic water usage at 19%, the largest among all regions.",
+  "word_count": 161,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the data presented in the pie charts. It effectively compares and contrasts the water usage patterns across the six regions.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly from one sentence to the next.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the data. The language is sophisticated and natural.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. Punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

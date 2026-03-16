@@ -1,0 +1,21 @@
+{
+  "id": "9645950f-0579-4797-9069-b689060858c2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1923 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates how five different types of energy are expected to be used in Australia between 1980 and 2030.\nOverall, there is an increase in the amount of all five types of sources consumed in the country examined, with nuclear and solar witnessing almost no change in the first 30 years. In addition, oil consistently has by far the highest figures throughout the period.\nIn 1980, the amount of oil exploited in the country mentioned started at 35 billion units, after which it saw a fall to precisely 30 billion in 1990, before being expected to rise significantly to about 48 billion units in 2030. A similar change, but to a lesser extent, can also be seen in the figures for natural gas, which is likely to rise from 20 billion units in 1980 to nearly 25 billion units in 2030.\nApproximately 18 billion units of coal consumption in Australia were recorded, with a steady rise to 20 billion units in 2000 and an anticipation of a jump to reach over 31 billion units in 2030. Similarly, the figures for nuclear and solar power are projected to increase negligibly, reaching roughly 9 billion and 6 billion units at the end of the period, respectively.",
+  "word_count": 206,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent. There is a logical progression of ideas, and paragraphs are used effectively. Some minor issues with cohesion and coherence are present.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are noted. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some errors in grammar and punctuation. More accurate and complex structures would improve the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

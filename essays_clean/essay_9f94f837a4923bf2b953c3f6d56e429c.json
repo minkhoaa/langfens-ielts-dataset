@@ -1,0 +1,21 @@
+{
+  "id": "265fb92b-3660-46bc-832e-0723bf2daa4b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1141 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts depict changes in the employment percentages of men and women aged 60-64 in 1970 and 2000 across four different countries.\nIn general, male workers outnumbered female workers, with the largest gap seen between male workers in 1970 and 2000. Japan and the USA had higher numbers of workers compared to the other countries.\nThe proportion of male employees aged 60-64 was higher in 1970 than in 2000. In Japan, 84% of workers were males in 1970, decreasing slightly to 76% by 2000. Australia and the USA also had around 73% male workers in 1970, but this number dropped to 47% in Australia and just above 50% in the USA by 2000. Belgium experienced a substantial decline in male workers from around 80% in 1970 to only 19% in 2000.\nInterestingly, there was little variation in the number of female workers between 1970 and 2000. In Japan, the percentage of female workers only decreased by 3%, from 43% in 1970 to 40% in 2000. Australia and the USA saw a slight increase in the proportion of female workers, rising by one to two percent in 2000. However, Belgium had the lowest percentage of female workers, accounting for 8% in 1970 and dropping to 7% in 2000.",
+  "word_count": 208,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the data presented in the charts, but there are significant inaccuracies and omissions in the report. The comparison between the data for men and women is not accurately described, and the trends over time are not clearly analyzed.",
+    "coherence": "The report is somewhat organized, but there are coherence and cohesion issues. The information is presented in a slightly confusing manner, and the overall flow of the report could be improved with better paragraphing and logical progression of ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource. Additionally, the report lacks the sophisticated control of lexical features expected at this level.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More accurate and complex structures could be used to improve the grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

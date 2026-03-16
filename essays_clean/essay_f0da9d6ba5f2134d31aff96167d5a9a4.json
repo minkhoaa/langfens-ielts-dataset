@@ -1,0 +1,21 @@
+{
+  "id": "1ddd9875-e6d0-407b-972e-6a30dbcf3172",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #713 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of cargo transported in the United Kingdom from 1974 to 2002 using four different transportation methods: road, water, rail, and pipeline.\nOverall, road and water transportation saw a gradual increase in cargo transport over the years, while rail and pipeline transport showed more fluctuation. Throughout the period, road transport consistently handled the most cargo compared to other methods.\nIn 1974, approximately 70 million tonnes of cargo were transported by road, and this figure rose steadily to reach around 100 million tonnes by 2002. Similarly, water transport started at about 40 million tonnes and increased to just under 60 million tonnes by the end of the period. Between 1975 and 1980, both rail and water transport remained steady at about 40 million tonnes. However, after 1980, water transport surpassed rail transport, which fluctuated between 20 and 40 million tonnes over the years.\nPipeline transport, while increasing steadily from around 5 million tonnes in 1974 to about 20 million tonnes in 2002, was the least used method due to its limited convenience.\nThe significant increase in water transport can be attributed to its ability to carry large quantities of cargo without the traffic and blockages faced by road transport.",
+  "word_count": 203,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main features and comparisons.",
+    "coherence": "The report is very well-structured and easy to follow.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with no errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

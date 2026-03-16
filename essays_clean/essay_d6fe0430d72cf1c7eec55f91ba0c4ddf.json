@@ -1,0 +1,21 @@
+{
+  "id": "322aa42a-bdab-410a-97a2-fe26931e73e7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7712 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph represents the weekly expenditure on three categories of fast food according to income groups in britain while the line graph illustrates the total consumption of these fast foods in the time period of 20 years between 1970-1990.\nOverall, it can be seen that hamburger is the favorite fast food between high and average income groups and that its consumption has gotten a sharp rise over the time span of 20 years.\nAt first, the bar graph shows the expenditure comparison among hamburgers, fish & chips and pizza. Hamburger is the highly consumed food in high and average income groups where it costs 40 and 32 pence per week respectively. Contrary, in low income group, more money is spent on fish and chips around 17% which corresponds to the money spent on them in high income group. Pizza expenditure has a gradual falling trend from high to low income groups which is 20%, 12% and 6% respectively.\nOn the other hand, the line graph depicts that fish and chips were the highly consumed fast food in 1970, consumption 300 gms but with the passage of time, its consumption showed a gradual descending trend till 1990 when it reached around 200gms. While hamburger and pizza showed increasing trend, in which hamburger showed an abrupt rise and reached at 500 gms till 1990. Pizza consumption took a steep rise and could just reach at 220 gms which is the same as the most lowest level of fish and chips consumption.",
+  "word_count": 250,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report does not accurately address the task. The student misinterprets the graph as a bar graph and provides irrelevant information about income groups. The report also fails to summarize the main features of the graph and make relevant comparisons.",
+    "coherence": "The report lacks coherence and cohesion. The student jumps between different ideas and fails to connect them logically. The use of transitional phrases and cohesive devices is minimal.",
+    "lexical": "The report uses a limited range of vocabulary, with some inaccuracies and imprecise language. The student struggles to use vocabulary related to the topic of fast food consumption.",
+    "grammar": "The report contains frequent grammatical errors, including subject-verb agreement errors, tense inconsistencies, and incorrect use of prepositions. The student struggles to use complex sentence structures and punctuation accurately."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

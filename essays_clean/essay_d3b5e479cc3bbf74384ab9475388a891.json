@@ -1,0 +1,21 @@
+{
+  "id": "ec5ff450-41f0-451b-b63e-c7204ec5bbc8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10541 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Given are the two tables depicting the number of international students enrolling in schools in Canada and the United States in the years 2002 and 2003. Overall, it is evident that the total figures for the former nation were superior to those of the latter country. It is also readily seen that the quantities of students leaving their home countries to pursue these nations’ education were all on the rise, except the number of Indian students studying in the US.\nLooking at the table indicating Canada’s data, apparently, Chinese residents showed their growing interest into Canada’s education, which was displayed by a surge of 45%, from 5,400 in 2002 to 7,850 students in the subsequent year. Following China, the USA ranked second in terms of the number of students studying in Canada despite experiencing a mere rise of 9%, from 5,000 to 5,450 students. The same trend was seen in the figure for Indian students with a 35% increase from 2,100, contributing to an overall growth in the total number which witnessed a rise of about 11,000 students to reach roughly 70,000.\nIn the meantime, in spite of seeing the approximately rising gap in the total number of students (around 11,000), the US underwent less noticeable changes. Specifically, the year 2003 saw a 9% decline in the data of the leading contributor, India, from 200,000 in 2002. Meanwhile, 6% and 7% were the growth rate of students from China and Canada, respectively. In which, the former recorded 116,600 students and the latter registered 33,170 in the year 2003.",
+  "word_count": 258,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by including more specific details about the changes in student numbers for each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but some of the word choices could be more precise.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

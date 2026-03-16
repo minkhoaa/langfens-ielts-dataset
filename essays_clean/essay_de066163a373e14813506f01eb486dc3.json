@@ -1,0 +1,21 @@
+{
+  "id": "42e64325-8adc-432b-81b7-cd3a34bea1f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1724 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart depicts recycling rates of different materials over the span of 29 years between 1982 and 2010. Paper and Cardboard has the highest recycling rate over the years. While, plastic has the lowest percentage with even less than 10% at the end of 2010.\nFor Paper and Cardboard, there has been a decline in rate in 1990 and then a steep increase in 1994, but after that there has been a constant decline in recycling rate. Similarly, for Glass containers there has been a constant drop in rate from 1982 to 1990 but later on had a significant increase in percentage till 2010.For Aluminum cans there has been an exponential growth from no recycling in 1982 to less than 10% recycling rate in 1986 and then more than 40% rate of recycling in 2010.\nOut of all the materials studied, Aluminum cans are the one with the most spontaneous and exponential growth and plastic cans are the one with least growth over the years.",
+  "word_count": 166,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, highlighting the recycling rates of different materials over the 29-year period. However, there are some inaccuracies and omissions in the reporting of specific data points, such as the exact percentages and the years of decline and growth for certain materials.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some instances of repetition and the use of overly complex sentence structures, which may slightly affect the overall coherence and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with generally accurate and appropriate word choices. There is evidence of precise vocabulary use, although some minor inaccuracies and repetition are present.",
+    "grammar": "A wide range of grammatical structures is used with a good level of flexibility and control. The report generally exhibits correct and appropriate use of punctuation and grammar, although there are a few instances of tense inconsistency and minor errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

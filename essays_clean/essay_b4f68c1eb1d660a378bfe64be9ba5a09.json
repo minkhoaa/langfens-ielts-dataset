@@ -1,0 +1,21 @@
+{
+  "id": "f80331ac-bb37-485b-ac52-f196eac1054b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8687 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the yearly rate of GDP growth in Tunisia, Japan, and Ecuador, commencing in the year 2007 over a 3-year timescale.\nOverall, the rate of GDP growth in Japan increased steadily, while there was a downward trend in Tunisia.\nAs observed, in 2007, the figure for Japan started at 2%, which was only a third of Tunisia’s figure. However, by 2008, this trend had changed considerably. Starting with Japan, there was a significant rise in GDP from 2% in 2007 to around 4.2% in the following year. The rate climbed consistently to 5.3% in 2009 before reaching its peak at approximately 6.5% in 2010. Throughout the years, Tunisia’s GDP showed a converse pattern; there was a nonstop decrease in Tunisia’s figure, from roughly 6.3% to only 3%.\nOn the other hand, while there was a considerable rise in Ecuador’s GDP from 3.2% to nearly 5% in the first two years; in 2009, there was a sudden drop to 1.3%. During 2010, the GDP of Ecuador had increased to above 2%.",
+  "word_count": 173,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes a few minor inaccuracies. For example, it doesn't mention the negative growth in Japan in 2009. The report also oversimplifies the trend in Ecuador, which had a significant drop in 2009.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used. For example, 'converse pattern' could be replaced with a more specific term like 'opposite trend'.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cb5cb275-ed2a-43f3-a04f-7154818809c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the stages involved in the recycling of used paper.\nOverall, the process encompasses a series of distinct phases, namely pulping, filtering, cleaning, and paper making. Specifically, it starts with a conveyor belting moving used paper and the final stage is when the paper is fully recycled.\nInitially, used paper is conveyed on a belt to a vat, where it is mixed with water and chemicals to break it down into fibers, commonly referred to as unfiltered pulp. Following this, the substance is subjected to a filtration process to eliminate larger particles. The next phase is deinking, which involves the filtered pulp being treated with a mixture of water and soap to remove any remaining impurities. During this stage, an air pump is introduced to create bubbles, causing the ink to rise to the surface, which is then removed through a dedicated pipe. This step is essential for ensuring that the final product is free from any residual printing substances.\nOnce the pulp is cleaned, it is formed into rolls of recycled paper through the utilization of heated rollers, which expels any remaining water and facilitates the solidification of the paper into its final form.",
+  "word_count": 197,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the main features of the recycling process of paper, covering pulping, filtering, cleaning, and paper making. The comparisons are implicit in the description of the different stages. However, the report could have explicitly compared certain aspects to enhance the analysis further.",
+    "coherence": "The report is well-organized with clear progression from one stage of the process to the next. The use of cohesive devices helps in maintaining the flow of information. Paragraphing is effectively utilized to separate different stages of the recycling process.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the recycling process, such as 'conveyor belt,' 'pulp,' 'filtration,' 'deinking,' 'solidification,' etc. The report demonstrates a good command of technical and descriptive vocabulary related to the topic.",
+    "grammar": "A variety of grammatical structures is employed effectively throughout the report. Complex sentences are used appropriately to describe the different stages of the recycling process. There are minor errors, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

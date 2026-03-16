@@ -1,0 +1,21 @@
+{
+  "id": "c37c5de4-c4c9-4c90-8eb4-ed0a711dd2ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph illustrates the proportion of total music by three methods, namely streams, downloads and CDs Purchased over a period of 7 years starting from 2011.\nOverall, Streams witnessed an upward trend, while the percentage of CDs purchased declined. Downloads, on the other hand, remained relatively stable. It is also evident that the percentage of streams was hightest between 2016 and 2018.\nIn 2011, the proportion of CDs purchased was highest , at 55% . This figure fell significantly to only 40% two year later. From 2013 to 2016, there was another decline to more than 30% in CDs purchased. In the following one years, this figure decreased slightly to only 25% in 2018.\nIn contrast, streams increased sharply. The percentage of streams stood at only 5% . This figure, however, increased substantially to 20%, and reached a high of 40% in 2018. Finally. downloads witnessed a significant fluctuation from 35% to 45% throughout the period.",
+  "word_count": 157,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the trends in music sales by different methods from 2011 to 2018. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some awkward transitions between ideas.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency, subject-verb agreement, and word choice. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

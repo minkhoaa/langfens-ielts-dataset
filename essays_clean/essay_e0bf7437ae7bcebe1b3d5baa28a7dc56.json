@@ -1,0 +1,21 @@
+{
+  "id": "b3a5a2ac-b2bf-422c-bdf5-28d2b27af4e6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given line graphs illustrate the changes in ownership of electrical appliances and the amount of time spent on housework in households of a specific country from 1920 to 2019.\nOverall, the ownership of washing machines, refrigerators, and vacuum cleaners in households showed a consistent upward trend over the entire period, with refrigerators and vacuum cleaners reaching 100% ownership by 2019. Conversely, the time spent on housework per week declined steadily, dropping from 50 hours in 1920 to 15 hours in 2019.\nThe ownership of refrigerators started at just under 10% in 1920 and experienced rapid growth to 90% by 1960, with a slight increase after two decades, stabilizing at 100% ownership by 2019. Similarly, ownership of vacuum cleaners increased significantly from about 30% in 1920 to nearly 100% by 2000, holding steady until 2019. The ownership of washing machines fluctuated widely but showed an overall increasing trend, reaching over 70% by 2019.\nThe amount of time spent on housework peaked at approximately 50 hours per week in 1920 and gradually decreased to around 30 hours by 1960, and then further dropped to 15 hours per week by the end of the period.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the two line graphs, summarizing the changes in ownership of electrical appliances and the amount of time spent on housework in households from 1920 to 2019. The comparisons are made effectively, and the trends are accurately reported. However, there is a minor omission in the comparison of the ownership of washing machines over time.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to link ideas and create a smooth flow of information. However, there are a few instances where the use of cohesive devices could be improved for even smoother transitions.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the topic, and the words are used accurately to convey the intended meaning. There is evidence of precise vocabulary use and a good control of lexical features. However, there is room for even more sophisticated and natural vocabulary use.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. However, there are a few instances where more complex sentence structures could be incorporated for an even wider range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

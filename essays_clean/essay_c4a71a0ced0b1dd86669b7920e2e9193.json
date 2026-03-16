@@ -1,0 +1,21 @@
+{
+  "id": "0e7c72dd-6730-466e-8507-b8dd6759b31b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The diagram shows the way in instant noodles are produced in factories.\nOverall, there are 8 steps involved in the manufacturing process, beginning with the collection of flour in silos and ending with labelling and sealing of the finished product.\nFirst of all, the stored flour is transferred from storage silos to a mixer inside noodles industry using a vehicle. In the mixer, the flour is mixed with water and oil, and the mixture passes through a series of rollers forming dough sheets. As soon as the dough sheet is formed, it is cut into thin dough strips inside a machine from where they go to the noodles disc. The noodles get their final shape in the disc, and a subsequent cooking and drying of the product follows.\nOnce the noodles are cooked, they are transferred into cups alongside vegetables and spices. After that, proper labelling and sealing is done on each cup, and the finished product is ready to be served in restaurants.",
+  "word_count": 164,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the manufacturing process of instant noodles, covering most of the key stages. However, some specific details from the description, such as the use of silos, rollers, and expiration dates, are missing. The comparison of relevant features is lacking.",
+    "coherence": "The report is generally well-organized with a clear introduction, body, and conclusion. There is a logical progression of ideas, but some information could be better connected for smoother transitions. Paragraphing is appropriately used.",
+    "lexical": "There is a good range of vocabulary used to describe the manufacturing process. However, some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report's quality.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are minor errors in subject-verb agreement and prepositions. Punctuation and grammar are generally used correctly, but more complex structures could be incorporated for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

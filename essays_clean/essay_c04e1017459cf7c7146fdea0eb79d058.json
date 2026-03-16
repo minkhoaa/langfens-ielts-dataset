@@ -1,0 +1,21 @@
+{
+  "id": "b964a37c-0649-4814-9250-4090f4574668",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10007 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart compares the number of men and women who studied part-time or full-time in a specific college in the UK over a period of 20 years.\nThe most significant facts from the bar chart are that both sexes mostly engaged in part-time education over the whole period (20 years), and the number of males was highest in the initial years (1970-1971), while females continued in education, reaching the highest number of students over the 20 years (around 1,100 thousand). Notably, full-time education saw steady increases decade by decade for both genders.\nIt can be seen that the number of males primarily studied part-time, with 1 million in 1970. The following year, full-time education had the lowest number of men, accounting for around 150 thousand. After a decade, the number of males in part-time education saw a moderate decline to around 850 thousand. By 1981, the number of students in full-time education rose to approximately 170 thousand. In the last two years, there was a slight growth in both part-time and full-time education, reaching around 900 thousand (part-time) and 220 thousand (full-time).\nLooking at the details for females, there were increases in both full-time and part-time education every 10 years. In the first years, the figures stood at around 780 thousand (part-time) and 100 thousand (full-time), with the lowest numbers in both categories.Following over years,part-time and full-time educations witnessed steady rises,accounting for around 810 thousands, 210 thousands (1980-1981), 1150 thousand and 230 thousands(1990-1991) respectively.",
+  "word_count": 246,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some inaccurate claims. The report should focus on the three specific periods mentioned in the task, rather than generalizing over a 20-year period. It should also avoid making claims about the highest number of students without providing specific figures.",
+    "coherence": "The report is generally well-organized, but there are some issues with paragraphing and flow. The report could benefit from more cohesive transitions between paragraphs and a clearer structure.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices. The report could benefit from more varied and sophisticated language.",
+    "grammar": "The report contains some grammatical errors that affect the clarity and fluency of the writing. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

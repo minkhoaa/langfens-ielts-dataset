@@ -1,0 +1,16 @@
+{
+  "id": "b26a577a-7121-4b70-9c43-25472ba14217",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The line chart below shows the results of a survey giving the reasons why people moved to the capital city of a particular country. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "Overall, employment and study were by far the most common motivations for migration throughout the period. While employment remained the leading reason, study experienced the most dramatic growth. In contrast, moving for family or friends and for adventure accounted for relatively small numbers and increased only slightly.\n\nIn detail, the number of people relocating for employment rose sharply from about 60,000 in 2000 to roughly 85,000 in 2005, before peaking at just over 90,000 in 2010. This figure then declined marginally to around 88,000 by 2015. Meanwhile, study-related migration showed a steady upward trend, increasing from approximately 25,000 in 2000 to 55,000 in 2010, followed by a significant surge to nearly 90,000 in 2015, almost matching employment.\n\nBy comparison, far fewer people moved to the capital to join family or friends. This number grew gradually from around 12,000 in 2000 to just over 20,000 in 2010, before leveling off slightly by the end of the period. A similar but more modest increase was seen for adventure, which rose steadily from about 11,000 to approximately 15,000 over the 15-year span.",
+  "word_count": 179,
+  "band_overall": null,
+  "band_task_response": 0.0,
+  "band_coherence": 0.0,
+  "band_lexical": 0.0,
+  "band_grammar": 0.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "essay_only"
+}

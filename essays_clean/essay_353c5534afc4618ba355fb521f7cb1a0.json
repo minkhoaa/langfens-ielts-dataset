@@ -1,0 +1,21 @@
+{
+  "id": "2911b9db-4c30-4443-b4b4-ffee8da9f54b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4643 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the cost of contract in every month for 4 different types of cell phones in a European country from January to September in 2002.\nOverall, there was an increase in the figures for all companies, except for Sim TX whose price remained unchanged over the period shown. In addition, the monthly cost of Alpha’s contract experienced the most remarkable growth.\nAlpha originally witnessed a lowest price in the beginning of 2022 at 5 euros . This number remained stable in the next five months before surging to 25 euros in September, which made Alpha became the predominant monthly contract. There was a slight increase in the cost of the contract for Lex , from nearly 13 euros in January to 25 euros in September.\nDomo had the highest price in January, with 15 euros. Then, the figure of contract for Domo rose dramatically and reached a peak at 25 euros before declining gradually to around 23 euros. The price for contract of Sim TX started at nearly 10 euros in January, then it climbed minimally to 14 euros in June and decreased to 8 euros in the remaining period.",
+  "word_count": 193,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the peak of Lex in July, and the description of Sim TX is not accurate. The report also mentions a slight increase in the cost of Lex, which is not reflected in the data.",
+    "coherence": "The report is generally well-organized, but there are some issues with coherence and cohesion. The report is not always clear and concise, and there are some grammatical errors that affect the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inappropriate or inaccurate word choice. The report also uses some repetitive language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the report. The report also uses some incorrect punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

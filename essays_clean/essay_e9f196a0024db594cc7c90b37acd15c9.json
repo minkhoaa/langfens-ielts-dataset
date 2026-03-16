@@ -1,0 +1,21 @@
+{
+  "id": "e087d3dd-7c60-4ea9-a3ff-8b211c4a29b7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided charts illustrate the distribution of energy use and resulting greenhouse gas emissions in an average Australian household.\nOverall, heating and water heating are the two major components of energy consumption in Australian households, accounting for a significant portion of greenhouse gas emissions as well.\nHeating is the largest energy consumer in Australian households, representing 42% of total energy use. Despite this high usage, greenhouse gas emissions from heating are at a relatively lower 15%. Water heating follows closely behind, accounting for 30% of energy use and 32% of greenhouse gas emissions. These two factors highlight the necessity of addressing heating and water heating efficiency to reduce environmental impact.\nMeanwhile, other appliances play a notable role in energy consumption, making up 15% of the total. It is interesting to note that although refrigeration accounts for only 7% of energy use, it is responsible for a considerable 14% of greenhouse gas emissions. Lighting and cooling have smaller shares in both energy use and emissions, showcasing their lesser impact compared to heating, water heating, and refrigeration.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the key information presented in the charts. However, there are minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively, but there are a few instances where the information could be more tightly connected.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of language. Some phrases could be more varied to enhance lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used accurately. Minor errors in punctuation and sentence structure are present but do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f589415d-63db-43c2-a78c-fe58911b7160",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The process illustrates how to generate electricity from a wind turbine and its situation effectively.\nOverall, the turbine machine consists of 4 stages, from turning the blades to get electricity. And it can be seen where the machine should be placed.\nThe process starts when the wind passes through and makes the blades which are made from fiberglass or wood turn. The blades are connected to a generator. The generator will create output with about 1.5 megawatts. The wind sensor, which is one of the parts of the turbine, is used for measuring wind’s speed and direction. And there is a steel tower to keep the machine balanced. Finally, the computer gets information and electricity from the sensor adjusts blades.\nThe turbine can be located in deep water, but the landscape is not spoiled. By contrast, it can also be placed at the top of the mountain. However, the turbine will gain the maximum wind strengths. So in a place where it is domestic, the turbine can produce 100 kilowatts.",
+  "word_count": 170,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report partially addresses the task by describing the wind turbine's function. However, it lacks a detailed comparison of the two locations shown in the diagrams and doesn't fully cover all aspects of the diagrams provided.",
+    "coherence": "The report's structure and flow of ideas need improvement. The connection between paragraphs is not always clear, and some information seems out of place.",
+    "lexical": "The report uses adequate vocabulary, but more precise and varied language would enhance the description and analysis.",
+    "grammar": "Grammatical errors and inaccuracies affect the overall clarity and coherence of the report. Improving grammatical accuracy is crucial."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

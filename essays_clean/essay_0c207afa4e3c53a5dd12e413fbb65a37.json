@@ -1,0 +1,21 @@
+{
+  "id": "d3cf2af5-38db-479f-ae76-0424914ee4da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram depicts the procedure of recycling aluminium cans. Overall, the process consisted of 7 steps, starting from waste classification to recycling and reuse process.\nTo start the process, the cans made of aluminium are thrown to a specialized bin after people finish using. These cans are then be collected by workers to a high-tech garbage truck which can automatically lift the bin. After the used cans arrived at a factory, they are put into state of the art machines to be cleaned (take off all the remaining dirt), sorted by size or shape, shredded (cut into thin strips) and compressed (flatten by squeezing them).\nFollowing that, the well compressed cans are heated and melted in high degrees to get a liquid texture. These liquid aluminium are then rolled into pieces with an average thickness of 2.5mm to 6mm. After that, the rolls are recycled into brand new, clean and beautiful cans. The recycled cans are sold to drink companies with a more economical price so that they can continue using them for beverage purposes. Additionally, it is commendable that 74% of cans are recycled in the UK.",
+  "word_count": 189,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of the recycling process. Minor inaccuracies in the number of steps and some details do not detract significantly from the overall understanding. The inclusion of the UK recycling statistic is a positive addition.",
+    "coherence": "The report is generally coherent, but the flow could be improved in places. Some sentences are a bit lengthy and complex, impacting the overall readability and cohesion. The paragraphing is adequate but could be more refined.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated word choices. However, there is room for more precise and concise language in certain sections.",
+    "grammar": "While the report attempts to use a range of grammatical structures, there are several grammatical errors that affect the overall clarity and fluency. Improving grammatical accuracy would significantly enhance the report's quality."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

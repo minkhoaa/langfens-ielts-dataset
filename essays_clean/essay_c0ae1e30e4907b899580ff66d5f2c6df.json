@@ -1,0 +1,16 @@
+{
+  "id": "93a6445b-f70c-4bc4-9544-11055973093e",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #841 from karanzrk/ielts",
+  "essay_text": "The process diagram depicts the circuit-boards production.\nIt can be clearly seen from the overall trend that production consists of several stages. Also, the given information shows that automated IC attachment and soldering, visual inspection, and quality control should be checked again during the final testing.\nThe first step of the production of circuit boards is the delivery of necessary material. The second step is cutting and spraying this material with a fire retardant. After that, a circuit-board material should be cleaned and delivered to another sector of production. According to the data, automated IC attachment and soldering are being used in this sector. The next step is checking on visual and quality disadvantages. In case circuit boards do not have defects, they are finally tested, packaged, and delivered to factories. Notwithstanding, if some boards are detected as defective during the first or final testing, chips from rejected boards are thrown away.",
+  "word_count": 152,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

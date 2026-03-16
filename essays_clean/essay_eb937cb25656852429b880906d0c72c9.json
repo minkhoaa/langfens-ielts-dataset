@@ -1,0 +1,21 @@
+{
+  "id": "8bf63eab-d6e6-49df-a14f-5348e16eb5cb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the recycling process of aluminum cans. The process is composed of several stages, each crucial for converting used aluminum cans into reusable material.\nFirstly, used aluminum cans are collected. Following the collection, the cans undergo a cleaning, sorting, shredding, and compressing process. This step ensures that the cans are free from contaminants and are properly prepared for the next stage.\nOnce cleaned and sorted, the aluminum is heated and melted in a furnace. The molten aluminum is then poured into molds to create large blocks or ingots. These ingots are subsequently rolled into sheets that are 3-6mm thick.\nThe final stage involves reusing these aluminum sheets to manufacture new cans. It is noteworthy that in the UK, 74% of aluminum cans are recycled and reused, showcasing the efficiency and effectiveness of the recycling system.\nOverall, the recycling process of aluminum cans involves collection, cleaning, melting, rolling, and reusing, forming a closed-loop system that promotes sustainability and reduces waste.",
+  "word_count": 161,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the recycling process, highlighting the key stages and their significance. The inclusion of the recycling rate in the UK adds valuable context.",
+    "coherence": "The report is well-structured and flows smoothly. The use of cohesive devices and clear paragraphing enhances the readability and coherence of the text.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and precise terms to describe the recycling process. The language is clear and concise.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are well-constructed and error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

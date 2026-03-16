@@ -1,0 +1,21 @@
+{
+  "id": "375a28dc-41df-4778-bcba-e2dc009dfef6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show reasons for travel and the main issues for the travelling public in the US in 2009.",
+  "essay_text": "The given charts delineate the purposes of traveling and six possible problems for public travel tourism in the US by the year 2009.\nOverall, it is discernible from the charts that most tourists traveled for occupational purposes. In the same year, travel expenditure took the majority of primary concerns among Americans with regard to the trips they made\nLooking at the information in more detail, in 2009, work-related trips made up 49% of all travel by Americans, compared to only 6% of trips made to visit friends and family. Additionally, personal reasons were cited as the reason for 19% of all travel, closely followed by shopping and social/recreation, with differences of 3% and 6%, respectively.\nIn the pie chart, the cost of traveling was the most remarkable consideration, taking up 36% of total issues, whereas the proportion of safety concerns was approximately half of that, at 19%, pursued by aggressive drivers, which was a concern for 17% of surveyed US citizens. Furthermore, highway congestion accounted for 14% of the concerns, which was equal to the combined total of public transport accessibility (8%) and pedestrian zones (6%).",
+  "word_count": 186,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, accurately identifying the key trends and providing relevant details. There is a minor omission in not mentioning the specific percentage for 'Personal reasons' in the bar chart.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized, and the information flows smoothly. There is a minor instance of repetition in the second paragraph.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances of less precise word choices. The use of 'remarkable' to describe the cost of traveling could be replaced with a more specific term.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few errors that detract from the overall clarity. The use of 'pursued' in the fourth paragraph is incorrect and needs to be replaced with a more appropriate word."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

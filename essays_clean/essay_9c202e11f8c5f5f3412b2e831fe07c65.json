@@ -1,0 +1,21 @@
+{
+  "id": "0dd60e80-b01f-43f9-b0bd-33cbb281a0b7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7410 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given maps compare the changes made to a university campus from 2006 to the present day. There are five areas shown in the maps, including the north-east, north-west, center, south-west, and south-east of the campus.\nOverall, the maps illustrate that significant developments have taken place in the university campus over time, with new buildings and facilities replacing the old ones.\nIn the north-east area, the university offices have been replaced with a sciences building, and the teaching block has been transformed into an arts building. In the center, a lake has been added to the campus, replacing the previous lawn and seating area.\nOn the north-west side, the student accommodation has been expanded with the addition of another building at the back. The south-west area now houses student facilities, such as shops and offices, instead of just student accommodation. Finally, the south-east area, which previously had shops and restaurants, now accommodates students.",
+  "word_count": 153,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main changes, but it misses some details and makes a few inaccuracies. For example, the report mentions a lake being added in the center, but the lake is present in both maps. Also, the report mentions the south-east area accommodating students, but the map shows student accommodation in the north-west area.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and the paragraphs flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

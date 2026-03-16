@@ -1,0 +1,21 @@
+{
+  "id": "1f3423b0-066a-4130-848f-b5d9187dabe7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7519 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average time taken by four campanies namely General Motor, Ford, Toyota, and Honda, to manufacture new cars at thier US factories over a period of 8-year.\nOverall, there was a slightly decrease in the average hours to produce cars in four factories. By contrast, Honda spent the least amount of time on their production.\nGeneral Motor had a singnificant decrease in during the priod, started at 32h in 1998. Then, it was certainly fell down at 28h in 2000. Until 2005, its average time peaked at only 22h. While the amount of time that was spent on producing cars in General Motor had the downward trend, Ford had fluctuately upward tendency in the time was used to manufacture vehicles. It started at 28h in 1998 and then it fluctuated and peak at 31h in 2005. There was a sharply drop trend by 10h in 2005, in comparison with it in 2000.\nWhile Toyota and Honda started in the same point at 22h in 1998, the number of time of Toyota had an upward trend and peaked at 23h approximately in 2000. Besides, the average time of Honda had a sharply drop at 19 in 2000. And then both Toyota and Honda decreased at 20 in 2005.",
+  "word_count": 211,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the data interpretation. The overview is somewhat clear but could be more concise.",
+    "coherence": "There are some coherence and cohesion issues that affect the overall flow of the report. The organization of ideas within and between paragraphs could be improved for better clarity.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices would enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More attention to accurate grammar usage is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

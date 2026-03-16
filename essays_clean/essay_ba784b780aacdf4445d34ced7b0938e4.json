@@ -1,0 +1,21 @@
+{
+  "id": "3c67b0c0-ba7e-48bc-94e3-9c4e20f447b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #511 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides a comparison of the number of households by their annual salary in the US in three years 2007, 2011 and 2015.\nOverall, the distribution remained unchanged in terms of the ranking of income brackets in the year 2007 and 2015. However, there was a fluctuation in the places when the peak shifted from the tail to the head of the pattern.\nAt the beginning of the examined period, households who had the highest income with more than $100000 per year accounted for the highest number, at south of 30 million. They were followed by those earning $25000-$49999 and less than $25000, at nearly 27 million and exactly 25 million respectively. In addition, the figure for those with $50000-$74999 were lower, with over 20 million of families. The final salary bracket was the lowest, at under 15 million.\nIn the period from 2007 to 2015, despite a slight decline in 2011 by almost 2 million, the highest income group saw a significant growth to 33.5 million. Meanwhile, there was an increase in the number of families with the income of $25000-$49999 and less than $25000, making them rank first and second in 2011. Nonetheless, they returned to their positions in 2015. On the other hand, the rest stay almost stable during the period from 2007 to 2015.",
+  "word_count": 219,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph and makes relevant comparisons between the years. However, there are some inaccuracies in the reporting of specific data points, and the overview could be more concise and focused on key trends.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and good paragraphing. However, there are some issues with the logical progression of ideas and the use of cohesive devices, which occasionally affect the flow of the report.",
+    "lexical": "There is a good range of vocabulary used to describe the data, and the report demonstrates a relatively high level of precision and flexibility in word choice. However, there are instances of imprecise or awkward phrasing that detract from the overall lexical quality.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of sentences are grammatically correct. However, there are some errors in sentence structure, tense usage, and word form, which occasionally hinder clarity and precision."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

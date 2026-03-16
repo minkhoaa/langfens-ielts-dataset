@@ -1,0 +1,21 @@
+{
+  "id": "2d2cafb6-4334-4396-ade4-f872c96def8c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2331 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagrams depict the proportion of native speakers of three languages, namely, English, French and non-official languages in Canada in three different years(1996, 2006, and 2016).\nOverall, the percentage points for native English speakers were predominant in all three years. Speakers of French and non-official languages shared relatively equal proportions in the given time periods.\nOn the one hand, English was conversed by most people in Canada with a portion of over half of the total population in 1996, 2006, and 2016. The figures differed by 2% to 3% between the three years with the highest in 1996 at 60%, which dropped by 2% in the ten years timespan in 2006 (58%) and further lowered by 1% to 57% in 2016.\non the other hand, the numbers for French and non-official languages were relatively same with a difference of 6%, 2%, and 1% in 1996, 2006, and 2016, respectively. Comparing between the years, French speakers were more in 1996 and 2006, but speakers of non-official languages increased 1% higher than French speakers in 2016. Speakers of non-official languages increased over the years from 1996 to 2016.",
+  "word_count": 186,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features are well summarized, and relevant comparisons are made. However, there are minor inaccuracies in the data, such as stating that French speakers were more in 1996 and 2006, which is not accurate according to the provided information.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing. Some minor issues with cohesion and coherence are present, such as the transition between paragraphs and the repetition of similar phrases.",
+    "lexical": "A wide range of vocabulary is used accurately, and there is a good attempt at using varied language. Some minor errors in word choice and sentence structure are present.",
+    "grammar": "A wide range of grammatical structures is used with good control. Some minor errors in punctuation and grammar are present, such as missing commas and subject-verb agreement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "276559d9-c78c-460f-ba67-7a6d724c4b2e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #418 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates information on the manufacture of leading kinds of fuel in the UK over the period of 19 years.\nOverall, the largest production level was in petroleum and the lowest was in coal. Energy units are used for measurement.\nRegarding petroleum, there was a sharp rise from nearly 90 units to 140 units between 1981 and 1984. After increasing, petroleum remained stable by 1987. It was a fluctuation from 1987 to 1995, then it returned to its previous point of 140 units until 1998. The years of 1998 and 2000 had a constant change.\nThe coal manufacturing level stayed at the same level of 80 units for 2 years. Then it was a sudden decline from 1983 to 1984, accounting for underneath 40 units. After dropping the coal witnessed a moderate improvement in 1986 at exactly 60 units. After the year of 1986 the production level of coal fell gradually by 2000, reaching above 30 units. Natural gas also saw upward trend, albeit not as much as petroleum in 2000 (compared 140 units to 100 units).",
+  "word_count": 179,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main trends in fuel production in the UK between 1981 and 2000. However, the report lacks specific data comparisons and does not fully summarize all the main features presented in the graph. More detailed analysis and comparisons are needed to improve task response.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that slightly affect the overall coherence. Additionally, more varied linking devices could enhance the cohesion further.",
+    "lexical": "The report demonstrates an attempt at using a range of vocabulary, but there are inaccuracies and some awkward word choices present. More precise and varied word choices related to fuel production and trends would improve the lexical resource score.",
+    "grammar": "There is a mix of simple and complex sentence structures used throughout the report. While most of the grammar is accurate, there are some errors in verb tense consistency and word form. Paying more attention to grammatical accuracy and sentence variety would enhance the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

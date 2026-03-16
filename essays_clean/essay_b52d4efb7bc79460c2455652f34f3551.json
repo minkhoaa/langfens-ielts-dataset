@@ -1,0 +1,21 @@
+{
+  "id": "1996c336-43ad-481c-8373-efece81a2b17",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #947 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line paragraph illustrates the amount of energy being produced from petroleum, coal and natural gas in the UK from 1981 to 2000.\nAs can be seen from the chart, production levels of petroleum were the highest among 3 kinds of fuel. While production levels of petroleum and natural gas increased over the period, that of coal took the opposite direction.\nThe number of petroleum output witnessed a slight increase between 1981 and 1991, from around 90 units to 100 units. After that, it rose significantly at about 150 units in 2000. Meanwhile, over the period given, production levels of coal fell rapidly, from 80 units to around 60 units. Then, it decreased continuously, at about 40 units in 2000.\nOver the period of 10 years, the levels of natural gas output witnessed a slight increase, from around 40 units to 50 units. Moreover, this figure increased dramatically to 100 units in 2000.",
+  "word_count": 153,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, highlighting the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. However, there are some inaccuracies in the data presented, such as the production levels of coal and natural gas. The comparisons are made where relevant, but some key details are missing.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas. However, there are some instances where the information could be presented more clearly for better coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in the use of vocabulary. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are used, demonstrating a good range of sentence structures. However, there are some errors in grammar and punctuation that affect the overall accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "34fd6002-d302-44de-95bf-0c33a182f264",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagrams provide a detailed illustration of the manufacturing process involved in producing sugar from sugar cane.\nOverall, the process consists of six main steps, including harvesting and crushing of sugar cane, purifying the juice with a limestone filter, evaporation to form sugar crystals, centrifugation to separate sugar crystals from syrup, and finally, the drying and cooling of the sugar crystals.\nTo begin with, the process initiates with the harvesting of sugar cane using large machinery, followed by the crushing of the sugar cane to extract the juice. This juice is then purified by adding a limestone filter, which helps in removing impurities. Subsequently, the purified juice undergoes evaporation to form sugar crystals, a crucial step in the production of sugar.\nMoving on to the later stages of the process, the sugar crystals are separated from the syrup through the utilization of a centrifuge, ensuring efficient extraction of the desired product. Finally, the sugar crystals are dried and cooled, ready for packaging and distribution to consumers. This meticulous manufacturing process ensures the production of high-quality sugar from sugar cane.",
+  "word_count": 179,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by providing a detailed overview of the manufacturing process for making sugar from sugar cane in six steps.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are effectively used to maintain the flow of information.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the manufacturing process of sugar from sugar cane. The vocabulary used is precise and accurate, enhancing the overall quality of the report.",
+    "grammar": "A variety of grammatical structures are employed accurately throughout the report. Punctuation and grammar are used correctly, contributing to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

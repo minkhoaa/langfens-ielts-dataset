@@ -1,0 +1,21 @@
+{
+  "id": "07724dcc-9ce7-4b80-9cc6-0b2e38b8211c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10525 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart represents information about amount of people visiting three museums in London.\nIn 2007-2008, Victoria and Albert Museum was more popular than two others, obtaining around 13 million people per year. A significant decrease in number of annual visitors in Victoria and Albert Museum took place in 2009 and continued in 2010, reaching the bottom of less than 6 million people. The following years were more successful for attendance statistics of this place, but it remained the least popular with only 10 million visitors per year.\nBritish museum was the second most popular museum in 2007, but a year later number of visitors dramatically fell to the sum of around 6 million. It has changed in 2009, when the amount of annual visitors began to grow gradually, regaining second place of popularity with more than 13 million of annual attenders.\nNational Gallery in 2007 was the least popular among the observing museum, but each year, except for 2011, the number of visitors steadily grew and reached its peak in 2012, crossing the line of 15 million of visitors.\nIn conclusion, we can see, that National Gallery became the most visited museum, while Victoria and Albert Museum lost its popularity and got to the third place.",
+  "word_count": 207,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the bar chart are identified, but there are some inaccuracies and omissions in the report. The comparisons between the museums are somewhat clear, but the focus could be sharper.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the organization of ideas. The progression of information could be smoother.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More attention to accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

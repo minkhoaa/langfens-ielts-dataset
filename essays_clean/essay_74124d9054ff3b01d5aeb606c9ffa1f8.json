@@ -1,0 +1,21 @@
+{
+  "id": "350450a5-c965-440b-a72b-658b25e73820",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #862 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of adults participating in seven popular sports categories from the same location.\nOverall, there was a noticeable increase in participation for all mentioned sports between 1997 and 2017, except for cricket, which saw a significant decline. Tennis consistently held its position as the most popular sport among adults over the two decades.\nInterest in football and rugby has risen at a similar rate, with participation increasing from around thirty thousand to just under fifty thousand by 2017. Meanwhile, the popularity of golf and swimming remained relatively unchanged during this period.\nHowever, cricket became the least preferred sport among the seven, with the number of participants dropping from about twenty-five thousand in 1997 to approximately five thousand in 2017. In contrast, tennis gained an additional five thousand participants over the same time frame, solidifying its status as the most favored sport among the major categories.",
+  "word_count": 150,
+  "band_overall": 9.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the main features and comparisons of the data. Minor inaccuracies in the data are acceptable given the overall quality of the response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the report.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and control. The grammar is impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

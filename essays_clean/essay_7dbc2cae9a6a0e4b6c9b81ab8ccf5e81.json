@@ -1,0 +1,21 @@
+{
+  "id": "d7348b5f-c051-44f6-b999-68c0a7e97780",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10758 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table delineates the average annual distance traversed by adults via various modes of transport in the years 1977 and 2007.\nA notable transformation in travel patterns is elucidated, with the most significant increase observed in car usage, while walking and cycling experienced a marked decline over the three-decade period.\nIn 1977, the average distance travelled by adults by car was 3,500 miles, constituting the predominant mode of transportation, followed by train at 900 miles. The bus was also a significant option, with 800 miles travelled annually. Conversely, the distances for walking (400 miles), bicycle (100 miles), and motorcycle (100 miles) were comparatively minimal. The taxi service recorded an annual distance of 200 miles, further reinforcing the car’s preeminence as the primary mode of travel during this period.\nBy 2007, a conspicuous shift occurred, as car travel surged to 7,100 miles, more than doubling its previous figure and solidifying its role as the dominant mode of transport. In contrast, the distances covered through walking and cycling diminished to 300 miles and 80 miles, respectively, highlighting a declining trend in these modes. The bus and motorcycle saw their usage decline to 500 miles and 90 miles, while train travel experienced a modest increase to 1,000 miles. Notably, taxi usage skyrocketed to 800 miles, suggesting a growing preference for this mode among the populace. Overall, while car travel flourished, the data revealed a general decline in active transport modes such as walking and cycling.",
+  "word_count": 243,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared effectively.",
+    "coherence": "The report is very well-structured and easy to follow. The information is presented logically and coherently.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

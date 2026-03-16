@@ -1,0 +1,21 @@
+{
+  "id": "afddf513-b14f-444c-916b-a842ef51192c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10347 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides data about age, average salaries per person and population below poverty line in three different states in the USA. Looking from an overall perspective, California and Florida have almost the same number of people under 18 and average income per person, whereas Utah has the by far the most larger number of people aged under 18 and the less number of people aged under 60 and population below poverty line.\nUtah has tiny number of population below poverty line, about 9 per cent, whereas California and Florida have about 16 and 12 per cent of people below poverty line. Moreover, Utah has the less number of average salaries per person, approximately 17,000 dollars, while California and Florida have almost the same number of average income per person, about 23,000 dollars.\nFlorida has the biggest number of people aged over 60, it about 23 per cent, while California has 13 per cent and Utah has only 8 per cent. Additionally, Utah has the biggest number of people under 18, it about 28 per cent, followed by California (17 per cent) and Florida (16 per cent).",
+  "word_count": 187,
+  "band_overall": 5.5,
+  "band_task_response": 7.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the data and highlighting the main differences between the three states. However, some minor inaccuracies and omissions are present, such as the incorrect spelling of 'Utal' as 'Utah'.",
+    "coherence": "The report is generally easy to follow, but some sentences are wordy and lack cohesion. The use of transitional phrases and linking words could be improved to enhance the overall coherence of the report.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'by far the most larger number'). Additionally, there is some repetition of vocabulary, and more sophisticated vocabulary could be used to enhance the report.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some grammatical errors (e.g., 'has the by far the most larger number', 'it about 23 per cent'). Punctuation is generally correct, but some sentences could be improved with more precise punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

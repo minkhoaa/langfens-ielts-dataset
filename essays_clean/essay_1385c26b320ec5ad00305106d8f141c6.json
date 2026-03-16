@@ -1,0 +1,21 @@
+{
+  "id": "deb479f3-165b-430b-86cb-04cdfc5f6ef0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11161 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the global sales of four types of digital games: mobile phone games, online games, console games, and handheld games, from 2000 to 2006.\nOverall, the data reveals a growing market for digital games during this period, with the exception of console games. Handheld games consistently held the top spot in terms of sales figures.\nSales of handheld games began at nearly $12 billion in 2000 and steadily increased throughout the period, reaching a peak of $18 billion in 2006. In contrast, console game sales started at $6 billion in 2000 and gradually declined, reaching their lowest point of around $3 billion in 2006.\nInterestingly, the data shows no sales figures for online and mobile phone games in 2000. These categories emerged later, with online games starting sales at just over $1 billion in 2001 and mobile phone games following suit in 2002. Both categories then experienced a similar upward trend, reaching peak sales of approximately $10 billion and $12 billion respectively by 2006.\nIn conclusion, the global digital games market witnessed significant growth between 2000 and 2006, driven by the rise of handheld, online, and mobile phone games. Console games, however, showed a decline in sales during this period.",
+  "word_count": 203,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well by summarizing the information presented in the chart and providing an overview of the trends observed. However, there are some inaccuracies in the data interpretation, such as the absence of sales figures for online and mobile phone games in 2000, which were actually provided in the chart.",
+    "coherence": "The report is well-organized with clear paragraphs that logically present the information. Transition words and cohesive devices are used effectively to guide the reader through the trends. Some minor issues with coherence and cohesion include the inaccurate data interpretation and the repetition of certain phrases.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of language. However, there are a few instances where more precise vocabulary could have been used to describe the trends in the chart. Additionally, some repetition of words and phrases could be avoided to enhance lexical resource.",
+    "grammar": "The report showcases a variety of grammatical structures, indicating a good range of language skills. The majority of sentences are grammatically correct, but there are a few instances of awkward phrasing and minor errors in sentence structure that could be improved for better accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5c8a86da-ff05-41ac-ac7c-405fa1d9f708",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12480 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph below shows information about how the birth and death rates changed in New Zealand from 1901 to 2101.\nOverall, although the volume of the birth rate kept increasing from the past to the present, it will decrease in the future. However, the death rate experienced an upward trend during the given years.\nTo be specific, the birth rate started at approximately 20000s, being twice as many as the death rate in 1901. Following that, it climbed dramatically, and then it reached a peak at around 65000s in 1961. While there was a fluctuation between 1961 to 2011, the number of the birth rate was still higher than the death rate.\nOn the other hand, the death rate rose slowly initially from about 8000s to 48000s from 1901 to 2021, and it is expected to grow significantly to almost 60000s in the next 80 years, surpassing the birth rate in the future.",
+  "word_count": 154,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are adequately summarized, but there are some inaccuracies in the details. The comparisons between birth and death rates are made effectively.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. Paragraphing is well managed. Some minor issues with clarity and logical progression.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices would enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, demonstrating some flexibility. However, there are grammatical errors and awkward constructions that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "5016ec5e-2b74-449a-9173-b804cbd2ce67",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #839 from karanzrk/ielts",
+  "essay_text": "The picture demonstrates the implementation process of circuit boards. Overall, the production could be split into three main stages: preliminary stage, where a raw material is retrieved and processed, main stage, where the actual manufactoring is done, and final stage which finishes with delievery of the product.\nThe first stage is designated to the delivery of material and its initial preparations such as cutting, spraying with a fire retardant and cleaning.\nThe second stage is occupied by manufactoring of the end product. It could be seen that this process forms a cycle with the following steps: automated IC attachment and soldering, visual inspection and quality contron testing. The latter step may lead to the board rejection, next iteration of the cycle, or the final testing depending on its result. The final testing either leads to the next iteration as well, or to the last stage.\nThe last stage contains only two steps: packaging and delievery to factories.",
+  "word_count": 157,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "essay_only"
+}

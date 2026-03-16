@@ -1,0 +1,21 @@
+{
+  "id": "7ad47d4d-a0d5-441c-8bf2-c85463619f85",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The given process diagram illustrates the production of electricity using geothermal energy.\nOverall, it is evident that there are five stages in the production of electricity ,which begins with pumping down of cold water and ends with production of electricity by the generator.\nFirstly, cold water is pumped down into the injection well, which is about 4.5 kilometres deep from the surface of the earth.Then , the water from the well is passed through the geothermal zone, which is made of hot rocks. The resultant hot water produced is then directed into the production well.\nIn the third stage of the process, hot water from the well is pumped up to the condenser situated at the surface level,where water is converted into steam. After that, the power of the steam is used to rotate the turbine.In the final stage of the process, electricity is produced by the generator using the energy of the turbine.",
+  "word_count": 154,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the stages of the geothermal energy production process. However, there are some inaccuracies and omissions in the report, such as not mentioning the depth of the injection well or the transition of the steam back to cold water at the condenser.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear progression of ideas. Paragraphing is appropriately used to separate different stages of the process. Some minor issues with cohesion could be improved by linking ideas more effectively.",
+    "lexical": "There is a good range of vocabulary used to describe the process of geothermal energy production. However, some inaccuracies and repetitions are present, and more precise vocabulary could enhance the report.",
+    "grammar": "A variety of grammatical structures are used, but there are some errors in sentence structures and word choices. Punctuation and grammar need minor improvements for better accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9c953acc-6fb7-4387-a076-4515d2014d2f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1717 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This graph illustrates the percentages of recycling of four materials (paper and cardboard, glass containers, aluminium cans and plastics) in a non-specified country between 1982 and 2010.\nOverall, paper and cardboard are the most recycled material, followed in order by glass containers and aluminium cans, while plastics has the lowest recycling rate.\nThe most recycled material, paper and cardboard, started from a recycling rate of about 65% in 1982, then faced a small increase to 70% by 1986, followed by a decrease to 65% in 1990. This material then peaked its recycling in 1994 to an 80% rate, facing then a steady decline to 70% till 2010. On the other hand, for the lowest recycled material, plastics, the graph reports data only from 1990, showing a small regular increase from less than 5% to less than 10% by 2010.\nGlass containers started from a 50% rate in 1982, then fell to 40% by 1990, and steadily rose again through years until 2010, reaching a 60% rate peak. The graph shows data only from 1986 for aluminium cans, which saw a steady but important increase from about 5% rate to a solid 45% rate.",
+  "word_count": 193,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response effectively summarizes the main features of the graph, highlighting the recycling rates of the four materials over the specified period. However, there are some minor inaccuracies in the reporting of specific data points, such as the recycling rate of glass containers in 1982 and the absence of data for plastics before 1990.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body paragraphs describing the trends for each material, and a conclusion. The information is logically sequenced, and cohesive devices are used effectively to guide the reader through the trends. However, there are a few instances of repetitive language use that could be improved.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to describing trends and presenting data. There is evidence of precise vocabulary use and some attempt at less common vocabulary. However, there is room for improvement in using more varied and sophisticated vocabulary throughout the report.",
+    "grammar": "A wide range of grammatical structures is used with a good level of flexibility and accuracy. The report is generally free from grammatical errors, and punctuation is used appropriately. However, there are a few instances of awkward phrasing and minor errors that slightly affect the overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

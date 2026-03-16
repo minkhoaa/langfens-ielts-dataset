@@ -1,0 +1,21 @@
+{
+  "id": "f6c6cc62-38cf-4664-9d0d-62d8fe92d80b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar charts present information about marriage and divorce rates in the USA, and the marital status of adult Americans between 1970 and 2000. Also, there are four types of marital status, including never married, married, widowed, and divorced.\nAt first glance, there were 2.5 million marriages in 1970, while there were 1.5 million fewer divorces registered. After a decade, the number of marriages did not change, whereas divorces increased to nearly 1.4 million. The number of marriages became 2.3 million, and as for divorces, it descended by 0.3 million in the same way that marriages did within 10 years. At the end of the given period, there were fewer individuals getting married than in the last decade, which was 2 million, while the number of divorces was the same as the number of divorces at the beginning of the given period.\nLooking at another chart that illustrates the marital status of American adults in 1970 and 2000, we see that the percentage of never-married adults was approximately 15% in 1970. After three decades, this percentage ascended by 5%. Furthermore, there were 55% more adults married than never-married people at the beginning of the given period; this percentage went down to 60% within 30 years. In 1970, almost 9% of adults were widowed, and when the time moved to 2000, the number of widowed individuals became 2% less than in the past. Lastly, there were quite a few adults who were divorced; however, this percentage increased by nearly 7% to 9%.",
+  "word_count": 251,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the interpretation of the data. The report could be improved by providing more specific details about the trends in the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are some instances where the language could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The grammar is consistently correct and the sentences are well-constructed."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

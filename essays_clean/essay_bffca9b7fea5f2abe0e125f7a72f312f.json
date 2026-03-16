@@ -1,0 +1,21 @@
+{
+  "id": "73d5fc4a-1798-44b8-937e-7597227d7abb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8500 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides a comparison of four different countries—namely Japan, France, Germany, and the USA—based on the per-kilogram price of bananas. The data is presented for a ten-year period, with US dollars serving as the unit of measurement.\nDespite minor fluctuations throughout the 10-year period, both Japan and the USA exhibited an overall upward trajectory in prices from 1994 to 2004, albeit with differing rates of growth, while France and Germany experienced a notable decline. Interestingly, Japan emerged as the leader in price levels for the majority of this period, contrasting sharply with the USA, which saw its values align with Japan’s at certain intervals. Consequently, the line graph can be effectively categorized into two primary segments: one reflecting rising trends and the other illustrating decreasing ones, thereby highlighting the divergent economic trajectories of these nations.\nFocusing on the countries that show the overall price of bananas, Japan consistently had the highest price of bananas, ranging from nearly $2.70 per kilogram in 1994 to close to $3.00 in 1998. After a decline to around $2.00 in 2001, the price rose to $2.50 in 2003 and remained at this level for the remainder of the period. In contrast, the price of bananas in the USA varied much less significantly. Although there was a considerable increase in price from $0.60 per kilogram in 1994 to $1.20 in 1998, the price decreased to $0.80 by 2004.\nRegarding other countries, the price of bananas in France exhibited a relatively stable pattern, starting at around $1.00 per kilogram in 1994 and gradually increasing to around $1.10 in 2004. Germany’s price of bananas fluctuated more than in France, but less dramatically than in Japan. Prices began at around $1.50 per kilogram in 1994, peaked at $2.50 in 1996, before decreasing to $2.00 by 2004.",
+  "word_count": 298,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the graph, including comparisons between the countries. All key information is presented clearly and concisely.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly from one to the next. The use of cohesive devices is effective and natural.",
+    "lexical": "The report demonstrates a wide range of vocabulary, which is used accurately and appropriately. The language is sophisticated and varied, with a good use of synonyms and collocations.",
+    "grammar": "The report is grammatically accurate and uses a wide range of grammatical structures with fluency and control. There are no errors in punctuation or grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

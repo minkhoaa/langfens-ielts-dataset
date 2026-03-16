@@ -1,0 +1,21 @@
+{
+  "id": "0b0d1a83-596b-445a-adcb-31fc7b0c9053",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5542 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate the proportion of different sources (oil, hydroelectric, nuclear, coal, and natural gas) of energy for the USA in 1980 and 1990.\nOverall, the main sources of energy production remained oil, natural gas, and coal, which accounted for more than 50% in both years. An increase was observed in the production of nuclear power and coal, whereas the remaining categories observed a decline, except hydroelectric power which remained unchanged.\nProduction of energy through oil, gas, and coal registered as 42%, 26%, and 22% respectively in the year 1980. On the other hand, hydroelectric power and nuclear power accounted for 5% each. Lastly, oil accounted for the main source of energy among the remaining.\nEnergy production from oil, and natural gas observed a decline and were accounted for a share of 33% and 25% respectively, in the year 1990. Nuclear power and coal both showed an increase in the production by 5%. However, hydroelectric power was the only source that did not show any change in the market share.",
+  "word_count": 171,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed and specific in its analysis. For example, it could mention the exact percentage changes in each energy source between 1980 and 1990.",
+    "coherence": "The report is well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which could be improved with careful proofreading."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

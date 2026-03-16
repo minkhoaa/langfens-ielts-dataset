@@ -1,0 +1,21 @@
+{
+  "id": "11cd3b02-bb1a-41b7-a911-c3b6091345f1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The pictures highlight the steps involved in making milk and dairy products to sell commercially.\nOverall, this process consists of multiple steps, commencing with milking cows and culminating in selling the final products in supermarkets and shops.\nThe multi-stage process begins with the cows which have been grazing on the farm being milked by a milking machine twice a day. After that, the milk is kept in a refrigeration storage in order to prevent spoilage. Subsequently, the frozen milk is transported by a tanker every day to a factory called Dairy where it are ready for the food processing stage.\nOnce this stage has been finished, the milk is turned into cheese, cream and butter, ready to be consumed. Otherwise, it is to be pasteurized to remove all bacteria and packaged in bottles before being transported to supermarkets and shops in which they are put on shelves, ready to be sold.",
+  "word_count": 151,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of milk production and distribution, covering the main stages. However, some key details are missing, such as the specific steps mentioned in the description, like refrigeration storage, milk tanker delivery, and cheese, cream, and butter production. The comparison of different stages is also lacking. The word count is sufficient.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. Paragraphing is appropriately used to separate different stages of the process. Transition words could enhance the overall coherence further. Some minor issues with pronoun reference and consistency.",
+    "lexical": "There is a good range of vocabulary used to describe the process of milk production. However, some inaccuracies and awkward phrasings are present, such as 'frozen milk' instead of 'refrigerated milk.' More precise and varied vocabulary could be employed to enhance the lexical resource further.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. Some grammatical errors are present, such as subject-verb agreement ('it are' should be 'it is'). Punctuation use is generally accurate, but more complex structures and varied sentence patterns could be beneficial."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

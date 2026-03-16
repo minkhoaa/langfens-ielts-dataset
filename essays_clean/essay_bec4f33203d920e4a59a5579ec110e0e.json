@@ -1,0 +1,21 @@
+{
+  "id": "30296de5-0ca4-46ec-ab08-b95051bdfbbf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The flow chart illustrates the way of producing sugar from sugar cane. Overall, there are seven main stages that constitute the process, beginning with the sugar canes being grown and culminating with the sugar being dried and cooled.\nTo begin with, the sugar canes are being grown for 12-18 months, followed by the harvesting of these sugars. In this step, they are harvested using two different methods consisting of using machines or farmers doing it manually. The following phase of the process is that sugar canes are crushed into juice by the crusher.\nIn the fourth step, the crushed juice is purified through a limestone filter to remove impurities. After being heated in an evaporator to become syrup, the centrifuge is utilized to separate sugar crystals from syrup. In the last phase, the sugar is dried and cooled to complete the product and prepare it for sale on the market.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some details and makes a few inaccuracies. For example, the report mentions two harvesting methods, but the diagram only shows one. Also, the report states that the sugar canes are grown for 12-18 months, but this information is not present in the diagram.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used. For example, the report uses the word 'sugar' instead of 'sugar cane' in some places.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

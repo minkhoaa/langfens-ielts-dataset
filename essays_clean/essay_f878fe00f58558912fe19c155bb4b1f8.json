@@ -1,0 +1,21 @@
+{
+  "id": "e9c9da26-8041-4e7d-aa53-eff677f41fde",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4723 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart above demonstrates the number of employees in Australia by occupation type and gender last year. Overall, men and women engaged in different jobs, and there were more male than female employees, while the disparities between the number of employed men and women could vary a lot.\nFirst, men and women had different occupations. Most men were tradesmen and clerks, which charted at 900,000 and 870,000 people respectively. Meanwhile, most women were clerks and professionals, accounting for 980,000 and 700,000 people respectively. Yet, the difference between the most common and least common jobs for men (businessman and laborer) is larger than that for women (clerk and businesswoman/production worker); for men, there were a bit more than twice as many tradesmen as laborers, but for women, there were almost ten times as many clerks as tradeswomen/production workers.\nSecond, the differences between the number of employed males and females vary. Professional and clerk were the only two occupations for which there were more female than male employees. For other jobs, the gap between male and female employees may differ. The smallest difference occurred for laborers: male workers were only one-third more than their female counterparts. The greatest differences, however, occurred for businesspeople and production laborers: the numbers of male employees were 9 times and 5.5 times as many as female employees respectively.\nTo conclude, men and women had different occupations, and the disparities between the number of employed men and women could vary greatly.",
+  "word_count": 244,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. There are some minor inaccuracies in the data, but these do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

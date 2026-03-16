@@ -1,0 +1,21 @@
+{
+  "id": "edc4f466-05ca-4b3e-98ff-4dab31265b00",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how drinking water is made using solar power.",
+  "essay_text": "The given picture provides information on the process by which drinking water is produced using a solar-powered water pump and water filter.\nFrom an overall perspective, it is evident that the procedure involves eight stages in total, commencing with sunlight striking the surface of a solar panel and culminating in drinking water collected in a movable container.\nLooking into the details, initially, beams of the sun expose a solar panel connected to a converter, which then turns the sunlight into electricity. Afterwards, the produced electricity is sent through a cable located in an underground well and connected to a water pumping machine to charge it .\nAfter that, the pump channels the water through a pipe to a water tank positioned on a platform. Before the water filter, situated in the water tank, purifies the liquid, turning it into drinkable water. Ultimately, the drinking water is transmitted through a pipe that holds a tap, which allows the water to flow into a movable container.",
+  "word_count": 164,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed description of the process of generating drinking water using solar power, addressing all the key stages depicted in the diagram.",
+    "coherence": "The report is well-organized with clear progression from one stage to the next, making it easy to follow. The use of cohesive devices and paragraphing is skillful, enhancing the overall coherence.",
+    "lexical": "The vocabulary used is precise and varied, demonstrating a wide range of vocabulary related to the topic. The language is sophisticated and natural, contributing to a high lexical resource score.",
+    "grammar": "The report showcases a wide range of grammatical structures used accurately. There are no noticeable errors in punctuation or grammar, leading to a high score in grammatical range and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

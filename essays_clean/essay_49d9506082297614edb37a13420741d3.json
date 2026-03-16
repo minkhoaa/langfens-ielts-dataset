@@ -1,0 +1,21 @@
+{
+  "id": "2bbfbf9a-b5da-47fb-8b3b-0258bc2511f6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagrams illustrate a wave energy machine and its installation options, showcasing its mechanism and positioning in relation to wave size.\nThe first diagram details the internal structure and functioning of the wave energy machine. The machine consists of a chamber partially submerged in water, with an opening at the bottom to allow wave entry. As waves enter the chamber, water levels rise and fall, pushing air upwards and downwards through turbines situated above the chamber. These turbines are connected to a generator that produces electricity as they spin.\nThe second diagram highlights two potential locations for installing wave energy machines: closer to shore and farther out at sea. Machines positioned closer to shore are associated with smaller waves and consequently generate less energy. However, they are cheaper to install and maintain. Conversely, machines located farther from the shore encounter larger waves, producing more energy but incurring higher installation and maintenance costs.\nIn summary, the wave energy machine converts wave motion into electrical energy through air pressure and turbine movement. The choice of installation location influences both the energy output and the associated costs, with a trade-off between proximity to shore and energy efficiency.",
+  "word_count": 194,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the diagrams. It accurately describes the main features of the wave energy machine and its installation options. The report also makes relevant comparisons between the two installation locations.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are well-constructed and varied."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5c166fd0-62b4-4b1a-9716-0d1f0db3737e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #525 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of US households, considering their income in one year in 2007, 2011, and 2015.\nOverall, in all three years, the fewest number of people earned 75-99 k$, and the number of people who earned 50-75 k$ did not change over the period.\nIn 2007, the largest number of households earned 100 k$ and more, it was about 30 million households while under half of this number earned 75-99 k$. Almost 25 and 27 million households earned less than 25 k$ and 25-50 k$ respectively. They increased to approximately 29 and 30 million households in 2011. On the contrary, in 2011, the number of households who earned more than 100 k$ decreased slightly to around 27 million households, and under 15 million households earned 75-100 k$.\nin 2015, the largest amount of households earned more than 100 k$. it was about 33 million. Almost 15 million households were paid 75- 99 k$ and the number of households with 25- 49 and less than 25 k$ decreased to about 29 and 28 million. During the period the number of households who earned 50-75 k$ remained unchanged at about 21 million households.",
+  "word_count": 195,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the bar chart and makes relevant comparisons between the years. However, there are some inaccuracies in the reporting of specific data points, and the word count is slightly below the minimum requirement.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction and overview of the main trends. There is effective use of cohesive devices to link ideas. However, there are some issues with paragraphing and a few instances of unclear expression.",
+    "lexical": "There is a good range of vocabulary used to describe the data, but there are some inaccuracies and imprecise word choices. Additionally, there is a repetition of certain phrases and a lack of more sophisticated vocabulary.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are several errors in sentence structure, verb tense, and prepositions. Punctuation is generally accurate, but there are some issues with sentence clarity and complexity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

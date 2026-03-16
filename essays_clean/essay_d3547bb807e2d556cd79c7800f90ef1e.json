@@ -1,0 +1,21 @@
+{
+  "id": "58191b15-d6ac-4534-a564-fcbc03d39542",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The provided illustration comprises a combination of a bar graph and a line graph presenting the average monthly temperatures and bathing suit sales in New York City for the initial six months of 2012.\nIn general, the data reveals a positive correlation between bathing suit sales and temperature changes. While sales gradually increased from $50,000 in January to $300,000 in June, average temperatures rose from 30°F to 70°F over the same period. May marked the highest surge in sales, reaching $250,000.\nBathing suit sales exhibited an upward trend as temperatures rose until April but decreased notably in May and June. Sales were around $100,000 to $150,000 during the coldest months at the beginning of the year. A remarkable peak in sales was observed in April, reaching almost $300,000, which was more than double the revenue of the previous month. However, as the months became warmer, the industry experienced a substantial decline in sales, plummeting to around $75,000 in May and approximately $30,000 in June.\nOverall, the data illustrates a preference for purchasing bathing suits during the early months of the year to prepare for the commencement of summer, indicating a clear seasonal trend in consumer behavior.",
+  "word_count": 196,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features of the visual information, highlighting the positive correlation between bathing suit sales and temperature changes. It makes relevant comparisons and provides a clear overview of the data. However, there is a minor deviation from the information provided regarding the sales in June, which reached $300,000 instead of approximately $30,000 as mentioned in the report.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices to connect ideas. Paragraphing is skillfully managed, contributing to the overall coherence of the report. However, there are a few instances of repetitive language use that could be improved.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of language. There is evidence of sophisticated control of lexical features, and the candidate effectively conveys meaning using a variety of vocabulary. However, there are a few instances where more diverse vocabulary could be employed to enhance lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. Complex structures are effectively employed to convey the information. However, there are a few minor errors in subject-verb agreement and tense consistency that could be addressed for further improvement."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

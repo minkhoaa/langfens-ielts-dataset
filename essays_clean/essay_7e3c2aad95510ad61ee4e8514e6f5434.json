@@ -1,0 +1,21 @@
+{
+  "id": "7f2bccef-4175-424f-a3af-376151571770",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "In some countries, people encourage students to find part-time jobs while some people don't. Discuss both sides and give your opinion.",
+  "essay_text": "the graphs give information about the motivations of students of different ages to study and the help they received from their employers in the form of time off and help with fees.\r\n\r\nThe younger individuals (under 26) study mainly for career and only approximately 10% do it for interest. Nevertheless, this changes considerably as they age especially after their 40's. At this age range, the percentages of both reasons to study are the same at around 40%. However, the number of students that decides to do it for interests skyrockets on the oldest age group almost reaching a 70%, while the figure of students interested in lerning for their careers drops to less than 20%.\r\n\r\nRegarding to the employer support, it starts very high at roughly 65%. Then there is an significant decresing trend that reverses in their 40's when they receive only a 30% of support. After that age, the help they receive gradually increases up to a 40%.",
+  "word_count": 160,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is completely off-topic. It fails to address the prompt in any way. It describes data that isn't even mentioned in the prompt. This is a severe penalty. Score: < 4.5 (likely 2 or 3, but I'll stick to the \"<4.5\" label or a very low score like 3.0 if forced to give a number, but the prompt instructions say \"label that criterion as '<4.5'\"). Let's assign a 3.0 for calculation purposes but label it clearly.",
+    "lexical": "Vocabulary is decent (\"motivations\", \"considerably\", \"skyrockets\", \"reverses\"). There are some errors (\"Regarding to\", \"lerning\", \"decresing\"). It's around a 6.0 level for a Task 1, but since it's the wrong task, it's hard to reward it fully. I'll stick to a 5.5 or 6.0 based on the actual words used."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"In some countries, people encourage students to find part-time jobs while some people don't. Discuss both sides and give your opinion.\"\n    *   **Essay Content:** The user has provided a response that describes graphs about student motivations (career vs. interest) and employer support (time off/fees) by age group.\n    *   **Discrepancy:** The essay content is completely irrelevant to the prompt provided. The prompt asks for an opini",
+  "_original_topic": "In some countries, people encourage students to find part-time jobs while some people don't. Discuss both sides and give your opinion.\n\nthe graphs give information about the motivations of students of different ages to study and the help they received from their employers in the form of time off and help with fees.\r\n\r\nThe younger individuals (under 26) study mainly for career and only approximately 10% do it for interest. Nevertheless, this changes considerably as they age especially after their 40's. At this age range, the percentages of both reasons to study are the same at around 40%. However, the number of students that decides to do it for interests skyrockets on the oldest age group almost reaching a 70%, while the figure of students interested in lerning for their careers drops to less than 20%.\r\n\r\nRegarding to the employer support, it starts very high at roughly 65%. Then there is an significant decresing trend that reverses in their 40's when they receive only a 30% of support. After that age, the help they receive gradually increases up to a 40%."
+}

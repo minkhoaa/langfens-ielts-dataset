@@ -1,0 +1,21 @@
+{
+  "id": "14a1c3d2-065c-43a3-b942-825a928f1451",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #20 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The presented line graph demonstrates the proportions of products that are sent from Australia to 4 countries between 1990 and 2012.\nOverall, 4 countries are pointed out: Japan, the US, China, and India. Also, the disposition of exports to China has the most significant increase compared to other countries.\nUpon closer examination of the chart, we can see that the rate of products being sent from Australia to Japan, which initially was approximately 27 percent, declined to 18 percent over the years. Goods sold to Britain show fluctuation, with the same percentages in 1990 and 2000, at 18 percent. However, it depicts a declining trend after 2000. Exports to India rose until 2010, similar to China, but there is a difference between the two, with a decline in India between 2010 and 2012. Transporting to India started at around 3 percent and reached above 5 percent by the end of 2012.",
+  "word_count": 151,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the percentages of Australian exports to four countries from 1990 to 2012. However, there are some inaccuracies in identifying the countries, as 'Britain' is mentioned instead of the US, and the trends for each country are not fully accurate.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of ideas. Additionally, some sentences are repetitive.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement and word choice that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

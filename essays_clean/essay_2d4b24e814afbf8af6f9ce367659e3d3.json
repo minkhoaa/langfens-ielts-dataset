@@ -1,0 +1,21 @@
+{
+  "id": "9d2338cc-5375-495d-9e26-5e37f20b7045",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the honey bee. Write a report for a university, lecturer describing the information shown below. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The diagram illustrates the life cycle of a bed bug, detailing its stages from egg to adulthood. The entire process takes approximately 34 to 36 days.\nThe cycle begins when female bed bugs lay one or two eggs every three days. These eggs hatch after a period of 9 to 10 days, giving rise to nymphs, which must undergo several molts before reaching adulthood.\nThe nymph passes through three stages of growth. The first stage lasts for about five days, after which the nymph sheds its exoskeleton and enters the second stage, which lasts for another seven days. Following this, the nymph undergoes another molt and continues developing for an additional nine days. Once these phases are completed, the young adult emerges.\nAfter four more days, the young adult reaches full maturity, completing the life cycle. The process then repeats as mature females begin laying eggs, ensuring continuous reproduction.\nOverall, the life cycle of a bed bug is relatively short, with rapid development from egg to reproductive maturity. The repeated molting stages indicate the importance of shedding for growth before reaching adulthood.",
+  "word_count": 182,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and mostly accurate in summarizing the main features of the life cycle. However, it describes the life cycle of a bed bug instead of a honeybee as requested in the task. The description of the molting stages is detailed and accurate, but the overall focus on the wrong insect impacts the score.",
+    "coherence": "The report is coherent and easy to follow. The information is presented logically, with clear transitions between stages. Paragraphing is well-managed, enhancing readability.",
+    "lexical": "The report uses a range of appropriate vocabulary related to insect life cycles. While the vocabulary is accurate, a wider range of more sophisticated vocabulary could elevate the score. The use of synonyms could also improve the lexical resource.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

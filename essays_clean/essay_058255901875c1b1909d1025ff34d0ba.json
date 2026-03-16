@@ -1,0 +1,21 @@
+{
+  "id": "c7cb79ac-ebb7-4129-9213-65e1c525c79c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The flow chart depicts the process of manufacturing sugar from the sugar cane plant.\nThe process commences with the cultivation of sugar cane, which requires a growth period of 12 to 18 months. It continues with their harvesting, which can be done either manually or through the use of machines. Thirdly, a different device is used to crush the sugar canes and squeeze out their fresh sweet juice.\nIn the next step, freshly squeezed juice is purified in a filter, which consists of limestone and some construction material. Subsequently, a large pot called the evaporator is used to heat up the juice until it becomes syrup. After being evaporated, a substance is divided into two parts in a centrifuge: sugar crystals and syrup. Finally, natural sugar is obtained after drying and cooling the crystals.\nIn general, there are seven primary steps in the manufacturing of sugar, which begin with the cultivation of sugar cane on farms and end with the drying and chilling of crystal syrup to create sugar that is suitable for consumption.",
+  "word_count": 174,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could benefit from more specific details about the different stages and comparisons between them.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow logically and the information is presented in a clear and concise manner.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and specific terms to describe the process.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

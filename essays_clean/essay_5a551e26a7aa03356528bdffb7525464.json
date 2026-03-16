@@ -1,0 +1,21 @@
+{
+  "id": "92fa5ad1-823a-4eee-9986-7bd452d33b82",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The provided diagram demonstrates the step-by-step process by which instant noodles are produced.\nOverall, it is worth noticing from the diagram that there are eight stages in the process, which commences with storing flour in the storage silos and culminates with packaging the instant noodle cups.\nAt the first step of this process, flour is pumped from trucks to a silos tank for storage before being mixed with water and oil. Then the combination is taken into a specialized machine where dough sheets are produced by rolling and laminating from the initial mixed flour, following this the sheets are going to the toll, separating into strips as a result.\nTo the fifth stage, the dough strips are formed into disc shape, after which they are cooked with oil and left to dry. Subsequently, these fried disc noodles are together with vegetables and spices into cups/recyclable cups. Finally, these cups are labeled and sealed before putting them into use.",
+  "word_count": 158,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and comprehensive summary of the instant noodle manufacturing process, covering all the main stages. However, some minor details, such as the expiration dates, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each stage of the process logically leading to the next. However, some sentence structures are a bit awkward, and transitions between sentences could be smoother.",
+    "lexical": "The report uses a range of vocabulary, including some precise terms like 'laminating' and 'toll'. However, some word choices are not entirely accurate (e.g., 'toll' instead of 'cutter'), and there is some repetition of simple vocabulary.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some errors in grammar and punctuation, such as missing articles, incorrect verb tenses, and inconsistent use of commas."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

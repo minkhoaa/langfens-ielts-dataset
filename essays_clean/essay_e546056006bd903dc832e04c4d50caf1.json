@@ -1,0 +1,21 @@
+{
+  "id": "de303f07-727d-48d1-9fd7-210d632d5439",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the step-by-step process involved in the production of the biofuel ethanol, starting from the cultivation of plants and trees to the final utilization of the fuel.\nThis production cycle encompasses several stages, including harvesting, processing, fermentation, and transportation, each contributing to the overall conversion of biomass into ethanol while emitting carbon dioxide.\nInitially, the process begins with the growth of plants and trees, which harness solar energy and carbon dioxide through photosynthesis, consequently releasing oxygen. Subsequently, these biomass sources are harvested by agricultural workers and foresters using machinery. The harvested materials undergo pre-processing to extract cellulose and subsequent conversion into simpler sugars. This transformation is integral as it serves as the precursor for the fermentation process that follows.\nIn the next phase, the extracted sugars are subjected to microbial fermentation, whereby the introduction of microbes facilitates the conversion of sugars into ethanol. Once produced, the ethanol is transported for usage in various combustion engines, such as those found in automobiles, trucks, and airplanes. It is noteworthy that during both the processing and transportation stages, carbon dioxide is emitted, effectively completing a cyclical process where the resultant emissions correlate with the initial absorption by the biomass, thereby promoting a sustainable environmental cycle.",
+  "word_count": 204,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the whole process. All stages are mentioned and well-explained",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is impeccable. A wide range of complex grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

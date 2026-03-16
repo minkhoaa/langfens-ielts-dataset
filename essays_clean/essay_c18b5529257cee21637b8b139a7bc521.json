@@ -1,0 +1,21 @@
+{
+  "id": "b4dbe7b9-9d44-4ebd-a9ba-f996ea397166",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8896 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart depicts the data regarding the income (in thousands of US dollars) of doctors and other employees in seven different nations in 2004.\nOverall, the chart highlights the significant differences among the examined figures. However, the most notable aspects involve the US statistics, which are the highest in both types of annual pay. In addition, the salary for doctors in all seven countries was much higher than that of other workers.\nTo begin with the figures for the US, Switzerland, and France, it is evident that the annual pay for doctors in the US ranked first at $120,000, followed by Switzerland and France, which were relatively similar, at around $70,000. Moreover, the income of other employees in the US also recorded the highest, at about $43,000, while those of Switzerland and France were $40,000 and $30,000, respectively.\nMoving to the annual pay for doctors and other workers in Italy, the Czech Republic, Germany, and Finland, it is obvious that the data on Italy, the Czech Republic, and Germany were equal to each other, with around $60,000 for doctors and $20,000 for other workers, while those of Finland were quite different. Despite having a lower salary for doctors at approximately $50,000, Finland paid higher for other workers at around $23,000, compared to the three former countries.",
+  "word_count": 216,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart, highlighting the significant differences among the countries and the types of workers. However, there are some inaccuracies in the specific values mentioned, such as the salaries for doctors in Italy, the Czech Republic, and Germany. The comparisons made are relevant and contribute to the overall understanding of the data.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction and overview of the main points. The comparisons between countries and types of workers are logically presented. Transition words could be used more consistently to enhance cohesion.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data, such as 'highlight,' 'notable,' 'evident,' 'recorded,' 'moving to,' 'obvious,' 'despite,' and 'compared to.' The report demonstrates a good command of lexical resources, with precise and varied language.",
+    "grammar": "A variety of grammatical structures is used effectively throughout the report. Complex sentences are employed to convey comparisons and relationships between the data points. There are minor errors in subject-verb agreement and preposition usage, but they do not impede overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

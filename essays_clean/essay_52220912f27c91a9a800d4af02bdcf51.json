@@ -1,0 +1,21 @@
+{
+  "id": "0efd09c8-711f-4700-a021-c7ab25094103",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #934 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph given depicts production rates of the primary types of fuels in the UK from 1981 until 2000.\nFrom a broad perspective, we can observe that each fuel experienced fluctuating flows, significantly for petroleum. Furthermore, coal witnessed a progressive decline until 2000. Meanwhile contrastingly, natural gas denoted a continuous rise.\nTo begin with, in 1981, natural gas began with the lowest rate at 40%, maintaining stability for 10 years, and slowly increasing to 60% in 1993. Further going upwards in 1996, reaching a level of 80%. Natural gas kept sustaining its rise for the next 4 years, until it finally reached 100% in 2000.\nMoreover, petroleum showcased the highest percentage in 1981, comprising 90% rate among all fuels. Petroleum consistently showcased an upward trend for 3 years and was able to reach 140% and maintained its level until it began to go down again to 100% in 1986. In the final year, petroleum successfully achieved its previous peak at 140%.\nIn addition to that, coal started the year with an account of 80%, depicted a significant downturn to 40% in 1984, before it soared in 1986, and maintained its decrease until 2000",
+  "word_count": 193,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the fluctuations in production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. However, there are some inaccuracies in the data presented, such as percentages exceeding 100% and incorrect values for the production levels of the fuels.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information, which can be improved for better clarity and organization.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and awkward phrasings are present. The report would benefit from more precise and accurate word choices to convey the information more effectively.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are instances of grammatical errors and awkward sentence constructions. More attention to grammar and sentence fluency would enhance the overall quality of the writing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

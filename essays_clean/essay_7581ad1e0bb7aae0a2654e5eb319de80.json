@@ -1,0 +1,21 @@
+{
+  "id": "ec583a10-7652-4d23-9174-228dcc53b8bd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6381 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph depicts the jobless rate in two coutries , US and Japan, from the period of march 1993 to march 1999.\nOverall, in Japan, the unemployment rate was less in the beginning which increased gradually. Whereas, in US, from a peak in the begining, the non employed rate fall over a period of time.\nFrom 2.3 percentage in March 93, the unemployment rate in Japan increased with a flactuation till March -98 reaching 3.5 percentage, then rose up dramatically to 4.0 percentage in the year of 1998 itself, which shown a trend of upward after a levelling up, reaching 4.7 percentage in march 99.\nWhile , in US, the non employed rate was 7.0 percentage in March 93, which decreased gradually with wide flactuation, reaching 4.5 percentage in 98, which is same as the unemployment rate of Japan in the same period, then continue to fall again till 4.2 percentage in March 99.",
+  "word_count": 155,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some minor inaccuracies in the data, and the report could be more concise and focused.",
+    "coherence": "The report is generally coherent, but the flow of information is sometimes disrupted by grammatical errors and awkward phrasing. The use of paragraphs could be improved to enhance clarity.",
+    "lexical": "The report uses a range of vocabulary related to unemployment and trends, but some words are used incorrectly or in an unnatural way. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains numerous grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors significantly affect the clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

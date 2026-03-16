@@ -1,0 +1,21 @@
+{
+  "id": "84f451db-9c65-412a-a49c-747632eab526",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think watching tv is bad for children, while  others think that watching tv has more beneficial effects on children . Discuss both view and give your own opinion.",
+  "essay_text": "With the development of technology, More and more families have televisions. There is a problem ,which is the fact that watching TV is bad for kids. but some persome don't think so. They think it is good for kids. I completely agree children watching TV.\r\n\r\nThe person think watching TV is a good method for kids. It can encourage children intelligence. We can learn a lot of knowledge by watching TV.  For example, There are a variety of TV shows. Such as  discovery programs, education programs, food programs, you name it. Children like animals very much when they were a child, So they used to watch TV about animal programs. They can learn a lot of animal's knowledge through watching TV. kids can learn rich knowledge that helps them  solve different problems. So It's good for kids. Watching TV can improve children's intelligence.",
+  "word_count": 143,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses the prompt? Yes, but barely.\n        *   Discusses both views? It discusses the \"good\" view in detail (though repetitively). It mentions the \"bad\" view in the intro (\"There is a problem, which is the fact that watching TV is bad for kids\") but doesn't develop it in a body paragraph.\n        *   Own opinion? \"I completely agree children watching TV.\" (Grammatically incorrect, but position is stated).\n        *   Development: Very superficial. Repetitive ideas (\"learn knowledge\", \"intelligence\"). No specific examples beyond general categories.\n        *   *Major Issue:* Underlength. This severely limits TR.",
+    "lexical": "*   Range: Very limited. Repeated use of \"kids\", \"good\", \"bad\", \"knowledge\", \"intelligence\".\n        *   Errors: \"persome\" (person/people), \"animal's knowledge\" (awkward).\n        *   Spelling: \"persome\"."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay on the topic of whether watching TV is bad or good for children.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Che",
+  "_original_topic": "Some people think watching tv is bad for children, while  others think that watching tv has more beneficial effects on children . Discuss both view and give your own opinion.\n\nWith the development of technology, More and more families have televisions. There is a problem ,which is the fact that watching TV is bad for kids. but some persome don't think so. They think it is good for kids. I completely agree children watching TV.\r\n\r\nThe person think watching TV is a good method for kids. It can encourage children intelligence. We can learn a lot of knowledge by watching TV.  For example, There are a variety of TV shows. Such as  discovery programs, education programs, food programs, you name it. Children like animals very much when they were a child, So they used to watch TV about animal programs. They can learn a lot of animal's knowledge through watching TV. kids can learn rich knowledge that helps them  solve different problems. So It's good for kids. Watching TV can improve children's intelligence."
+}

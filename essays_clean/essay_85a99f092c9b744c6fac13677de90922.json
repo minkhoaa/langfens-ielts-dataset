@@ -1,0 +1,21 @@
+{
+  "id": "dfe1d15a-ed55-46f3-8b8d-c99d68ed582d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show agricultural production in two different regions of the country",
+  "essay_text": "The pie charts illustrate the percentage of manufacturing in agriculture in two certain regions of the particular country. The proportions of agricultural manufacture produced were different for each country.\nIn the Eastern, the most produced production was meat, with a slightly more percentage than dairy production, 35 percent for meat and 30 per cent for dairy, and made up about one-third of the manufacture. The other productions as vegetables and grain have totaled over 35%, however, there are not produce as much grain as vegetables with a small difference of nearly 5%.\nIn the Western Areas, by far the most popular product was grain, which was three times higher than dairy manufacture with approximately 45% and 15% of these products produced respectively. Meat production in the Western Region had as similar amount of production as meat in the Eastern Region, with nearly a third. Vegetables in this area were not popular with the proportion of production a tiny fraction.\nIn conclusion, the production of certain products varied depending on the area of production.",
+  "word_count": 173,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the agricultural production in the Eastern and Western regions as shown in the charts. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and some repetitive language use. The overall message can still be followed.",
+    "lexical": "There is a range of vocabulary used, but there are inaccuracies and some awkward word choices. The report lacks precision and control of lexical features.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some punctuation and grammatical errors, and the use of tenses is inconsistent."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

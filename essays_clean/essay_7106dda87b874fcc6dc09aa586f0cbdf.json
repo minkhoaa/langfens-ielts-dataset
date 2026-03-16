@@ -1,0 +1,21 @@
+{
+  "id": "bd939e8e-bf89-4bc1-b6af-e84ce16ef705",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1917 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows energy consumption by fuel type in the United States from 1980-2008, with projected use until 2030.\nOverall, fossil fuels have been the dominant type and will continue this trend into the future. Nuclear and renewable energy sources have represented a small but significant proportion of total energy use, and despite small projected gains, they are projected to continue doing so.\nPetrol and Oil command the biggest share with 35 quadrillion units (35q) in 1980, rising to approximately 40q in 2008, and this trend is set to continue with a projected value of nearly 50q in 2030. In 1980 natural gas and coal came in second and third, with around 16q and 20q, respectively. However, coal overtook natural gas in 1990 and, despite some fluctuation, is set to be the second most used fuel in 2030 with just over 30q. It is predicted that natural gas will level off and remain relatively constant at about 25q.\nNuclear and renewable energies all represented around 4q in 1980 and fluctuated up until 2008. It is speculated that nuclear energy will reach 10q by 2030 and solar/wind around 5q, with hydropower dropping and then remaining constant at approximately 2q.",
+  "word_count": 199,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well by describing the energy consumption trends in the USA from 1980 to 2030 based on the provided graph. However, there are some inaccuracies in the data mentioned, such as the years covered and the specific values of energy consumption for certain fuels.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. Paragraphing is appropriately used to separate different aspects of the data. Some minor issues with cohesion could be addressed to improve the overall flow.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in energy consumption. The report demonstrates a strong command of lexical resources, with precise and varied vocabulary choices. Some minor improvements could be made to further enhance the lexical richness.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly accurate and well-structured, contributing to the overall clarity of the response. Some minor errors in grammar and punctuation could be revised for further improvement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

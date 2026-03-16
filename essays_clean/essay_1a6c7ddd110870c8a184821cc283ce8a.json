@@ -1,0 +1,21 @@
+{
+  "id": "7836d7b5-d258-4e69-8bd3-86e5585c0e0f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #17 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates information about the percentage of selling Australian products with four other countries.\nOverall, the percentage of Australian export with China is rising constantly while it is plummeting steeply with Japan. On the other hand, the trend with United States of America (USA) is fluctuating.\nIn 1990, the number of Australian product sold in China started at under five percent. Twenty years later, it jumped from just five percent to around 28 percent. After that, it reached the highest point at 30 percent, and China became the most significant country for Australia export market.\nThe trend in China is different from Japan because at the very first period of time, the level of Australian supply product to Japan rose at the highest percentage of above 25 percent. In 1995, then, it fell tremendously at 20 percent. After that, the trend declined sligthly; then it remained the same onward.\nIn contrast, the percentage of prduct that Australia sold in USA is fluctuating in the whole period of time. Despite the fluctuation, it reached the peak at about 11 percent in 2000.",
+  "word_count": 183,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the trends in the percentages of Australian exports to four countries from 1990 to 2012. However, there are some inaccuracies and omissions in the data presented, such as not mentioning India and not fully capturing the trends for each country.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas could be improved for better clarity and flow. Additionally, there are some repetitive phrases that affect the overall cohesion.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors throughout the report. Paying more attention to subject-verb agreement, verb tense consistency, and article usage would improve the grammatical range and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

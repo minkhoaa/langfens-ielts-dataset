@@ -1,0 +1,21 @@
+{
+  "id": "40340ad4-b8ba-4e5d-bfc4-a2e6886dfd0e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows the complete process of recycling plastic bottles, broken down into eight main stages.\nThe process starts with the collection of plastic bottles and ends with the creation of new reusable materials and products, demonstrating the systematic nature of recycling.\nTo begin, people drop off their used plastic bottles into special recycling bins. A truck then picks up these bins and takes the bottles to a recycling center. Once at the center, workers carefully sort the materials, separating plastic bottles from other waste to ensure that only the correct items move forward in the process.\nAfter sorting, the plastic bottles are crushed into smaller pieces to make them easier to handle. These pieces are then washed thoroughly to remove any dirt, labels, or other impurities. The cleaned plastic is turned into small pellets. These pellets are then heated and shaped into blocks of raw material, which are pressed into cubes to make them easier to transport. Finally, the recycled materials are used to produce new products, such as plastic bottles and clothing.",
+  "word_count": 174,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All stages are accurately described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally.",
+    "grammar": "The grammar is flawless and demonstrates a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

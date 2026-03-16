@@ -1,0 +1,16 @@
+{
+  "id": "eeaa76bf-9983-46df-94d6-175593a95da9",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below shows the percentage of Australian exports to four countries from 1990 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the proportion of Australian exports to four countries—Japan, the United States, China, and India—over the period from 1990 to 2012.\nOverall, Japan remained Australia's top export destination for most of the period, though its dominance steadily declined. In contrast, China experienced a dramatic and consistent rise, eventually surpassing all other countries by the end of the timeline. Meanwhile, India showed a notable upward trend after 2000, whereas exports to the US fluctuated but remained relatively stable.\nIn 1990, Japan accounted for approximately 27% of Australian exports, significantly higher than the other three countries. However, this figure dropped sharply over the next two decades, falling to around 18% by 2012. Despite this decline, Japan remained a key trading partner until China overtook it near the end of the period.\nChina, starting from a modest 2% in 1990, witnessed exponential growth, particularly after 2000. By 2012, it had become the largest importer of Australian goods, reaching nearly 30%—a more than tenfold increase.\nIndia’s export share was negligible in the early 1990s but began to rise gradually around 2000. It peaked at about 8% in 2007 before dipping slightly towards 2012. In comparison, the US saw a moderate decline from around 12% in 1990 to just under 10% by 2012, with some fluctuations along the way.\nIn summary, while Japan was the dominant export destination at the start, China emerged as the leading partner by 2012, marking a major shift in Australia’s trade landscape.",
+  "word_count": 245,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": null,
+  "level": "C1",
+  "quality_tier": "scored"
+}

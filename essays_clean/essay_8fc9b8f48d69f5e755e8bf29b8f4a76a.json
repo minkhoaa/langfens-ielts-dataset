@@ -1,0 +1,21 @@
+{
+  "id": "b32008a4-b598-469a-a05b-be273267a189",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11330 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the average monthly change in prices of copper, nickel, and zinc during 2014.\nNickel had the biggest change in price, while copper and zinc were steadier. At the start of the year, in January, nickel’s cost climax around 6%, but it started to climb down until June, this caused the price of nickel to drop to -3%. Copper and zinc stayed between 1% to 2% at the beginning, but by May, both prices dropped.\nFrom July to September, all three metals stagnated at any point for 3 months. Then, in the last three months of the year, the prices for copper and nickel went up again. zinc also increased, but not as much. In the last part of the year, in December, all three types of metals had prices of about 1-2%.\nIn summary, nickel had the most up and down in 2014, especially at the start of the year. Copper and zinc, on the other hand, were more stable most of the year.",
+  "word_count": 167,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main trends in the graph. Minor inaccuracies in the data are present, but the overall understanding and presentation are strong.",
+    "coherence": "The report is generally well-organized and easy to follow. The paragraphing is logical, and the information flows smoothly. Minor improvements in the linking of ideas could enhance the overall coherence.",
+    "lexical": "The report uses a range of appropriate vocabulary, although some terms could be more precise. The language is generally clear and effective, with some instances of less sophisticated word choices.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, there are a few grammatical errors present. Improving accuracy in grammar would significantly enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

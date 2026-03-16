@@ -1,0 +1,21 @@
+{
+  "id": "47d1f75d-c898-464b-a889-0e467296eb05",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram depicts sequential process of producing ketchup. The manufacturing comprises fifteen stages, starting with picking tomatoes and ending with serving with meal.\nInitially, ripe tomatoes are gathered and put in baskets, whereupon collected vegetables undergo the distribution to eliminate rotten ones. Then, they are conveyed to a factory, where the fabrication part of process begins with removing extra parts of tomato such as stalk, seeds and skin. Once peeled ingredients are placed in a container, they are then subjected to pressing. Being smashed into a pulp, the mixture is enriched with essential spices, specifically sugar, vinegar and salt. Boiled in a high temperature, the puree is left to rest for two hours and poured into glass bottles.\nThe process continues with marking and exposing to thorough quality control. Before delivering to shopping centres, the product is packaged in special boxes. Finally, the ketchup is ready for consumption and might be served with fries.",
+  "word_count": 154,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, affecting the flow.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "There are a number of grammatical errors throughout the report, which affect the overall clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

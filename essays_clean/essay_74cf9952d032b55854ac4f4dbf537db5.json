@@ -1,0 +1,21 @@
+{
+  "id": "475ac75d-d662-4f79-a696-d44e5affaef1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graphs depict the percentage of math graduates and all graduates in Australia who obtained full-time employment after university between 2004 and 2012. Additionally, the table outlines the average salaries of these two groups over the same period.\nMath graduates consistently had a higher employment rate compared to all graduates throughout the given years. Furthermore, their average salaries were also notably higher than those of all graduates, with a widening gap observed over time.\nIn terms of employment rates, math graduates consistently outperformed all graduates, maintaining figures close to 90% throughout the period. In contrast, the percentage of all graduates securing full-time jobs fluctuated between approximately 70% and 80%. Both groups experienced a slight dip around 2010, with math graduates dropping to about 85% and all graduates falling to around 70%. By 2012, both groups showed some recovery.\nWhen it comes to salaries, math graduates consistently earned more than all graduates. In 2004, both groups had similar starting salaries of $41,000. However, by 2008, math graduates earned $50,000, compared to $45,000 for all graduates. This gap widened further in 2012, with math graduates earning $60,000, while all graduates earned $51,000. This trend highlights the increasing financial advantage of math graduates over time.",
+  "word_count": 202,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features are well-summarized and comparisons are effectively made. Minor inaccuracies in data are present but do not detract significantly from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is smooth and logical, with excellent use of cohesive devices. Paragraphing is skillfully managed.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and precise, although there is room for even greater lexical variety and precision in certain sections.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While the report demonstrates a good command of grammar, minor errors are present. These errors are infrequent and do not impede understanding, but improving accuracy would enhance the overall score."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

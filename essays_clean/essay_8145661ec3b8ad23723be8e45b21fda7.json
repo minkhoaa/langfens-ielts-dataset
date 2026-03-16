@@ -1,0 +1,21 @@
+{
+  "id": "9bc3352d-afa0-4702-a787-b54395c5a2b4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7514 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about the average time taken by four specific companies to manufacture new cars at their US factories from 1998 to 2005.\nOverall, it can be observed that all listed companies display a downward trend throughout the period.\nIn 1998, General Motors took approximately 32 hours on average to produce a new car, which was the longest duration among all the companies in that year. Over the next seven years, there was a consistent downward trend in this time, reaching around 22 hours. Meanwhile, Ford’s production time exceeded General Motors’s in 1999, increasing from nearly 28 hours to just under 31 hours in 2001 before experiencing a significant decrease of nearly 10 hours by the end of the period.\nMeanwhile, Toyota and Honda both exhibit a similar trend, with Toyota decreasing from nearly 24 hours in 2002 to below 20 hours by 2005, and Honda witnessed a slight decline from exactly 24 hours after to around 20 hours by 2002.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes a few minor inaccuracies.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

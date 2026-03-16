@@ -1,0 +1,21 @@
+{
+  "id": "b958d624-a3cb-48a5-bb3f-4f57fc3335e2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #510 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides a comparison of the number of households by their annual salary in the US in three years, 2007, 2011 and 2015.\nOverall, the distribution remained unchanged in terms of the ranking of income brackets in the years 2007 and 2015. However, there was a fluctuation in the places when the peak shifted from the tail to the head of the pattern.\nAt the beginning of the examined period, households who had the highest income with more than $100000 per year accounted for the highest number, at south of 30 million. They were followed by those earning $25000-$49999 and less than $25000, at nearly 27 million and exactly 25 million respectively. In addition, the figure for those with $50000-$74999 were was lower, with over 20 million families. The final salary bracket was the lowest, at under 15 million.\nIn the period from 2007 to 2015, despite a slight decline in 2011 by almost 2 million, the highest income group saw a significant growth to 33.5 million. Meanwhile, there was an increase in the number of families with the an income of $25000-$49999 and less than $25000, making them rank first and second in 2011. Nonetheless, they returned to their positions in 2015. On the other hand, the rest stay almost stable during the period from 2007 to 2015.",
+  "word_count": 220,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features and makes relevant comparisons between the years. However, there are some inaccuracies in the data interpretation, such as mentioning a decline in the highest income group in 2011, which is not supported by the description of the graph.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented logically, and there is a clear progression of ideas. However, there are some minor issues with cohesion, such as repetitive use of certain phrases.",
+    "lexical": "There is a good range of vocabulary used throughout the report. The student demonstrates a variety of vocabulary related to income and numbers. However, there are some inaccuracies and awkward phrasings that slightly affect the overall lexical resource score.",
+    "grammar": "The student uses a mix of simple and complex sentence structures effectively. There are some minor grammatical errors and awkward phrasings that impact the overall score slightly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

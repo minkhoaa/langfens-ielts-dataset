@@ -1,0 +1,21 @@
+{
+  "id": "944b3845-275a-4603-891e-b9348a3fbca3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7521 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the time in average spent on manufacturing cars by oversea companies on US ground.\nOverall, General Motor and Ford witnessed a decline in the number of hours spent on making one vehicle between 1998 and 2005, while Toyota and Honda bore insignificant changed statistics.\nIn 1998, General Motor requires nearly a day and a half to produce one car and gradually decreased over the given period. It took Ford 28 hours doing the same work as General Motor in the same year, however, Fords’ time spent on making vehicles reached its peak at roughly 31 hours, before slowly decreasing down to approximately 22 hours, followed by General Motor, sharing the same statistic.\nToyota and Honda bore incredibly low time of manufacturing cars in 1998, 21 hours. Both companies also witnessed notable fluctuations in the subsequent years. However, by the end of the period, they both managed to reduce their production time to a mere 20 hours.",
+  "word_count": 160,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the graph and provides an overview of the trends observed. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. Some improvements can be made in linking the information more effectively.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, and the majority of the grammar is accurate. Some errors in verb tense agreement and word choice can be noted."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

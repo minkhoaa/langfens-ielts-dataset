@@ -1,0 +1,16 @@
+{
+  "id": "56437a25-f3c9-447c-9e59-ec2ea51c9831",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about world spending and population. Summarise the information by selecting and reporting main features and make comparisons where relevant. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided pie charts compare the distribution of global expenditure across five different categories and the breakdown of the world’s population by region. World spending is divided into food, transport, housing, clothing, and other costs, while population data covers Asia, Europe, the Americas, Africa, and other areas.\n\nOverall, it is clear that food represents the largest single specified expense for the world's population. In terms of demographics, Asia is by far the most populous region, containing more than half of the global population.\n\nRegarding expenditure, \"Other\" costs account for the largest share at 40%. Among the specific necessities, food is the primary expense at 24%, followed by transport at 18%. Housing requires 12% of global spending, while clothing is the least significant category, representing only 6% of the total.\n\nLooking at population, Asia dominates the chart at 57%. Europe and the Americas share an equal portion of the global population at 14% each. Africa accounts for 10%, while the remaining 5% of people live in other regions.",
+  "word_count": 167,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

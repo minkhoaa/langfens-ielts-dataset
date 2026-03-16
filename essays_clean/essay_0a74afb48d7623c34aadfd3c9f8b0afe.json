@@ -1,0 +1,21 @@
+{
+  "id": "b36ef701-8ee2-4ad7-acf5-e28b49d4ed1a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The diagram gives information on how milk has been manufactured in a factory and how animal products are made. Overall, the process consists of seven main stages, beginning from the milk collection to the commercial distribution.\nFirst, sufficient grass is required to feed the cows so a significant amount of milk can be produced by them. While collecting milk is done by the automatic machine, the milk is then kept in the two huge cylindrical refrigerators to keep their quality and avoid contamination. Afterwards, a truck will deliver the milk to be processed in the factory.\nAfter being distributed to the factory’s chambers, it will pass the major process which is dairy stages to produce two different outcomes either solid or liquid form products. As for the solid type, there will be cheese, cream and butter that are produced by the factory while the liquid type will be milk. This extract is distributed through the conveyor belt to the next process which are pasteurization and packing. Finally, ready-consumed products will be sent to the supermarkets and shops where the public can purchase it.",
+  "word_count": 183,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the process of milk production and animal product manufacturing. However, there is a slight discrepancy in the number of stages mentioned in the report compared to the actual diagram, which depicts eight steps.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. Paragraphing is appropriately managed, and the ideas are connected well. Some minor issues with cohesion could be addressed to enhance clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary with some precise word choices. However, there is room for improvement in using more varied and sophisticated vocabulary to enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. Some errors in sentence structure and word choice are present, affecting overall accuracy. Punctuation and grammar need minor improvements for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

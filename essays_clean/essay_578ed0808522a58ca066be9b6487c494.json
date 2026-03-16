@@ -1,0 +1,21 @@
+{
+  "id": "4692e05a-cb9b-46b3-89bb-6c323d39af47",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10507 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the annual number of visitors (in millions) to three renowned London museums—National Gallery, Victoria and Albert Museum, and British Museum—between 2007 and 2012.\nOverall, the National Gallery witnessed a consistent increase in popularity, overtaking the other two museums to become the most visited by 2012. In contrast, the Victoria and Albert Museum and the British Museum experienced fluctuating trends throughout the period.\nIn 2007, the Victoria and Albert Museum attracted the highest number of visitors, at 13 million, and this figure remained steady in 2008. However, its popularity declined significantly to a low of 7 million in 2010, before recovering to 10 million in 2012. The British Museum followed a similar pattern, starting with 12 million visitors in 2007. Visitor numbers then dropped sharply to 6 million in 2008 and 2009, after which the museum regained its position with 14 million visitors in 2012.\nThe National Gallery, on the other hand, began as the least visited museum with just 6 million visitors in 2007. However, its popularity grew steadily over the years, reaching 11 million by 2011 and culminating in 16 million visitors in 2012, surpassing the other two museums to become the most popular destination.",
+  "word_count": 200,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the data presented in the bar chart. Minor inaccuracies in the numbers do not detract from the overall quality of the response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and the use of cohesive devices are excellent.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

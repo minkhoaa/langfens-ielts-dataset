@@ -1,0 +1,21 @@
+{
+  "id": "a39e60aa-e75b-4bb5-9c8c-743efbff5078",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given illustration portrays the water cycle in two different settings, namely natural and urban environments. The water cycle consists of four main stages: precipitation, evaporation, transpiration, and infiltration.\nAs for the overall perspective, more water vapour is released back into the air from the forest setting compared to the urban area. On the other hand, cities create more water pollution and erosion than the natural area.\nWith regards to the woodland, firstly, water falls down onto the ground in the form of rainfall. Then, some of the water seeps through the permeable topsoil and less permeable subsoil rock layers before reaching the baseflow. At the same time, some of the water is released back into the air by evaporation or transpiration from the trees.\nEven though the urban area receives the same level of precipitation, the amount of water sinking into the baseflow is less than that of the natural habitat because of the concrete jungle. Thus, in the second stage, there is more polluted water streaming into rivers. Having no trees in the city leads to reduced transpiration and evaporation and to soil erosion problems.",
+  "word_count": 187,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features are well-summarized and comparisons are clearly made. Minor improvements in the structure could elevate the response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. A few more sophisticated choices could enhance the overall lexical range.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

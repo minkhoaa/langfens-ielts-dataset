@@ -1,0 +1,21 @@
+{
+  "id": "94086be2-d63d-406a-b0f1-2f10af3d34c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9937 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provided information about the percentage of people aged 25-34 either own or rent a house in the UK between 2004 and 2014.\nOverall, home owners experienced a downward trend while renters showed an upward trend through the period. Although renters initially had a lower rate, they attract homeowners at the end of the period.\nThe percentage of homeowners were about 58% in 2004, being higher than the renters rate by approximately 30%. Then it went down slightly to about 56% in 2006 and went up to 57% in 2007. Next, the figure showed a dramatic decrease to almost 52% in the year 2011 and remained virtually unchanged in 2012. Then it continued to decline steadily to about 36% at the end of the period.\nThe number of people renting was about 20% in the year 2004 and increased to about 33% in 2005 and remained consistent in 2006. However, the figure experienced a significant a steady growth during the next 5 years, reaching around 41% in 2011. It remained stable in 2012, and continued to rocket to 47% in the year 2014, outraged the rate of homeowners.",
+  "word_count": 190,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the chart and highlighting the main trends. However, some minor inaccuracies and omissions are present, such as the incorrect percentage of renters in 2004.",
+    "coherence": "The report is generally well-organized and easy to follow, with clear paragraphing. However, some cohesion devices could be used more effectively to link ideas between sentences and paragraphs.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'attract' instead of 'overtake'). Additionally, there is some repetition of vocabulary and a lack of sophisticated lexical features.",
+    "grammar": "The report demonstrates a range of sentence structures, but there are some grammatical errors (e.g., 'remained virtually unchanged in 2012' should be 'remained virtually unchanged until 2012'). Punctuation is generally correct, but some sentences could be rephrased for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

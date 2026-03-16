@@ -1,0 +1,21 @@
+{
+  "id": "b905a76a-1e94-4158-8f22-050245b9b10e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10590 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table gives information about the proportion of the population who has 65 years old and above in 3 countries(Canada, Germany and the UK) in 1988, 2000 and estimates percentage in 2030.\nOverall, the population of elderly people is predicted to rise in all three countries from 1988 to 2030. The highest percentage of older people was in Germany, which will continue to remain the highest in 2030, while the lowest proportion can be seen in the UK over the period given.\nBetween 1988 and 2000, the aging population of Canada and Germany went up by around 5% to 20.67% and 25.32% respectively. The UK, on the other hand, showed relatively little change in the proportion of its population ages 65 plus and remained at just under 15% in both years.\nBy 2030, it is expected that the population of people aged 65 and above will increase by approximately 5.5% in all three countries. The percentage is forecast to reach 30.42% in Germany, 26.35% in Canada and 20.35% in the UK.",
+  "word_count": 171,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the table and highlighting the main trends. However, there are some minor inaccuracies in the data, such as the percentages mentioned in the report not exactly matching the original table.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph logically building on the previous one. However, some cohesion devices could be used more effectively to link ideas between sentences.",
+    "lexical": "The report uses a range of vocabulary, but some expressions are not entirely accurate or natural, such as 'proportion of the population who has 65 years old and above'. Additionally, there is some repetition of vocabulary, which could be improved with more precise and varied language.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors, such as the use of 'will continue to remain the highest' instead of 'will remain the highest'."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "de30a168-6628-4a7f-8c2b-39463c5db9f0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The depicted diagram illustrates the steps of process for producing electricity by using geothermal energy.\nOverall, there are five main steps, which are eco-friendly, in the process, starting with cold water and ending with the generation of electric energy. It is interesting to note that some stages occur below ground level and some on the ground.\nTurning to the details, we can see that initially, cold water pumped down 4.5km of the land, and there are some hot rocks in that zone, called Geothermal zone. Next, cold water turns into hot water because of hot rocks, and this stage occurs without human intervention. After that, hot water goes up and reach a condenser, which turns water into steam. In the subsequent step, a turbine rotates fast due to the steam power and powers a generator, which produces electricity. Finally, electricity is transmitted to powerlines for utilization purposes by using long electric lines.",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons.",
+    "coherence": "The report is generally well-organized, but some sentences are a bit awkward and could be improved for clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not quite precise or natural.",
+    "grammar": "There are a number of grammatical errors throughout the report, which detract from the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

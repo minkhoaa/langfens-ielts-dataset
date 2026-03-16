@@ -1,0 +1,21 @@
+{
+  "id": "961e58e9-ded1-4498-a7f1-adf43732d9f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #718 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart gives information about how many goods were transported in the UK from 1974 to 2002 by four types of transport modes.\nIt is clear that the largest number of goods were carried by road, while pipelines transported the least during the 28 years. The road, water, and pipeline transportation show a total increased trend between 1974 and 2002, while, the tendency of goods transported by rail is fluctuant.\nAccording to the picture, we can see 70 million tonnes of products were conveyed by road in 1974, which is around 30 million tonnes larger than the quantities conveyed by water and rail, and 75 million tonnes larger than by pipeline. In 1978, the same mass of goods were exported by water and rail, which is 40 million tonnes.\nIn 1994, the quantities of products were 79, 58, 24, and 21 million tonnes transported by road, water, rail, and pipeline, respectively. The amount of merchandise carried by pipeline remained stationary, while others rose after the year 1995, with 99, 62, and 41 million tonnes in 2002, respectively.",
+  "word_count": 178,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons made are relevant, but there are a few instances of misinterpretation.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some ideas could be better connected for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted with mostly accurate grammar. However, there are some errors in sentence construction and tense consistency that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d09a2ada-6719-43d5-a787-11bc36deb59d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1118 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the variation in radio and television audiences in the UK over the course of a day in 1992.\nOverall, the television audience consistently exceeded the radio audience throughout the day in 1992, peaking at around 45% at 8 pm, whereas the radio audience reached its highest point of about 30% at 8 am. Television viewership displayed a notable increase from 5 pm onwards, while radio listenership declined after its morning peak.\nTelevision viewership surpassed radio listenership during the day. The TV audience peaked at 45% at 8 pm, with no viewers at 6 am and fluctuating between 0% and around 15% from 6 am to 2 am. Subsequently, it increased by approximately 30% until 2 pm before declining again. Meanwhile, radio listenership remained lower compared to TV audiences. Radio audiences were at about 7% at 6 am, contrasting with the peak TV viewership of nearly 45%. At various points, such as 1 am and 3 pm, both radio listeners and TV audiences were at similar levels.\nThe pattern of television viewership was distinct from radio listenership, with television consistently attracting a larger audience. The evening hours were particularly popular for TV viewing, with a significant surge in viewership from 5 pm onwards. In contrast, radio listenership declined steadily after its morning peak of about 30%. The graph indicates that television audiences remained relatively stable during the afternoon and evening, while radio audiences fluctuated more prominently throughout the day.",
+  "word_count": 242,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the main features of the graph, highlighting the differences between radio and television audiences throughout the day in 1992. The comparisons are made effectively, but there are some minor repetitions in the report.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas. Some minor redundancies and repetitions are present, but they do not significantly affect the overall coherence.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the data, such as 'viewership,' 'listenership,' 'surpassed,' 'peaked,' 'fluctuating,' 'distinct,' 'attracting,' 'surge,' 'steadily,' 'prominently,' 'relatively stable.' The language is precise and contributes to a clear presentation of the information.",
+    "grammar": "The report demonstrates a good command of grammar and a variety of sentence structures. Complex sentences are used appropriately, contributing to the overall clarity of the report. Minor errors in punctuation and verb tense consistency are present but do not hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

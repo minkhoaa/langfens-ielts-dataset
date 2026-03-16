@@ -1,0 +1,21 @@
+{
+  "id": "8efa8320-f367-426e-9fd6-cafb25cee4a7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how different is the water cycle in forests and urban areas. The cycle involves multiple stages.\nOverall, the process starts with precipitation in both areas and ends evaporation and transpiration of water in the forests than in the urban areas. More evaporation and transpiration can be seen in the forests than the cities.\nLooking in detail, regarding the water cycle in forests, droplets from precipitation after falling on the permeable top soil and less permeable subsoil on the rocks, the maximum amount of infliltration happens, which also allows better baseflow. The water then evaporates and transpiration takes place with cleaner runoff.\nOn the other hand, in the urban areas where there is a thinner layer of topsoil and subsoil on rocks because of infrastructure, the infiltration is reduced, resulting in less evaporation and less traspiration. Furthermore, it also affects the baseflow adversely and then the soil gets more eroded. In addition to that, there is an increase in polluted runoff as well.",
+  "word_count": 165,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the water cycle in both forested and urban areas. However, it could be improved by providing more specific comparisons between the two settings.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of transition words could be improved to enhance the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. These errors should be addressed to improve the overall quality of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

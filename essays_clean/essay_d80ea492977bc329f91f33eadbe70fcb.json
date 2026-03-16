@@ -1,0 +1,21 @@
+{
+  "id": "bafc5c58-58f6-4fc0-81e8-2dc714367ea5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12927 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts compare the proportion of 5 different fuel sources in France’s electricity production. Overall, the percentage of nuclear power in generating electricity improved substantially but the reverse is true for the remaining sources (coal, oil, natural gas, hydropower)\nIn 1990, the electricity generation was somewhat equally distributed among 4 sources, with hydropower contributing the least. Coal and natural gas were the main sources of electricity, each representing 28%. This was distantly followed by oil with 22% and then nuclear power with 17%. Lastly, only 6% of electricity came from hydropower.\nHowever, by 2010, the proportions in the mix had changed considerably. Nuclear power became the major electricity generation source, the proportion of which rose to a staggering 67%. By contrast, the percentage of coal and oil dropped noticeably to the same 13% while that of nuclear gas witnessed the biggest fall, declining to just 4%. Finally, the contribution of hydropower became even smaller, constituting 2%.",
+  "word_count": 157,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the percentage of electricity production by fuel source in France in 1990 and 2010. The overview is clear, but there are minor inaccuracies in the data mentioned.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and a few instances where the flow could be improved.",
+    "lexical": "There is a good range of vocabulary used accurately throughout the report. The language is mostly precise and appropriate for the task, enhancing the overall quality of the writing.",
+    "grammar": "A wide range of grammatical structures is used accurately, contributing to the overall clarity of the report. There are only minor errors in punctuation and grammar."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

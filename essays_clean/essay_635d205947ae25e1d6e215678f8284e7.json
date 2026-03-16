@@ -1,0 +1,21 @@
+{
+  "id": "a65239e8-769e-46ae-85b8-73037632c937",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how plastic bottles are recycled.\nAs seen on the diagram, there are nine steps to turn trash into a new product, starting from the trash can to a raw material, and then, to new products.\nThe process starts from putting the plastic bottles into the trash can. Then, the sanitation truck collects the waste and send them to the recycling centre. After distributing the waste to the recycling plant, the workers sort the miscellaneous waste out. Next, the sorted bottles are compressed into blocks. In the next stage, a number of machine crush the blocks of the sorted plastics and turn them into pieces. Prior to create a new product from the trash, there is a washing process that the plastic pieces need to undergo.\nFurthermore, they put the plastic chunks into the processor that turns them into plastic pellets. The next step is to heat the pellets to change its form as a raw material. Finally, from the raw material, the manufacturer can produce new products such as paper, t-shirts, and other recycled products.",
+  "word_count": 178,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the recycling process, but there are several inaccuracies and omissions. The report mentions nine steps instead of the eight steps shown in the diagram. Additionally, the description of the process is not entirely accurate, as it misses key stages such as crushing, producing pellets, and compressing into cubes. The comparison of the main features is not effectively addressed.",
+    "coherence": "The message is somewhat coherent, but there are issues with cohesion and paragraphing. The report lacks a clear structure and the sequencing of the process is not accurately presented. Additionally, there are some awkward expressions and repetitive use of certain vocabulary, affecting the overall cohesion.",
+    "lexical": "The vocabulary used is somewhat varied, but there are inaccuracies and imprecise word choices throughout the report. There is a need for more precise and appropriate vocabulary to describe the recycling process and the stages involved. Additionally, there are instances of awkward phrasing and wordiness.",
+    "grammar": "There is an attempt to use a range of structures, but there are numerous grammatical errors and inaccuracies. The report suffers from issues with subject-verb agreement, tense consistency, and sentence structure. Punctuation errors and awkward phrasing also impact the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

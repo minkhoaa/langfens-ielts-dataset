@@ -1,0 +1,21 @@
+{
+  "id": "c5b541cb-6a64-457f-b991-d1bbc21fb0cc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The provided process diagram illustrates the process of chocolate making. Overall, it can be seen that the production of chocolate consists of 10 stages, with cacao tree in the beginning and liquid chocolate at the end.\nFirst, red ripe pods are getting taken from cacao trees, which are growing in South America, Africa and the country of Indonesia. Once pods are taken, they are getting harvested, where white cocoa beans are going out. Then beans are going through process of fermentation. Later they are spreading in sun to dry. After that beans are put in large sacks for comfortable transportation by trucks or lorrys.\nSecondly, ready-made beans are taken to factory, where they are getting roasted in 350 degrees Celcius. As soon as beans are ready, they are going through crushing, whereas outer shell are removed. In the final part, inner part are getting pressed and ready-made liquid chocolate is produced.",
+  "word_count": 151,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the 10 stages involved in chocolate production, starting with cacao trees and ending with liquid chocolate. However, some key details from the visual information are missing, such as the fermentation process and the transportation method to the factory. More comparisons between the stages could also be included to enhance the analysis.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs, and conclusion. There is a logical progression of ideas within and between paragraphs. However, some sentences are overly long and could be divided for better clarity. Additionally, more cohesive devices could be used to improve the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and awkward phrasings are present. For instance, 'lorrys' should be 'lorries,' and 'comfortable transportation' could be improved. More precise and varied word choices could enhance the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement ('beans are going through crushing') and prepositions ('in 350 degrees Celcius'). Punctuation use is generally correct, but more attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7bfbcd84-21b3-4b18-b1f6-7cace4186495",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #715 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph above indicates the amount of goods transported in the United Kingdom from 1974 to 2002 by road, water, rail, and pipeline.\nOverall, there was an upward trend in the road, water, and pipeline transportation, while the rail mode remained stable. The amount of products transported by road was consistently the highest throughout the analyzed timeframe.\nInitially, the figure for products transported through the pipeline was the lowest among the 4 modes, with a starting point of under 10 million tons, then rose to roughly 25 million tons in 1982 and saw a fluctuation around 20 million tons throughout the remaining years. Road transportation, which remained the highest figure among the 4 types of transportation, began at above 60 million tons and increased to under 100 million tons at the end of the recorded timeframe.\nRegarding rail and water, both figures had a starting number of roughly 40 million tons, then the water-transported goods saw an upward trend, while railway-transported products decreased to 30 million tons in the period of 1982 to 1994. The figure for the railway mode gradually recovered to approximately 40 million tons, while the figure for water transportation goods dropped in 1998, then quickly increased to around 70 million tons.",
+  "word_count": 206,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the quantities of goods transported in the UK from 1974 to 2002 by the four different modes of transport. The trends and comparisons are well-analyzed, but there are a few minor inaccuracies and omissions.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. However, there are some issues with paragraphing and a few instances where the flow could be improved for better coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to transportation and trends. There is an attempt to use varied vocabulary, but some inaccuracies and repetitions are present.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. There are minor errors in sentence structure and tense consistency, but overall, the language is clear and accurate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

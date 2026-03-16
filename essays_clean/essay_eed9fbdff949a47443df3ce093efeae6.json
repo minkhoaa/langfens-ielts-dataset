@@ -1,0 +1,21 @@
+{
+  "id": "d838e712-61fc-41f8-a239-b1c645e8b8e7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #895 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates data collected from a survey of residents in 5 Australian cities regarding their coffee and tea consumption habits.\nOverall, the majority of people prefer going to a cafe for coffee or tea, followed by instant coffee. However, fresh coffee is the least favored beverage across all the cities.\nIn most cities, a significant proportion of people prefer going to a cafe for coffee or tea, except in Adelaide. In Sydney, around 62% of residents prefer cafes, while in Melbourne, over 63% do. In Brisbane, the number is above 55%, and in Hobart, it is nearly the same as Melbourne at 63%. On the other hand, instant coffee is quite popular in all cities, with nearly 50% of people in Adelaide choosing it, and approximately 53% in both Brisbane and Hobart. In Melbourne and Sydney, the percentages are 48% and 46%, respectively.\nHowever, in some cities, a sizeable proportion opt for fresh coffee. In Sydney and Melbourne, around 45% of residents enjoy drinking fresh coffee, while the exact same percentage does in Adelaide and Brisbane.",
+  "word_count": 178,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. It could be improved by mentioning the lowest percentage for fresh coffee in Adelaide, which is a significant feature of the data.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated words and phrases. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and effectively. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5f36b407-3a25-4d06-8147-16c437a94863",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10995 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given pie charts illustrate the proportion of labor in two genders in Country A and Country B.\nOverall, the services sector constitutes the largest share in both countries. Furthermore, a higher proportion of males than females are engaged in service-related occupations.\nRegarding Country A, the percentage of services is the largest for both genders, where the male is 56% and the female is 49%. The proportion of males devoted to agriculture is 29%, which is approximately two times the percentage of males working in industry. The percentage of females working in agriculture is 43%, which is nearly six times the percentage of females contributing to industry, which is 8%, and nearly three times the percentage of males working in industry, which is 15%.\nRegarding Country B, the percentage of services is the largest for both genders, where the male is 65% and the female is 49%. The proportion of males devoted to the industrial field is 32%, which is approximately three times the percentage of males working in the same field and nearly ten times the percentage of males contributing to agriculture, which is only 3%. Furthermore, the percentage of men contributing to agriculture is three times that of women working in agriculture, which is just 1%.",
+  "word_count": 208,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate analysis of the data presented in the charts.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a wide range of vocabulary, which is used accurately and appropriately.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

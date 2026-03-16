@@ -1,0 +1,21 @@
+{
+  "id": "1f62ba73-168d-48d6-99c0-fa4bceb3960c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4639 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates the information about the cost of monthly contract in four mobile cell phones in a European country in 2002.\nOverall, it is clear that Domo mobiles are the most expensive cell phones, having a noticeable increase in price. Moreover, Alpha phones saw a dramatic jump, when Lex and Sim TX fluctuated.\nLooking at the details, in January, the average cost of monthly contact with Alpha was 5 euro and it stayed almost the same until April, while the Sim TX increased from 9 to 12 euro. After that, Alpha’s contact cost started to fall, while Sim TX reached its peak of 15 euro per month. However, after a slight plummet, Alpha experienced a dramatic jump , having the highest among other companies by September and Sim TX decreased significantly.\nIn terms of Domo and Lex, they both were in top 2 rating in January, having a price of 15 and 12 euro respectively. Domo and Lex companies fluctuated both until Jule when they reached 25 and 16 euro per month, respectively. In the end, Domo started to moderate and its monthly contact fell by 23 euro per month, while Lex’s contact reached almost 20 euro monthly.",
+  "word_count": 201,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details and trends.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information difficult to follow.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

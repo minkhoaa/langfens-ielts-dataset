@@ -1,0 +1,21 @@
+{
+  "id": "ae36db2d-6121-4742-bd7d-5250436a0568",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #101 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides information about the percentages of internet activities across different age groups.\nOverall, there are significant variations in the use of internet activities across age groups. Email usage is consistently high across all age groups, with the highest percentage among those aged over 50. Online purchases also exhibit high usage, particularly among those in their 20s and 30s. Conversely, online gaming and downloading music and videos show a decrease in usage as age increases.\nThe data reveals that the use of email is prevalent across all age groups, with over 90% engagement in each category. Notably, the percentage peaks at 95% for individuals aged over 50. Similarly, online purchases are popular across most age groups, with only teenagers and individuals aged over 70 showing lower engagement. In contrast, online gaming is predominantly popular among teenagers and individuals in their 20s, with a sharp decline in usage as age increases, reaching as low as 25% for those in their 50s. Additionally, downloading music and videos is substantially more popular among younger age groups, ranging around 50% for teenagers and individuals in their 20s and dropping to around 13% for those over 30 years old.\nFurthermore, the data shows that the trend for travel reservations increases with age until the 40s, after which it declines. This is evidenced by the consistent rise from 0% for teenagers to 65% for those in their 40s, followed by a decrease to 60% for individuals in their 50s and 58% for those in their 60s. Similarly, the percentage of individuals using the internet for searching for people remains relatively low across all age groups, ranging from 3% for teenagers to 31% for individuals aged over 70.",
+  "word_count": 282,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response effectively summarizes the main features of the table and makes relevant comparisons. The overview provided is clear and covers the key points of the data. However, there could be a more explicit comparison of the percentages across different age groups for each internet activity.",
+    "coherence": "The report is well-organized and coherent, with a clear progression of ideas. The information is presented in a logical sequence, and there is effective use of cohesive devices to connect the different parts of the report. Paragraphing is skillfully managed, contributing to the overall coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of language. There is a good variety of lexical items used to describe the data, and the report effectively conveys the intended meaning. Some more sophisticated vocabulary could be used to enhance lexical resource further.",
+    "grammar": "The report exhibits a wide range of grammatical structures, which are used with flexibility and control. The sentences are mostly error-free, and there is a good mix of simple and complex structures. Minor improvements in the accurate use of punctuation and grammar could be made to enhance the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

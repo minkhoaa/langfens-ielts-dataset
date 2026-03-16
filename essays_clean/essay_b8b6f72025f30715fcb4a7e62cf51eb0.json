@@ -1,0 +1,21 @@
+{
+  "id": "98a7eb9e-c075-41a0-b5a6-3d6cd2329b72",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2213 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the top ten countries’ electricity generation and consumption in 2014. Overall, China and the United States both led in electricity output and usage. Generation exceeded consumption in all countries except Germany.\nChina produced and consumed 5,398 billion KWH and 5,322 billion KWH, respectively. The United States followed as the second largest country, with 4,099 billion KWH generated and 3,866 billion KWH used. Among other countries, only Russia produced and used more than 1000 billion KWH, at 1,057 billion KWH and 1,038 billion KWH, respectively. However, the Republic of Korea had the lowest numbers in both generation and consumption among the listed countries, at 485.1 billion KWH and 449.5 billion KWH.\nJapan, India, Canada, France, Brazil, and Germany had electricity outputs and usage ranging from 936.2 billion KWH to 526.6 billion KWH. Only Germany had a higher consumption than production, with 582.5 billion KWH used and 526.6 billion KWH generated.",
+  "word_count": 153,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive overview of the data presented in the bar chart, accurately identifying key trends and providing specific details for each country.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the data. The language is sophisticated and natural.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. Punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

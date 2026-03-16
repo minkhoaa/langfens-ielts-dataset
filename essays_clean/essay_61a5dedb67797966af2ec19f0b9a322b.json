@@ -1,0 +1,21 @@
+{
+  "id": "b70b25c0-09fc-475a-b402-a9d3d8c1120c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of manufacturing instant noodles in eight distinct stages, beginning with the transportation of raw materials and ending with the packaging and labelling of the final product.\nOverall, the production involves a systematic process that transforms flour into noodle cups, incorporating mixing, shaping, cooking, and packaging stages.\nThe process begins with flour being transported to the factory and stored in silos. In the first stage, the flour is mixed with water and oil in a large mixer to create dough. This dough is then rolled into thin sheets using a series of rollers. Next, the dough sheets are cut into strips by slitters, and these strips are molded into circular noodle discs.\nIn the subsequent stage, the noodle discs are cooked in oil and dried to remove moisture, ensuring a longer shelf life. After drying, the noodles are packed into cups, along with pre-measured quantities of vegetables and spices. Finally, the cups are sealed and labelled, completing the manufacturing process and preparing them for distribution.",
+  "word_count": 169,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the whole process. All stages are mentioned and well-explained",
+    "coherence": "The report is very well-structured and easy to follow. The logical flow between stages is clear and well-signposted.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is accurate and sophisticated throughout. A wide range of structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "85f8640c-83ef-48ea-89c6-8d0b67a49c1b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture illustrates linear process for making sugar out of sugar cane in manufacture way.\nOverall, there are generally 4 main steps in making sugar such as cultivating sugar cane, gleaning with two separate ways, altering to liquid and releasing sugar.\nIn the first step, sprouts of the sugar cane are planted and cultivated within 12 and 18 months. Then, sugar cane is gleaned with two different ways such as using machinery or the staff manually to harvest it. Both of this ways can harvest sugar cane and are almost similar. Gleaned sugar cane is broken down into juice. By this method, juice can be sterilized by utilezing limestone filter.\nIn the next step, filtered juice is boiled to turn it into syrup by using evaporator. Then, with the help of the centrifuge, sugar crystals are splitted up from syrup. After this, we can purchase and consume sugar as soon as it is dried and cooled.",
+  "word_count": 156,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the manufacturing process are mentioned, but there are some inaccuracies and omissions in the report. The comparison between the two ways of harvesting sugar cane is not clearly presented.",
+    "coherence": "The report is somewhat coherent, but there are issues with the organization of ideas and the flow of information. The use of transition words could improve the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some words are not used accurately or appropriately. More precise and varied vocabulary related to the manufacturing process could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. More attention to sentence structure and grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

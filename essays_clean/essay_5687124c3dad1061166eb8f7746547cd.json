@@ -1,0 +1,21 @@
+{
+  "id": "561d8497-a6c3-4833-ac6c-06260908cfb1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows the way such biofuel as ethanol is produced from trees and plants.\nOverall, the process begins when plants and trees grow by absorbing sunlight and carbon dioxide and finishes when carbon dioxide is released by cars and thereby returned to the atmosphere. The process includes several key stages such as harvesting, pre-processing, processing and is fully repeatable.\nThe cycle begins when trees absorb sunlight and carbon dioxide from air to grow, after which they are harvested for further processing. Next, these harvested plants are pre-processed, namely they are chopped into small pieces by means of a shredder. Following this, these chops are turned into cellulose, which undergo the chemical process on the following step, during which sugars are extracted from them. After that, these sugars are mixed together with Microbes. The microbes consume sugars, leaving ethanol which is then used as a fuel for Cars, Trucks and Planes. When moving, these vehicles burn ethanol and release Carbon Dioxide, which is ready to be consumed by plants again. Following this, the process starts over again.",
+  "word_count": 177,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more concise and focus on the key features and comparisons.",
+    "coherence": "The report is generally well-organized, but some sentences are awkwardly structured and could be improved for clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some terms could be more precise and sophisticated.",
+    "grammar": "The report contains some grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

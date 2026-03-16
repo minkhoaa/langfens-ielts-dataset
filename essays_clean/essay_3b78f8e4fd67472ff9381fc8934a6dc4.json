@@ -1,0 +1,21 @@
+{
+  "id": "69423a69-2630-42ff-a21b-5aaa2d884235",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9821 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The presented bar chart provides data on the contributions from the three sectors (agriculture, industry, and services) to gross domestic product of India over a span of forty years.\nOverall, although the agricultural sector was the highest contributor at the beginning, it had become the lowest one by the end of the period. Furthermore, the contributions of the industrial and services sectors experienced an increase during that time compared to a decrease in the agricultural sector.\nThe figure for the services sector started at just above 15%, then followed an upward pattern until it reached a peak of just above 60% in 2000. The reverse was true for the agricultural sector, so that its contribution fell sharply from roughly 62% to around 15% with an approximate 10% decrease each decade.\nThe percentage of contributions to GDP of the industrial sector stood at well below 20% in 1960, then a ten percent rise until 1980 followed by a stability until 2000.",
+  "word_count": 160,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "A well-written report that accurately summarizes the main features of the chart and makes relevant comparisons. The report could be improved by providing more specific data points and by elaborating on the trends observed in the industrial sector.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next. The use of cohesive devices is effective and helps to create a clear and logical progression of ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate for the task.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is also correct and helps to enhance the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

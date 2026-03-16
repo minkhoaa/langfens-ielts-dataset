@@ -1,0 +1,21 @@
+{
+  "id": "c8493647-d520-4be8-99ca-aa35f84d9b78",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The two graphics illustrate the water cycle in forested areas compared with urban areas. Overall, there are six stages in both diagrams, beginning with the rain falling and accumulating in the runoff. In addition, it can be seen that the amount of precipitation is the same in the two regions, but there is significantly less water re-entering the sky and permeating through the ground in cities than in forests.\nAbove the ground, after the rain pours down, a greater amount of water evaporates from the soil surface and the foliage in wooded areas, while proportionally more water goes over the surface and becomes polluted in urban areas. The rainfall leads to an increase in erosion in cities, however, it does not appear in forested areas.\nBelow the ground in forests, a significant amount of water soaks through the topsoil and subsoil, whereas a negligible one filtrates through these soil layers, which leads to a reduction in the baseflow in cities. The water table is noticeably higher beneath forested regions than it is beneath in urban regions",
+  "word_count": 176,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the water cycle in both forested and urban areas. However, it could be improved by providing more specific details about the differences between the two areas, such as the impact of urbanization on the water cycle.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

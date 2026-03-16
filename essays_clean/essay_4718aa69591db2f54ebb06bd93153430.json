@@ -1,0 +1,21 @@
+{
+  "id": "62b0ab57-b0ff-4e7e-ac15-eef5512eae32",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10452 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the comparison of the expenditure on per cup of coffee in Canberra, Melbourne, Brisbane, Sydney, Adelaide, Perth between 2010 and 2014. Overall, while most of the cities followed an upward trajectory, Brisbane remained stable, hovering at 2.25 dollars. In addition, Sydney was always the dominant price for a cup of coffee over the course of time.\nIn terms of higher pricing and more substantial changes, Sydney, Melbourne and Brisbane are significant instances. In 2010, Sydney commenced with 2.8 dollars and it had a slight increase of 13,2% in selling price was recorded four years later, at 3.17 dollars. Notably, Melbourne rised dramatically from 2.4 dollars to 2.9 dollars from 2010 to 2014, which noticed the largest percentage growth in coffee costs. However, the figure for Brisbane flattened out at 2.5 dollars and it placed third highest over four years.\nFocusing on Perth, Adelaide and Canberra, they were notable examples and ranked last during the period. At the beginning of the period, the coffee cost in Perth and Adelaide were 2.1 dollars and 1.87 dollars, respectively, then in 2014 they witnessed a similar increase of approximately 7%. Canberra maintained the lowest price throughout the timeframe, even though it increased slightly from 1.6 dollars to 1.7 dollars.",
+  "word_count": 208,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some details about the price changes in Adelaide and Perth.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

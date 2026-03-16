@@ -1,0 +1,21 @@
+{
+  "id": "7b11acce-969b-4e06-80b7-443ce313dfe8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1905 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graph presents data on the buying and drinking habits of coffee and tea in Sydney, Melbourne, Brisbane, Adelaide, and Hobart, Australia, over the past month.\nOverall, the data reveals that over 50% of residents in these cities visited a coffee shop in the last four weeks. Furthermore, there is a clear preference for instant coffee over fresh coffee among the surveyed population.\nSpecifically, the percentage of residents who visited a café for coffee or tea in Sydney, Melbourne, and Hobart was notably higher, at approximately 62%, compared to around 53% for Brisbane and 50% for Adelaide. This indicates a higher propensity for café visits in the former cities. Additionally, the preference for instant coffee over fresh coffee was evident in all cities, with Brisbane and Hobart showing the highest proportion of instant coffee consumers at around 53%, contributing to a lower percentage of fresh coffee enthusiasts, standing at just 35% alongside Adelaide.\nThe data also suggests that fresh coffee was more popular than instant coffee in all cities. However, the preference for fresh coffee varied, with Sydney showing the highest percentage at around 65%, followed by Melbourne at approximately 55%. The lowest preference for fresh coffee was observed in Adelaide, Brisbane, and Hobart at about 45%, 50%, and 60% respectively.",
+  "word_count": 213,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the data and makes relevant comparisons. However, there are some inaccuracies in the specific percentages mentioned, and the comparison of fresh coffee and instant coffee preferences could be clearer.",
+    "coherence": "The report is well-organized and coherent, with clear paragraphing and logical progression of ideas. The comparisons are effectively presented, and the information is easy to follow.",
+    "lexical": "There is a wide range of vocabulary used accurately, and the report demonstrates a good control of lexical features. The language is mostly precise and natural, contributing to a sophisticated overall impression.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally accurate, contributing to the overall clarity of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

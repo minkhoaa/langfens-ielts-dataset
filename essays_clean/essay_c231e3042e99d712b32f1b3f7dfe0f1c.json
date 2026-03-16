@@ -1,0 +1,21 @@
+{
+  "id": "facb318b-42e5-432c-bc6e-e1620930c270",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1650 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Tne graphs provide a breakdown of films released and cinema among four distinct film genres in 1996 and 2000.\nLooking from an overall perspective, it is readily apparent that the proportion of drama, comedy, and fantasy films in 2000 were much higher than in 1996. In contrast, the rate of drama films being produced remained unchanged.\nAs can be seen from the first graph, the figure for drama witnessed an overwhelming increase of almost 10%. Subsequently, both the figures for comedy and fantasy edged up, reaching 25% and 16%, respectively. Additionally, romance films released rate stayed the same at just over 5%.\nAs for the second graph, drama, comedy and fantasy ticket sales rates experienced an upward trend. Nevertheless, the reverse was true for romance, which plummeted to less than 3% in 2000. Furthermore, the figure for fantasy tripled its proportion. Simultaneously, both the proportion of drama and comedy ticket sales rose slightly.",
+  "word_count": 153,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graphs have been adequately summarized, and relevant comparisons have been made. However, there are some inaccuracies in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with clarity and logical progression of ideas.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, and the majority of grammar is accurate. Some errors in verb tense and word choice are noticeable."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

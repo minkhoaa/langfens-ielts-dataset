@@ -1,0 +1,21 @@
+{
+  "id": "952beb64-f04b-469c-90f1-77990cf5de41",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3931 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the changes in the proportions of households whose accommodation was owned and rented in two different regions of the United Kingdom over a period of 93 years from 1918 to 2011. In general, it is evident that the number of homeowners had increased considerably in inverse proportions to the decreasing number of tenants during the same time period.\nThe rate of households in owned accommodation witnessed a sharp rise for the first 21 years to reach a plateau of just above 30 percent in 1939, with the trend set to continue until 1953. After which, the figures climbed dramatically to a peak of nearly 70 percent in 2001, before declining slightly to almost 65 percent for the remainder of the period.\nIn contrast, the percentage of households in rented accommodation dropped continuously from 1918 to 2001 when it reached a low of roughly 30 percent. The figures then experienced a upward trend by nearly 7 percent to approximately 37 percent at the end of the period.",
+  "word_count": 170,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by mentioning the specific regions (England and Wales) and by providing more specific details about the changes in the percentages.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be improved by using more precise and sophisticated language.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and is virtually error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

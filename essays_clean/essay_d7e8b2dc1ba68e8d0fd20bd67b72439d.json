@@ -1,0 +1,21 @@
+{
+  "id": "2c43490a-a515-4787-9da6-cf8595f51582",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The given diagram shows several processes that are used to manufacture bricks for the building industry.Overall, there are seven stages in its manufacture, commencing with clay extraction using a digger and concluding with packaging for transportation.\nInitially, the clay is excavated from the ground using a large digger and then broken into small pieces on a metal grid with the aid of a roller. Subsequently, the clay is combined with sand and water, and the resulting mass is shaped into bricks using a mold or a wire cutter. Following this, the bricks are placed in a drying oven between 24 to 48 hours.\nMoving on to the steps, the bricks undergo a heating and cooling phase. They are exposed to elevated temperatures inside kilns, ranging from 200 degrees Celsius to 1300 degrees Celsius, followed by a cooling phase in a chamber for 48 to 72 hours. Ultimately, the bricks are packaged and transported by delivery trucks to their given locations.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, covering all the stages of the brick manufacturing process. However, there could have been a more explicit mention of the specific temperature ranges mentioned in the description.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect the stages of the process. Some minor improvements could be made to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the different stages of brick production. Some more varied and sophisticated vocabulary could further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. Minor errors are present but do not impede overall understanding. Pay attention to prepositions and article usage for further improvement."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1dc6e1ce-73b6-48bf-a245-1223f026b4e3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12698 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates information about how many crimes of burglary, car theft, and robbery in three different areas in Manchester city center from 2003 to 2012.\nOverall, the most noticeable trend is the dramatic fall in burglary crimes over the period. The number of car theft crimes fluctuated in an upward trend in 10 years; while there was no change in robbery crimes between 2003 and 2012.\nStarting with just about 3.500 in 2003, the number of burglary crimes reached a peak of approximately 3800 after 1 year. Then, there was a significant fall in this figure with just over 1.000 in the next 4 years. But this number increased slightly in 2009 and remained unchanged at about 1.500 in 2012.\nAlthough car theft at the beginning is the second highest case with 2300, after 2006 it became the most commonly committed crime by the people in Manchester and steadily rose ending just below 2300. On the other hand, the robbery case in the city shows mild changes in 9-years period with just under 1000, which is the lowest.",
+  "word_count": 180,
+  "band_overall": 5.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response partially addresses the task by providing an overview of the trends in crimes, but there are some inaccuracies and omissions in the specific details of the data. The report should focus more on accurately describing the data presented in the graph, including the precise figures and trends for each type of crime over the years.",
+    "coherence": "The report demonstrates some coherence and cohesion, but there are issues with paragraphing and organization. The overview of the trends is clear, but the specific details are not consistently presented in a logical sequence. It would be beneficial to organize the information more effectively and use cohesive devices to improve the overall coherence.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and imprecise word choices are present. Additionally, there are instances of repetition and awkward phrasing that affect the overall lexical resource. To improve, aim for more precise and varied vocabulary, and pay attention to word form and collocations.",
+    "grammar": "The report demonstrates a mix of sentence structures, but there are noticeable grammatical errors and inaccuracies. Issues with verb tense consistency, subject-verb agreement, and sentence construction impact the overall accuracy. It is important to review and revise the report for grammatical precision and coherence."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

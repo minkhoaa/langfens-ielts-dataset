@@ -1,0 +1,21 @@
+{
+  "id": "ef21c7d7-c2ce-4dfd-9858-cf4b13b87ab6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The provided diagram shows the procedure of the production of milk and its other dairy products.\nOverall, the process ivolves seven steps through which the milk and dairy products are being sold to the markets and shops.\nFirstly, the cows grazing the green fields are transferred to milking machine which takes the milk from the cows in two shifts a day. Following this, the milk is then stored in a refrigeration storage to cool it down. Subsequently, the milk tanker picks up the milk daily and delivery is done to the dairy. However, the products from dairy are now divided into two parts for the utilization. One part is used in production of cheese, cream and butter.\nMeanwhile, remaining quantity of milk is pasteurized and transferred to milk bottles. Lastly, these bottles are sold to the super-markets and shops for the usage and the process is again repeated for the further production of milk and it’s products.",
+  "word_count": 157,
+  "band_overall": 6.5,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the milk production process, but could be more concise and focused on the most important information.",
+    "coherence": "The report is generally easy to follow, but there are some minor issues with cohesion and paragraphing. Some sentences could be more clearly linked to improve the flow of the text.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not entirely accurate (e.g. 'ivolves' instead of 'involves', 'utilization' is not the most natural choice). There is also some repetition of vocabulary.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some errors in grammar and punctuation (e.g. missing articles, incorrect verb tenses)."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b1cd1d82-4167-4aff-b273-50c679ef1a72",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1210 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph presented in the analysis provides insights into the changing expenditure patterns of families in a nation across various categories of items, expressed as a percentage of their weekly income, in two distinct periods, 1968 and 2018.\nIn general, the most notable trend is the significant decline in spending on food items, while the most significant growth in spending was observed in leisurely activities, and the category that remained stagnant over the years was household goods.\nInitially, the data reveals a decline in spending on several categories, such as food, fuel, power, clothing, footware, and personal goods. In particular, the most striking reduction in spending is observed in the food category, with a reduction from 35% to approximately 17%, followed by a noteworthy decrease in the clothing and footwear category, with numbers falling from 10% to 5%.\nIn contrast, categories such as housing, transport, and leisure have shown an increase in spending, with an increase of about 8%, 7%, and 15%, respectively. The most significant jump, however, is observed in the leisure category, which rose from around 9% to 22%.",
+  "word_count": 182,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by providing an overview of the changing expenditure patterns of families in a country across various categories of items, expressed as a percentage of their weekly income, in 1968 and 2018. The key trends are identified, and the main features of the chart are appropriately covered. However, there are a few minor lapses in accurately representing the specific percentage changes for some categories.",
+    "coherence": "The message is generally easy to follow, and there is an attempt to use a range of cohesive devices. Paragraphing is mostly well-managed, but there are some instances where the progression of ideas could be smoother. Additionally, there is some repetition of vocabulary that could be avoided.",
+    "lexical": "There is evidence of a wide range of vocabulary used accurately and appropriately. The report demonstrates a good control of lexical features, with some sophisticated and natural expressions. However, there are a few instances of repetition of words and phrases that could be improved.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally used correctly and appropriately throughout the report. However, there are a few minor errors and awkward phrasings that could be revised for smoother expression."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

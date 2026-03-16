@@ -1,0 +1,21 @@
+{
+  "id": "42d34776-ea89-461a-812e-8222d276e982",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram depicts the mechanism of converting contaminated water into drinkable water. Overall, the whole process is simplistic, exploiting rustic and readily available materials.\nThe filtering system comprises of two major components, which are a plastic barrel and a storage drum. Both of them are connected with a pipe running from the filter tant to the water storage, while the filter is positioned in a higher place than the other, allowing water to be transferred. Each container is covered with a lid for sanitary purposes.\nInitially, raw water is poured into a plastic tube, then it gradually permeates the three layers of sand, charcoal, and gravel to remove the contaminant. In the next step, the water, which is at the bottom of the barrel, is led to the container tank, where purified water is stored. Finally, by opening the water tank tap, drinkable water is obtained and it is ready to be used.",
+  "word_count": 153,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the water filtration system. It effectively highlights the key components and their functions, demonstrating a good understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sentences. The use of cohesive devices is effective and contributes to the overall coherence of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and varied terms to describe the water filtration system. The language is clear and precise, with no significant errors in word choice.",
+    "grammar": "The report exhibits a high level of grammatical accuracy. The sentences are well-constructed and varied, demonstrating a good command of grammatical structures. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

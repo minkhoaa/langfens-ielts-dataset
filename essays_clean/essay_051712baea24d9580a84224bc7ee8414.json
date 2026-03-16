@@ -1,0 +1,21 @@
+{
+  "id": "dfccee83-852f-4cc4-a518-6fa8f9c7330c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10561 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following line chart illustrates the transactions related to triad crimes in Manchester City Centre between 2003 and 2012.\nOverall, while burglary initially dominated the crime statistics, it quickly declined and fell behind car theft, and robbery remained relatively unchanged throughout the period.\nIn 2003, the number of burglaries was predominant, totaling 3,450. It peaked in 2004 at 3,750 before steeply declining to 1,050 by 2008, which placed it behind car theft. However, burglary saw a moderate increase before stabilizing at 1,450 in 2012, which was still higher than the robbery figures (510).\nIn contrast, the number of car thefts, which started in second place, significantly increased, demonstrating fluctuations over the years and reaching its peak of 2,900 in 2012. Meanwhile, the number of robberies experienced a slight increase in 2005 (380) but gradually dropped to 500 by 2009. Although the figures for registered robberies increased again by 2012, reaching 510, it still remained the least frequently committed crime in Manchester City.",
+  "word_count": 162,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main trends. All key features are accurately described and compared.",
+    "coherence": "The report flows smoothly and logically. Paragraphing is effective, and the information is easy to follow.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is natural and precise.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

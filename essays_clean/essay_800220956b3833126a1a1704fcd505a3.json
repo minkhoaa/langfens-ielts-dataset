@@ -1,0 +1,21 @@
+{
+  "id": "00ae1c3a-562c-4618-a204-6b773d8fa8f7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8609 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The rendered bar chart illustrates expenses for different major categories including food, housing, transportation, health care and attires in four nation in 2009.\nOverall, it is quite evident that, consumers spent the largest proportion of their expenditure on housing, while the opposite is true for Health care and Clothing.\nTo commence with, it can be seen that, citizens in the US allocated the majority of their budget to housing with above 25%, whereas that of food and transportation were significantly less, with 15% and 18% respectively. Similarly, the shares of expenditure for housing accounted for the biggest proportion of total expenditure in Canada, the UK and Japan at above 20%, 24% and 22% respectively. It is also noticeable that the figure for food in Japan represented the largest percentage of total expenses, at above 20% which doubled that for transportation in country.\nHowever, Health care and clothing, residents in all nations spent only approximately 5% of their expenditure on clothing. Out of four nations, the UK used about 2% of the budget for health care which was the lowest percentage compared to that of the remaining nations, at approximately 6%.",
+  "word_count": 190,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some details. For example, it doesn't mention that healthcare spending in the US is over 20%.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less smooth.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

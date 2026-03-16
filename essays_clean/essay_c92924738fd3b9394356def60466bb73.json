@@ -1,0 +1,21 @@
+{
+  "id": "09e43194-b78b-4848-ae85-c879af884def",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The provided graphs illustrate statistical trajectories regarding mobile and fixed phone subscriptions in four nations over a decade, starting from 2005.\nOverall, the graphics in question exhibit a discernible period of stability in the fixed telephone subscriptions, whereas the mobile ones witnessed more volatility. It is also noteworthy that phone registrations in Great Britain and Eritrea remained static in both categories, despite a tremendous disparity between their figures, as the phone subscriptions remained the lowest in the latter and nearly the highest in the former.\nAs regards mobile phone, the UK initially led the others at 100 subscriptions per hundred citizens, which subsequently rose marginally to 120 after a year before stabilizing until the end of the given time frame. Next came Uruguay, despite a modest count of 40 subscriptions in 2005, it surged and peaked at 165 in 2013, Its number then dropped minimally and plateaued at 150 in the final two years. Likewise, India, in spite of its initial trough of around 10 subscriptions, underwent a considerable growth, culminating at 80 subscriptions at the end of the period. Meanwhile, Eritrea remained constant at less than 10 subscriptions throughout the years.\nMoving on to the fixed telephone subscriptions, the UK recorded the highest number of around 60 subscriptions during the period, even though its statistics showed a minimal reduction of about 10 subscriptions by 2015. Urugual’s number of subscriptions hovered between 32 and 33 over the years. At the bottom were India and Eritrea, whose data showed vitually no growth, both ending at 5 subscriptions at the end of the surveyed period.",
+  "word_count": 263,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. The report could be improved by providing more specific details about the trends in each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where the language could be more precise and sophisticated.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

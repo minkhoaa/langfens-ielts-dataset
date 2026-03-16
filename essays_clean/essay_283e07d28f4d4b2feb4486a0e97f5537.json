@@ -1,0 +1,21 @@
+{
+  "id": "a1080a1b-4fb5-42d3-a9d4-50622ba7ef16",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram illustrates construction of the water filter as well as the way clean water is manufactured. Overall, the water-filter assembly consists of a plastic barrel and a storage drum, provided for the filtering process which commences with pouring water into the barrel and ending with producing drinking water.\nLooking first at the main features of the filtering system, the plastic barrel and storage drum are connected with a long pipe. More specifically, the top of the first plastic barrel is the largest layer containing unclean water purified by three filters including sand, charcoal and gravel in order from the top to the bottom. In both barrels, although they have plastic lids, some of their difference is three legs in the bottom of the first barrel and a faucet to release the drinking water in the other.\nTurning to the process of water filtration, unclean water is poured into the first barrel and experiences three times for removing dirties from water by the three particular filters. Then, all of them flow through the storage drum by the pipe and are released by the faucet for consumption.",
+  "word_count": 186,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the water filtration system and describes the process of turning dirty water into clean water. However, there are some inaccuracies and omissions in the description of the system components and the filtration process.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but some parts could be more cohesive with better transitions between sentences and paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic. However, there are instances of inaccurate word choices and some awkward phrasing that affect the overall lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report. However, there are some grammatical errors and awkward constructions that impact the overall accuracy and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

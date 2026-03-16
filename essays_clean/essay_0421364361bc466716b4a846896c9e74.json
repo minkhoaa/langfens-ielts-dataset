@@ -1,0 +1,21 @@
+{
+  "id": "45cd1a67-04c2-44a1-ae2a-439919aa5ae0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram gives detailed information about the process by which orange juice is produced.\nOverall, it is clear that there are several steps in the reproduction of orange, starting with collecting fresh oranges and ending with delivering to market orange juices. Moreover, it is also worth mentioning that advanced technologies are utilized in the process.\nLooking at the details, the process begins when the fresh oranges collected. After oranges are transported to factories, it is washed with water. Having been cleaned, oranges are extracting. Then, oranges are sent to next stage where it is fresh juice, solid waste collected and given to animals. After that, juices are packaged and delivered to supermarkets.\nIn addition, refrigerated truck delivered fresh juice to evaporation factory for remove water. Before being heated, the juice is concentrated. After that almost-ready product goes through the next step in which canning process. After being delivered to the factory for add some water, the juice is packaged and transported supermarkets. Now, orange juice is ready to drink. #task 1",
+  "word_count": 171,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report covers all the main stages of orange juice production. Minor inaccuracies and omissions do not detract from the overall understanding of the process.",
+    "coherence": "The report is generally easy to follow, but some sentences lack logical connections, affecting the overall flow. Paragraphing could be improved for better clarity.",
+    "lexical": "The report uses a range of vocabulary related to the topic, but some word choices could be more precise and natural. There is room for improvement in the sophistication of vocabulary.",
+    "grammar": "The report contains several grammatical errors that affect the clarity and accuracy of the information. Improving grammatical accuracy will significantly enhance the overall quality."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "5b895121-8e6f-4d85-bb6c-3336bc31bd8a",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The pie charts illustrate the average proportions of sodium, saturated fat and added sugar found in four different types of meals consumed in the USA.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given chart depicts how three specific ingredients are distributed in four kinds of meals in the USA. \n\n Overall, while the majority of ingredients in dinner and lunch are sodium and saturated fat, sugar is the dominant food component in snacks. Additionally, the proportions of all components are most evenly distributed in breakfast. \n\nRegarding the proportions of dinner’s food components, 43% of this meal’s ingredients is sodium which nearly doubles that of added sugar (23%) and slightly higher than its percentage of fat (37%). Moreover, the proportions of fat and sodium in a typical lunch consumed by Americans are nearly a third of its total components, at 26% and 29%, respectively, which are moderately higher than that of sugar (19%). \n\nLooking at the percentage of dietary components in remaining meals, there is a significant difference in the figures for additional sugar in breakfast and snacks, at 16% and 42%, respectively. However, this gap is narrowed noticeably in the proportions of saturated fat in these kinds of meals : at 21%, the statistic for snacks is 5% higher than that of breakfast (16%). Finally, their disparity is erased in the figures for sodium in breakfast and snacks which share the same statistic at 14%.",
+  "word_count": 203,
+  "band_overall": 4.0,
+  "band_task_response": 4.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

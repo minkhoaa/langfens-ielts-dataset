@@ -1,0 +1,21 @@
+{
+  "id": "418af7c8-cd21-45a1-af63-e55115b3e17e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2475 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart indicates the proportion of water consumed for various purposes in six regions of the world.\nOverall, it is clear that industrial water usage is the highest in North America and Europe, while other regions are dominated by agricultural use. Moreover, domestic water usage accounts for only a small percentage across all regions.\nIn general, the percentage of agricultural water usage is notably higher, ranging between 81% and 88% in Africa, Central Asia, and Southeast Asia. In contrast, the other three areas show a more balanced distribution, with agricultural use at 39% in North America, 71% in South America, and 32% in Europe.\nFocusing on domestic water usage, the proportion of total water consumption is significantly lower than that of industrial and agricultural usage. Domestic water usage stands at 7% in both Central Asia and South Asia, while it makes up the highest percentage in South America at 19%. Additionally, the remaining percentages are 13% in North America, 15% in Europe, and 9% in Africa. By contrast, industrial water usage is most prominent in Europe, where it reaches 53%, much higher than North America’s 48%. The remaining regions show much lower levels, all below 12%.",
+  "word_count": 197,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared effectively.",
+    "coherence": "The report is very well-organized and easy to follow. The information is presented logically and coherently.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

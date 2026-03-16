@@ -1,0 +1,21 @@
+{
+  "id": "8a736905-a080-4b5b-ae25-d7f99d75bdce",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5653 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates changes in the opening and closure of shops in a specific country between 2011 and 2018.\nOverall, there was a consistent decrease in both shop openings and closures over the 8-year period, with a notable decline in 2015.\nIn 2011, the country experienced the highest number of shop openings at approximately 8,500, which sharply decreased to around 4,000 in 2012 before gradually rising to 6,000 in 2014. Subsequently, the number of shop openings steadily declined to 3,000 by 2018. Conversely, the number of shop closures in 2011 stood at about 6,500, dropped to 6,000 in 2012, increased slightly to 7,000 in 2013, and sharply plummeted to around 500 in 2015. Despite a subsequent rise, reaching 5,000 closures, only a few hundred shops closed in 2018.\nThroughout the period, shop closures outnumbered openings consistently except in 2013 and 2014. The peak closure year was 2014, with around 7,000 shops closing, while the lowest number of closures occurred in 2015 with approximately 500 closures. In contrast, 2013 saw a peak in shop openings with about 7,000 new shops, indicating a temporary shift. In 2018, both shop openings and closures were at moderate levels, with around 3,000 new shops and 6000 closures. This trend highlights the fluctuations in the country’s retail sector during the period under review.",
+  "word_count": 218,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the changes in shop openings and closures between 2011 and 2018, addressing the main trends and comparisons. However, there are some discrepancies in the data presented, such as inaccuracies in specific numbers and trends, which slightly affect the overall task response.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are effectively used to connect sentences and ideas, enhancing the overall coherence. Some minor lapses in coherence are present due to inaccuracies in data interpretation.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The language is precise and demonstrates a good command of lexical resources. Some improvements can be made by ensuring accuracy in the use of specific terms related to the data presented.",
+    "grammar": "A variety of grammatical structures are effectively employed, showcasing flexibility and control. The report demonstrates a high level of grammatical accuracy with only minor errors present. Punctuation is used correctly, contributing to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

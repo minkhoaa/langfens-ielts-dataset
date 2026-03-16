@@ -1,0 +1,21 @@
+{
+  "id": "d094a76a-18d5-4c77-bf2b-e4078bb0be53",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates several processes of recycling used paper. Overall, there are four stages involved in its manufacture, with specific components are required for this process such as paper, water, chemicals, soap, and heated rollers.\nThe first step consists of producing unfiltered pulp. For that, used paper is brought to the manufacture and placed on a conveyor belt. After that, the product is combined with water and chemicals to undergo filtration. The liquid goes through the strainer straight into special containers, where it separates from unnecessary items and leaves only the filtered ones. Following this, the filtered pulp is mixed with water, soap, and air for cleaning from ink. During the third phase ink goes through the tube.\nFinally, the last step is called making paper. The cleaned pulp is placed on a conveyor belt. Next, heated rollers rotate for squeezing out water and producing rolls of recycled paper. Ultimately, the paper is packaged.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the recycling process of paper, covering the four main stages involved. The comparisons are made where relevant, showcasing a good understanding of the information presented. However, some minor inaccuracies and omissions are present.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. However, there are a few instances where the coherence could be improved by linking ideas more explicitly.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the recycling process. The report demonstrates a good command of lexical resources, with precise terminology related to the paper recycling industry. Some minor errors are present, but they do not impede understanding.",
+    "grammar": "The report showcases a variety of grammatical structures with overall accuracy. Complex sentences are used effectively to convey the information. There are minor errors in punctuation and tense consistency, but they do not significantly affect the clarity of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

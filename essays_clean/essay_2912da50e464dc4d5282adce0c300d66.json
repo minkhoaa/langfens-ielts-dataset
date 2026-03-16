@@ -1,0 +1,21 @@
+{
+  "id": "7532c0e1-d487-45d9-8422-b238f855fd5f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5619 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the U.S. government’s expenditure on research in five different sectors from 1980 to 2008.\nOverall, the government spending on health research showed a consistent increase over the period, while expenditure on space research fluctuated and that on energy, general science, and other sectors remained relatively stable.\nThe expenditure on health research surged from $8 billion in 1980 to a peak of approximately $22 billion in 2004, before decreasing to $17 billion in 2008. In contrast, spending on general science experienced minor fluctuations over the initial 12 years, but then steadily rose to $5 billion in the subsequent 16 years.\nIn 1980, the expenditure on other sectors was the highest at $7 billion, compared to $5 billion for energy. However, over the 28-year period, spending on energy remained stable at around $5 billion, while expenditure on space research fluctuated between $15 billion and $20 billion. The spending on other sectors and space showed some fluctuations, but ultimately ended at $5 billion and around $10 billion, respectively, by 2008.",
+  "word_count": 171,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the information presented in the graph. However, there are a few minor inaccuracies in the specific figures mentioned.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. Some minor improvements could be made to enhance the overall cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and mostly accurate word choices. However, there is room for improvement in using more precise and sophisticated lexical resources.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. Some minor errors in sentence structure and word forms are present, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

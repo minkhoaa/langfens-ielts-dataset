@@ -1,0 +1,21 @@
+{
+  "id": "06a3b616-c38d-4998-8f99-59955b42c77b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6077 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The maps depict the evolution of Grande Park from 1920 to the present day. Over this timeframe, the park’s layout has undergone significant transformations, with the main entrances being the only constants.\nIn 1920, the park featured two rose gardens flanking the north entrance, while the south entrance was positioned between a glasshouse and another rose garden. A central fountain adorned the park, with a musician’s stage situated to its west. Moreover, five seating areas scattered throughout, and a pond for water plants was located in the northeast corner.\nFurthermore, presently, the park has undergone substantial modifications. the central fountain has been replaced by a rose garden, surrounded by seating areas. Moreover, a cafe now occupies the space once occupied by one of the rose gardens near the north entrance. Additionally, the former pond has been transformed into a children’s playground adjacent to the rose garden. The glasshouse has been replaced by a water feature in the southeast corner. An amphitheater for concerts now stands on the west side, taking the place of the musician’s stage. Lastly, an underground car park entrance has been added near the water feature.",
+  "word_count": 189,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed comparison of the changes in Grange Park from 1920 to the present day, addressing the key features mentioned in the visual information. However, there are a few minor inaccuracies and omissions, such as not mentioning the stage for music in the present layout and missing details about the bordering road Eldon Street.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical progression of ideas. Transition words are used effectively to connect the information. Some minor improvements could be made in linking the past and present features more explicitly.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the changes in the park. Some more varied vocabulary and more precise word choices could enhance the overall lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with good control. Minor errors in punctuation and sentence structure are present but do not impede overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

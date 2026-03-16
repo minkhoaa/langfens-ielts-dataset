@@ -1,0 +1,21 @@
+{
+  "id": "f515728c-1c7d-4d7c-b8bc-a7b4b449cd19",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10754 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph delineates the data on changing ratio of birth and death in New Zealand over a two-century period starting from 1901 up to 2101.\nOverall, it is explicitly observed that from the beginning of the period death rates increased and are predicted to have the same ceiling trend up to the end of the period, while birth rates fluctuated and are expected to dip until the end of the period.\nAccording to the graph, initially in 1901, 20,000 New Zealanders were born which almost doubled the number of those who died (just under 10,000). Moreover, the number of births kept increasing with fluctuation until it peaked at approximately 65,000 in 1961. Similarly, the number representing death cases rose steadily throughout the same six decades.\nOn the other hand, starting from 2041 and onwards, the ratio of births to deaths will have opposite trends. As conspicuous, the number of births will gradually decrease to just over 40,000, while the death rates will skyrocket to reach the zenith of just under 60,000 in 2061 and 2081, then will mildly dip to about 55,000 at the end of the period.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, including the trends in birth and death rates over the specified period. However, there are some inaccuracies in the specific data reported, such as the actual numbers of births and deaths in certain years. Additionally, the comparison of birth and death rates could be more detailed and precise.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices to connect ideas. However, there are a few instances where the coherence could be improved, such as in the comparison of birth and death rates in specific time periods.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with generally accurate and appropriate word choices. There is evidence of precise vocabulary use and some attempt at less common lexical items. However, there are a few instances where more sophisticated vocabulary could be used to enhance precision and fluency.",
+    "grammar": "The report exhibits a wide range of grammatical structures, including complex sentences and varied verb tenses. The majority of the grammar and punctuation is used correctly and effectively, contributing to overall clarity. However, there are a few errors in subject-verb agreement and word choice that slightly affect the accuracy and fluency of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

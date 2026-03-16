@@ -1,0 +1,21 @@
+{
+  "id": "9f39f411-c24c-4b3a-9816-37fdee21ab66",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4933 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table presents the annual milk production in four countries – the Netherlands, Australia, Tanzania, and Guatemala – for the years 1990, 2000, and 2010.\nOverall, the Netherlands and Australia were the top milk producers, while Tanzania and Guatemala had significantly lower production levels. The milk production in the Netherlands fluctuated, Australia showed a declining trend, and Guatemala displayed an increasing pattern over the three decades.\nAustralia’s milk production started at 11,246,000 liters in 1990, dropping to 9,165,000 liters in 2010. In contrast, the Netherlands began with 11,262,000 liters in 1990, decreased to 11,155,000 liters in 2000, and then rose to 11,466,000 liters in 2010.\nOn the other hand, Guatemala exhibited the lowest milk production levels, with an upward trajectory from less than 100,000 liters in 1990 to 84,000 liters in 2010. Tanzania also witnessed growth in production, escalating from below 100,000 liters in 1990 to 1.55 million liters in 2010.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the main features of the milk production in four countries over three different years. The comparison between the countries is clear and relevant. However, the word count is slightly below the minimum requirement of 150 words.",
+    "coherence": "The report is well-organized and coherent, with clear paragraphing and logical progression of ideas. Transition words could be used more effectively to enhance cohesion further.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the milk production trends in different countries. More varied and sophisticated vocabulary could be incorporated to elevate the lexical resource score further.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. Some minor errors in sentence structures and prepositions are present, but they do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

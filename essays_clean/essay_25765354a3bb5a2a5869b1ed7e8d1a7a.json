@@ -1,0 +1,21 @@
+{
+  "id": "88c23651-9388-47a1-89cd-c553d37620b7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the different steps in the circular process of producing a type of biofuel called ethanol.\nOverall, it is evident the entire procedure consists of eight main stages, starting from the growth of essential vegetation and ending with the utilization of ethanol in the transportation industry.\nSpecifically, the cycle begins by the comprising of the available sunlight and carbon dioxide in the atmosphere, which then creates a necessary source of energy for the development of trees and plants. After reaching a certain level of maturity, trees are mechanically harvested before being put into a pre-processing machine to extract strands of cellulose.\nIn the next step, the broken down materials are then chemically processed to turn into sugars, which are combined with microbes, resulting in the creation of ethanol. This chemical is mostly used in fossil fuel production for the operation of different types of transport, including automobiles, trucks and airplanes, before being released back into the atmosphere through gas emission. The vegetation then, again, absorbs this as energy, and the cycle restarts.",
+  "word_count": 175,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing and transportation.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

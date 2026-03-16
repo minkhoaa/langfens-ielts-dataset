@@ -1,0 +1,21 @@
+{
+  "id": "14a5729c-be97-4ca2-b3e6-abe9b576e795",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagram shows the model of wind turbine and where it should be situated.\nOverall, it’s clear that there are three wind turbines in different locations and generating power depends on wind strength and direction in place.\nFirstly, all the turbines are in the same shapes and each turbine consists of blades that can be made wether from fibreglass or wood and steel tower. Another part of turbine is the generator that installed to steel tower for producing 1.5 megawatts of power, whereas wind sensor is connected to blades in order to control the speed and direction of wind. In addition, the computer which is located on the ground adjusts the blades according to direction and angles.\nThere are three possible position to settle down wind turbines with optimum locations. A large industrial turbine must be placed on the high ground due to maximum wind strength. On the other hand, the smallest turbine can be situated in rooftops to produce 100 kilowatts energy for domestic utilization. There is also the sea level location which doesn’t cause harm to the environment.",
+  "word_count": 180,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task to some extent by describing the design of the wind turbine and its potential locations. However, the overview lacks specific details from the visual information, and the description of the turbines' locations is somewhat vague.",
+    "coherence": "The report is somewhat organized, but there are coherence and cohesion issues. The information is not consistently clear, and there are some problems with paragraphing and linking ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. Some inaccuracies and repetition are noticeable, and the use of technical vocabulary related to wind turbines is limited.",
+    "grammar": "There is an attempt to use a mix of sentence structures, but errors in grammar, punctuation, and word choice are noticeable. The report would benefit from more accurate and varied use of grammar and punctuation."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

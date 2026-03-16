@@ -1,0 +1,21 @@
+{
+  "id": "2a62e5b9-94f9-4fcf-b8b2-50fa85a1929a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9114 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph reveals information about rubber ducks, which were exported by three different countries (the USA, Europe, and the UK) over a quarter from 2013 to 2017. The rubber ducks are measured in units per thousand.\nOverall, the export of rubber ducks rose in the UK and Europe over the period given, while for the USA, it decreased. At the start of the period, Europe was the most prolific in export, which was replaced by the UK in 2017, and following that, the USA exported the least numbers of ducks in final years.\nMoreover the amount of export in Europe, it began at 30000 and slightly climbed up to 35000 in 2014 before plunging dramatically to about 22000 in 2015. At the end of the year, it peaked at 39000. Likewise, 20000 rubber ducks were exported in the first year, after which the figure fluctuated slightly and jumped up to a high of 30000 in 2017.\nOn the other hand, the export of rubber ducks started in 2013 at about 10000. This figure, which reached a high of just over 13000 a year later, reduced gradually in the final year to approximately 5000 in 2017.",
+  "word_count": 196,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the reporting of specific data points. The overview provided is clear, but there is a lack of specific details from the graph.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some inaccuracies in the use of cohesive devices.",
+    "lexical": "There is a good range of vocabulary used, but there are inaccuracies and some awkward word choices. Additionally, there are some issues with word form and collocation.",
+    "grammar": "There is evidence of a range of grammatical structures, but there are also several grammatical errors and awkward phrasings throughout the report. Punctuation is generally accurate, but there are some errors."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

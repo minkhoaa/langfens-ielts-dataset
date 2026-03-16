@@ -1,0 +1,16 @@
+{
+  "id": "c62c966a-edc8-4cc6-9f63-dd685b9639fd",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "**IELTS Writing Task 1:** The diagram below shows how electricity is generated in a hydroelectric power station. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of generating electricity using water flow in a hydroelectric power station.\n\nOverall, the process involves both day and night operations with different flow and activities. During the day, water in the high-level reservoir flows through the intake gate to get to the reversible turbines to generate electricity, which is then connected to to national grid through power lines, while at night, water in is pumped back to the reservoir in order to get ready for the next day.\n\nDuring the day, a dam is built in front of the river flow to create a high-level reservoir. Water from this pool moves through the intake, which is open in the daytime, before passing the reversible turbines and finally reaching the low-level reservoir. The turbines then use water power to operate the generator placed in the power station to create electricity. After that, the energy is led to national grid using power lines.\n\nIn the nighttime, the reversible turbines switch to the pumping mode. At this time, water in the low-level reservoir is pumped back to the high-level one by the turbines operating by using electricity stored during the day. This activity completes the cycle, making sure there are enough water and electricity power for the continuous operation of the hydroelectric power station.",
+  "word_count": 216,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

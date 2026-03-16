@@ -1,0 +1,21 @@
+{
+  "id": "c655ba43-da1e-40bb-860d-8fe1f3bce068",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10549 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables show how many international students studied in Canada and the United States by country of origin.\nOverall, both Canada and the United States have seen international student numbers increase, although at different growth rates. Canada has significantly higher growth rates, especially in Chinese and Indian students. However, trends in the United States are more mixed, with variations across different nationalities.\nIn the 2002-2003 school year, the total number of international students studying in Canada was 59,870. Of the 2,100 students from India, about 5,000 students are from both China and the United States. In the following school year, there were 45% Chinese students, 9% American students and 35% Indian students.\nThe total number of international students coming to Canada increased by 17%.\nIn contrast, the United States had a more modest 2% overall growth rate in the number of international students, totaling 592,230 in 2003. While the number of Chinese students increased 6% to 116,600, so did the number of students. India decreased significantly, decreased 9% to 182,000. In addition, the number of Canadian students registering to study in the US decreased by 7% to 33,170 during the same period.",
+  "word_count": 192,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the information presented in the tables regarding the number of international students studying in Canada and the United States by country of origin for 2002 and 2003. However, there are some inaccuracies and omissions in the report, such as incorrect numbers and missing details.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with coherence and cohesion, such as inaccuracies in the data presented and some repetition of information.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the student demonstrates a relatively sophisticated control of lexical features. However, there are some inaccuracies and repetitions in the vocabulary used.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. There are some minor errors in punctuation and grammar, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a7c2f1bd-8080-4ff4-9c44-073b1bef5019",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The provided charts demonstrate two pie charts that compare between variety of the french sources of energy in two different years. The two charts shows 4 main sources, which are coal, gas, petroleum, and nuclear energy in addition to other sources.\nGenerally, There was a signficant increase in the consumption of all the categories except the petroleum category from 1995 to 2005. Furthermore, the gap between petroleum as the third largest source for energy in 1995 enlarged obviously in 2005, however it stayed in the third rank. Also, there was a remarkable increase in the percentages of nuclear and other sources categories from 1995 to 2005.\nThe dependance on petroleum products shrinked from 29.27% to 19.55% in france from 1995 to 2005. In addition, the reliance on the nuclear power as a clean source of energy approximately duplicated from 5.4% to 10.1% in that decade. The same happened with the other sources class, which duplicated from 4.9% to 9.1% in those 10 years. However, the dependence on the gas and the coal as fossil sources of energy barely decreased between 1995 and 2005.",
+  "word_count": 183,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by comparing the different kinds of energy production in France in 1995 and 2005. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically presented. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward word choices are present. Work on refining the vocabulary for better precision and accuracy.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. Focus on improving accuracy in grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

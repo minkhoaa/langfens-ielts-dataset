@@ -1,0 +1,21 @@
+{
+  "id": "a481e854-a7d5-4891-80fd-19c356dab3ba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4532 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the radio and television audiences throughout the day in the U.K. from October to December 1992. This study considers a percentage of the U.K. population over the age of four. The audiences prefer using radio in the morning and television later in the evening.\nOverall, the average population prefers television over radio and the consumption of both comes down in the midnight with the lowest being 0%.\nWith regard to radio, it starts at roughly 7% and gradually increases to a maximum of around 27% past 8 AM. It is observed that the usage of radio reduces to about 10% by 3 PM, and increases considerably in the evening. With the rise in television usage in the evening the use of radio continues to decrease.\nOn the other hand television starts at 0% at 6 AM as most users prefer to use the radio during that time. Television has a variable trend as it rises and declines throughout the day. It increases to 5% at 8 AM and slowly decreases at 11 AM. It rises again and reaches the maximum usage of 45% later in the night at 9 PM, however it dramatically falls to 0-1% at midnight.",
+  "word_count": 201,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details. For example, it doesn't mention the second peak in radio usage at 4 pm.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors, but overall the grammar is accurate and varied."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

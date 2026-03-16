@@ -1,0 +1,21 @@
+{
+  "id": "22dc9f93-86a3-46ec-875a-5709b8b823ef",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The pie charts make a comparison of the proportion of five different sources energy generation in France energy generation over a period of ten years (1995-2005).\nOverall, the percentage of coal and gas in generating energy increased over the whole period. It is also clear that, there were a noticeable increase in the proportion of nuclear power and other sources generated energy, but the reverse true for petro.\nIn 1995, coal was the main sources of energy produced in the country stood at 29.80%, while the percentage of energy generated from gas accounted for 29.63% of the total energy, regarding the figure for petro was 29.27%. The figure for nuclear power and other sources were relatively smaller, 6.40% and 4.90% respectively.\nOver the next ten years, the percentage of gas and coal in energy production increased at around 30.31% and 30.93% respectively. Similarly, there were marked decreases in the percentage of petro. Petro made up just lower 19.55% of the total energy in the France, while the figure for nuclear power and other sources increased at approximately 10.10% and 9.10% respectively.",
+  "word_count": 181,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the energy production of France in 1995 and 2005 based on the given pie charts. However, there are some inaccuracies and omissions in the content, such as not mentioning the specific types of energy sources (coal, gas, petro, nuclear, other sources) and not providing the exact percentages from the charts.",
+    "coherence": "The report is generally coherent and cohesive, making it relatively easy to follow. However, there are some issues with paragraphing and the organization of ideas. Additionally, there are some noticeable lapses in cohesion, as the report lacks clear connective devices to link ideas and information.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and some awkward word choices. There is also a lack of precision in describing the data, and the vocabulary used is not always appropriate for the context.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are noticeable errors in grammar, punctuation, and word usage. Additionally, there are issues with verb tense consistency and subject-verb agreement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1025f282-5b62-4251-83a8-d0a79716278d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram demonstrates the process of making carbonated drinks. The process includes 5 stages, which are water cleaning, heating, evaporation, and carbonation, mixing, filtering, filling, and lastly packaging.\nFirstly, in stage 1, raw water is taken into a filter to remove impurities. Then, the water will be softened, and chemicals will be added to the water through a water softener.\nThen, in stage 2, the water will be pumped into electric heaters where it will be heated to remove microorganisms. After the heating phase, the water will go through a cooling pipe into a tank to mix with carbon dioxide, producing carbonated water.\nAfter water is disinfected and mixed with carbon dioxide, in stage 3, carbonated water will be mixed with coloring, syrup, and flavor in a mixing tank.\nThe processed carbonated water is then filtered into bottles and cans in stage 4. Bottles and cans will be packaged and sent to the supermarket.",
+  "word_count": 154,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the process of making carbonated drinks, covering the main stages as requested. The report could be enhanced by including information about evaporation, which is a key stage in the process.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. To improve further, consider using more varied transition signals to enhance coherence.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the process of making carbonated drinks. There is a good mix of technical and general vocabulary. To aim for a higher score, try incorporating more specialized terminology related to the production process.",
+    "grammar": "The report demonstrates a good command of grammar structures with accurate use of tenses and sentence structures. Punctuation is used correctly throughout. To achieve a higher score, try incorporating more complex sentence structures and a wider variety of grammatical forms."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

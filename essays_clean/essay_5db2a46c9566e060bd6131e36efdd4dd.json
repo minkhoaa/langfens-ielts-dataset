@@ -1,0 +1,21 @@
+{
+  "id": "ba954170-794c-4ffd-8ab6-bc3ee0a6bd47",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_2",
+  "topic": "Essay #486 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given data depicts the estimated call rates in Great Britain between 1995 and 2002. The highest rate of communication calls during this seven-year period was attributed to local fixed-line calls, while mobile calls recorded the lowest minutes of usage in the UK.\nOverall,while national and overseas calls, as well as mobile calls, witnessed a gradual increase. More specifically, national and overseas calls rose from approximately 30 billion minutes in 1995 to 45 billion minutes in 2002. Similarly, mobile calls increased from around 5 billion minutes in 1995 to nearly 60 billion minutes by the end of the period in 2002.\nInterestingly, the highest UK call volume for local fixed lines was recorded in 1999, amounting to 90 billion minutes. Although local fixed-line calls maintained the highest usage throughout the time period, they experienced a slight decline to 86 billion minutes in 2002, which equaled the starting rate in 1995 at approximately 73 billion minutes.",
+  "word_count": 155,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the data are well summarized, and relevant comparisons are made. However, there are some minor inaccuracies in the report, such as stating that mobile calls recorded the lowest minutes of usage, which is not accurate according to the description.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing and logical progression of ideas. However, there are a few instances where the flow could be improved for better clarity.",
+    "lexical": "A wide range of vocabulary is used appropriately, and there is evidence of precise word choice. Some minor improvements could be made to enhance the sophistication of the language used.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. There are only minor errors in grammar and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

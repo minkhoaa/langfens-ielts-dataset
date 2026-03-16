@@ -1,0 +1,21 @@
+{
+  "id": "f708fc67-29e6-4c51-b762-5af05ab008ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #632 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents data about the population of New Zealand from 2011 to 2012 by age group.\nOverall, 2012 has a higher population growth of all ages compared to 2011, despite having less population growth of under 15 year olds and 15-39 year olds. The bold difference between 2011 and 2012 is that younger population growth is higher in 2012, while 2011 has higher old people, from the age 40-64 and 65+. Thus, the percentage of change increases in the 40-64 and 65+ age group, with a increase in all ages.\nIn 2011, ages under than 15 witnessed a high population number of 898.160 kids and early teenagers, however the age group decreased in 2012 to 896.364, resulting a -0.2% percentage change. Next, ages 15-39 grew to 1.577.256 individuals, although the year after it the age group experienced a fall down to 1.574.102, hence the percentage change is -0.2%. Furthermore, the 40-64 community was in a fair number in 2011 with 1.331.907 folks, and then it encountered a expansion of 1.339.898 people in 2012, therefore the percentage of change became +0.6%. Finally, elderly people, from the age 65+ rose from the year 2011 to 2012, they were exactly 573.946 and jumped to 596.903, with a +4.0% change. In total, all ages were 4.381.269 in 2011 and increased to 4.410.284, consequently a total percentage change of +0.6%.\nIn conclusion, the age group of under 15 and ages 15-39 had almost identical data, they both increased in 2011 and decreased in 2012, likewise they had to undergo same percentage change. Additionally, ages 40-64 and 65+ experienced a rise from 2011 to 2012.",
+  "word_count": 270,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more concise and focused on the main features. Some details are unnecessary and detract from the overall clarity.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The use of paragraphs could be improved to enhance the clarity of the message.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not always precise or appropriate. There are instances of repetition and unnecessary words.",
+    "grammar": "The report contains numerous grammatical errors that affect the clarity and fluency of the writing. The use of punctuation and sentence structure needs improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

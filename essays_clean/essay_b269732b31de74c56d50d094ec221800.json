@@ -1,0 +1,21 @@
+{
+  "id": "c0adc047-58ed-40e2-8b6e-7d4cbb860432",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided pie charts illustrate the procedure of emery consumption in six major categories which is observed in Australian homes, as well as emissions of greenhouse gases as the consequence of the use of energy.\nOverall, the data highlights that heating stands at the most-consumed place by households, while water heating is notably the most-emitted greenhouse gases.In contrast, cooling and lighting are comparatively observed as the smallest proportions for both consumption and emission.\nIn details, the highest proportion of energy consumption is occurred by typical heating and water heating, with percentages ranging from 42% to 30%, whereas there are only 15% of gases emitted by heating and 32% for water heating, which is still the largest proportion among all gases emissions.Despite this, only 7% energy is utilised for refrigeration and 15% for other possible appliances,however, these two sectors emitted 14% and 28% of greenhouse gases significantly.\nAlternatively, there is only 4% of lighting energy used by Australian households.However, the greenhouse gases emitted by that appliance is two times the amount of its emission(14%). Unlike the other sectors, cooling is only used for 2% as an energy by households and there is just 3% of gases emission by cooling, representing as the lowest proportion among all sectors.",
+  "word_count": 206,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the data presented in the charts regarding energy use in Australian households and the resulting greenhouse gas emissions. However, there are some minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some attempts at less common vocabulary. However, there are instances of repetition and some inaccuracies in word choice that impact the overall lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, and the report demonstrates a good command of grammar overall. However, there are some errors in sentence structure, tense usage, and punctuation that affect the accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

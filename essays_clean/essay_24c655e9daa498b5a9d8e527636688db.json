@@ -1,0 +1,21 @@
+{
+  "id": "3125b48e-306e-41b9-9016-eb51c76c2582",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages required to produce coffee products from coffee beans",
+  "essay_text": "The illustration displays how to produce coffee products from coffee beans.\nOverall, the process consists of 7 stages: Harvesting, drying and processing, packing, roasting, hulling, delivering, and purchasing coffee products. First free takes most of the time, since harvesting occurs only once per annum.\nFirstly, harvesting is a manual process, which is realized by removing the branches from a coffee plant. Moreover, during the second phase, grains are cleaned from dirt, so that they can dry for approximately 2-3 days. Furthermore, dried beans undergo hulling, when a hull is peeled off. Additionally, while passing the fifth phase beans are well-roasted in the oven, more or less for 10-20 minutes. In addition, they are packaged into paper or plastic that can be comfortably delivered to a shop. As a result, after multiple manipulations and detailed work of the factory employees, coffee products could be bought by the consumers and delight them with their remarkable flavor.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the stages involved in coffee production. However, there are some minor inaccuracies in the description of the stages.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

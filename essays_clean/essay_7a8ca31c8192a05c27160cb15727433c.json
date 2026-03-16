@@ -1,0 +1,21 @@
+{
+  "id": "067373e5-6f4b-4a8d-b1fe-a2bb7cadeac6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The graph below demonstrates the cyclic process of electricity generation in hydroelectric power station.\nOverall, there are two main steps consisted of pumping water and generating it to electricity. Moreover, it is clear that the flow of water goes forward and returns constantly.\nAt the beginning, the river flows down to the high level reservoir, which is mostly blocked by huge dam, and there is solely channel on the bottom intake water during the daylight hours. From the intake hole, water continues migrate to the generator located in the power station, where reversible turbines are operated. At this stage, two processes occur at the same time: while water goes to low-level reservoir, the electricity moves from the generator up to power lines and then to national grid.\nThe operation does not stop and on-going at night. The amount of water returns from the low point to the generator section, where it pumps by turbines into high-level reservoir and remain there, because intake section normally closed at night.",
+  "word_count": 167,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the process of electricity generation in a hydroelectric power station. However, there are some inaccuracies and omissions in the description of the process, and the comparison of the day and night operations could be more detailed.",
+    "coherence": "The report is generally coherent and the progression of ideas is mostly clear. However, there are some issues with paragraphing and the organization of information, leading to some lack of clarity and coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and some awkward word choices. The report would benefit from more precise and varied vocabulary.",
+    "grammar": "The report demonstrates an attempt to use a mix of simple and complex sentence structures. However, there are several grammatical errors, especially in articles, prepositions, and verb tenses, which affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

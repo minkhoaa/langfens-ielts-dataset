@@ -1,0 +1,21 @@
+{
+  "id": "e3309363-7ef9-4683-939a-4634e6360744",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10336 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares information about age, average income per person, and population below the poverty line in three states in the USA.\nOverall, it is clear that California recorded by far the highest income figures. By contrast, it is interesting to note that Utah contained the lowest income over the same period shown.\nLooking at the table in more detail, the population aged over 60 takes the lowest percentage in Utah at 8%, and this percentage is followed very closely by the population below the poverty line at 9%. The population aged over 18 is about three times more than the population aged over 60, at 28%.\nOn the other hand, the population aged over 60 is the most popular in Florida, at 23%, and this figure is nearly two times higher than the population below the poverty line and the population aged under 18, at 12% and 16% respectively over the given period. In California, the highest income is for the population aged under 18%. Moreover, the population aged under 18 and the population below the poverty line had similar proportions, at 17% and 16% respectively. The difference between the population below the poverty line and the population aged over 60 is very small, 3%.",
+  "word_count": 206,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by making more specific comparisons between the states.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and focused.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

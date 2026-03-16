@@ -1,0 +1,21 @@
+{
+  "id": "5e9effdb-1645-474a-b17c-4d43868d4322",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The diagram illustrates the steps involved in manufacture of bricks by the building industries, providing the overview of a procedure from digging the land for clay till the packaging and delivery of the formed bricks in a series of 7 steps.\nThe digger machine is used to extract clay of suitable consistency from the excavation site. This raw clay is then sent to the manufacturing unit for further processing. The next step is to transfer the raw clay obtained by the digger onto a metal grid, which further is sent to a roller as small pieces. Clay is mixed with sand and water, and the formed mixture is then passed and with the help of wire cutter. The bricks of required dimensions are formed with this step. The mixture of clay, sand and water can also be transferred into a mould to form another variation of bricks.\nThe Newly cut bricks are then placed in a drying oven for solidification. The drying process is done for 24-48 hours. The solid brick is then placed inside high temperature kilns. These kilns expose the brick to varied temperature ranging from a moderate 200-980 C to a high 870-1300 C. the bricks are then passed in a colling chamber. The colling process can last from 48 and can happen for as long as 72 hours as well.\nAfter adequate cooling of the bricks is achieved, they are sent for packaging. The packaged bricks are further processed for shipping and delivery to the companies.",
+  "word_count": 250,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the brick manufacturing process, covering the main features and steps involved. However, some key details are missing, such as the use of a roller on a metal grid and the firing process in a kiln at different temperatures. Additionally, the report could benefit from more comparisons between the different stages of the process.",
+    "coherence": "The report is generally well-organized with a clear introduction and logical progression of ideas. Paragraphing is effectively used to separate different stages of the manufacturing process. However, there are some minor issues with cohesion, such as the transition between sentences and the flow of information in a few places.",
+    "lexical": "There is a good range of vocabulary used throughout the report, with some technical terms related to brick manufacturing included. However, there are instances of repetition ('clay' is repeated multiple times) and some inaccuracies in word choice ('colling' instead of 'cooling'). More varied and precise vocabulary could enhance the overall lexical resource.",
+    "grammar": "A variety of grammatical structures are used, including complex sentences and passive voice constructions. The report demonstrates a good level of grammatical accuracy overall, with only a few minor errors in punctuation and verb tense consistency. Paying attention to these details could further improve the grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

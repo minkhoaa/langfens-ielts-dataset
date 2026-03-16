@@ -1,0 +1,21 @@
+{
+  "id": "d847cf95-2742-48d7-a95c-acc20b636f4a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10414 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates changes in the proportion of families with cars in a particular city in Europe over three decades from 1971 to 2001.\nOverall, the data reveal a moderate increase in the number of households that own a car and 2 cars or above, on the other hand, a notable decline was seen in the figure for those without cars. It is also clear that households without cars and had just one car consistently had the highest figures throughout the period.\nExceeding 45 % of households did not possess any vehicles in 1971, after which it witnessed a steady decline to over 40% in 1981. Similarly, the figure for those possessing at least one car decreased slightly from 35% to approximately 32% after a decade. On the contrary, ownership of more than two cars was limited to around 15%.\nOn the other hand, the ownership of at least one car peaked at 46% in 1991. However, this percentage experienced a small downturn by 2001, followed by a modest fall from 30% to 26% in the figure for families without cars in the last decade. Conversely, the ownership of two or more cars increased by around 10% over the last 10 years.",
+  "word_count": 203,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by explicitly stating the overall trend in the final paragraph.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a good range of vocabulary, but could be further enhanced by using more precise and sophisticated language.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

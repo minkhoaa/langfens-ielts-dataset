@@ -1,0 +1,21 @@
+{
+  "id": "1ff707dd-e98a-4160-ae53-a440eca1c554",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1726 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the fluctuating recycling rates of paper & cardboard, glass containers, aluminum cans, and plastics over a 28-year period from 1982 to 2010 in an unspecified country.\nOverall, paper & cardboard consistently had the highest recycling rate, with a range from approximately 60% to nearly 80%, followed by glass containers with an increase from just above 40% to 70%. Aluminum cans exhibited a steady rise from 5% to 55%, while plastics had the lowest rate, fluctuating between 0-10%.\nPaper & cardboard and glass containers demonstrated fluctuating recycling rates over the years. Paper & cardboard saw a 5% increase from 1982 to 1986, followed by a dramatic decline, with a subsequent increase from 1990 to 1994. However, the recycling rate experienced a significant fall from 1994 to 2010. In contrast, glass containers showed a decline from 50% to 40%, followed by a consistent increase at a high level through 2010.\nAluminum cans and plastics had different patterns in their recycling rates. Aluminum cans exhibited a substantial increase of 45% from 1986 to 2010. On the other hand, plastic recycling rate grew slowly by 10% over a 10-year period from 1990 to 2010.",
+  "word_count": 194,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and detailed overview of the main features of the graph, including comparisons where relevant. However, there are some minor lapses in accurately reporting specific data points, such as the increase in glass containers from just above 40% to 70% and the steady rise of aluminum cans from 5% to 55%.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs for each material, and a conclusion. The information is presented logically, and there is effective use of cohesive devices. However, there are a few instances of repetition and unnecessary detail.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to describing trends and presenting comparisons. There is also evidence of precise and accurate word choice. However, there are a few instances where more sophisticated vocabulary could be used.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and accuracy. The report also exhibits correct and appropriate use of punctuation and grammar throughout. However, there are a few minor errors in sentence structure and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

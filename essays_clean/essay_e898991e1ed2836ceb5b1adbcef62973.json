@@ -1,0 +1,21 @@
+{
+  "id": "b1098ff9-f82a-4f38-b366-bda6c0b253c3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6475 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided tables illustrate the data about global population and their distribution across seven continents in 1950 and 2000, with a future overcast of the same in 2050.\nOverall, the global population increased in the past and estimated to increase in the future. Asia recorded the highest numbers, however it has been predicted to decrease slightly in 2050. Meanwhile, Oceania with the least numbers estimated to remain the same in the future.\nThe number of human beings increased from 2.5 billions in 1950 to 6 billions in 2000 and is estimated to reach a peak of 9 billions in 2050. Asia recorded the highest population in both 1950 and 2000 with a percentage of 56 and 60 respectively. It is predicted to remain the highest in 2050 compared to other continents. Oceania carried 1 percent of human beings and is expected to remain the same.\nIn the other hand, both Europe and North America decreased in numbers compared to 1950 and are expected to follow the same trend. In contrast, both Latin America and Africa populations increased in 2000 compared to 1950; however, Africa predicted to follow the increasing trend and Latin America expected to remain the same.",
+  "word_count": 198,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the data presented in the tables. It covers the global population trends from 1950 to 2000 and the estimated figures for 2050. However, there are some inaccuracies and omissions in the report, such as not mentioning the distribution percentages for Europe and North America in 2050.",
+    "coherence": "The report is generally well-organized and coherent. There is a logical flow of information, and paragraphs are used effectively to separate different aspects of the data. However, there are some minor issues with cohesion, such as the transition between discussing past and future population trends.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a mix of simple and complex structures. There are some inaccuracies and repetitions in vocabulary use, and a few awkward phrases that slightly affect the overall lexical resource score.",
+    "grammar": "The report shows a variety of sentence structures and tenses, showcasing a decent level of grammatical range. However, there are some errors in subject-verb agreement, verb tense consistency, and preposition usage that impact the accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

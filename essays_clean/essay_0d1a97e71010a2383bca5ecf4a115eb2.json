@@ -1,0 +1,21 @@
+{
+  "id": "463878d6-49b5-4fbb-a210-d3aa7afa9002",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9827 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart gives information about the segment shares to India’s gross domestic product between 1960 and 2000.\nOverall, it is clear from the data that the GDP of agricultural products experienced a downward trend while, the GDP of services and industry had a reverse pattern and witnessed a positive trend during the same time.\nAt the beginning of the period, in 1960, GDP of the agriculture was approximately 60 units and then decreased dramatically to just above sixty units in 1990, and continued to decline when it hit a low point at slightly above 10 units at the end of the period.\nOn the other hand, surprisingly, this pattern is exactly the opposite of the services which accounted for around 10 units in 1960 and then rose significantly to nearly sixty units at the end of the period. In terms of industry, the data indicates that the GDP in 1960, was stood at less than a fifth of the production and gradually went up to around a quarter of the GDP in the year 1980, and remained unchanged during the subsequent three decades.",
+  "word_count": 184,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the bar graph, mentioning the trends observed in the Agriculture, Industry, and Services sectors from 1960 to 2000. However, there are some inaccuracies and omissions in the specific data points mentioned, such as incorrect values and missing details.",
+    "coherence": "The report has some coherence and cohesion issues. While the overall structure is clear with an introduction, body paragraphs, and a conclusion, there are some inconsistencies and inaccuracies in the data presented. Additionally, the transitions between the different sectors could be smoother to enhance the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions present. The report would benefit from more precise and varied word choices to better describe the data accurately.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in sentence construction, verb tense consistency, and subject-verb agreement. Proofreading for grammatical accuracy is recommended."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3e4fb2ce-38ff-4208-8d20-35d66e31db1f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how rain water is collected and then treated to be used as drinking water in an Australian town. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The supplied diagram depicts the process of rainwater collection and purification procedure to make it drinkable, in the town of Australia. Overall, the rainwater harvesting process includes five major steps before the purified water reaches the consumer.\nFirst of all, the rainwater is collected from individual houses, which rains on rooftops of houses, through interconnected drain pipes and is supplied to a water filter. Then, after filtration in a water filter chamber, the filtered water is stored in a large storage tank. Next, after enough water is stored in tank, the stored water is supplied to the water treatment tank. Here, water goes through different chemical treatments to make it drinkable.\nThe further steps include the distribution of treated water to individual houses. This is accomplished by means of interconnected supply pipe systems. In turn, this water is used for various household activities like drinking, washing, cleaning, gardening, and so on. This cycle continuous and is proven to be best method to purify rainwater.",
+  "word_count": 164,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the diagram, outlining the process of rainwater collection and purification. However, there are some minor inaccuracies and omissions in the description of the steps. The comparison of the stages could be more explicit to fully address the task requirements.",
+    "coherence": "The report is generally well-organized and coherent, with a logical progression of ideas. Paragraphing is effectively used to separate different stages of the process. Some minor issues with cohesion could be addressed by improving the transitions between sentences and ideas.",
+    "lexical": "There is a good range of vocabulary used throughout the report, with some specific terminology related to water treatment systems. However, there is room for improvement in terms of more precise and varied vocabulary choices to enhance the overall lexical resource.",
+    "grammar": "A variety of grammatical structures are used, demonstrating a good level of control. Some errors in sentence structure and word choice are present, which slightly affect the overall accuracy. Punctuation and grammar are generally used correctly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

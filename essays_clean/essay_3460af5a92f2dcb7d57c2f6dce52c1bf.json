@@ -1,0 +1,21 @@
+{
+  "id": "d23fa5b1-1286-41b0-afbb-97cc7fe26600",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5031 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided diagrams represent the floor plans of student accommodations at an Australian university.\nOverall, the two rooms differ in terms of pricing, size, features, and capacity. The room for two individuals is larger, more costly, and equipped with more amenities compared to the room for a single occupant.\nThe room intended for double occupancy is priced at $350 per week and spans 6 meters by 4 meters. It includes two beds, desks, televisions, cupboards, a bookshelf, and a dining area. Conversely, the single room, costing $200 weekly and measuring 6 meters by 2.5 meters, consists of a bed, desk, and television but lacks storage space and dining furniture.\nBoth accommodations feature comparable bathroom and kitchen facilities, with the main distinctions lying in the size, amenities, and capacity. The room for two people provides a more spacious and feature-rich living environment at a higher cost, catering to the needs of a larger number of occupants.",
+  "word_count": 155,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed comparison of the two student rooms in terms of pricing, size, features, and capacity, addressing the main aspects of the task. However, there could have been a more direct comparison of specific features mentioned in the description, such as the presence of a microwave, sink, stove, and table with chairs in both rooms.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect sentences and ideas. Some minor improvements could be made in linking back to the key features mentioned in the description for better coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the rooms and their amenities. The report demonstrates a precise and varied choice of words. To enhance lexical resource further, more specific vocabulary related to room features and amenities could have been included.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. The sentences are well-structured, and there are minimal errors in grammar and punctuation. To improve further, more complex sentence structures could be incorporated."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

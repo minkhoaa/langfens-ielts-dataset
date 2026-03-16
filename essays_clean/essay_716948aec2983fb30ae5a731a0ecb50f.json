@@ -1,0 +1,21 @@
+{
+  "id": "22ccfa80-e9ae-43e9-8c9c-c8b09e7992e6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The bar graph illustrates the international pineapple exports by the three highest pineapple-producing countries in the years 2009 and 2019, depicting this information in terms of millions of metric tonnes. The additional pie chart portrays the cost breakdown to the consumer of each pineapple in 2019, showing this information in terms of percentages.\nOverall, country A experienced the biggest increase in pineapple exports, while country B experienced the biggest decrease. On the other hand, The main contributors to the cost of each pineapple in 2019 were distribution and retail, profit, and taxes.\nIn 2009, country B was the leading pineapple producer, producing just over 4 million metric tonnes. On the other hand, country A and country C were relatively similar, producing about 1 million metric tonnes and half a million metric tonnes, respectively. In 2019, country A skyrocketed in pineapple production, surpassing country B by a significant figure, producing just over 10 million metric tonnes. Conversely, country B declined in production to just below 2 million metric tonnes, while country C remained relatively constant.\nThe biggest contributor to the cost of each pineapple in 2019 is distribution and retail, being responsible for 35% of the price. Other major factors include taxes and profit, accounting for 16% and 18%, respectively. Import licences and international transport costs followed closely behind at 10% and 12% each, while producer and export costs were inconsequential.",
+  "word_count": 230,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the charts. It accurately identifies the main features and makes relevant comparisons. However, there are some minor inaccuracies in the data, such as the production figures for country B in 2009 and 2019. The report could also be improved by providing more specific details about the cost breakdown, such as the percentage of the cost that each factor represents.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the paragraphs are well-structured. The use of cohesive devices is effective, and the report flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, and the language is accurate and appropriate. There is some repetition of vocabulary, but this does not detract from the overall quality of the report.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, and the grammar is accurate throughout. The punctuation is also accurate and appropriate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

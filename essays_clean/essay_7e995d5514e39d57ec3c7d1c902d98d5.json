@@ -1,0 +1,21 @@
+{
+  "id": "c8ef5163-a472-41f5-9a1b-b8711e2ba2ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5674 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram shows the number of shop closures and openings of new ones from 2011 to 2018.\nOverall, it can be seen that the number of stores which were opened and closed showed the visible fluctuation in the first half of the period, before it declined in the end.\nIn the first half of the span, despite falling by about 4,500 ,from just above 8,000 to just below 4,000 in 2012, the openings of stores in one country thrived a moderate rise to just above 6,000 in 2014.Whereas the number of shop closures fluctuated briefly between the years 2011-2014 ,declined sharply to over 500 in 2015.\nThe rate of shop openings remained stable at about 4,000 from 2015 to 2017, after it dropped by about 2,000 between 2014 and 2015. The number of shops that closed showed a significant soar by about 4,200 from just under 700 to just above 5,000 before it leveled off from 2016 to 2018. Having remained steady by 4,000 from 2015 to 2017. There was a gradual fall to about 3,000 in the closures of stores.",
+  "word_count": 181,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, but there are some inaccuracies and omissions in the content. The overview provided in the introduction is not entirely accurate, and some specific data from the graph is misinterpreted or missing.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and a few awkward expressions that affect the overall flow. Additionally, the overview in the introduction is not a clear summary of the main trends shown in the graph.",
+    "lexical": "There is a good range of vocabulary used, but there are instances of awkward or inaccurate word choices, and some sentences are not as precise as they could be. More sophisticated and natural language could be employed to improve the lexical resource.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are several grammatical errors and inaccuracies throughout. Punctuation and sentence structures could be improved for better accuracy and coherence."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

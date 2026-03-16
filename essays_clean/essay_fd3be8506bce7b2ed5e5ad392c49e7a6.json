@@ -1,0 +1,21 @@
+{
+  "id": "f28f94e4-8528-4079-ae60-17e74e89f440",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagram illustrates the process of generating electricity using wave energy. The system consists of a chamber, a turbine, and an electricity generator, positioned along a cliff or sea wall to harness wave movement.\nOverall, the process relies on the natural motion of waves to create airflow that drives a turbine, which in turn generates electricity. The system ensures continuous energy production by utilizing both incoming and outgoing waves.\nIn the first stage (Diagram A), an approaching wave enters the chamber, compressing the air inside. This air is then forced upward through a column, causing the turbine to spin and generate electricity. The air then exits through an opening at the top of the column.\nIn the second stage (Diagram B), as the wave recedes, it creates a vacuum effect that draws air back into the chamber from above. This reverse airflow once again passes through the column, spinning the turbine in the same direction due to its specialized design. As a result, electricity continues to be generated even during the outgoing wave phase.",
+  "word_count": 174,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All elements are covered, and the description is accurate and detailed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

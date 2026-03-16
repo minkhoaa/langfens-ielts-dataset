@@ -1,0 +1,21 @@
+{
+  "id": "2975fa40-d82b-4e32-80ab-75a4697dbd24",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #72 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents data regarding internet usage across six distinct categories segmented by age group, ranging from teenagers to individuals aged 70 and above.\nNotably, email usage remains consistently high across all age brackets, while other internet activities display significant variation in frequency among different age groups.\nIn the domain of email usage, the percentages reflect a steady trend, beginning at 90% among teenagers and peaking at 95% for individuals aged 50 and 60, with marginal fluctuations across other age brackets. Conversely, online gaming demonstrates a pronounced decline with increasing age, starting at a remarkable 80% for teenagers and diminishing to just 29% for those aged 70 and older. A similar downward trajectory is evident in the category of downloading music and videos, where the percentage decreases from 52% in the teenage group to a mere 6% among individuals aged 70+.\nIn contrast, travel reservations exhibit an initial increase, peaking at 74% for individuals in their 30s, after which there is a slight decline to 60% in the 50s age group, before slightly rebounding in the 70s. Interestingly, online purchasing habits reveal a mid-life peak with 69% in the 30s group, tapering to 40% for those aged 70 and above. Lastly, the activity of searching for people remains relatively low across all demographics, with percentages ranging from 3% in teenagers to 33% among those in their 30s, showcasing only minor variations as age increases.",
+  "word_count": 234,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main features and comparisons across age groups. All key trends are accurately described.",
+    "coherence": "The report flows smoothly and logically. Paragraphing is well-managed, and the connections between ideas are clear and effective.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is natural and precise.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

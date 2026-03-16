@@ -1,0 +1,21 @@
+{
+  "id": "d5717917-82c3-45ae-905d-17875e289260",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8510 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates the cost of bananas in four different countries throughout a 10-year period starting from 1994.\nOverall, it can be seen that the banana cost in all four countries underwent a wild fluctuation. In addition, Japan and the USA are two countries where bananas are the most and least expensive, respectively.\nRegarding Japan, the cost of bananas per kilogram started at 1,7 dollars. This number grew rapidly and hit the highest point at 2,8 dollars in 1995. By 1997, the price of a kilogram of banana had dropped to under 2 dollars. The figure continued to fall drastically until 2001 when it hit the bottom after which a slight rise was seen in a short period of time. This was followed by a considerable increase which led to the cost of bananas per kilogram being recorded at approximately 2,5 dollars in the final year. On the other hand, the USA appeared to rank last throughout the given period, with the cost of bananas remaining relatively unchanged at over 1 dollar, except for the year of 1994 when banana was initially priced at around 0,7 dollars.\nTurning to France, in the first 7 years, a plateau was witnessed in the figure for this country at roughly 1,7 dollars. Subsequently, the price fluctuated dramatically with the highest and lowest points being in 2001 and 2003, respectively. Meanwhile, Germany almost exactly mirrored the fluctuating trend in France, hovering at around 1,4 dollars from 1994 to 2000 and falling gradually to 1,2 dollars eventually.",
+  "word_count": 254,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the information presented in the graph, covering the price fluctuations of bananas in the four countries over the specified period. However, there are some inaccuracies in the data mentioned, such as the starting prices of bananas in Japan and the USA, and the years when certain peaks occurred.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. However, there are some issues with coherence and cohesion, such as the lack of clear transitions between some sentences and paragraphs, which slightly hinders the flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some attempts at less common vocabulary. However, there are instances of inaccuracies and awkward word choices that affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are some grammatical errors and awkward phrasings that impact the clarity and accuracy of the report. More attention to grammatical accuracy is needed to improve the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

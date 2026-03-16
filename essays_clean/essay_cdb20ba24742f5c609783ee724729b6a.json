@@ -1,0 +1,21 @@
+{
+  "id": "06768a34-0046-4bd4-8b34-222793fb16c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The chart represents the percentages of three particular food elements which are sodium, saturated fat and sugar, consumed by the people in USA. Overall, it shows that sodium is mostly consumed by the consumers at dinner time and sugar comes next with the snacks.\nPeople digest most food at dinner, as a result all three types of nutrients are consumed at night time with sodium at 43%, fat at 16% and 23% sugar. Everyone in the USA seems to eat less in breakfast therefore, they get fewer nutrients only 14% sodium, 16% fat and sugar.\nThe data shows that, at lunch most of the people follow a balanced diet where all the three nutirents get consumed with closer percentages which are 29%, 26% and 19% for sodium, fat and sugar in order. Sugar is mostly taken at snack breaks and consumed by most people in the USA roughly 42% in general.",
+  "word_count": 151,
+  "band_overall": 6.0,
+  "band_task_response": 5.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the charts, but there are some inaccuracies and omissions. The report should have covered all the meals mentioned in the description, but it only discusses breakfast, lunch, dinner, and snacks. Additionally, the report incorrectly states that 'everyone in the USA seems to eat less in breakfast,' which is not supported by the data.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized and linked using appropriate cohesive devices. However, there are some minor issues with paragraphing and a few instances of unclear reference, which slightly affect the overall coherence and cohesion.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, there is a lack of precise vocabulary related to nutrients and their consumption, which affects the overall lexical resource.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are some errors in sentence construction, verb tense, and subject-verb agreement. Punctuation and grammatical structures are generally used adequately, but there are noticeable inaccuracies throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

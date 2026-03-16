@@ -1,0 +1,21 @@
+{
+  "id": "8afa42c2-f7f2-48bc-9bbc-bd806d5075b2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4869 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This line graph illustrates the consumption of fast food by Australian teenagers between 1975 and 2000, highlighting three specific types: pizza, fish and chips, and hamburgers. The units are measured in the number of times eaten per year.\nOverall, it is clear that the consumption of fish and chips declined significantly over the years. In contrast, the consumption of pizza and hamburgers increased rapidly, with one of them becoming the leading type in the second half of the period.\nThe consumption of fish and chips started at a peak of 100 times per year, then decreased until 1980. Between 1980 and 1985, it experienced a slight increase, almost reaching its peak again. However, the consumption of fish and chips continued to fall rapidly, as shown in the figure, until 2000.\nOn the other hand, in 1975, the yearly consumption of pizza and hamburgers was at its lowest, with only 5 and 10 times per year, respectively. Both of them experienced a rapid surge after that, eventually stabilizing at 100 and 83 times per year by the end of the period",
+  "word_count": 180,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the graph, making relevant comparisons and highlighting the changes in consumption patterns. However, there are some minor inaccuracies, such as the statement that the consumption of fish and chips declined significantly over the years, which is not entirely accurate.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report uses a range of vocabulary, including some precise and sophisticated words (e.g., 'significant', 'rapidly', 'stabilizing'). However, there is some repetition of vocabulary, and more nuanced language could be used to describe the trends and patterns in the graph.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as the use of 'between 1980 and 1985' instead of 'from 1980 to 1985', and some sentences could be more concise and clear."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

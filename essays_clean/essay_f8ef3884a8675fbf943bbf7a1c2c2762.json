@@ -1,0 +1,21 @@
+{
+  "id": "f3e04ebb-162a-4df5-8aa3-b0bd216be0d8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9667 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides details about the subterranean rail system in six cities, namely London, Paris, Tokyo, Washington DC, Kyoto and Los Angeles.\nOverall, Tokyo has the highest number of passengers per year, reaching 1920 million. Paris follows closely with 1191 million passengers. The city placed at the third is London, containing 775 million users annually. On the contrary, Kyoto exhibited the lowest number of users with only 45 million, which is nearly 43 times fewer than that of Tokyo. Los Angeles performed slightly better with 50 million. Washington DC held 144 million.\nBeing the oldest underground railway system opened in 1863, London has the longest route among all cities, culminating at 394 kilometers. This is almost 2 times longer than Paris and Tokyo, which ranked the second and third, respectively. On the other hand, Los Angeles, though being the newest rail system, has a longer route and more passengers than that of Kyoto.\nGenerally speaking, it could be concluded that the more historic the railway system is, the longer routes and the more passengers it has.",
+  "word_count": 176,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and comparisons. There are some minor inaccuracies in the data, but the overall understanding is accurate.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. There is some repetition of words, but this does not detract from the overall clarity of the report.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "There are a few minor grammatical errors, but these do not significantly affect the overall understanding of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

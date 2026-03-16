@@ -1,0 +1,21 @@
+{
+  "id": "3a8a93a0-9b24-48a7-acfa-ddf95d09ce16",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2126 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table illustrates, the difference in number of people who went to visit different parts of the world in the years 1990, 1995, 2000 and 2005. In an overview, the table shows an increase of approximately 293 million people going on international visits.\nIn 1990, the total number of people visited foreign countries was 448.9 million. Afterwards we can see an increase in the number of tourists reaching more than 600 million in the following years. We can see an increase of 10 million people visiting Africa in 2005, than in the year 1990.\nFrom the table, we can understand that , Europe had the highest number of international tourists from 1990 to 2005. The number of tourists visiting America dropped by 5 million in 2005 from the number in the year 2000. Whereas, the Middle East had the lowest number of travelers. The number of people visiting America and, Asia and the pacific only differs in small amount compared to the others.",
+  "word_count": 164,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the table, but some comparisons are not accurate (e.g. the number of tourists visiting America did not drop by 5 million in 2005).",
+    "coherence": "The report is easy to follow, but some sentences are not well-connected, and the use of transitional phrases is limited.",
+    "lexical": "The vocabulary is sufficient, but not precise (e.g. 'difference in number of people' instead of 'increase/decrease in the number of people'). There is room for more sophisticated vocabulary.",
+    "grammar": "The grammar is mostly accurate, but there are some minor errors (e.g. 'the number of tourists visiting America and, Asia and the pacific'). Sentence structures are simple and could be more varied."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

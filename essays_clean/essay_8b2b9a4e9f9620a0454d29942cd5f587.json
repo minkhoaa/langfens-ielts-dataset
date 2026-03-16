@@ -1,0 +1,21 @@
+{
+  "id": "53e54ffa-8fe1-47b8-afbe-3d751245cf1d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10786 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of shares in five different Brazilian industries in 2009 and 2019, as well as the projection for 2029. The measurements were indicated by percentages. Overall, it is evident from the chart that each industry experienced corresponding rises, falls, and stagnancy over the period.\nIn detail, the proportion of the Finance sector far exceeded those of the other four sectors, rising considerably from just 31% in 2009 to 37% in 2019, finishing at the projection of 42% in 2029, accounting for the highest proportion at all times. In contrast, the proportion of the Manufacturing sector experienced a sharp drop, with 21% in 2009 falling to 17% in 2019, before plunging to only 5% in 2029, accounting for the lowest projection among the other four industries.\nThe pattern for the Food Processing and Oil, Coal, and Gas sectors followed a similar trend. The proportion of Food Processing sector grew from 10% in 2009 to 21% in 2019, whereas the proportion of Oil, Coal, and Gas climbed from 26% in 2009 to 31% in 2019. However, the projections for both sectors accounted for 11% and 26% respectively. As for the Tourism sector, after the proportion declined from 26% in 2009 to 21% in 2019, the predicted figure remained the same in 2029.\nIt can be understood that the Finance sector was the only sector that experienced significant growth over the time frame, whereas the other sectors’ figures went down or remained stagnant after 2019.",
+  "word_count": 247,
+  "band_overall": 7.5,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the figures. The report also misses some key details about the industries' performance.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

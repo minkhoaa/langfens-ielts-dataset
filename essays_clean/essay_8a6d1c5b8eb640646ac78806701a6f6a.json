@@ -1,0 +1,21 @@
+{
+  "id": "84e79545-58c3-46a7-9cae-ccd461ab3246",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6046 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table presents data regarding the temperature and hours of daylight in two capitals during the final weekend of December 2018. Overall, the data highlights significant temperature disparities between London and Sydney, with London experiencing comparatively cooler temperatures while Sydney records notably warmer conditions.\nIn London, the temperature begins the weekend at a modest 4°C on Friday, with a maximum of 9°C. There is a gradual increase in temperature over the weekend, reaching a peak of 10°C on Sunday. Conversely, Sydney starts with a warmer 26°C on Friday, rising to 28°C on Saturday, and peaking at 31°C on Sunday. The minimum temperature in Sydney hovers around 17°C throughout the weekend.\nNotably, the hours of daylight also differ between the two cities. In London, the sunrise occurs around 08:05 A.M., while in Sydney, it is notably earlier at 05:03 A.M. Additionally, sunset in Sydney is around 20:06 P.M.\nIn summary, the data reveals stark temperature discrepancies between London and Sydney during the final weekend of December 2018, alongside variations in the timing of sunrise and sunset.",
+  "word_count": 176,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the main features of the tables, highlighting temperature disparities, and comparing the hours of daylight in London and Sydney. The content is mostly relevant, but could have included more specific data points from the tables.",
+    "coherence": "The report is coherent and cohesive, with a clear structure that allows for easy understanding. The information is well-organized into paragraphs, and there is a logical flow of ideas. Some minor improvements could be made in transitioning between sentences for even smoother cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a precise choice of words. The language is mostly accurate and appropriate for the task, with some room for more varied and sophisticated vocabulary.",
+    "grammar": "A wide range of grammatical structures is effectively used in the report, showcasing flexibility and control. The punctuation and grammar are mostly accurate, with only a few minor errors present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

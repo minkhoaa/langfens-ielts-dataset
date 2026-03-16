@@ -1,0 +1,21 @@
+{
+  "id": "e72d27e3-a506-4fa9-89d2-9150ea3b0870",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Men and women are different in terms of their characteristics and abilities. For this reason, some jobs are better done by men and others by women. Do you agree or disagree?",
+  "essay_text": "Male and female genders are not similar in vast range of opportunities and skills. Because of this men do one kind of works better than women and vise versa.\r\n\r\nOverall, men and women have different biological atributes that influence their beings.\r\n\r\nFirst of all, in my opinion men can manage jobs linked with phisical attributes better than weman because of of their being. For example, it would be more difficult to work in mining, construction, sailing, cargo, ect. for women than men. \r\n\r\nSecondly, women better achieve that professions where they work with children. For instance, kindergarten, nursery, hospital, etc. \r\n\r\nThirdly, .",
+  "word_count": 101,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks \"Do you agree or disagree?\"\n        *   The writer gives a position (implicitly agreeing) but it's extremely underdeveloped.\n        *   The essay is incomplete and far too short. The arguments are generalizations (mining for men, kids for women) without depth.\n        *   *Score:* Because of the length and incompleteness, this is a major failure. Usually, underlength essays are penalized heavily. If it's significantly under length, the score is capped. This is roughly 1/3 of the required length.\n        *   *Estimate:* <4.5. Let's go with 3.5 or 4.0. Given it's incomplete, it's hard to assess the full argument. I'll stick to a strict interpretation: \"Does not address the task adequately.\" Score: **3.5**.",
+    "lexical": "*   Vocabulary is very basic and repetitive (\"men\", \"women\", \"works\", \"jobs\").\n        *   Spelling errors: \"atributes\", \"phisical\", \"weman\", \"ect\" (should be etc.), \"vise\" (vice).\n        *   Phrasing is awkward (\"influence their beings\", \"manage jobs linked with\").\n        *   *Estimate:* **4.5**. It conveys some meaning but is limited and error-prone."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay on the topic: \"Men and women are different in terms of their characteristics and abilities. For this reason, some jobs are better done by men and others by women. Do you agree or disagree?\"\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if",
+  "_original_topic": "Men and women are different in terms of their characteristics and abilities. For this reason, some jobs are better done by men and others by women. Do you agree or disagree?\n\nMale and female genders are not similar in vast range of opportunities and skills. Because of this men do one kind of works better than women and vise versa.\r\n\r\nOverall, men and women have different biological atributes that influence their beings.\r\n\r\nFirst of all, in my opinion men can manage jobs linked with phisical attributes better than weman because of of their being. For example, it would be more difficult to work in mining, construction, sailing, cargo, ect. for women than men. \r\n\r\nSecondly, women better achieve that professions where they work with children. For instance, kindergarten, nursery, hospital, etc. \r\n\r\nThirdly, ."
+}

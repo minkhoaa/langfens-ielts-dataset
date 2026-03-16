@@ -1,0 +1,21 @@
+{
+  "id": "a66db85c-2c2a-4ebd-af80-defad14a66ab",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture demonstrates the procedure of how fresh fish are smoked in the factory step by step.\nGenerally , the process encompasses 13 steps which starts by harvesting the fish and end with giving out to fish shop to sell.\nAs it is shown, in the first step fish that has been caught using special tools like fishing net by fishermen ,and then they are filled into the boat. In the third stage ,the caught fish are delivered to ports and unloaded there for further processing.\nNow the fish that were frozen in the previous step aught to be put in fresh water to thaw. In the seventh step, the cut open fish are prepared to be placed in a mixture of salt water with a yellow color to clean the unnecessary parts like fish scales .Next , the fish are being smoked with specific apparatus.\nThe final phase ,the packed fish should refreeze at a temperature of 0 degrees in cold store.After all, the products are transported by lorry and distributed to fish shops for sale.",
+  "word_count": 177,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of making smoked fish, but it lacks specific details and comparisons as requested in the task. Some inaccuracies are present, such as mentioning 13 steps instead of the actual stages described in the image.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear progression of ideas. However, there are some issues with paragraphing and the flow of information could be improved for better organization.",
+    "lexical": "The report demonstrates a satisfactory range of vocabulary, but there is room for improvement in terms of accuracy and appropriateness of word choices. Some repetitive language and inaccuracies are noted.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are noticeable grammatical errors and issues with verb tense consistency that affect the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

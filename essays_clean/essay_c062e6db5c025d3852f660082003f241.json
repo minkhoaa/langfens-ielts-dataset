@@ -1,0 +1,21 @@
+{
+  "id": "e44589fc-fad3-4396-aad0-f6feb4672770",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4632 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average monthly contract costs for four mobile phone brands—Domo, Lex, Sim TX, and Alpha—between January and September 2002 in a European country.\nOverall, the graph reveals significant variations in contract prices for the different brands, with Domo experiencing the most considerable increase, while Sim TX exhibited a notable decline.\nIn detail, Domo’s average cost commenced at €10 in January and demonstrated a consistent upward trajectory, reaching a peak of €25 by September. Similarly, Lex began at €5, underwent fluctuations, and peaked at €15 in July, ultimately rising to €18 by the close of September. Alpha’s pricing pattern reflected relative stability, starting at €5 and ascending gradually to €10 by the end of the period. Conversely, Sim TX, which started at €20, experienced a dramatic downturn, plummeting to €10 by July, followed by a modest resurgence to €15 in September.\nTo further elucidate, Domo’s rise was steady, with prices increasing from approximately €15 in January to nearly €20 by March, before maintaining this level until September. In contrast, Lex’s initial increase engendered a plateau around €15 until August, after which its value resumed upward growth. Despite the fluctuation, Alpha’s price remained stable for the first six months, culminating in a significant rise of €20 in September. Conversely, Sim TX’s trajectory was markedly unfavorable, reflecting a decline that persisted from Mt€15 in January down to around €7 by the conclusion of the observed period.",
+  "word_count": 237,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and addresses all parts of the task. Minor inaccuracies in the description of some trends do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth and natural.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor repetitions could be avoided for a higher score.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with precision and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

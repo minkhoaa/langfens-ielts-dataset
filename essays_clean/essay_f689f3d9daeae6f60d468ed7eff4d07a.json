@@ -1,0 +1,21 @@
+{
+  "id": "4edbb54c-89ff-476c-b68a-251d3fa8084e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The pictures show the process of making tomato ketchup.\nOverall, the process entails 15 steps, which can be grouped into three main stages: harvesting tomatoes, preparing tomato ketchup through crushing and boiling, and distribution for consumer consumption.\nDuring the first stage, once matured, tomatoes are hand-picked and put in baskets. Before being transported to the factory by truck, they are sorted into good and bad.\nFollowing this, the stalks, seeds, and skins of the tomatoes are removed and put into a container where they are crushed by pressure. Meanwhile, sugar, vinegar, and salt are added to crushed tomatoes before the boiling step, after which the liquid is left for two hours.\nIn the last stage, once the ketchup has been poured into bottles and labeled, it then undergoes a quality control process. After being packed into boxes, it is then delivered to supermarkets. Customers then purchase it and consume it with hamburgers and fries.",
+  "word_count": 154,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the provided diagram. All the main stages and key features of the tomato ketchup production process are accurately described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information from harvesting to consumption is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally. The choice of words enhances the clarity and precision of the description.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used accurately and appropriately, demonstrating excellent control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

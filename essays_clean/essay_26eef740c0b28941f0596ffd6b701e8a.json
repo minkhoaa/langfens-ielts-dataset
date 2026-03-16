@@ -1,0 +1,21 @@
+{
+  "id": "763b44da-013c-4846-bafe-b61710a27a13",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The given bar and line chart give information about how average temperatures are changed and the sales of bathing suit in New York from january to june of 2012.\nIn general, it can be seen that the average temperatures of New York city has a tendency of becoming hotter following the months, while the bathing suit sales witnesses a doubled rise in the first four months before reducing rocketly in the next two years.\nRegarding the distribution of average temperatures in New York in 2012, commencing at around 30 Fahrenheit in Junuary and February, gradually went up to 60 Fahrenheit in May and peaking at approximately 65 Fahrenheit in June.\nTurning to the sale of bathing clothes, the first monthly income was just 10 000 000 dollars , continually rose up and culminated with nearly 30 000 000 dollars in the next three months. Those figure a month later, unfortunately, experienced an outstanding reduction from 30 000 000 to below 10 000 000 dollars. Finally reached the bottom with the revenue of only 1 000 000 dollars .",
+  "word_count": 178,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it misses some key details and makes some inaccuracies. The report should focus on the main features and make comparisons where relevant.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The report could be more cohesive with better use of linking words and phrases.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The report could benefit from more precise and sophisticated vocabulary.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report could benefit from more accurate and varied grammatical structures."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

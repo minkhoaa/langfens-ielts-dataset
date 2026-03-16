@@ -1,0 +1,21 @@
+{
+  "id": "3751890a-c42a-474b-af43-64435781b8d1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates how an Australian town processes rainwater to use as drinking water.\nOverall, rainwater is collected from houses and then passes through a filter into storage where it is then treated with chemicals to make it fit for human consumption.\nInitially, the rain which falls on the rooftop is collected by the gutter and then runs down the pipe at the side of the house into the drain at the bottom. Each house collects rainwater in this way and the rainwater is then passed along underground drains to the water filter.\nThe rainwater passes through the water filter to remove any impurities. Once it has been filtered, it continues along the pipes to a storage tank.\nFrom this point, the water goes from storage to the water treatment. At this stage of the process, the water is treated with chemicals in order to make it fit for consumption. When the water is ready for drinking, it travels along pipes that lead back into the houses in the town where people can use the water for daily consumption.",
+  "word_count": 179,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the rainwater collection system. There is a minor omission in the description of the drain outlet, but overall, the report demonstrates a good understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly from one sentence to the next.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, to describe the process. The language is accurate and appropriate for the task.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy. The sentences are well-constructed and varied, and there are no significant errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

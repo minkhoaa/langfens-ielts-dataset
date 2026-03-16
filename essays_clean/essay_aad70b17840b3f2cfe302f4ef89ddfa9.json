@@ -1,0 +1,21 @@
+{
+  "id": "49147abd-5b3b-48a8-bcd3-95e53d894d3b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram illustrates the life and reproduction of the monarch butterfly. The process is a cycle with four main stages from egg to adult.\nThe first stage begins when monarch butterflies lay their eggs on milkweed plants. After two weeks, the larva hatches and grows into a caterpillar, eating the milkweed as it is developed. When the caterpillar reaches full size, it hangs down from the plant and attaches itself to it. It covers its body in a temporary cover called a chrysalis. This holds the larva during its 10-day transformation into a butterfly.\nThis pupal stage comes to an end when the fully-grown adult butterfly leaves the chrysalis. After emerges, it is capable of flying and therefore migrates south. It remains there for a six-month period and then returns north and finds a partner to matt with. Having found a partner, the two butterflies reproduce and look for a suitible milkweed plant to lay its eggs beginning the whole process once more.\nOverall, the butterfly goes through dramatic changes during the four stages of its life cycle.",
+  "word_count": 178,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the life cycle, but misses some details from the diagram.",
+    "coherence": "The report is well-organized and easy to follow, but there are a few minor issues with sentence flow.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances of less precise word choice.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

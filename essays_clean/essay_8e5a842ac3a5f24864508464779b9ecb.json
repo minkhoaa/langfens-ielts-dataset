@@ -1,0 +1,21 @@
+{
+  "id": "7bc9ba85-025c-46a2-b24d-816f46542d64",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the process showing how olive oil is made. Overall, this process has multiple stages, beginning with collecting the oil and culminating in the transportation of final products to the store.\nFirstly, ripped olives are harvested by farmers using rake. These fruits will be stored in a vat for 2 to 3 days before being transported to a chain of specific systems. At this machine, olives are rinsed under cold water, then smashed into small pieces by hammers before being divided into 2 different products.\nA part of the olive results from the crushing machine become olive stones contained in containers, meanwhile, another one called olive paste flows in a tube to a pressing and filtering system. After being pressed hydraulically then filtered to be oil, this mixture will be combined with water in a centrifuge before being extracted into bottles and transported to shops as completed olive oil.",
+  "word_count": 152,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and comparisons. For example, it doesn't mention the purpose of storing the olives for 2-3 days. Also, the report could have compared the different stages of the process, such as the difference between crushing and pressing.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some sentences could be more concise and flow better. For example, the sentence about the olive paste flowing in a tube could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise. For example, 'ripped olives' could be replaced with 'ripe olives' for greater accuracy. The report also uses some slightly informal language, such as 'smashed into small pieces' which could be replaced with a more formal term.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency. The use of articles and tenses could be improved."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

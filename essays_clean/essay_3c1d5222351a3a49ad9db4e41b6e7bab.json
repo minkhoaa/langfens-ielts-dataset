@@ -1,0 +1,21 @@
+{
+  "id": "4c3c9bcd-e72b-47f4-835b-73892a35f166",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #540 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following bar chart illustrates the tendency of British male and female students to pursue part-time or full-time graduate studies in three separate academic years (1970-71, 1980-81, and 1990-91).\nOverall, it is evident that the desire to attend part-time programs was significantly higher than full-time education among both genders, and the number of female students reached a peak in part-time studies in 1990-91. Also, unlike men, more women chose to study part-time over the three decades.\nIn the case of females, in 1970-71, almost 700,000 women enrolled in part-time courses, which witnessed a slight growth and reached about 800,000 people in 1980-81, and then dramatically increased to the figure of 1,100,000 in 1990-91. Similarly, for full-time education, the number of female attendees rose over time, starting from roughly 50,000 to approximately 200,000, and then to just above 200,000 in 1970-71, 1980-81, and 1990-91, respectively.\nMeanwhile, although men, similar to their counterparts, applied for part-time programs considerably more than full-time courses, their numbers fluctuated over the shown period. At first, they declined from 1 million students in 1970-71 to around 850,000 in 1980-81, and then rose to nearly 900,000 in 1990-91. Furthermore, the number of male full-time study attendees gradually went up from almost 100,000 to somewhere above 200,000.",
+  "word_count": 208,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the chart, highlighting the trends in male and female participation in full-time and part-time education over the three periods. The comparisons made are relevant and contribute to the overall understanding of the data. However, there are some inaccuracies in the specific numbers mentioned.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas within and between sentences. The progression of ideas is easy to follow, although there are a few instances where the information could be more tightly linked.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of academic language. The student effectively conveys meaning and shows precision in word choice. Some minor errors and awkward phrasings are present.",
+    "grammar": "A variety of grammatical structures are employed with accuracy, showcasing a wide range of sentence types. The student demonstrates control over grammar and punctuation, although a few errors are noticeable. Overall, the language used is clear and mostly error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

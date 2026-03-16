@@ -1,0 +1,21 @@
+{
+  "id": "6665a241-8ee3-41e6-9a09-4441638ef0aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5559 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph depicts the changes in the distribution of Australian exports to Japan,US, China, and India over a period of 22 years from 1990 to 2012.\nOverall, there was a gradual decline in the proportion of both Japan and the US, while China and India displayed patterns of increasing. Notably, Japan had the highest share in the first year, but China overtook it towards the end of the period.\nIn 1990, Japan recorded the highest percentage, accounting for approximately 14%, whereas the US ranked second, with merely 11%. After that, Japan and the US displayed a similar tendency, decreasing to below 20% and 7% in 1995, respectively. However, there was a difference between them in the rest of the period. Japan’s percentage saw a modest decline from 1995 to 2002, and then it recovered to 20% in 2004, before again dropping to 18%. Although the figure for the US witnessed the opposite pattern, reaching a peak at 11%. It then underwent a decrease, falling to 6% in 2012.\nConversely, the figure for both China and India exhibited the same trend of growing from 1990 to 2008. The figure for China and India modestly grew, climbing from merely 3% and 2% to 14% and 8% in 2008. However, the proportion for India then underwent a decline, dropping to 5%. China, however, still maintained its pattern, substantially growing to 28% at the end of the period.",
+  "word_count": 235,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data. There are some minor inaccuracies in the data, but these do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The vocabulary is used accurately and appropriately.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

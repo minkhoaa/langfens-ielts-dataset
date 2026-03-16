@@ -1,0 +1,21 @@
+{
+  "id": "58ad8f31-5d71-4f6c-a357-76785bb95150",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The figure below represents the process involve in the extraction of sugar from sugarcane.\nOverall, there are seven steps involved in the making of sugar from sugarcane. The process begins with the initial stage which involves growing of sugarcane for about 12 to 18 months to the final stage which is drying and cooling of the sugar.\nTo begin with, the sugarcane is grown for a maximum of 12 to 18 months. It is then harvested either by a machine or by the farmers themselves. Afterwards it is sent to the squeezing machine for compression to be done on it in order to extract juice from it.\nAfter that, the purifing sugarcane juice is then put into a limestone filter to sieve it in order to eliminate impurities. It is then introduced to heat for adequate evaporation to remove excess water which make the juice turn into syrup. The syrup is then centrifuged to separate sugar crystals from the mixture. The final stage is then introduced to cool and dry environment to attain the end product sugar.",
+  "word_count": 177,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the manufacturing process of sugar from sugar cane, but it inaccurately states there are seven steps instead of six. The key stages are mentioned, but some details are missing, such as the use of machinery and specific processes like crushing and evaporation. More comparisons between the steps could enhance the response.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear introduction and conclusion. However, there are some issues with paragraphing, as some information could be better organized within distinct stages of the process. Transition words could also be used more effectively to improve the overall flow.",
+    "lexical": "There is a reasonable range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the sugar manufacturing process could be utilized. Additionally, there are some grammatical errors that affect the overall lexical resource score.",
+    "grammar": "While a mix of simple and complex structures is attempted, there are several grammatical errors throughout the report. Issues with verb tense consistency, article usage, and sentence structure impact the clarity of the response. More attention to grammatical accuracy is needed to improve the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

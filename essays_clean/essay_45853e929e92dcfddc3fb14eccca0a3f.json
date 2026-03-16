@@ -1,0 +1,21 @@
+{
+  "id": "87dec5f3-fd8a-4dc1-bf92-2d9f924f7e53",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the generation of electricity by geothermal energy in geothermal power plant.\nOverall, it takes five steps to produce energy, and the process happens both under and on the surface.\nFirstly, cold water which contained over the land is pumped 4.5 kilometer down, and then, there the water injectioned well into special zone. Next, underneath the surface, it enters the geothermal zone where hot rocks are exists and the Celsius of the water increases in this space.\nIn the other step, hot water which productioned well pumped up above the surface again. There, the hot water enters into a condenser, therefore it changes it form and turns into steam. Then, the steam go through the turbine which is powered by steam, and after rolling into turbine, it passes into generator. In the final step, the generator powered by turbine generates electricity, and ready to be used for several purposes.",
+  "word_count": 151,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of generating electricity using geothermal energy. However, there are some inaccuracies and omissions in the description of the steps involved.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some awkward transitions between ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward word choices are present. More precise and accurate vocabulary related to the process of geothermal energy production could be used.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense consistency, and word form. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

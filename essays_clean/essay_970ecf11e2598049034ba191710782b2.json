@@ -1,0 +1,21 @@
+{
+  "id": "2e3edae9-4a92-4f4b-a240-fd93db33eaa2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2078 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line charts compare the number of people living in cities in 4 different countries in southeast asia between 1970 and 2020 and the prediction for 2030 and 2040. Overall, all of the countries display a continuous upward trajectory and the percentage of people living in cities in Malaysia is projected to be the highest.\nInitially, approximately 31% of the population in the Philippines was living in the cities, compared to Malaysia which was lower by a narrow margin of 1 percent at 30%. The figure for people living in cities in Thailand and Indonesia was at around 20% and 15%, respectively. The number of people living in the cities in 4 countries rose significantly throughout the 30 year period and in 2000, 6 out of 10 people in Malaysia were living in cities, while only roughly 45% Filipino living in cities.\nAt the same time, the population living in cities in Thailand and Indonesia was approximately 30%. The number of people living in cities kept growing and around two-fifths of Filipinos and Indonesians lived in cities in 2010, compared with Malaysian and Thai at 70% and 30% respectively. The figure for people living in cities is expected to keep rising and reach a peak of around 85% in Malaysia, 62% in Indonesia, 55% in Philippines, and 49% in Thailand.",
+  "word_count": 220,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph, but there are some inaccuracies and omissions in the specific data comparisons and predictions for 2030 and 2040.",
+    "coherence": "The report is mostly coherent and cohesive, with some issues in paragraphing and organization of information. Some ideas are not logically ordered.",
+    "lexical": "There is a good range of vocabulary used, but there are inaccuracies and repetitions. Some sentences lack precision and clarity.",
+    "grammar": "There is a mix of simple and complex sentence structures used. However, there are errors in subject-verb agreement, verb tense consistency, and prepositions."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0c5e4d5f-6457-42dd-9b0c-ea047dfe22e3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6910 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Internet users of the population in the US, Mexico, and Canada are represented in the given line graph with three lines showing percentages from 0% to 100% on the y-axis and the period 1999 to 2009 on the x-axis. The line graph starts in 1999 and the highest value is 20% in the US, 10% in Canada, and about 5% in Mexico. Mexico’s line is at the bottom, growing slowly due to competition from the US and Canada, which may have created two intersection points.\nThe first crossing point was at 45% where Canada reached the USA. Canada came out on top.\nThe second crossing point occurred at 70%. Canada has maintained its growth rate. As before, Canada was still ahead. By 2009, Mexico’s figures were 40%, the US 80% and Canada 100%. The lines show a consistent upward trend over time for each of the three nations. Mexico’s consistently lower ranking on the graph indicates a consistently slower pace of internet adoption in that country.",
+  "word_count": 166,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the internet users in the US, Mexico, and Canada over the period 1999 to 2009. However, there are some inaccuracies and omissions in the data presented, such as the exact percentages in certain years and the description of intersection points.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in the graph. However, some inaccuracies and imprecise language choices are present, affecting the overall lexical resource.",
+    "grammar": "A variety of grammatical structures are used, showcasing a good range. However, there are some errors in sentence structure and tense consistency that impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

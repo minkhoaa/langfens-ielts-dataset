@@ -1,0 +1,21 @@
+{
+  "id": "b64771d3-3fb6-4c5b-aaa7-e8afecfa37b6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11088 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of overweight females in Australia between 1980 to 2010.\nIn general, there was a noticeable increase in the percentage of overweight men and women. Notably, the figure for male was higher than for any other category throughout the period shown.\nAnalyzing the information in greater detail, in 1980, about 50% of male in Australia were overweight, compared to just under 30% of female. Over the subsequent ten years, Australia saw a significant climb in the rate of outweigh in male, to above 53% in 1990. Additionally, female also followed a similar trend, with the figure eventually increasing to roughly 38% in 1990.\nRegarding the other groups, the proportion of overweight men and women in Australia rise gradually to below 70% and 50%, respectively, in 2000. Over the following ten years, the figure for male fell slightly, reaching 65% in 2010. However, the percentage of female have an unhealthy weight still remain unchanged in the final year.",
+  "word_count": 162,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the year 2010 for both males and females.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow, making it difficult to follow at times.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language and repetition.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

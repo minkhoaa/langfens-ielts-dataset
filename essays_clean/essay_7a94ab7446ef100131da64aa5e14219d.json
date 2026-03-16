@@ -1,0 +1,21 @@
+{
+  "id": "d5a90d95-1fa1-42aa-a2be-0f78e5456059",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Many jobs used to be done at home by hand, but nowadays an increasing number of them are done using machines instead. Discuss the advantages and disadvantages of \nthis development.",
+  "essay_text": "In this modern world of advanced technology, people were more relying on home appliances for daily household activities as in the past they do all of it by themselves. \r\n\r\nThe invention of advanced electronic machines is helping people to save time, which they invest in doing regular housekeeping activities.\r\n\r\nFor instance, washing machines help people to save  their precious time and energy which they spent on washing clothes by hand in the past. Moreover, it helps parents to save time, which they can enjoy with their children.\r\n\r\nHowever, there are few cons associated with use of machines such as health problems.\r\n\r\nThere was a survey conducted by local newspaper which revealed that people who do not use home appliances were more healthy than people who were in the habit of using them. If we talk about microwaves, it got banned from Japan because use of it was leading to serious health problems like cancer, hypertension. \r\n\r\nAccording to me we should only use these appliances when required so that we can maintain a healthy lifestyle.",
+  "word_count": 174,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses advantages (time) and disadvantages (health).\n        *   *Major Issue:* Underlength (approx 140 words). This means the arguments are underdeveloped. The prompt asks to \"Discuss,\" implying a balanced view with extension. The microwave argument is extreme and lacks nuance.",
+    "lexical": "Vocabulary is adequate for the task but repetitive (\"save time\"). \"Home appliances\" is good. \"Hypertension\" is good.\n        *   *Score:* 5.0. Minimum range, some errors in word formation (\"associated with use of\"), but meaning is clear."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay on the topic of jobs/tasks done by hand vs. machines.\n    *   **Scoring Guidelines:** 0.5 increments, specific criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Strict structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Replacem",
+  "_original_topic": "Many jobs used to be done at home by hand, but nowadays an increasing number of them are done using machines instead. Discuss the advantages and disadvantages of \nthis development.\n\nIn this modern world of advanced technology, people were more relying on home appliances for daily household activities as in the past they do all of it by themselves. \r\n\r\nThe invention of advanced electronic machines is helping people to save time, which they invest in doing regular housekeeping activities.\r\n\r\nFor instance, washing machines help people to save  their precious time and energy which they spent on washing clothes by hand in the past. Moreover, it helps parents to save time, which they can enjoy with their children.\r\n\r\nHowever, there are few cons associated with use of machines such as health problems.\r\n\r\nThere was a survey conducted by local newspaper which revealed that people who do not use home appliances were more healthy than people who were in the habit of using them. If we talk about microwaves, it got banned from Japan because use of it was leading to serious health problems like cancer, hypertension. \r\n\r\nAccording to me we should only use these appliances when required so that we can maintain a healthy lifestyle."
+}

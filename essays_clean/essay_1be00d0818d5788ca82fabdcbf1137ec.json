@@ -1,0 +1,21 @@
+{
+  "id": "fe7a8149-95d9-48ca-8b60-37af568b2c66",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The line graphs show the number of subscribers to mobile and fixed phone lines in four countries (Eritrea, India, The Uk, Uruguay) from 2005 to 2015. Overall, for all countries, mobile phone subscriptions have had an increase throughout the years, while fixed telephone subscriptions stayed nearly the same.\nIn 2005, the most cell phone line usage was in the UK with 100 per hundred people, which slightly rose to around 120 in the next year and then remained steady until the end, just like in Eritrea, where number of subscriptions were nearly zero in total period.\nTo compare, Uruguay and India’s numbers considerably grew almost every year. In India the figure was only around 40 per hundred people in the beginning , later it rocketed to roughly 150, and became the highest figure in the chart.\nFixed telephone users almost unchanged between the years, while it was the most popular in the UK with little below 60 and Uruguay’s numbers was half of that. Finally, subscribers amount in India and Eritrea were almost non-existent.",
+  "word_count": 174,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the line graphs have been identified and compared, but there are some inaccuracies in the data representation. The overview could be more concise and focused on key trends.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure. However, there are some issues with paragraphing and the flow of information, which affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that impact the overall accuracy. More complex structures could be used for better fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

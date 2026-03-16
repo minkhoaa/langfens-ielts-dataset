@@ -1,0 +1,21 @@
+{
+  "id": "5482be81-3c5d-450f-967b-4fcbf59b97bd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4949 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table below shows the milk production annually in four countries in 1990, 2000, and 2010.\nOverall, it is shown that there are four countries annually produce milk which consist of the Netherlands, Australia, Tanzania, and Guatemala in 1990, 2000, and 2010 straight. Having 11,466,000 liters is the highest record of all.\nTo start, Guatemala started to produce milk in 1990 with only 26,000 liters as the lowest record. It started to continue increase to 84,000 annually by 2010. Tanzania, however, started its milk production in the same year with 87,000 liters as the first record based on the data given, and it then increased to 1,55,000 liters.\nNext, with no significant difference, Australia and the Netherlands started the manufacture of milk in the same year as well, with 11,246,000 and 11,262,000 liters respectively. However, in 2010, Australia had a decrease in the manufacture with 9,165,000 liters as the last record.",
+  "word_count": 151,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but lacks a clear and concise summary of the main features and comparisons. The overview should include the key information from the table, such as the production of milk in each country over the three years and any significant changes or trends.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are some issues with paragraphing and the organization of ideas. The information could be presented in a more logical and structured manner to improve coherence and cohesion.",
+    "lexical": "There is a range of vocabulary used, but there are inaccuracies and imprecise expressions throughout the report. Additionally, there are some repetitive phrases that could be avoided with more varied and sophisticated language.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are several grammatical errors and inaccuracies. Punctuation and sentence construction need improvement for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

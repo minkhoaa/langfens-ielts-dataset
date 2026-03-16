@@ -1,0 +1,21 @@
+{
+  "id": "a4d7829f-d6b3-47eb-96a3-378e1e018b60",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #332 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Given is a line graph illustrating the number of international visitors travelling to three different spots in Europe, namely the coast, mountains and lakes in the period of 20 years since 1987.\nIn general, it is evident that while the figure for the coast and mountains went up, the data on the lakes decreased. Besides, the coast was the most popular among overseas visitors.\nRegarding the lakes, at the beginning of the period, the number of people choosing to travel to this place was the lowest, indicated by 10 thousand people. From 1987 to 1992, there witnessed a significant rise in the figure, at 40 thousand people. The number of visitors then increased and reached a peak, at over 70 thousand people in the next 15 years, after declining significantly to 50 thousand people at the end of the period.\nIn terms of the coast, the data slightly increased to 30 thousand people in 1997 and then it remained unchanged, before growing significantly to 35 thousand people in 2007. As regards the mountains, 40 thousand people chose to visit this place in 1987. After 5 years, the number of international visitors declined slightly to 38 thousand people, followed by a rapid growth to over 70 thousand and the mountains became the most attractive place among overseas tourists in 2007.",
+  "word_count": 219,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph and describes the trends for the coast, mountains, and lakes. However, there are some inaccuracies in the specific data mentioned, and the comparison of the data over the years could be more detailed.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. There is a good use of cohesive devices to link ideas. However, there are some instances of repetition and the overall coherence could be improved by providing a more balanced comparison of the data for each location.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses a mix of general and more specific lexical items. There is an attempt to use a variety of structures, but some inaccuracies and awkward phrasing are present.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures. There is a good attempt to use a range of grammatical structures, but there are some errors in subject-verb agreement and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

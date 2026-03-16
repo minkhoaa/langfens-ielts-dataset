@@ -1,0 +1,21 @@
+{
+  "id": "a9c1c694-546a-4c8d-a41d-7c62486d2559",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9611 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart below illustrates the amount of money donated to charity by various age groups of British people, including those aged 18-25, 26-35, 36-50, 51-65, and over 65 years old, in the years 1990 and 2010, represented in terms of percentage.\nIn general, most age groups showed a decrease in the amount of money donated over time, with the exception of two groups that experienced an increase.\nIn 1990, the 26-35 age group stood out with around 42 percent of their income going to charity, making them the highest contributors during that period. In contrast, the 18-25 age group contributed the least, at just 14 percent.\nBy 2010, the 18-25 age group, which had previously given the least, saw a significant decline and contributed only 6 percent of their income to charity.\nThroughout 2010, while most age groups showed a decrease in the percentage of money donated, the 51-65 and over 65 age groups were exceptions. These two groups exhibited a gradual increase in donations, rising by approximately 4-5 percent to reach nearly 40 percent for the 51-65 age group and a 3 percent increase for the over 65 age group, which went from 32 percent to exactly 35 percent.",
+  "word_count": 201,
+  "band_overall": 7.5,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it contains some inaccuracies and omissions. The report states that most age groups showed a decrease in donations over time, which is not accurate. The report also omits the fact that the 26-35 age group had the highest percentage in both years.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not entirely accurate or appropriate.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are well-constructed and varied."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

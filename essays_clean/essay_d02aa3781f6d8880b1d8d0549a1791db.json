@@ -1,0 +1,21 @@
+{
+  "id": "4b20d2ae-5cd2-4792-a2da-11c42aeb6238",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The two pie charts provide a comparison of energy production in France in 1995 and 2005.\nInitially, coal was the dominant energy source, constituting 29.80% of the total energy production in 1995, while gas accounted for 29.63%. However, over the decade, there was a shift in energy production. By 2005, gas had become the primary energy source, increasing to 30.68%, whereas coal showed only a slight increase to 30.93%.\nNuclear and other sources also saw significant increases in their contribution to energy production. Nuclear energy rose from 6.40% in 1995 to 10.10% in 2005, while other sources increased from 4.90% to 9.10% during the same period.\nIn contrast, the proportion of energy produced from petrol decreased from 31.70% in 1995 to 19.55% in 2005.\nOverall, while coal and gas remained the primary energy sources, there was a notable increase in the contribution of nuclear and other sources, along with a decrease in the use of petrol over the ten-year period.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by comparing the energy production in France in 1995 and 2005 based on the information provided in the pie charts. The overview is clear and covers the main trends observed in the charts.",
+    "coherence": "The report is well-structured with clear paragraphing. Ideas are logically presented, and there is a good use of cohesive devices to link sentences and paragraphs. The overall flow of the report is smooth and easy to follow.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the energy production trends. The report demonstrates a good command of lexical resources with precise word choice. Some more sophisticated vocabulary could be included to enhance the lexical richness further.",
+    "grammar": "A variety of grammatical structures is used effectively throughout the report. The sentences are mostly error-free, and there is a good mix of simple and complex structures. Minor grammatical errors are present but do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

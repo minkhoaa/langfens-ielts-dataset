@@ -1,0 +1,21 @@
+{
+  "id": "8064ea83-a535-4f4f-8ffb-56abd772843d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process diagram details the steps by which liquid chocolcate is produced from cocoa beans.",
+  "essay_text": "The given pictures outline the various stages involved in chocolate production.\nOverall, it shows a 10-step process, beginning with the cultivation of cocoa pods and ending with the creation of chocolate.\nTo begin, cocoa beans grow on trees in regions such as South America, Africa, and Indonesia. The next step is the harvesting of the fully ripe red pods, which are then separated from the white cocoa beans inside. Afterward, the beans undergo fermentation and are placed on large trays to dry in the sun.\nFollowing this, the dried cocoa beans are packed into large sacks for transportation to the factory, either by train or truck. Once at the factory, the beans are roasted at a temperature of 350°C, then crushed using a circular machine, separating the beans from their outer shells. In the final stage, the remaining inner part is pressed between two rollers, transforming it into liquid chocolate.",
+  "word_count": 150,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of chocolate production. Minor details are omitted, but this does not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is excellent, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could enhance the sophistication of the language.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "247bddba-0967-4096-9592-710389d2d54d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #478 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the total number of minutes of telephone calls in the UK spanning from 1995 to 2002, categorised into local-fixed line, national and international-fixed line, and mobile calls.\nOverall, local-fixed line calls experienced a decline, national and international-fixed line calls remained constant, and mobile calls showed a significant increase over the period in question.\nFrom 1995 to 2002, the total number of local-fixed line calls in the UK decreased from 72 billion to 59 billion minutes, indicating a reduction of 13 billion minutes in local-fixed line call usage.\nIn contrast, the data shows that both national and international-fixed line calls maintained a steady figure of 38 billion minutes in total usage between 1995 and 2002. However, there was a remarkable surge in mobile calls, with an increase from 2 billion to 45 billion minutes, showing a substantial 43 billion minute increase in mobile call usage during the same period.",
+  "word_count": 152,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarising the main features of the chart, making relevant comparisons, and covering all the key points provided in the description.",
+    "coherence": "The report is well-structured with clear paragraphing. Ideas are logically organised and easy to follow. Cohesive devices are used effectively to connect sentences and ideas smoothly.",
+    "lexical": "The report demonstrates a wide range of vocabulary with precise and accurate use. The language is sophisticated and natural, enhancing the overall quality of the report.",
+    "grammar": "There is a full range of grammatical structures used accurately throughout the report. Punctuation and grammar are consistently correct, contributing to the clarity and coherence of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4b55cb3d-b113-4dcd-8d52-5a2d3b51fa46",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph illustrate percentages of total music sales between 2011 and 2018.\nOveral, the percentage of streams underwent a moderate rise during the years while percentages of CDs worsened in that period and indicator of downloads declinedwildly.\nIt is interesting that percentage of streams witnessed a soar rising dramatically to 40% in 2018. At the beginning of the year indicator of streams were approximetly 5%. The display of CDs reduced rapidly from 60 to 25 between 2011 and 2018. After falling sharply to 25% the percentages of CDs did not change in 2012. The indicator of downloads fluctuated slightly in 2011 and 2018. At the beginning of the year indicator of downloads were just over 30%. 60% percentages of CDs in 2011 and this was much higher than the percentages of streams and downloads. There was a gradual fluctuation the percentages of downloads from 35 to 30 between 2011 and 2018.",
+  "word_count": 152,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the trends in music sales percentages from 2011 to 2018, but there are some inaccuracies and omissions in the data presented. The trends of streams, downloads, and CDs are mentioned, but there are inconsistencies in the details provided.",
+    "coherence": "The report has some coherence and cohesion issues. While the overall trends are outlined, there are some abrupt shifts between ideas and the organization could be improved. Additionally, there are some inaccuracies in the data presented.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including verb tense inconsistencies, subject-verb agreement issues, and punctuation errors. More attention to grammar accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

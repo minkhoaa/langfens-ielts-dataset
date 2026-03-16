@@ -1,0 +1,21 @@
+{
+  "id": "e38fc475-2fc7-40e8-8915-66d71e58c58d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_2",
+  "topic": "Essay #10770 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given statistics compare the average annual distance in miles travelled by adults and different means of transport over the 30-year period, starting from 1977.\nOverall, nearly half of the categories witnessed an upward trend, while walking, bicycles, motorcycles and buses took the opposite direction. Notably, by far the most common means of transport during the entire period was cars.\nRegarding the first year of the period, cars was the most prevalent transportation method travelled by adults with around 3500 miles, which was quadruple the average annual distance by train and bus, at 900 and 800 miles respectively. Meanwhile, adults walked a total distance of 400, which was twice as much as the amount of distance travelled by taxi and fourfold that by bicycle and car.\nThereafter, there was a twofold increase to 7100 miles in the amount of distance travelled by cars in 2007, solidifying its position as the most common type of travel. The similar pattern was seen in trains and taxis, which rose by 100 and 600 respectively at the end of the period. Conversely, buses registered the most dramatic decrease to 500, while walking, motorbikes and bicycles slightly descended to 300, 90 and 80 respectively.",
+  "word_count": 199,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and makes relevant comparisons. There are some minor omissions in the analysis, but overall the task is well addressed.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses it accurately and appropriately. There are some instances where more sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

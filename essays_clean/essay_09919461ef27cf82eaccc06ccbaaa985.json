@@ -1,0 +1,21 @@
+{
+  "id": "f5a47204-9442-48f1-a620-763d35e96510",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9676 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table chart given illustrates some information about the underground railway systems classified into date opened, kilometers of route and the number of passengers per year in six cities, including, London, Paris, Tokyo, Washington DC, Kyoto and Los Angeles.\nFrom an overall perspective, it is clear that the first underground railway system constructed belongs to London while the last one is related to Los Angeles. Paris and Tokyo have the largest proportion of passengers using underground rail systems per year. However, Kyoto and Los-Angeles have the least passengers.\nAccording to the information provided, London set up the underground railway system in 1863 as the first city with approximately 395 kilometers, furthermore, the number of passengers utilizing this system is responsible for 775 millions people per year. Paris and Tokyo constructed the underground railway system in 1900 and 1927 respectively. These cities have the largest proportion of passengers with approximately 1200 millions people per year in Paris and nearly 1900 millions people per year in Tokyo. However, Kyoto and Los Angeles have the limited passengers consuming the underground railway system with nearly 50 millions individuals per year. This structure was instituted in Kyoto with just over 10 kilometers route in 1981, while it was constructed in Los-Angeles with nearly 30 kilometers route in 2001.",
+  "word_count": 213,
+  "band_overall": 6.5,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information provided in the table about the underground railway systems in six cities. However, there are some inaccuracies in the data presented, such as the route lengths and annual passenger numbers for some cities.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information, which could be improved for better clarity and organization.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some attempts at less common vocabulary. However, there are instances of repetition and inaccuracies that affect the overall lexical resource score.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar. Some errors are present, but they do not impede overall understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

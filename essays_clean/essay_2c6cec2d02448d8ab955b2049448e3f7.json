@@ -1,0 +1,21 @@
+{
+  "id": "edab6d1f-929c-42f4-a993-c21add1fa2b3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1143 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts illustrate the proportion of females and men in the 60-64 age groups in levels of employment from 1970 to 2000.\nIt is readily apparent that the employment of men in all four countries decreased significantly throughout the period while those figures for women witnessed the same percentages until the end of the era. In addition, Belgium was the country with the highest employment level for men, whereas the opposite was true for women.\nRegarding Belgium and the USA, the rate for jobs in Belgium declined sharply from 19% in 1970 to 79% in 2000. By contrast, in the same country, the figure for women was nearly equal at 7% and 8% respectively. In addition, the employment rate in USA for men also saw a fall of about 20% by 2000, while that for women increased minimally to a high of 39 in 2000\nConcerning Japan and Australia, the former for male’s employment fell from its starting point of 85% to 74% at the end of the period. Meanwhile, the figure for females dropped about 3%. Furthermore, the employment for Australian male plummeted to 74% from 76% in 1970 to 47% in 2000, compared to a tiny climb from 16% in 1970 to 18% in 2000 for females.",
+  "word_count": 210,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the main features of the data presented in the charts. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect percentages and missing comparisons for some countries.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of unclear pronoun references and awkward phrasing that slightly affect the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some inaccuracies and repetitions in word choice. Additionally, there are some instances of awkward or unclear expressions that could be improved.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some complexity. However, there are errors in verb tense consistency, subject-verb agreement, and preposition usage that impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

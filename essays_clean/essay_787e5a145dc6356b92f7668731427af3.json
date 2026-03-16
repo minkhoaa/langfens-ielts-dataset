@@ -1,0 +1,21 @@
+{
+  "id": "b59da6d9-c791-4333-aa6d-4afc5e026fb0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The diagram shows the process of making frozen fish pies. In general, the fish pie is made from four main ingredients: peas, fish, potatoes, and sauce, all packed in a microwave-safe container. Both the potatoes and salmon go through several steps before being mixed with the other ingredients, wrapped, frozen, and prepared for storage.\nFirst, fresh potatoes, which can stay fresh for up to a month, are brought to the factory. The potatoes are washed, peeled, and the waste is removed. After that, they are sliced and boiled. Once boiled, they are cooled down and stored for later use.\nAt the same time, fresh salmon, delivered within 12 hours, is seasoned with lemon juice and salt before being steamed in an oven. After steaming, the skin and bones are removed and discarded. The salmon is then inspected, and once it passes, it is combined with the prepared peas, sauce, and the stored potatoes. The fish pie is then packaged in a microwaveable container, frozen, and ready for storage or delivery.",
+  "word_count": 170,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the fish pie production process. It accurately describes the key steps involved in preparing both the potatoes and the salmon, and it effectively conveys the overall flow of the process.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices helps to create a smooth flow between sentences and paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary, using words like 'seasoned', 'steamed', and 'discarded' appropriately. The language is clear and concise, and there is no evidence of repetition or redundancy.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. There are no errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

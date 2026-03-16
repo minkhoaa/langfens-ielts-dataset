@@ -1,0 +1,21 @@
+{
+  "id": "33571950-5e76-49dd-979f-afa41e5755dc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates the process of gathering and transforming rainwater into drinking water in an Australian town. Overall, this process contains four main stages where rainwater is collected, filtered, stored, and treated for household consumption.\nAs rainwater falls down to the roof, it is accumulated using a draining system consisting of drains attached on the side of each house. All these drains are then connected underground, leading the rainwater to flow into a tube where it gets filtered to remove any dirt and impurities. The filtered water then travels through a pipe to a tank where water is stored.\nFrom this point water goes through the treatment process. It flows into another tank with chemicals inside to make sure it is safe for consumption. After this stage of the process, the water becomes drinkable and travels along the pipes to each household, generating clean water for people in the town to use.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the visual information. There is a minor omission in the description of the drain outlet, but overall, the report effectively addresses the task.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly from one to the next. The use of cohesive devices is effective, contributing to the overall coherence of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and accurate terms to describe the process. The language is clear and concise, with some sophisticated vocabulary choices.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is correct and contributes to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

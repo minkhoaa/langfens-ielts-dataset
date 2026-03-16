@@ -1,0 +1,21 @@
+{
+  "id": "ce2d3643-7457-48f6-90b9-1f7381e5b37a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The picture illustrates how water moves from the ocean to the air and then to the land during the natural process known as the water cycle.\nThe diagram depicts three main stages: evaporation, precipitation, and collection. Ocean water evaporates, returns to Earth as rain or snow, and eventually makes its way back to the oceans.\nStarting with the evaporation stage, we see that 80% of the water vapor in the atmosphere originates from the oceans. Heat from the sun causes water to evaporate, and this water vapor condenses to form clouds. The second stage, labeled precipitation on the diagram, shows water falling back to the surface as rain or snow.\nIn the third stage of the cycle, rainwater can take different paths. Some of it may flow into lakes or return to the oceans through surface runoff. Alternatively, rainwater can filter into the ground, reaching the impervious layer of the earth. The process of saltwater intrusion occurs just before groundwater flows back into the oceans, completing the cycle.",
+  "word_count": 168,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All elements are covered, and the description is accurate and detailed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally. The language is highly effective.",
+    "grammar": "The grammar is flawless. A wide range of structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

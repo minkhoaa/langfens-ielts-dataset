@@ -1,0 +1,21 @@
+{
+  "id": "c87b5261-4f1f-4538-90eb-8c2cf6a33e17",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how sugar is manufactured from sugarcane. Overall, there are four main stages: farming, crushing, separating, and drying.\nThe first stage of the process starts with the growing of sugarcane for 12 to 18 months. After the sugarcanes ripen, they are harvested either manually or mechanically. For manual harvest, the sugarcane leaves need to be removed before they are chopped off. Whereas, for the mechanized method, the machine directly harvests the sugarcanes.\nMoving on to the next stage, the harvested sugarcanes are crushed with a mill, which produces juice that is then purified using a limestone filter. Next, the filtered juice is heated in an evaporator, which causes the water to evaporate and the juice to transform into syrup. The syrup is then passed into a centrifuge and spun at a very high speed until the crystals are separated from the syrup. These crystals are then dried and cooled, giving the end result: sugar.",
+  "word_count": 156,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the whole process. All the stages are well-described and compared where relevant.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow between paragraphs and sentences is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

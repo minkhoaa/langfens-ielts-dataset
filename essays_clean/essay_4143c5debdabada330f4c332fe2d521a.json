@@ -1,0 +1,21 @@
+{
+  "id": "05f11ce7-96d4-4f7e-ace3-1c000beb3288",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11169 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the global sales in billions of dollars for different categories of digital games from 2000 to 2006.\nOverall, the revenue for handheld games showed a substantial increase, while both online and mobile phone games experienced steady growth. In contrast, the sales revenue for console games declined over the same period.\nIn detail, the revenue generated from handheld games saw a significant rise from around $3 billion in 2000 to nearly $17 billion in 2006. Similarly, the sales from online and mobile phone games started at approximately $4 billion and $2 billion in 2000, respectively, and reached their peak at $12 billion and $11 billion in 2006, demonstrating consistent growth over the years.\nConversely, the revenue from console games, which began at approximately $6 billion in 2000, gradually dropped over the years, reaching around $16 billion in 2006, representing a notable decrease compared to its initial sales.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the information presented in the bar graph. The overview provided is clear and covers the main trends observed in the data. However, there could have been a more explicit mention of the specific sales figures for each type of game in the different years.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, overview, and detailed analysis of the data. The information is presented in a logical sequence, and there is effective use of cohesive devices to link ideas within and between sentences. Paragraphing is skillfully managed, contributing to the overall coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of words and phrases. The language used is natural and sophisticated, contributing to the overall clarity and coherence of the report. There is evidence of flexibility in vocabulary use, enhancing the overall lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally used correctly and appropriately throughout the report, contributing to the overall clarity and coherence of the language. However, there are a few minor errors that do not significantly impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

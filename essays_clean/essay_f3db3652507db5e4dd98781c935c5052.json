@@ -1,0 +1,21 @@
+{
+  "id": "ebcb9b4c-3431-4da2-8fa1-7323dbac554b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5668 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of shops opening and closing in one country for two years, in 2011 and 2018.\nOverall, the number of shop closures has remained within the 5,000 to 7,000 range in all years (with the exception of 2015). Meanwhile, the number of shop openings had a wider range of figures but generally showed a downward trend over the period.\nAccording to the chart, in 2011, there were around 8,500 new shops in the country, the biggest openings in all years. However, after a year, the number significantly dropped to 4,000. For the subsequent years, the number gradually rose by 1,000 each year, then fell again and reached a low of 3,000 in the last year.\nWith regards to the closed shops, the year with the most shops closed was in 2013, with more than 7,000 shops closed. It is evident, as per chart, that less than 1,000 shops closed in 2015, after which it dramatically rose around ten-fold to over 5,000 in 2016. Then, for the next two years, the number remained steady at about 5,000.",
+  "word_count": 181,
+  "band_overall": 6.5,
+  "band_task_response": 5.5,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph, but it focuses on only two years (2011 and 2018) instead of the entire period from 2011 to 2018. Additionally, there are inaccuracies in the specific data mentioned, such as the number of shop openings and closures.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some issues with accuracy and relevance of the details provided, which affects the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a mix of simple and complex structures. However, there are some inaccuracies in the use of specific terms related to the data presented in the graph.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are some errors in grammar and punctuation. Additionally, the tenses used do not always accurately reflect the timeline of the data."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

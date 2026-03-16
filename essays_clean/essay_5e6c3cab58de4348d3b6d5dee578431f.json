@@ -1,0 +1,21 @@
+{
+  "id": "9a247fbb-cd47-45e6-a506-6c65aa5572bf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagram shows wind turbine work and optimum locations. The wind turbine is a large man-made structure and the machine consists of a generator,a sensor,steel tower,and computer-info from sensor adjustments.\nIn the first stage of the process is when the wind turbine and the wind sensor pick up information about the speed and direction of the wind and information is then sent to the computer to make adjustments to the blades direction and angle. At the same time the blades rotate with the wind and increase the power.\nThe wind turbines should be installed near a water source. There should be a maximum wind strength and the landscape not spoiled.\nIn conclusion, wind turbines should be installed in areas with the maximum wind strengths rather than in areas with less wind strength. A wind turbine has a domestic turbine output of 100 kilowatts.The installation area should have landscape not spoiled\n.",
+  "word_count": 151,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides some relevant information about wind turbines but does not fully address the task. It focuses on the process of wind turbine operation rather than the design and location aspects shown in the diagrams. The report also includes some irrelevant information about domestic turbine output and landscape preservation.",
+    "coherence": "The report lacks a clear structure and logical flow. The paragraphs are not well-organized, and the information is presented in a disjointed manner. The report also contains some grammatical errors that affect the overall coherence and cohesion.",
+    "lexical": "The report uses a limited range of vocabulary and some of the words are not used accurately. The report also includes some repetition of vocabulary.",
+    "grammar": "The report contains several grammatical errors, including incorrect verb tenses, subject-verb agreement issues, and incorrect use of articles. These errors affect the overall clarity and accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

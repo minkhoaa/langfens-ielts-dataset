@@ -1,0 +1,21 @@
+{
+  "id": "220e77c0-e172-4f05-bfb1-eefa50d89d6d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The image shows the process cycle of manufacturing recycled paper. At a glance, four steps are performed in order to get the final reuse paper product.\nTo begin with, the work starts with bringing the used non-filtered paper pulp in a box with the help of conveyor belt to be dropped in a chemical water container. Next step includes the filtration of the pulp, then the cleaned filtered paper is sent to the cleaning stage. In this step, the pulp from the previous work is placed in a vessel with water and soap mixture, then ink is added from a pipe into this container and air also is supplied from a pump to get a pristine pulp. Then the product is made to pass through the water and chemical vessel again before placing the paper pulp to the conveyor belt. Finally, the cleaned pulp is made to pass through a heated rollers where water gets drained out and paper is obtained, the paper is rolled and stored before sending out for delivery.\nOverall, in the process the paper pulp was made to pass through the chemical water solution vessel two times for making the recycled paper.",
+  "word_count": 196,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the process of making recycled paper. However, there are some inaccuracies and omissions in the report, such as the mention of ink being added to the pulp in the cleaning stage, which is not part of the original description. Additionally, the report could have included more details about the drying process and the date shown in the image.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. However, there are some issues with paragraphing and the organization of information, which could be improved for better clarity and structure.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are instances of inaccurate word choices and awkward phrasing. More precise and varied vocabulary could enhance the overall lexical resource.",
+    "grammar": "There is evidence of a range of grammatical structures, but the report also contains several grammatical errors and awkward constructions. Greater accuracy and more varied sentence structures would improve the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

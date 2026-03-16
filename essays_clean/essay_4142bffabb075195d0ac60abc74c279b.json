@@ -1,0 +1,21 @@
+{
+  "id": "64c0a9fb-8b99-4adf-b569-5351872096f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie chart illustrates the proportion of expenses of a school in five different categories in the UK in 1981, 1991 and 2001.\nOverall, it can be seen that the institute spent the highest on teachers’ salaries, which remained the highest in all the years. The percentage of spending on insurance increased, while the proportion of spending on resources and other workers’ salaries decreased.\nIn 1981, the teachers’ salaries were 40% of the school’s budget which then increased to 50% in 1991, then it decreased to 45% in 2001. Other workers’ wages were 28% in 1981, however, it dropped steadily over the years to 15% in 2001, which was the highest drop among all other categories.\nOn the other hand, the proportion of insurance rose to 8% over the period of 2 decades. Expenditure on resources stood at 15% in 1981, which increased by 5% in 1991 and by 3% in 2001. Similarly, the budget on furniture and equipment was at 15% in 1981, which declined by 10% which was double than the budget of insurance in 1991 before reaching its peak of 23% in 2001.",
+  "word_count": 186,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the visual information and makes comparisons across the three years. However, there are some inaccuracies in the specific details of the data, such as the description of the changes in spending on resources and furniture/equipment.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, overview, and detailed comparisons. There is good use of cohesive devices to link ideas. However, there are some minor issues with paragraphing and a few instances of awkward phrasing.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses a variety of academic and descriptive language. However, there are a few inaccuracies and some imprecise word choices that affect the overall precision of expression.",
+    "grammar": "There is evidence of a good range of grammatical structures and the majority of sentences are well-constructed. However, there are some errors in subject-verb agreement, tense consistency, and word form that occasionally hinder communication."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

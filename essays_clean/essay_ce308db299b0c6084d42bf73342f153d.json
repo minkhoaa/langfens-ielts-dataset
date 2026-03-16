@@ -1,0 +1,21 @@
+{
+  "id": "bb036dbb-7015-4f56-bd41-d1ebbe66c949",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided bar charts demonstrate how many couples got married and got divorced in the United States over a period of 30 years starting from 1970, and the proportion of 4 different marital statuses among American adults in both 1970 and 2000.\nFrom an overall perspective, although the US experienced a significant decrease in the number of marriages during 30 years, the percentage of people who got married was the highest in both recorded years.\nA first look into the first chart reveals that there was a difference during the first 10 years, and from 1980 to 2000, the trends in marriage and divorce were similar. In 1970 and 1980, while the number of marriages stabilized at 2.5 million, the figure for divorces tended to increase from 1 million to nearly 1.5 million. 20 years later, the rates of people who married and divorced fell to 2 million and 1 million, respectively.\nIn terms of the second chart, it was noticeable that the percentage of American adults choosing to get married was the highest in the 1970s, specifically 70%. However, the figure dropped by about 10% until 2000. On the other hand, the proportion of divorced people rose from 2% to 8% in both years.",
+  "word_count": 205,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the charts and highlighting the main trends. However, some minor inaccuracies and omissions are present, such as the incorrect percentage of divorced adults in 1970.",
+    "coherence": "The report is well-organized and easy to follow, with clear connections between sentences and paragraphs. However, some transitions between ideas could be smoother, and paragraphing could be more skillfully managed.",
+    "lexical": "The report uses a range of vocabulary, but with some limitations. There are some repetitive uses of words and phrases, and more precise vocabulary could be used in some cases.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as incorrect verb tenses and subject-verb agreement issues."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

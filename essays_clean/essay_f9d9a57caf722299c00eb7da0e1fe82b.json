@@ -1,0 +1,21 @@
+{
+  "id": "e242f58e-6f06-45ea-9c89-c4f703723aa3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The diagram illustrates the steps involved in one method of manufacturing ceramic pots, beginning with rawing materials, and ending with firing the coloured pots.\nOverall, the process consists of a variety of process including mixing, crushing, drying, and colouring.\nIn the first stage, the raw materials are digged with machines and transported to the factories, where all the process are began. After this, the materials are crushed into small particles, and then these particles are mixed with water, in order to make moulds. Following this, the moulds are left to dry for 4-6 hours in the shapes. In the stage after this, clay pots are assembled from the shapes. Then, they are put into the oven which are 1000 degrees celsius. This if followed by colouring the pots by hand, and coloured pots are fired in the oven once more. The process end with transporting the pots to stores to sale.",
+  "word_count": 151,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and includes some inaccuracies.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and unclear sentence structure.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

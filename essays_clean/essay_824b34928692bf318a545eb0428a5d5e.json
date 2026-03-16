@@ -1,0 +1,21 @@
+{
+  "id": "41373c8d-e3dd-47ba-8f31-da4d07bc00fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1920 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provided represents data from a 2008 report outlining the energy consumption trends in the United States from 1980 to 2030.\nOverall, the graph depicts the varying levels of energy consumption by different sources, with petrol and oil dominating the consumption patterns over the years, while hydropower represents the lowest consumption. Nuclear and solar/wind energy sources show relatively minor fluctuations and remain less significant.\nInitially, petrol and oil witnessed a substantial increase, reaching the highest consumption level of all sources at 40%, whereas hydropower had the lowest consumption rate of only 5% during the first decade. Coal consumption experienced fluctuations, nuclear energy remained constant at approximately 8%, and solar/wind energy rose by about 6% while hydropower decreased by around 3% from 2000 to 2010. Additionally, natural gas consumption peaked at 25% during this period, representing a 20% increase. Nuclear energy remained stable at 4% throughout this time frame.\nLooking ahead to the projections until 2030, petrol and oil consumption is anticipated to significantly rise further, while hydropower consumption is expected to remain constant in the upcoming years. It is evident that coal consumption is projected to marginally increase, natural gas consumption is estimated to rise to 34 quadrillion Btu, and nuclear energy consumption is likely to maintain its stability. Furthermore, both solar/wind and hydropower sources are predicted to maintain their relatively low levels of consumption below 5 quadrillion Btu.",
+  "word_count": 231,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the trends in energy consumption in the USA from 1980 to 2030 based on the provided graph. There are minor inaccuracies and omissions, such as not mentioning the specific units of measurement (quadrillion Btu) consistently.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented logically, and there is a good use of cohesive devices to connect ideas. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to energy consumption and trends. There is a good attempt to use varied vocabulary and terminology, although some repetition and inaccuracies are present. More precise and consistent use of terminology could enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are used effectively throughout the report. The sentences are mostly accurate and well-structured, contributing to the overall clarity of the response. Some minor errors in punctuation and word choice could be addressed for further improvement."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

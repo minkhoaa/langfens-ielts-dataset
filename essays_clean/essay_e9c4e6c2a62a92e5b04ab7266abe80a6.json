@@ -1,0 +1,21 @@
+{
+  "id": "dc930765-394f-4e6a-870e-2e34fe01fc4d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10460 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares the weekly amounts of food consumed per person in a specific European country for the years 1992, 2002, and 2012.\nOverall, there was an increase in the consumption of all five types of food examined. Additionally, it is evident that vegetable consumption consistently had the highest figures throughout the given years, while cheese consumption recorded the lowest figures.\nIn 1992, the amount of vegetables consumed in people’s weekly diets was 2,140 grams, which then experienced a dramatic rise to about 2,220 grams by 2012. In contrast, meat consumption increased steadily from 1,148 grams in 1992 to 1,211 grams in 2002, before falling slightly to 1,132 grams by the end of the period.\nWheat consumption began at 837 grams per person per week in 1992, peaking at 977 grams in 2012. Similar trends, although to a lesser extent, were observed in bean consumption, which grew from 532 grams in 1992 to 590 grams by 2012. Finally, cheese consumption rose from 113 grams in 1992 to 125 grams in 2002 but remained unchanged by the end of the observed period.",
+  "word_count": 181,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the data and addresses all parts of the task. Minor improvements could be made to the overall summary to better highlight the overall trends.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are excellent.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements could be made to enhance the sophistication of the language.",
+    "grammar": "The report is virtually error-free, demonstrating a wide range of grammatical structures with full flexibility and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "edc08c58-9c5b-4ec0-9198-9b284cd39ddf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7706 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates three different foods – hamburger, fish and chips, and pizza – that were eaten in Britain between 1970 and 1990. The units are measured in grams. Overall, fish and chips were one of the least desirable foods to consume in the initial year of 1970, but it became the most preferred food the last a two-period. Also, in the first three periods, pizza consumption was the highest among the others, however, in the last two periods, it had the lowest trend.\nRegarding fish and chips, in 1970, a clear increase was observed in the consumption of fish and chips, representing under 100 grams. Interestingly, it went up dramatically from under 100 grams to around 500 grams over the period, and became the highest. By contrast, pizza consumption had a significant lead in the initial year of 1970, accounting for about 300 grams. Also, in 1970, pizza consumption was far more desirable than other foods. There was a significant decrease in the consumption of pizza from about 300 grams to about 205 grams between 1970 and 1990, coming in third.\nAs for hamburger, there was a sharp rise in the consumption from approximately 50 grams to approximately 299 grams between 1970 and 1990, from the lowest to come in second.",
+  "word_count": 213,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some inaccuracies in the data interpretation, particularly regarding the initial consumption levels of each food type. The report also lacks a clear conclusion summarizing the overall trends.",
+    "coherence": "The report is generally well-organized and easy to follow. However, the paragraph structure could be improved by grouping related information together. For example, the information about fish and chips could be presented in a single paragraph.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated. For example, the phrase \"least desirable foods\" could be replaced with a more specific term like \"least popular foods\" or \"least consumed foods\".",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentence structures are varied and complex, and there are very few errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

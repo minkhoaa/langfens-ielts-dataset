@@ -1,0 +1,21 @@
+{
+  "id": "ab4aed67-adc3-4464-a9ea-8fe2606eeeca",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how drinking water is made using solar power.",
+  "essay_text": "The given diagram illustrates the production of drinking water using two solar-powered devices: water pump and water filter.\nIn general, this is a linear process comprises five steps, commencing with the absorbance of the solar panel and culminating with the final product day.\nTo begin with, the solar panel receives the sunlight and then the light is converted into electricity by a converter. After that, the water is pumped from the underground well to the water pipes by a pump positioned at the bottom of the well. The resulting liquid is pumped through a water pipe and is ready for the filtration stage.\nThe water is then poured into a water tank which is put on a platform made of wood. In this phase, the liquid is purified by a filter in order to eliminate unwanted substances. In the last step, the drinking water undergoes a pipe having a tap which has a function of controlling the amount of water poured into the moveable containers.",
+  "word_count": 165,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could benefit from more specific details about the function of each stage.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, affecting the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

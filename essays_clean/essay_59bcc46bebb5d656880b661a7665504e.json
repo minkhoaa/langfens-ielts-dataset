@@ -1,0 +1,21 @@
+{
+  "id": "0ca317cf-0889-4d4a-baa2-c0f4b316224b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10002 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of men and women in further education in Britain over three periods—1970/71, 1980/81, and 1990/91—categorized by full-time and part-time study.\nIn 1970/71, part-time education was more prevalent among males, with approximately 1 million participants, compared to just over 100,000 in full-time education. This trend remained consistent across the years, with part-time education consistently more popular among men, though numbers decreased slightly to about 900,000 by 1990/91.\nFor females, part-time education also dominated, but with a notable increase over the years. In 1970/71, around 700,000 women were in part-time study, rising to nearly 1.1 million by 1990/91. Full-time education for women started at around 100,000 in 1970/71 and saw a gradual increase, reaching approximately 200,000 by 1990/91.\nOverall, both men and women favored part-time education throughout the periods, with a clear upward trend for females. The data indicates a growing inclination towards part-time study among women, while men showed a slight decline. Full-time education remained significantly less popular for both genders, though it experienced modest growth.",
+  "word_count": 171,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. There are some minor inaccuracies in the data, but these do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. There are a few instances where the vocabulary could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are varied and complex, and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

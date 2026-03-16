@@ -1,0 +1,21 @@
+{
+  "id": "74b8cf8a-7d60-4bab-ae82-1447a8e67a79",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The plans below show a public park when it first opened in 1920 and the samepark today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The maps illustrate alternations in the layout of a Grange park between 1920 and today. Overall, the park has been significant development in terms of new facilities.\nIn 1920, there are 2 rose gardens located to the top-left and the bottom-left. However, the rose garden in the top left has remained unchanged, the rose garden in the bottom-left has been removed to the middle.it striking change is that a stage for musicians nex to the rose garden has been built into a amphitheater for concerts and a fountain in the middle has been developed into the rose garden and 4 seats.\nFurthermore, one notable change is that a pond for water plans to the top-right corner has been demolished to make room for a children’s play area and a rose garden next to the pond for water plants has been changed into cafe. Moreover, another major change is that the area has the development of a seats in the bottom right corner to a entrance underground car park. Additionally, there was a glasshouse to the bottom right has been transform into a water feature, while 2 entrances at Arnold Avenue and Eldon street has remained unchanged from 1920 to today.",
+  "word_count": 200,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the park in 1920 and today are identified, but there are some inaccuracies and omissions in the comparison. The overview could be more concise and focused on key changes.",
+    "coherence": "The report is somewhat coherent, but there are issues with paragraphing and some ideas are not logically connected. Transition words could be used more effectively to improve the overall cohesion.",
+    "lexical": "There are several inaccuracies in vocabulary use and some awkward phrasing throughout the report. A wider range of vocabulary and more precise language could enhance the lexical resource score.",
+    "grammar": "While a variety of structures are attempted, there are numerous grammatical errors present, including issues with verb tense, subject-verb agreement, and sentence structure. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

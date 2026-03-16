@@ -1,0 +1,21 @@
+{
+  "id": "da38db39-2796-483b-ad2f-260140e8b50e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagram shows a geothermal power plant and the process of how it\ngenerates electricity.\nThere are five stages in this diagram and it begins with cold water which is entered underground and it ends with producing electricity by a generator turbine.\nThe cold water is pumped down to the injection wall and the distance of this process is 4.5 km. There is a geothermal zone in the depth of 4.5 km from the ground and the cold water is entered to this place. The subsequent stage is the production well that receives water from hot rocks.\nFollowing this, hot water is pumped out from the production well to the condenser. On the fourth stage, the steam is produced in the condenser is entered to the generator turbine and the turbine is powered by the steam. The other factor powered by the turbine produces electricity and the electricity produced enters to the electricity distribution that is located around the world.",
+  "word_count": 160,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is generally coherent, but some sentences are grammatically incorrect and make the flow of information difficult to follow.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

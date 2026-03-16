@@ -1,0 +1,21 @@
+{
+  "id": "34b2791d-5137-474d-870b-c45306f737a5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The provided pie charts depict the average percentages of sodium, saturated fat, and added sugar in different meal categories, where overconsumption may lead to health issues. The data is based on dietary patterns in the US.\nOverall, there is a noteworthy concentration of sodium and saturated fat in dinner meals, while added sugar intake is highest during dinner and snack times. Specifically, dinner contributes the most to sodium and saturated fat consumption, and snacks contribute the most to added sugar intake.\nLooking at the sodium percentages, dinner stands out with 43%, significantly higher than breakfast and snacks, both at 14%. Lunch falls in the middle with 29% sodium intake. Moving on to saturated fat, dinner again dominates with 37%, followed by lunch at 26% and breakfast at 21%. As for added sugar, snacks surpass other meals with 42%, dinner follows with 23%, and breakfast and lunch have the least at 16% and 19% respectively.\nThe data presents a clear pattern of nutrient distribution across different meal types, indicating a heavy concentration of unhealthy nutrients in dinner meals, particularly sodium and saturated fat. Snacks also stand out for their high added sugar content. This suggests the need for careful consideration of food choices during these meal times to maintain a healthy diet.",
+  "word_count": 211,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and concise summary of the main features of the pie charts, highlighting the concentration of sodium, saturated fat, and added sugar in different meal categories. The comparisons are relevant and well-presented. However, there could have been a more explicit mention of the percentages from the charts to fully address the task.",
+    "coherence": "The report is well-organized with a clear introduction, body, and conclusion. The ideas are logically presented, and there is a good use of cohesive devices to guide the reader through the comparisons. Paragraphing is effectively managed, contributing to the overall coherence.",
+    "lexical": "The vocabulary used is varied and precise, demonstrating a wide range of vocabulary related to nutrition and dietary patterns. The report effectively conveys the intended meaning with sophisticated control of lexical features.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and accuracy. The report demonstrates a good command of punctuation and grammar, contributing to the overall clarity and coherence of the writing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

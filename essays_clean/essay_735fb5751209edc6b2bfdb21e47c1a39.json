@@ -1,0 +1,21 @@
+{
+  "id": "8416238e-44bd-4fe9-b982-1479f4e6675c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13162 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This multiple chart illustrates the information about Average Rainfall for Australia for previous Years by Month from January to December. The chart has a Monthly Totals in Bar chart and Average Total in Line chart.\nOverall, the first quarter of the year sees a peak in Australia’s Rainfall. Moreover, the last two months of the year have half the peak Rainfall.\nThe Rainfall of Australia in the first three months of the year is the most rainfall and has a highest in January, approximately 70 mm. The next month sees a drop to about 25 percent of the average for the first three months, and in May it doubles up and decreases to five in August. In addition, the last two months of the year come back to around 40, which is eight times that of September and October.\nAs the line graph shows, Australia’s Rainfall is at a peak in the first quarter of the year. Therefore, in the second and third quarters, it falls to approximately 20 mm. In addition, in the last quarter, it is rising to approximately 40.",
+  "word_count": 182,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data, but it misses some important details and makes some inaccurate statements. For example, it does not mention the specific rainfall amounts for each month, and it incorrectly states that the rainfall in May doubles up from April. The report also lacks a clear comparison between the last year's rainfall and the 40-year average.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some instances where the flow of ideas is not as smooth as it could be. For example, the paragraph about the rainfall in the last two months of the year is a bit disjointed.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where the language is not as precise or sophisticated as it could be. For example, the phrase \"doubles up\" is not very accurate or formal.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are very few errors, and they do not detract from the overall clarity of the message."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

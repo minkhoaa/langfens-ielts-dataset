@@ -1,0 +1,21 @@
+{
+  "id": "563a9b1a-5584-4baf-9297-b909eff1fcab",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5779 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives information about the number of books that were read by males and females at the Burnaby Public Library. The data compare figures recorded between 2011 and 2014. Overall, in the beginning of the study, more books were read by women at the Burnaby Public Library. However, towards the end of the study, it can be noted that a greater number of books were read by males compared to that of females.\nIn detail, among women, the number of books they read at the library increased considerably from about 5,000 in 2011 to nearly 10,000 in 2013. By comparison, the latter figure was around twice as much as that recorded in the first year of the study. It can also be seen that there was a slight decrease in the number of books read by women in the succeeding year, dipping to under 8,000 in 2014.\nA partly identical pattern can be observed among men in which the number of books they read climbed minimally between 2011 and 2012 from about 3,000 to almost 4,000 a year after. This number rose steeply in the next two years, peaking at approximately 14,000 by 2014, more than four times as much as that documented in 2011.",
+  "word_count": 207,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data, such as the number of books read by women in 2013 and 2014.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

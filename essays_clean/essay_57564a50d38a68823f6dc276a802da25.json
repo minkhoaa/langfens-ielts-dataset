@@ -1,0 +1,21 @@
+{
+  "id": "2ae7ddcb-b8c5-4792-82b7-8d3bde6b3813",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6457 from hai2131/IELTS-essays-task-1",
+  "essay_text": "These two tables give information about the distribution of world population in 1950 to 2000 and its projected figure in 2050.\nOverall, the world population showed an significant increase between 1950 and 2000, and this trend is predicted to continue towards 2050. Populations in Asia, Africa, and Latin America will keep increasing while those in Europe and North America will continue to decline.\nIn 1950, the world had 2.5 billion people, which rocketed to 6 billion in 2000. This figure is believed to have reached 9 billion by 2050. Asia accounts for the largest proportion of the world population, accounting for 56%, 60%, and 59% in 1950, 2000, and 2050 respectively. Africa’s figure also showed a rise, from 9% to 13% and is estimated to be 20% in 2050. Latin America’s went from 6% to 9% and will stay the same in the future.\nEurope had the second largest population in 1950, after Asia, making up 22% of everyone in the world then, but its population dropped by 10% to 12% in 2000. This trend will continue and by 2050, Europe will have had 7% of the world population. Similarly, North America’s is also thought to decline, from 7% in 1950 to 4% in 2050.",
+  "word_count": 205,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. There is a minor omission in the report, as it does not mention Oceania's population distribution.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, and the language is generally accurate and appropriate. There are a few instances where more precise vocabulary could be used.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that detract from the overall clarity and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

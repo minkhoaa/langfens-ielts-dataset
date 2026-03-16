@@ -1,0 +1,21 @@
+{
+  "id": "844d6fc6-c176-471d-a4c9-6a094112eb90",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8861 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the intake of some kinds of meet and fish in a certain country in Europe during 1979 and 2004.\nOverall, it is readily apparent that chicken and beef were the most popular meet, even though the indicators represent rapid fluctuations. Additionally, while lamb was slowly decreasing by the end of the period, consumption of fish was relatively stable.\nIn 1979, the intake of beef was the highest at about 210 grams per person per week, however, showing a huge swings approximately until 1989. Afterwards, the level of consumption of this meet started to decline with subsequent oscillations, reaching the lowest point at above 100 grams. In comparison, indicators of chicken were lower at the beginning, just below 150 grams, but during all the period of time it was showing a stable upward trend, reaching the peak at 250 grams.\nAlmost similarly to chicken, lamb started at 150 grams, however, representing a swift drop to about 120 grams. Subsequently, the indicator attempted to improve, but in 1990 it started to fall with some fluctuations, reaching approximately 55 grams by 2004. In contrast to the previous categories, fish was the lowest and the most stable all the time, slightly declining by the end, and reaching 40 grams.",
+  "word_count": 209,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of less precise language.",
+    "grammar": "There are some minor grammatical errors in the report, which could be improved with more careful proofreading."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

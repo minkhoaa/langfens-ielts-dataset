@@ -1,0 +1,21 @@
+{
+  "id": "5b908d8e-372c-44d5-b014-d05d6f7d6fa2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The given diagram illustrates the process of manufacturing olive oil.\nOverall, the linear process is totally man-made, consiting of seven distinct stages. Starting with the harvesting of olive fruit, followed by the process of raw materials, lastly the products are stored and exhibited by shops.\nInitially, ripe olive fruits are picked by a worker and loaded into baskets, which are then transported to a cleaning machine. This washing machine uses cold water to remove dirt and impurities. Once this stage is accomplished, the cleaned fruits is then transferred by a belt to the smashing machine, which uses force to compress them into olive paste and olive stones.\nThe olive pastes are then filled in bags with holes. Eventually, these bags are delivered to stages, which press and seperate them into oil and water by special machines. At the final stage, these products are storaged and exhibited by retailers and stores.",
+  "word_count": 150,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is generally well-organized, but some sentences could be more cohesive.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "There are a few grammatical errors in the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "989f5ff0-9c81-4667-ab3f-95438eb840ed",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The four given maps provide the information of the two different underground tunnel systems for cars in two different cities in Australia.\nOverall, it can be clearly seen that the two tunnels has been established under different types of construction, as well as the wide of these tunnels. In addition, the cost and year to built these two underground tunnels were significantly different.\nTo start with, it took 12 years to finished the first tunnel, while the second tunnel only needed four years. Furthermore, the cost of the second tunnel almost doubled from the first tunnel ($555 million) at $1,1 billion. Additionally, the wide of the first tunnel was only fit for two cars each line as opposed to the second which could set for three cars per line.\nIt can also be noticed that tha first tunnel was built 1,5 meters under a bridge. In contrast, there was a city and roads above where the second tunnel was built. Moreover, the material surrounding the two tunnels were also diffferent, the first tunnel had a sand-based ground, while the second had a stone-and-clay-based. However, the lenght of the first tunnel was at 2,2 kilometers, shorter than the second tunnel which was at 3,6 kilometers.",
+  "word_count": 204,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the tunnels, but it misses some key details and makes a few inaccuracies. The report could be improved by including more specific information about the construction methods and the materials used.",
+    "coherence": "The report is generally well-organized, but there are some grammatical errors and inconsistencies in the flow of information that make it difficult to follow at times.",
+    "lexical": "The report uses a good range of vocabulary, but there are some errors in word choice and collocation.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

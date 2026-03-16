@@ -1,0 +1,21 @@
+{
+  "id": "80eb1abf-50ca-4a1d-bc21-630953106bfa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9689 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The charts illustrate the percentage of workers in agriculture, industry, and services in Germany, the USA, Japan, and China in 1980 and 2010.\nIn 1980, Germany had around 60% of its workforce in industry, with agriculture at just 2% and services at 40%. The USA and Japan also had a significant share in industry, employing 40-50% of workers, with services close behind, especially in the USA at 40%. Japan had about 30% in services. China, however, was dominated by agriculture, employing 60% of the workforce, while industry and services each contributed around 20%.\nBy 2010, significant shifts had occurred. In Germany, the USA, and Japan, industry became even more dominant, with 80% of workers employed there. Services saw a decline to 20-30%, and agriculture nearly disappeared in these countries. In China, agriculture’s share fell dramatically to 30%, while the industry sector rose to over 50%, and services declined to around 20%. It’s also notable that China was the only country where agriculture remained a significant sector in 2010, unlike the other countries where it became almost negligible.",
+  "word_count": 177,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and makes relevant comparisons. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and effectively.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

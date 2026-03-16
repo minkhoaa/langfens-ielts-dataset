@@ -1,0 +1,21 @@
+{
+  "id": "c448514b-d8b5-481e-a1c6-9cf8f8281657",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #784 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the mean Carbon Dioxide released between the years 1967 to 2007 in the countries United Kingdom, Sweden, Italy and Portugal.\nOver the decade, both United Kingdom and Sweden have significantly reduced the amount of Carbon dioxide emissions per person. On the other hand, the said data for Italy and Portugal have slightly soared from 1967 to 1997 and remains constant afterwards.\nThere is an upward trend of CO2 emission from 1967 to 1997 in the countries Portugal and Italy from 1 metric tonne to 5 metric tonnes and from 4 metric tonnes to slightly less than 8 metric tonnes respectively. After 1997, the amount of emission has remained almost constant for Portugal and at the same level for Italy. Uncase of Sweden, the CO2 emission rose subsequently from 1967 to 1977 (from 8 metric tonnes to 10 metric tonnes). However, it faced a downward trend and fell to 7 metric tonnes in 1987 and again fell to 5 metric tonnes in 2007. Looking at the data for United Kingdom, the number of metric tonnes of Carbon Dioxide released has seen a downward trend right from the beginning. The number went from 11 metric tonnes to 7 over the decade.",
+  "word_count": 202,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph have been identified and compared to some extent. However, there are some inaccuracies and omissions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure and tense consistency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

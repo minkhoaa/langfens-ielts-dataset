@@ -1,0 +1,21 @@
+{
+  "id": "969fbf07-130c-456d-aeed-34e03bda6a2d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10915 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts demonstrate the proportion of water usage across six regions worldwide.\nOverall, it can be seen that a major percentage of water usage is in the agricultural sector in Central Asia, Africa, South East Asia, and South America. In contrast, the industrial sector uses the most water in North America and Europe.\nIf we observe closely, it can be noticed that water usage in the agricultural sector is highest in Central Asia (88%), Africa (84%), South East Asia (81%), and South America (71%). Central Asia dominates with 88% water usage in agriculture, whereas South America uses 17% less water in agriculture than Central Asia. In comparison, 39% and 32% of water are consumed by North America and Europe, respectively, for irrigation.\nIn the industrial sector, North America and Europe lead in water usage with 48% and 57%, respectively. Water usage in the industrial sector in the remaining regions ranges between 5% and 12%. In the domestic sector, water usage is the least priority, ranging between 5% and 19%. South America utilizes the highest percentage of water in the domestic sector. Central Asia and South East Asia consume the same percentage of water for domestic use, which is 7%.",
+  "word_count": 200,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the water usage across different regions as shown in the pie charts. The key features are identified and compared well. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized with clear paragraphing. The ideas are logically presented, and there is a good use of cohesive devices. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "There is a wide range of vocabulary used appropriately to describe the data. The report demonstrates a good command of lexical resources, although some inaccuracies and repetitions are present.",
+    "grammar": "A variety of grammatical structures are used effectively throughout the report. The majority of the sentences are grammatically correct, but there are a few errors in sentence structures and word forms."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

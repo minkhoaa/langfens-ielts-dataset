@@ -1,0 +1,21 @@
+{
+  "id": "9e812c44-f7e2-4293-8585-497cd399ad59",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6371 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the unemployment rates in the United States and Japan over a six-year period, from March 1993 to March 1999. The data is presented as a percentage of the workforce.\nAt the beginning of the period in March 1993, the unemployment rate in the United States was significantly higher than in Japan, standing at around 7% compared to Japan’s approximately 2.5%. However, a clear trend of convergence between the two countries’ unemployment rates can be observed over time.\nIn the United States, the unemployment rate generally declined from 7% in early 1993 to just under 5% by March 1999, indicating a gradual improvement in employment levels. This decline was steady, with minor fluctuations, particularly noticeable around 1994 and 1997.\nIn contrast, Japan’s unemployment rate rose steadily throughout the period. Starting at 2.5% in March 1993, it climbed to over 4.5% by March 1999. The most substantial increase occurred between 1996 and 1998, where Japan’s unemployment rate approached the US rate. By the end of the period, in 1999, both countries’ unemployment rates had converged, each reaching around 5%.",
+  "word_count": 181,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and addresses all parts of the task. Minor inaccuracies in data interpretation do not detract significantly from the overall quality.",
+    "coherence": "The report is coherent and well-organized, with clear paragraphing and logical flow of information. The use of cohesive devices is effective.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While accurate, some lexical choices could be more precise and sophisticated for a band 9.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and the range of structures used is impressive. The report demonstrates a high level of grammatical control."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c93f8642-d91f-46bd-9500-a39a14956147",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagrams show how tomato ketchup is made, from picking fresh tomatoes to finally serving the product.\nOverall, the process has fourteen steps, each playing a key role in turning raw tomatoes into the ketchup people enjoy with their meals.\nIt all starts with selecting ripe tomatoes, which are sorted to remove any bad ones. Then, they are sent to a factory, where their skins and seeds are removed. After that, the tomatoes are mashed, and ingredients like vinegar, sugar, salt, and spices are added to enhance the flavor. The mixture is then boiled until it reaches the right consistency.\nOnce boiling is done, the ketchup is refined to create a smooth texture. Before being bottled, it goes through quality checks to make sure it’s safe to eat. Finally, the bottles are labeled, packed, and sent to stores, where customers can buy them to enjoy with their favorite type of food.",
+  "word_count": 151,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the entire process. All the stages are covered in a logical order and sufficient detail.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The flow of information is natural and seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and engaging.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

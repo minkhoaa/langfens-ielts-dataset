@@ -1,0 +1,21 @@
+{
+  "id": "0567d6a2-dfc6-4acf-b253-0497cadf8258",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11333 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The supplied graph illustrates the average change in prices of three metals per months according to 2014.\nLooking from an overall perspective, it is readily apparent that whilst the figures for Copper and Nickel exhibited diminishing tendencies, Zinc showed a contrasting pattern.\nWhen it comes to the change of prices for Nickel in January was stood at 6, which ranked first, followed by Copper with the number of 2. Zinc has the figure lower by 1 and increased slightly in February with 3, larger than Copper in 1. Nickel dropped dramatically by 5 with the figure lowest as -3, larger by that was Zinc and Copper with nearly 0.\nLooking at the graph for further information, from July to September, all three metals maintain stability, Nickel as -1, Zinc was between 0 and -1, Copper as 1. Then, all three metals were turn upward remarkably in December, the highest was seen in Zinc with 2, next was Copper with between 1 and 2, and then was Nickel with 1.",
+  "word_count": 169,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph, but it misses some key details and makes some minor inaccuracies.",
+    "coherence": "The report is generally well-organized, but the paragraphing could be improved for better clarity and flow.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains some grammatical errors, particularly in sentence structure and verb tenses."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2f9907e1-1105-480a-bed4-052156e85de0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "This is a line graph that depicts the proportions of Math and other majors graduates from a university in Australia that have obtained a full-time job after graduating in addition of the average of their salaries between the years 2004 and 2012.\nOverall, it is clear from the chart below that all graduates had the same salary average from 2004 to 2006. Followed by the year 2008, both types of graduates witnessed an increase in the salary average that continued till the year 2012.\nStarting with Math major, 80 per cent of the graduates from 2004 to 2006 worked full-time jobs, followed by 85 per cent in 2008, then the number declined in 2010 going back to 80 per cent and remained the same untill 2012.\nMoving to other majors, the amount of graduates started by appoximately 65 per cent in 2004, then went up to about 80 per cent in 2006, then continued to slightly decrease from 2008 till 2012, by respectively 82 per cent, 75 per cent, and finally 65 per cent.",
+  "word_count": 174,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it misses some key details and makes a few inaccuracies. The report should also include more comparisons between the two types of graduates.",
+    "coherence": "The report is generally well-organized, but the flow of information is sometimes disrupted by grammatical errors and unclear sentence structure.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

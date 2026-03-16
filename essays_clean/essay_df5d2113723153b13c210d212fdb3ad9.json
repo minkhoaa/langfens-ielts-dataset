@@ -1,0 +1,21 @@
+{
+  "id": "b56de98c-6c79-4392-aca8-ab0f52986d7f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7697 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graphic demonstrates the levels of fast food intake among people. The given data covers the consumption levels (in grams) of fish and chips, hamburgers, and pizza from 1970 to 1990.\nIn the early 1970s, pizza was the most popular fast food, averaging 300 grams per person. However, its popularity declined over time, especially in the 1980s, and by the end of the decade, consumption had dropped to 200 grams—a decrease of one-third. In contrast, hamburgers and fish and chips rapidly gained popularity. While hamburgers were not widely consumed in the early 1970s, by the 1990s, their consumption had risen to 300 grams, a sixfold increase. Fish and chips saw an even more dramatic rise, starting at 80 grams and ultimately becoming the most consumed of the three, reaching 500 grams.\nThus, over several decades, preferences in the fast food industry have noticeably shifted—pizza lost its dominance, while hamburgers and fish and chips saw significant growth in sales. This trend reflects global changes in fast food consumption habits.",
+  "word_count": 169,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task but contains some inaccuracies regarding the data. The main trends are identified, but some of the specific figures are not entirely correct. Despite this, the response is well-structured and demonstrates a good understanding of the data.",
+    "coherence": "The report is well-organized and easy to follow. The ideas are logically sequenced, and the transitions between paragraphs are smooth. The overall flow of information is excellent.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While the language is generally accurate, there is room for more precise and sophisticated word choices in places.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

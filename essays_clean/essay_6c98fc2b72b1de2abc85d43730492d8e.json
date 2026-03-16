@@ -1,0 +1,21 @@
+{
+  "id": "dbd813ec-ee81-4284-8c33-f14c7a4bcbaa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The picture describes the various stages of producing and packaging milk for commercial sale.\nAs can be clearly seen in the diagram, there are seven steps involved in this milk production procedure that starts with cow grazing and ends with the final products reaching the customers.\nInitially, cows are grazed to produce milk, and then they are milked by the automated milking machine twice a day. In the next stage, the fresh milk is kept in a big refrigeration storage before being delivered to Dairy. The process of collecting, storing, and transporting to dairy factories are repeated daily.\nWhen the fresh milk is delivered to the dairy factories, they are divided into two parts. One part is pasteurized and packaged, another one is converted into dairy products such as cheese, cream and butter. Finally, all the resulting products are moved to the supermarket in order to be ready to reach the hands of customers.",
+  "word_count": 154,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the stages of milk production depicted in the diagram. However, there is a minor discrepancy in the number of steps mentioned in the report compared to the actual eight steps shown in the image.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is mostly well-managed. Some improvements could be made in linking words and phrases to enhance cohesion further.",
+    "lexical": "There is a good range of vocabulary used to describe the milk production process. Some inaccuracies and repetitions are present, but overall, the vocabulary is varied and appropriate.",
+    "grammar": "A wide range of grammatical structures is attempted, demonstrating flexibility. Some errors in verb tense consistency and word choice are noticeable. Punctuation and grammar are generally used correctly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

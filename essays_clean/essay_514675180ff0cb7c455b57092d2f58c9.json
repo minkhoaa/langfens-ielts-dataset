@@ -1,0 +1,21 @@
+{
+  "id": "d99c70aa-90ac-4e32-a6df-e47f2847876c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The provided illustration outlines the process of utilizing geothermal energy for the production of electricity.\nThe diagram illustrates the complex process of geothermal energy conversion into electricity. It involves five main stages, starting from the injection of cold water underground to eventually generating electricity through steam.\nInitially, cold water is pumped down through an injection well, reaching a depth of approximately 4.5 km. Beneath the surface, hot rocks absorb this cold water, heating it up. Concurrently, a production well collects the now heated water which is then converted into steam through a condenser, rising in the production well. The steam is subsequently directed upwards through a pipeline to power a turbine, which in turn generates electricity.\nFinally, the produced electricity is fed from the generator in the geothermal power plant to supply the grid for distribution. This process underscores the efficiency of harnessing geothermal resources to produce sustainable energy in a continuous cycle.",
+  "word_count": 153,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the process of making electricity from geothermal energy as depicted in the image. It covers the key stages and transitions accurately, demonstrating a clear understanding of the process.",
+    "coherence": "The report is well-structured with clear progression from one stage to another, making it easy to follow the process. Paragraphing is effectively used to separate different stages of the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to geothermal energy production. The use of technical terms is appropriate and enhances the description of the process.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. Punctuation and sentence structures are used effectively to convey the information clearly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

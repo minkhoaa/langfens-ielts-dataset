@@ -1,0 +1,21 @@
+{
+  "id": "43edc272-f7d9-4014-97f7-adabce081484",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4870 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the fast-food consumption habits of Australian youngsters from 1975 to 2000, focusing on their intake of pizza, fish and chips, and hamburgers.\nOverall, the consumption of fish and chips decreased significantly over the years. In contrast, the consumption of pizza and hamburgers increased notably, with hamburgers maintaining its top spot during the latter half of the period.\nFrom 1975 to 1987, fish and chips were consumed at a maximum rate of 100 times per year, although it experienced a minor dip and rise in the following decade. However, the demand for fish and chips continued to plummet, dropping to around 40 times per year by the end of the period.\nIn contrast, the yearly consumption of pizza and hamburgers was at its lowest in 1975, with only a slight increase of 5 and 10 times, respectively. However, the intake of hamburgers saw the most significant increase, rising by approximately 10 times by the end of the period. Pizza consumption continued to rise until 1995, after which it plateaued and remained parallel to hamburgers for the remainder of the 25-year duration.",
+  "word_count": 184,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the graph, making relevant comparisons and highlighting the changes in fast food consumption over time. However, there are some minor inaccuracies, such as the statement that fish and chips consumption decreased significantly over the years, when in fact it remained relatively stable.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated word choices, such as 'plummet' and 'plateaued'. However, there are some minor errors in word choice, such as using 'intake' instead of 'consumption', and some repetition of vocabulary.",
+    "grammar": "The report exhibits a good range of sentence structures, with accurate use of verb tenses and subject-verb agreement. However, there are some minor errors in punctuation, such as missing articles and incorrect use of commas."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

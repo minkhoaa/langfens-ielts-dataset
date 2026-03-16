@@ -1,0 +1,21 @@
+{
+  "id": "12fbe359-52d5-4bf4-bbb3-e0a502e0834f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #424 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the level of various fuel production in particular country over the period from 1981 to 2000.\nOverall,the production of petrolium represented the highest proportion with some fluctuations throughout the period, while the rest of productions were relatively small.\nThe figure related to natural gas shows a sustainable growth over the period, however, in 1981 to 1991 there was a plateau with slight increase at the end of the period from around 38 to over 40 points. Afterwards, from 1991, the production experienced considerable growth and reached a peak at 100 points in 2000.\nThe output of coal from 1981 to 1988 plunged from 80 points to below 40 points, but then restored to 60 pints and after minor plateau period, it remained decreasing to about 40 points till the end of the period.\nThe trend related to petrolium experienced fluctuation over the period and achieved the highest numbers over 140 points in 1999.",
+  "word_count": 157,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, covering the production levels of coal, natural gas, and petroleum over the period from 1981 to 2000. However, there are some inaccuracies in the data mentioned, such as petroleum reaching over 140 points in 1999, which is not reflected in the description.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure of introduction, body paragraphs for each fuel type, and a conclusion. However, there are some issues with paragraphing and linking ideas between sentences.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions ('petrolium' instead of 'petroleum') that affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some grammatical errors, such as subject-verb agreement ('the production of petrolium represented') and article usage ('the output of coal'). More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

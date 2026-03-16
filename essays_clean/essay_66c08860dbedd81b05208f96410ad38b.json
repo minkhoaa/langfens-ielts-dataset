@@ -1,0 +1,21 @@
+{
+  "id": "7af685cc-08ce-47f7-9685-0cb20923d5a4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram depicts the formation of a water filter and the process of cleaning and producing clean water.\nOverall, the water goes through several stages, beginning with pouring water into the filter and ending with getting fresh, drinking water.\nFirstly, water is filled into the plastic barrel to be contained before and after the process, and then the filter is closed with a plastic lid. Following this, it is transferred to the filtering system. In the beginning, the water passes through sand in order to be cleaned of hard materials. Then it is delivered to the charcoal, which also does the same work as the sand, but in this stage, the main attention is directed toward avoiding small debris, which can highly affect water safety. Following this, the water passes through a gravel stage, where it is purified of colonized bacteria and viruses and harmful contaminants are removed. Finally, the sanitized water is delivered to a storage drum for accessing fresh and potable water.",
+  "word_count": 164,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Well-organized response that fully addresses all parts of the task. Minor improvements in the description of the filtering process could elevate the response.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is highly effective.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with some minor instances where more precise word choices could enhance clarity and impact. The language is generally accurate and appropriate.",
+    "grammar": "The grammar is virtually flawless, demonstrating a wide range of structures used with precision and accuracy. The report is free of grammatical errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

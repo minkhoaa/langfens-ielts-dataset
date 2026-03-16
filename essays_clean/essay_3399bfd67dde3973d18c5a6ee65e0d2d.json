@@ -1,0 +1,21 @@
+{
+  "id": "0e869e76-536a-47ba-82fe-9bd309e53c8b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12925 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart illustrates the proportion of electricity production in France between 1999 and 2010, by fuel sources including coal, oil, natural gas, hydro power, and nuclear power.\nOverall, it is clear that France had a diverse range of fuel types for electricity generation in 1990, with coal, oil, and natural gas being prominent. In contrast, there was a decline in electricity production from natural gas over the next two decades. However, the share of nuclear power increased sharply, making it a significant contributor to renewable energy sources by 2010.\nIn more detail, natural gas and coal were equally dominant for electricity production in France, each accounting for just over a quarter of the total. Similarly, oil accounted for 22% of electricity production at the beginning of the period. The remaining 23% of power was produced by hydroelectric power and nuclear power, with 6% and 17% respectively in 1990.\nBy contrast, in 2010, nuclear power was the most popular source for electricity production in France, accounting for over half of the total electricity production. As shown in the pie chart, oil and coal were equally prominent in producing electricity, with each fuel source accounting for 23% in 2010. Conversely, natural gas dropped drastically to 4% for electricity production. Hydroelectric power made up a marginal proportion of electricity production in both periods.",
+  "word_count": 221,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. The year 1999 should be 1990, and some percentages are incorrect or missing.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some minor issues with cohesion and paragraphing. Some sentences are a bit unclear or wordy.",
+    "lexical": "The report uses a good range of vocabulary, but there are some minor errors and inaccuracies. Some phrases are a bit repetitive or unclear.",
+    "grammar": "The report uses a good range of sentence structures, but there are some minor errors in grammar, punctuation, and verb tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

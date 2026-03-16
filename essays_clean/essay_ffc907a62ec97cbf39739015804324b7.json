@@ -1,0 +1,21 @@
+{
+  "id": "64d793cc-f911-41b9-8eb2-0f02b14de2fc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The charts provided showcase the changes in ownership of electrical appliances and the amount of time spent on housework in households in a particular country between 1920 and 2019.\nOverall, there has been a significant increase in the ownership of electrical appliances over the years, with a gradual decline in the number of hours spent on housework per household.\nThe top line graph illustrates the growth in the percentage of households with electrical appliances from 1920 to 2019. Washing machines saw a steady rise, starting at 0% in 1920, reaching 90% by 1960, and finally reaching 100% by 2019. Similarly, refrigerators increased from 0% in 1920 to 50% by 1940, and ultimately reached 100% by 1980. Vacuum cleaners also experienced a similar growth trend, starting from 0% in 1920, hitting 30% by 1940, 80% by 1980, and finally reaching full ownership by 2000.\nMeanwhile, the bottom line graph tracks the number of hours of housework per week per household over the same period. The data shows a decline in the hours spent on housework, starting at 50 hours in 1920, dropping to 30 hours by 1960, and stabilizing at 15 hours from 2000 to 2019. This shift in housework hours correlates with the increasing ownership of electrical appliances, indicating a potential increase in efficiency and time-saving in household chores.",
+  "word_count": 219,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the charts, making relevant comparisons, and providing a clear overview of the changes in ownership of electrical appliances and time spent on housework over the years.",
+    "coherence": "The report is well-structured with clear paragraphs for each graph, making it easy to follow. Cohesive devices are used effectively to connect ideas and comparisons smoothly throughout the report.",
+    "lexical": "There is a wide range of vocabulary used accurately and precisely to describe the trends in ownership of electrical appliances and housework hours. The language is sophisticated and demonstrates a high level of lexical control.",
+    "grammar": "A variety of complex structures are used accurately, showcasing a high level of grammatical range and precision. Punctuation and grammar are consistently correct, enhancing the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

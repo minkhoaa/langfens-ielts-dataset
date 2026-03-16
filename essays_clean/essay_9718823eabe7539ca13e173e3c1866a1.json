@@ -1,0 +1,21 @@
+{
+  "id": "62318a58-e805-4411-ac7b-69405acaeb9e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The diagram elucidates an olive oil-producing process that encompasses seven stages.\nOverall, this process commences with the harvesting of the ripe olives, to the packaging, and ending with the sale and storage of the final product. The procedure involves a combination of mechanical processes, such as washing, smashing, pressing, and separating, to transform raw olives into consumable oil.\nInitially, the fruits are gathered manually from the trees, which are then transported to a rinsing machine, where they are thoroughly washed with cold water. After being cleaned, the olives are moved along a conveyor belt to a smashing machine, where they are crushed, resulting in a mixture of olive paste and stones. The stones are separated and set aside, while the paste is placed into perforated bags.\nNext, the holed bags are subjected to a pressing process, which extracts the liquid that includes both water and oil. This liquid mixture then undergoes a separation stage, where the oil is extracted and purified. Finally, the olive oil is packaged and delivered to shops where it can be sold and stored.",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes all stages of olive oil production. Minor details are omitted, but this does not affect the overall understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is clear and well-structured.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. Minor lexical inaccuracies are present, but they do not impede the overall clarity and precision of the report.",
+    "grammar": "The report demonstrates a good command of grammar, with minor errors that do not significantly affect the overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

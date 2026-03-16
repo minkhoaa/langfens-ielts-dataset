@@ -1,0 +1,21 @@
+{
+  "id": "f6ccb4ba-9f52-4baf-9207-25143a93e878",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9492 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the weekly hospital admissions for five different hospitals in a European country from 2004 until 2018.\nOverall, all five hospitals experienced a gradual change in their admissions among the year. Oxley was once held the top position among the five hospitals regarding its admissions in 2004. However, Oxley were ranked last in 2018. In contrast, Stanton in 2004 came in fourth and rose to the second place in 2018.\nIn terms of hospital admissions, Oxley hit a high of about 250 weekly admissions. However, it experienced a slight decline in 2006 until it dropped sharply in 2010 until hit rock bottom in 2018.\nIn the other hand, Stanton had started with approximately 100 weekly hospital admissions in 2004. Despite would rose to the a staggering second place, it remained steady in 2004 until 2010. Only after 2010 Stanton would experienced a rapid increase in weekly admissions and topped out at 250 weekly admissions in 2018.",
+  "word_count": 159,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and trends. For example, it doesn't mention the steady decline of Bardley or the relatively stable admissions of Fortsmith.",
+    "coherence": "The report has some issues with coherence and cohesion. The flow of ideas is not always smooth, and there are some grammatical errors that affect the clarity of the message.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inaccurate or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

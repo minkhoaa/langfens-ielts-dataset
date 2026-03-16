@@ -1,0 +1,21 @@
+{
+  "id": "cd0f4f29-dfa2-402b-b9e2-b06fde004637",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph depicts the details of three different types of music sales such as streams, downloads and CDs purchased in the year from 2011 to 2018.\nOverall, it can be seen that the usage of steams saw a significant growth over the time period, whereas music sales through downloads remained consistent. In comparison of other methods CDs purchased show a rapid drop over the 8 years.\nIn regards to the rising of music sales, streaming is most striking. In 2011, there were 5 percentage points, which grew consistently to around 20 percent in 2015, eventually reaching almost 40 percent in 2018. Meanwhile, download ratios accounted for approximately 34% in the first year of the period. After that, it peaked at around 41% in mid-2014 and then declined significantly to 30% in the final year. The percentage of purchasing CDs, which was the most popular method in 2011, represented approximately 55%, 11 times higher than streaming. However, the figure gradually went down and ended up at only 36% in 2018.",
+  "word_count": 170,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview and detailed descriptions of the trends in music sales. However, some minor errors in data interpretation and wording prevent a perfect score.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences and paragraphs. However, some transitions between ideas could be smoother, and paragraphing could be more skillfully managed.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated word choices. However, there are some minor errors in word choice and collocation, and more nuanced vocabulary could be used in places.",
+    "grammar": "The report exhibits a good range of sentence structures and grammatical forms, with only minor errors in punctuation and grammar. However, more complex sentence structures and more precise control of grammatical features could elevate the writing to a higher level."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

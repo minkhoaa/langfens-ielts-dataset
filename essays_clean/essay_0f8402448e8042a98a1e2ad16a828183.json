@@ -1,0 +1,21 @@
+{
+  "id": "24e6e811-83b9-41c7-8a13-7fcbcef26c3c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5790 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph gives information about Burnaby Public Library between 2011 and 2014. It shows how many library books people read over this four-year period.\nAs can be seen from the graph, there were different trends for men and women. The number of books read by men increased steadily between 2011 and 2012, from about 3000 to 4000. After that, the number rose dramatically to 14000 books in 2014. This was the highest figure in the period.\nWomen started off reading more books than men, but their numbers followed a different pattern. Between 2011 and 2012, there was an increase of 3000 from 5000 books to 8000 books, and then a gradual rise to 10000 books in 2013. However, in 2014, their numbers fell back to 8000 again.\nOverall, there was a strong upward trend in the number of books read by men. Although women read more books than men in 2011, their reading fell to below the level of men in 2014.",
+  "word_count": 162,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, identifying the main features of the graph and making relevant comparisons. However, there are some inaccuracies in the data, such as the number of books read by men in 2012 and the trend of women's reading in 2014.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'steadily' instead of 'dramatically'). Additionally, there is some repetition of vocabulary, and more sophisticated lexical items could be used to convey nuanced meanings.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors in verb tense consistency and subject-verb agreement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

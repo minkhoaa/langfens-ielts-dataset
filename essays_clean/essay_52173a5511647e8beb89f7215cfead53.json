@@ -1,0 +1,21 @@
+{
+  "id": "86e87db1-a7d4-465a-8f56-6bb970226fd4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The diagram presents the process how to produce bricks for building manufacturing. Overall, the process can be divided into two clear sets of stages: making bricks and heating. Some special equipment needs to be produced; bricks, clay, water, and soil are utilized as raw materials.\nIn the first stage, clay is turned into bricks with the help of devices. First, the digger selects clay on the ground. Then the mix of clay and ground that has just been selected is clarified through a metal grid so as to only keep the high-quality clay. The clay is put on a roller in the second step. It is going to be mixed with water and sand after that. Next, a wire cutter will perfectly cut the mixture into bricks, or molds are used to make out the shape of bricks.\nTurning to the second stage, the bricks are put in a drying oven for about 24–48 hours. After that, there are three little movements in the oven. To begin with, the bricks will be organized in a kiln with a moderate temperature (200°C–980°C). Moreover, the temperature will be increased to higher levels, from 870 °C to 1300 °C. And lastly, the bricks will be moved to a cooling chamber and kept there for 48–72 hours. Finally, the bricks will be packaged together and delivered in a container to the customers.",
+  "word_count": 228,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, covering the stages of brick production and heating. However, there are some inaccuracies and omissions in the content, such as the lack of mention of the mixing with sand and the use of a wire cutter or mold in the shaping stage.",
+    "coherence": "The report is generally easy to follow, with a clear division of the stages of brick production and heating. There is a good use of cohesive devices, but there are some minor lapses in coherence and cohesion, particularly in the organization of ideas within paragraphs.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and awkward word choices. Additionally, there is a need for more precise and sophisticated vocabulary to describe the process of brick production and heating.",
+    "grammar": "There is evidence of a range of grammatical structures, but there are some errors in sentence structure and word form. Punctuation and grammar are generally used correctly, but there are a few instances of awkward phrasing and repetition."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

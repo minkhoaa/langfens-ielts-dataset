@@ -1,0 +1,21 @@
+{
+  "id": "4328f3ca-c9cd-4956-a043-c08021798003",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13153 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This report describes a bar chart depicting the average rainfall for Australia last year by month and compares it with the average rainfall in Australia over the past forty years.\nOverall, the average rainfall for Australia last year was slightly lower than the forty-year average but followed a generally similar pattern, with fluctuations throughout the year.\nThe average rainfall over the last forty years in Australia showed a peak at the beginning of the year, followed by a decline to its lowest levels in the middle of the year. Towards the end of the year, rainfall gradually increased again. The rainfall data for last year exhibited a comparable trend, with minor deviations.\nWhile the general patterns are similar, there are some noticeable differences. The forty-year average begins at approximately 80 millimetres in January, dropping sharply to around 30 millimetres in April. It then decreases gradually to its lowest point, approximately 13 millimetres, in September before rising steadily to nearly 60 millimetres in December. Last year’s average rainfall was slightly lower than the forty-year average in most months. However, rainfall in March, May, June, and November exceeded the long-term average.\nThe most significant deviations occurred in August and October, when last year’s rainfall was particularly dry at around 5 millimetres each, compared to approximately 15 and 20 millimetres respectively for the forty-year average. These outliers highlight some irregularities in rainfall patterns for last year despite the overall alignment with historical trends.",
+  "word_count": 240,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the chart and making relevant comparisons. While the overview is strong, some minor inaccuracies in data interpretation could be improved for a higher score.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is clear, and the paragraphs are well-structured. The cohesive devices used are effective in linking ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated choices. However, there is room for more precise and varied vocabulary to achieve a higher band score.",
+    "grammar": "The report contains minor grammatical errors, which prevent it from achieving a higher score in this criterion. While the range of grammatical structures is adequate, improved accuracy is needed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

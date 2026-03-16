@@ -1,0 +1,21 @@
+{
+  "id": "7d9b0955-5523-402c-943b-1ffacd2d0458",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram demonstrates the process of transforming rainwater into potable water in a town in Australia. Overall, the rainwater collected on the top of several houses is the starting point, while it ends with water being received by the household basins. In the middle, there are 3 distinct stages.\nIn the first step, the water landing on multiple house roofs during rain is transported through a drain to a water filter. From the filter, the water is carried to a large storage container in the second step, and remains there till the journey continues to the other stages.\nThe water is then transferred for water treatment, where certain chemicals are added into the rainwater to purify it and make it safe for drinking purposes. This mixture is carried via vertical pipes upwards from the treatment procedure conducted underground to the houses on the surface, and the water is released from the sinks and dispensers for human consumption in the households.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the rainwater collection system, demonstrating a good understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between stages and a logical flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more specific and precise language in some areas.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures, with no noticeable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

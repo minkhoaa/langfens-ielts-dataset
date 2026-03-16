@@ -1,0 +1,21 @@
+{
+  "id": "ed1ce56a-582c-43ee-8e83-f4d962033afa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10749 from hai2131/IELTS-essays-task-1",
+  "essay_text": "THE LINE GRAPH SHOWS DATA ABOUT THE VARIATION OF BIRTH AND DEATH RATES IN NEW ZEALNAD SINCE 1901,AND FORCASTS TREND TIP UNTILL 2101.\nTHE DEATH RATE SHOWED A FLUCTUATED TREND WHILE THE BIRTH RATE EXPERIENCED A SINGFIFICANT RISE .\nIN 1901,THE BIRTH RATE WAS AROUND 20 THOUSANDS AND THEN UNSTEADILY INCRESED TO THE PICK OF MORE THAN 65 THOUSANDS IN 1961.FROM THE FOLLOWING YEAR TO 2030,IT WENT UP AND DOWN BETWEEN 65 THOUSANDS AND 50 THOUSANDS AND THEN GRADUALLY DECLINED TO REACH 45 THOUSANDS IN THE END OF THE PERIOD.\nON THE CONTRARY,IN EARLY 1901,THE DEATH RATE(8 THOUSANDS) WAS LOWER THAN THE BIRTH RATE .HOWEVER DURING THEN AND 2001,IT CLIMBED TO NEARLY 28 THOUSAND WITH A WITH A LITTLE BIT OF RISE AND FALL.AFTAR THAT,IT EXPERIENCED A RAPID SURGE TO AROUND 58 THOUSANDS IN 2061,EXCEEDING THE BIRTH RATE IN 2041 AND REACHING ALMOST 55 THOUSANDS AT THE TERMINATION OF THE PERIOD WHICH WAS HIGHER THAT THE BIRTH RATE AT THAT TIME",
+  "word_count": 161,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the trends in birth and death rates over the years. However, there are some inaccuracies in the data presented, such as incorrect numbers for birth and death rates in certain years.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with sentence structure and word choice that affect the overall flow and clarity of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that detract from the overall lexical resource score.",
+    "grammar": "While a variety of grammatical structures are attempted, there are several errors in sentence structure, verb tense, and agreement that impact the overall grammatical range and accuracy score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e96aea34-a169-4d5d-a805-6b05c32e6180",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #520 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provides data on the number of US households’ annual income in millions from 2007 to 2015. From an overall perspective, the individuals earning $50,000 – $74,999 witnessed a dramatic increase, with the number of households reaching above 30 in 2015, whereas those earning $75,000 – $99,999 did not change at all.\nRegarding the number of people with incomes less than $25,000, it began at around 25 million, peaked at just under 30 before falling to about 28. For those whose income ranges from $25,000 to $49,000, in 2007 it was approximately 27 million. By 2011, it experienced growth, reaching 30 million. However, in the four years that followed, it dipped to around 28 million.\nIn terms of earners making $50,000 – $74,999 and $75,000 – $99,999, it remained stable throughout the period, each accounting for about 21 million and 14 million, respectively. In contrast, people who earned at least $100,000 decreased from 30 million in 2007 to around 25 million. Eventually, it reached the highest number, approximately 33 million, by the end of the period.",
+  "word_count": 178,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the bar graph and makes relevant comparisons between the years. However, there are some inaccuracies in the specific data reported, and the report is slightly under the word count requirement.",
+    "coherence": "The report is generally well-organized and coherent, with a mix of simple and complex sentences. There is a good use of cohesive devices to link ideas. However, there are a few instances of unclear reference and some repetition.",
+    "lexical": "There is a wide range of vocabulary used, and the report demonstrates a good level of flexibility and precision. However, there are a few instances where more specific and accurate vocabulary could have been used, and some collocations could be improved.",
+    "grammar": "The report exhibits a mix of sentence structures, including complex and compound sentences. The majority of the grammar and punctuation is used accurately, but there are a few errors in subject-verb agreement and word choice."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

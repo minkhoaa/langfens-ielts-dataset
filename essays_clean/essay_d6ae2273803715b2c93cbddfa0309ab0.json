@@ -1,0 +1,21 @@
+{
+  "id": "a42c8fa3-135b-4d5c-92ab-fb908b838e3d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagrams illustrate the process involved in constructing a modern landfill designed for household waste management. Overall, the process encompasses three primary stages including construction, waste deposition, and waste management with several key components, including a pit, drainage pipes, and a tank.\nIn the initial construction stage, a large, deep rectangular pit is excavated\nin natural rock. This pit is first lined with a thick layer of clay, followed by a synthetic liner to prevent leakage. At the bottom of the pit, a drainage tank is installed, while several drainage pipes are positioned on top of the liner. These components are crucial for the subsequent management of liquid waste. Once the landfill is prepared, it is filled with household waste. As waste accumulates, excess liquid drains through the pipes into the tank at the base, preventing contamination of the surrounding soil.\nIn the final stage, gas generated from the decomposing waste is collected via a gas vent, which is connected to the drainage pipes. This gas is then safely emitted and can be utilized domestically. In order to effectively contain the waste and minimize environmental impact, the landfill is sealed with another layer of clay. This comprehensive setup ensures efficient waste management by preventing leakage, managing waste liquids, and safely utilizing generated gases.",
+  "word_count": 213,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the diagram, accurately describing all key features and stages. The comparison element, while not explicitly stated, is implicitly present through the description of the changes between stages. The word count is well above the minimum requirement.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical progression of ideas, from construction to closure, is clear and effectively managed through paragraphing and cohesive devices. The language flows naturally and smoothly.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The report demonstrates a high level of precision in word choice, reflecting a strong command of English vocabulary.",
+    "grammar": "The grammar is impeccable. A wide range of complex grammatical structures is used accurately and flexibly, contributing to the overall fluency and sophistication of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

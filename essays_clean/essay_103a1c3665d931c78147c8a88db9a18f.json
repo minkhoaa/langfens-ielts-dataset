@@ -1,0 +1,21 @@
+{
+  "id": "3965d6bd-03f3-441d-b7ae-e0b1684f9b45",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12013 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The horizontal bar chart illustrates the passing rate of boys and girls in the competency exam of high school over a period of 2 years from 2010 to 2011. While the X-axis shows the subjects they completed, the Y-axis provides the proportions of the completion of pupils.\nOverall, what stands out from the graph is that though results were bad in the subjects of sociology, they did well in the subjects of science. Moreover, in the Foreign Languages, both male and female pupils were good.\nIn the case of Computer Science (CS), girls’ passing standard was outstanding which figure is 56.3%. In contrast, their amount of completion was less than half in the subject of Geography compared to CS.\nHowever, the highest passing quota of boys was 48.4% in Mathematics, which is slightly higher than in Foreign Languages. On the other hand, the lowest completion standard was 14.1% in Chemistry.\nNonetheless, men’s passing percentage crossed the women ones only in Geography and the difference is around 10 percent. Females crossed the males strikingly in Chemistry and SC, and the differences are 16.1% and 14.2% respectively.",
+  "word_count": 185,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some inaccurate claims. For example, the report mentions 'sociology' which is not included in the chart. It also incorrectly states that boys' passing percentage crossed women's only in Geography, when it also happened in Physics. The report could be improved by providing more specific details about the data and avoiding generalizations.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be smoother. Some sentences are grammatically incorrect and make the report difficult to follow. The report could be improved by using more cohesive devices and ensuring grammatical accuracy.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or inappropriately. The report could be improved by using more precise and accurate vocabulary.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency of the writing. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

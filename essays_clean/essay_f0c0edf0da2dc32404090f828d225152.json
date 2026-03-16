@@ -1,0 +1,21 @@
+{
+  "id": "44b8feb9-ce34-4c86-a05e-206ba0f20ad0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The chart below illustrate the top three producing countries of world pineapple exports and tbe breakdown of the cost to the consumer each pineapple in 2019.\nOverall, the Country B is the most popular country in exporting pineapple in 2009, while the highest in 2019 is the Country A. And distribution and retail is the highest cost in the breakdown below.\nIn 2009, the Country A and B are the highest in producing pineapple, account for 1 million and 4.5 million respectively. And the lowest is the country C, about half of a million. To 2019, the Country A is at peak in exporting pineapple, about 10 million. However, the Country B has decreased from more than 4 million to nearly 2 million. Also, the Country C is just about 1 million, not a huge increase\nLook at the breakdown, we can see that distribution and retail is up to 35 percent while others is just under 20 percent. For example, taxes is 16 percent, and profit is slightly higher, just 18 percent and international transport is 12 percent. Other factors such as producer, export costs or important licences is just under 10 percent.\nIn conclusion, the export of pineapple is very popular, especially in Country A, which also contribute a lot to the economy of the country",
+  "word_count": 218,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the main features of the charts but lacks specific data comparisons and detailed information. The overview of the pineapple exports and cost breakdown is somewhat accurate but needs more precise details and comparisons.",
+    "coherence": "The report has some coherence and cohesion issues, with some ideas not logically connected and a lack of clear paragraph structure. Transition words could be used more effectively to improve the overall flow of the report.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to exports and costs could enhance the lexical resource score.",
+    "grammar": "While there is an attempt to use a range of grammatical structures, there are several errors in sentence structure, verb tense, and subject-verb agreement. More attention to grammatical accuracy is needed to improve the score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

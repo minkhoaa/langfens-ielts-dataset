@@ -1,0 +1,21 @@
+{
+  "id": "6ad10115-f21d-47bf-8916-ef57ba98b76e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7702 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph compares the consumption of three types of fast food—hamburgers, fish and chips, and pizza—in Britain from 1970 to 1990. From an overall perspective, it is clear that the consumption of all types of fast food initially increased. However, pizza experienced a dramatic decline and then remained stable, while fish and chips became increasingly popular and reached its peak during this period.\nPizza was initially the most preferred option, peaking at 300 grams before dramatically dropping from 290 grams in 1980 to 210 grams. After that, its consumption remained stable without showing any increase. In contrast, fish and chips started at just over 90 grams in 1970 and rose steadily, peaking at 500 grams between 1980 and 1990.\nHamburgers were the second most popular type of fast food. They began to increase in consumption from 1970, starting at 20 grams in 1980. This type of food then saw a significant increase over the subsequent five years, rising from 100 grams to 300 grams.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some inaccuracies in the data interpretation, particularly regarding the initial consumption levels of each food type. The report also misses the fact that pizza consumption surpassed hamburgers by 1990.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly, with clear transitions between ideas.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures. The use of punctuation is also accurate and appropriate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dc39621e-d6cc-447d-afe4-e0a643e2144e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11013 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the proportion of international students among the total university graduates in various Canadian regions from 2001 to 2006.\nOverall, all provinces except Alberta increased the share of international graduates. Notably, British Columbia doubled the figure over the years.\nIn 2001, there was a narrowing gap between provinces. New Brunswick led the way with approximately 7% of international graduates, followed by Nova Scotia and Quebec with approximately 6,5% and over 6%. The remaining provinces in the chart exhibited lower rates, ranging from 3.5% to 5%.\nIn 2006, the proportion of international students increased in most regions except Alberta. New Brunswick still had the highest rate, at about 11.5%. Nova Scotia and British Columbia had an equal rate of about 10.5%. The remaining provinces in the region, excluding Alberta, also had high rates ranging from 6% to 8.5%. On the other hand, only in Alberta did the proportion of international students decrease, from 5.5% to 4.5%.",
+  "word_count": 158,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by mentioning the specific percentage changes for each province.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but it could be more precise in some instances.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

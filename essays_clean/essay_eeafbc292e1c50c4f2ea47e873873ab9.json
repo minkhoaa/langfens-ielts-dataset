@@ -1,0 +1,21 @@
+{
+  "id": "f182a3ff-216f-4cb4-bf7a-6042617b049a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13728 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the production levels of the three primary kinds of fuel in England from 1981 to 2000.\nIn general, while petroleum and natural gas witnessed a significant increase in their production levels, only the figure for coal declined. Additionally, petroleum maintained its top position during the examined period.\nIn 1981, petroleum was the leading fuel, registering roughly 90 energy units, which was closely followed by the figure for coal, with about 80 energy units. There was a marked disparity between coal and natural gas, with the production level of the former being double that of the latter. Subsequently, petroleum peaked at 1984, with approximately 140 energy units, after which it dropped to just over 100 energy units in 1991. By contrast, coal reached its lowest position in 1984, registering around 40 energy units, before rising again and plateaued at nearly 60 energy units in 1991. During this period, a levelling out was observed in the figure for natural gas.\nAfterwards, petroleum and natural gas experienced a considerable growth, ending the period with about 140 and 100 energy units, respectively. However, a gradual decline was witnessed in the figure for coal, falling to around 40 energy units in 2000, making it the least produced among the three kinds of fuel.",
+  "word_count": 212,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data, such as the peak of petroleum production in 1985, not 1984, and the production level of coal in 1991, which was closer to 50 units, not 60. The report could also benefit from a more concise and focused conclusion.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next. The use of cohesive devices is effective and helps to create a clear and logical progression of ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, including some more sophisticated terms such as 'disparity' and 'plateaued'. The language is generally accurate and appropriate for the task.",
+    "grammar": "The report is grammatically accurate and uses a wide range of structures effectively. The punctuation is also correct and helps to enhance the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

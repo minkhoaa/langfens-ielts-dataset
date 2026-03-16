@@ -1,0 +1,21 @@
+{
+  "id": "1b350a25-8c00-4809-b046-756f1a1d70f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7154 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The Graph provide data on percentage computare ownerhip by population and education level between 2002 and 2010.\nIt can be seen that based on population and education level, computer ownership in 2022-2010 has increased every year. However, computer ownership based on education level increased more significantly from 2002-2010 compared to population. In detail we can see, computer ownership based on population only increased by around 5% per two years. In 2002 computer ownership reached 55% and in 2004 it increased to 60% and so every year, the increase was stable until 2010 reached 85%.\nMeanwhile, computer ownership based on education level in 2002 and 2010 experienced a significant increase. In 2002 the high school diploma level reached 15% and in 2010 it rose to 40%, the increase is estimated at 25%. The education level of high school graduates in 2002 reached 35% and in 2010 it reached 65% with an increase of 30%. So if we compared to the previous level of increase, each level in 2002 and 2010 experienced an increase of 5% for each level.\nSo the ownership of computer ownership based on the level of education is much higher than the population. The higher the level of education, the higher the ownership of computers.",
+  "word_count": 207,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graphs, highlighting the increase in computer ownership from 2002 to 2010 based on population and education level. However, there are some inaccuracies in the specific data reported, and the comparisons between the two aspects could be more detailed.",
+    "coherence": "The report is somewhat coherent and cohesive, with a general progression of ideas. However, there are instances of repetition and some ideas are not logically connected. The use of linking devices could be improved to enhance the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could be used to convey the information more effectively. Additionally, some terms related to education levels could be more accurately described.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, especially in subject-verb agreement and verb tense consistency. Punctuation use can also be improved for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

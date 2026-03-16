@@ -1,0 +1,21 @@
+{
+  "id": "69d14b0f-0c7f-442e-8d95-8d125ed9329e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9494 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates weekly admission of five different hospitals in a country of Europe over a period of 14 years starting in 2004 .\nOverall , Bradley hospital by far claims the highest number of admission per week over the period shown , however . Oxely hospital reached the lowest rate of weekly admission at the end of the period.\nIn 2004 , Oxely hospital had the highest number of admissions per week over all the hospitals in that Europe nation , which is approximately 240 per week . Bardley and Forthsmith claimed about 200 and 170 weekly admissions respectively , Furthermore . Stanton and Adlin hospitals allocated the lowest numbers of weekly admission which is almost 70 and 120 respectively .\nOver the next 8 years , Bardely hospital reached the peak of admissions per week , while Adlien hospital rose dramatically and outraced Oxley which dropped rapidly , Meanwhile . Forthsmith hospital remained steady at almost 200 in the trend , Although . Stanton hospital holded the lowest number of admissions per week which is 150 .",
+  "word_count": 180,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data but misses some key details and trends. It would benefit from a more detailed analysis of the changes over time for each hospital.",
+    "coherence": "The report lacks a clear and logical structure. The use of conjunctions and transitions is inconsistent, making it difficult to follow the flow of information.",
+    "lexical": "The report uses a range of vocabulary but some choices are not entirely accurate or appropriate. There are also instances of repetition and redundancy.",
+    "grammar": "The report contains numerous grammatical errors, including incorrect verb tenses, subject-verb agreement issues, and misuse of punctuation. These errors significantly impact the clarity and readability of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

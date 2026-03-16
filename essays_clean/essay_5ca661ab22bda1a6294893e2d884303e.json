@@ -1,0 +1,21 @@
+{
+  "id": "2b9ffa86-a201-435f-8e7b-1f177024feb6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram delineates the comprehensive process by which rainwater is harvested, filtered, and treated to become safe drinking water in an Australian town.\nOverall, the procedure involves several interconnected stages, beginning with the collection of rainwater and culminating in its distribution as potable water. Each step is essential to ensure the water’s safety and quality for public consumption.\nInitially, rainwater is collected from the roofs of houses and directed through a network of drainage pipes to a filtration unit. This preliminary stage removes larger impurities and prepares the water for further treatment. Following filtration, the water is stored in a designated tank, ensuring a steady supply for the subsequent process. The next crucial stage involves transferring the stored water to a treatment facility, where chemical agents are employed to eliminate potential contaminants. Once purified, the treated water is channeled into a distribution system, making it available for domestic use as safe drinking water.",
+  "word_count": 153,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the process are accurately described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately.",
+    "grammar": "The grammar is flawless and a wide range of structures are used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

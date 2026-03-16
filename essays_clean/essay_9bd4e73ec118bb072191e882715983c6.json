@@ -1,0 +1,21 @@
+{
+  "id": "dd403ae1-18d5-49a9-8210-6782ca723ab9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #634 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tabular chart demonstrates the population change of New Zealand by age categories from 2011 to 2012.\nDespite the overall population increased, the percentage of age under 15 group and 15-39 group reduced to some extant. However, the percentage for age age 40-64 and 65+ increased.\nOn the first hand, the population of under 15 group was 898,160 in 2011, which then decreased to 896,364 in 2012. Similarly, the population of the group 15-39 was 1,577,256 in 2011 and then dropped to 1,574,102 in 2012. The percentage change for both groups was -0.2 percent.\nOn the other hand, the number of people in 40-64 age group was 1,331,907 in 2011 and in 2012, this number increased to 1,339,898 with the percent change of +0.6. Likewise, the number of 65+ age group was increased from 573,946 in 2011 to 596,903 in 2012, and the percent change was of +4.0 which was highest among all.",
+  "word_count": 153,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more concise and focused on the key trends.",
+    "coherence": "The report is generally well-organized, but the use of phrases like \"on the first hand\" and \"on the other hand\" is repetitive and could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an awkward way.",
+    "grammar": "The report contains several grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

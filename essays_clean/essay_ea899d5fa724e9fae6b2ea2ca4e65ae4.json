@@ -1,0 +1,21 @@
+{
+  "id": "88701ab4-630b-47f3-a5ce-927d0b0fe629",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The diagram shows how a hydroelectric power station functions, demonstrating the process of electricity generation during the day and the method used to pump water back into the system at night.\nIn essence, the operation is a continuous cycle. Water flows from an elevated reservoir to produce electricity during daylight hours, while energy is used at night to pump the water back to the higher reservoir for future use. This method ensures a steady supply of electricity and helps conserve water for ongoing energy generation.\nThroughout the day, water from the high-level reservoir, which is supplied by a river, flows through an open intake and drives turbines that can operate in reverse, which are connected to a generator. These turbines convert the kinetic energy of the water into electrical energy, which is then transmitted to the national grid. After the water passes through the turbines, it is collected in a lower reservoir.\nAt night, the intake is closed, and the station switches to pumping mode. In this phase, the turbines reverse their direction and use electricity from the grid to pump the water back from the low-level reservoir to the high-level reservoir, setting up the system for the next day’s electricity generation c\nycle.",
+  "word_count": 204,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the diagram are accurately described and explained.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

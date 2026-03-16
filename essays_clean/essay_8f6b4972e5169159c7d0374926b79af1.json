@@ -1,0 +1,21 @@
+{
+  "id": "db2b06f6-514d-4dc7-a0c3-4f140c03ce9b",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think the main purpose of school is to turn children into good citizens and workers, rather than to benefit them as individuals.\nTo what extent do you agree or disagree?",
+  "essay_text": "In current era states having the best educational structures are commonly more developed and prosperous. It is thought by many public that the vital role of schooling is to tranform youngsters into fine residents and professionals, Instead of making them wealthy personally. I am totally agree with this elucidation because edification widen their thinking hirizon and",
+  "word_count": 56,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issue:* The essay is incomplete. It's only about 40 words.\n        *   *Content:* It states a position (\"totally agree\"), but doesn't develop it. It stops right after the first reason starts.\n        *   *Score:* This is a major penalty. Usually, underlength is penalized heavily. Since it's barely an introduction, it fails to address the task. It's hard to score, but strictly speaking, it's \"off-topic\" in terms of length and development. However, I must score what is there based on the *potential* or the *failure*.\n        *   *Decision:* Since it's incomplete, the score will be very low. I will treat it as a \"severely underlength\" response. The prompt asks for an essay, this is a fragment. I will assign a score below 4.5 or 4.0 because it doesn't even constitute a full response. Let's go with **3.0** for TR (Does not address the task due to being incomplete).",
+    "lexical": "*   *Vocabulary used:* \"educational structures\", \"developed and prosperous\", \"vital role\", \"schooling\", \"transform\", \"youngsters\", \"fine residents\", \"professionals\", \"wealthy personally\", \"elucidation\", \"edification\", \"thinking horizon\".\n        *   *Errors:* \"In current era\" (missing 'the'), \"many public\" (should be 'the public'), \"tranform\" (spelling), \"Instead\" (capitalization), \"totally agree\" (grammar - should be 'totally in agreement' or 'totally agree'), \"edification\" (slightly unnatural/archaic in this context, though means education), \"hirizon\" (spelling).\n        *   *Assessment:* The user is trying to use high-level words (\"elucidation\", \"edification\", \"prosperous\") but making basic errors and spelling mistakes. The range is actually quite ambitious for a short text, but the accuracy is poor.\n        *   *Score:* **5.0**. There is an attempt at less common vocabulary, but spelling and word formation errors are frequent and noticeable."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An incomplete essay (it cuts off mid-sentence).\n    *   **Scoring:** Strict adherence to official criteria (TR, CC, LR, GRA), 0.5 increments, average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Syno",
+  "_original_topic": "Some people think the main purpose of school is to turn children into good citizens and workers, rather than to benefit them as individuals.\nTo what extent do you agree or disagree?\n\nIn current era states having the best educational structures are commonly more developed and prosperous. It is thought by many public that the vital role of schooling is to tranform youngsters into fine residents and professionals, Instead of making them wealthy personally. I am totally agree with this elucidation because edification widen their thinking hirizon and"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "619799f4-7b8f-4db8-81de-8590f46ebd3f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7534 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph demonstrates the amount of average time that various sorts of car production namely General Motor, Ford, Toyota, and Honda spent on manufacturing vehicles at their factories in the US from 1998 to 2005.\nOverall, all categories of vehicle brands witnessed a downward trend in time-consumed car production throughout the period shown. However, General Motor ranks first with a significant amount of time needed for their product manufacture compared to the three remaining brands.\nInitially, General Motor spent the highest amount of hours creating a car, with a considerable number of 32 hours per vehicle in 1998, after which a drop of 30 and was outstripped by Ford in 1999. It continued to decrease steadily over 7 years and reached 22 in the last year. Conversely, standing at the second-highest commencing point, Ford saw an ascending trend in the following year and gradually surpassed General Motor, taking the lead in time consumed per vehicle. However, from 2001, it suddenly declined and reached the same point as General Motor in 2005.\nTurning to the two remaining brands, Toyota and Honda share a similar beginning point of 22 hours per car. Meanwhile the former experienced an upward trend until 2001, there is a descending in the latter’s time needed during the same period. On the other hand, after a fluctuation period, both brands had a drop to 20 in the last year.",
+  "word_count": 233,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the average time spent by four car manufacturers to produce vehicles at their US factories from 1998 to 2005. However, there are some inaccuracies in the specific data mentioned, such as the starting values for Toyota and Honda, and the comparison between General Motor and Ford in 1999. Additionally, the overview could be more concise and focused on the main trends without delving into specific years.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. There is a good use of cohesive devices to link ideas and paragraphs. However, there are some instances of over-explanation and repetition, which could be avoided to enhance coherence and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses it with precision. There is a good attempt to vary the vocabulary and use sophisticated language to describe the trends. However, there are a few instances of awkward or inaccurate word choices that slightly affect the overall lexical resource.",
+    "grammar": "The report exhibits a wide range of grammatical structures with generally accurate and appropriate use of punctuation and grammar. Complex sentences are used effectively to convey the information. However, there are a few errors in subject-verb agreement and preposition usage that slightly impact the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

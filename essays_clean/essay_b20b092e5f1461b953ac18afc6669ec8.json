@@ -1,0 +1,21 @@
+{
+  "id": "ae2785d0-7488-4f67-bb16-7894496f740a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3025 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie chart illustrates different percentage of energy capacity in gigawatts (GW) in 2015 with the projected predictions for 2040.\nOverall, it can be seen that the most significant drop in fossil fuel capacity is the projected capacity (6.688 GW) to almost double (11.678 GW) in 2015 to 2040.\nLooking at the graph in more detail, fossil fuels had the largest power capacity in 2015. Whereas, it is expected to experience a drop of 44% in 2040. On the other hand, solar energy is estimated to show a rise in its energy capacity, from 2% in 2015 to 18% in 2040. Moreover, wind energy capacity is also predicted to show a similar trend, from 5% in 2015 to 12% in 2040.\nIn contrast, other renewable energy capacity is expected to show a 2% decrease in 2040. Similarly, nuclear power capacity is predicted to fall from 6% in 2015 to 5% in 2040.",
+  "word_count": 153,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the energy capacity in gigawatts (GW) in 2015 with the predictions for 2040. However, there are minor inaccuracies in the data mentioned.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with the flow of information and the logical progression of ideas in certain parts.",
+    "lexical": "There is a good range of vocabulary used, and some attempt at less common vocabulary. However, there are instances of repetition and inaccuracies in the use of vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar throughout the report. Some errors are present but do not impede understanding significantly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

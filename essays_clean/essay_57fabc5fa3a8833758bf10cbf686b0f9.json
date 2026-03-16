@@ -1,0 +1,21 @@
+{
+  "id": "13078b3f-ffa6-4ab6-8812-9afef54e2052",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given pie charts illustrate the expenditures and revenue sources of a children’s charity which is located in the USA in one year.\nOverall, it can be clearly seen that donated food was the charity organization’s primary source of funding, with the majority of its funds spent on various program services. In addition, this charitable organization received precisely $53,561,580 this year and spent $53,224,896.\nWhile the organization spent 95.8% of their money on program services, they received the majority of their revenue in the form of donated food, which accounted for 86.6% of their annual profits. The community contribution was the second largest source of income, accounting for one-tenth of the entire cost; however, the second highest expense was fundraising, which accounted for 2.6% of the overall cost.\nFurthermore, this organization has four other sources of revenue: program revenue, investment income, government grants, and miscellaneous income, with 2.2%, 0.2%, 0.2% and 0.4%, respectively. On the other hand, management and general costs amounted for 1.6% of the overall budget, representing the charity’s lowest spending.",
+  "word_count": 173,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the pie charts, including the revenue sources and expenditures of the children's charity. The comparisons between revenue sources and expenditures are well-presented. However, there are minor lapses in content, such as the omission of the 'community contributions' as an expenditure and the inaccurate mention of 'precisely $53,561,580' as the revenue received.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices. However, there are minor lapses in coherence and cohesion, such as the repetition of 'overall' and 'charity organization' in the first paragraph.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally accurate and appropriate. There is evidence of precise use of lexical features, and the vocabulary is sophisticated. However, there are minor inaccuracies and some repetitive language use.",
+    "grammar": "The report exhibits a wide range of grammatical structures with flexibility and control. Punctuation and grammar are generally used correctly and appropriately. However, there are a few instances of grammatical errors and awkward phrasing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

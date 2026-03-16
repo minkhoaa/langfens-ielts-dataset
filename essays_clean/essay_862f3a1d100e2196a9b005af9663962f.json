@@ -1,0 +1,21 @@
+{
+  "id": "a471c006-ba54-4f70-b117-d64132a864ba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5630 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart gives the percentage of passenger cars manufactured by different regions of the world. For the purposes of this data set, the world is divided into seven regions.\nWhat stands out is that the regions of Greater China and Europe lead the way in terms of the manufacture of passenger cars, with 26% and 25% respectively. By contrast, very few cars are produced in the Middle East and Africa: just 2% originate from that area.\nTurning next to the Americas, a sharp contrast can be seen between the Northern and Southern parts of the continent. Whereas North America can boast 19% of the world’s passenger car production, South America manufactures just 4% of this type of vehicle.\nFinally, moving on to Japan and Korea, despite the fact that they are just two countries rather than a whole region, they account for a sizeable proportion of the total, at 16%.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but there are some minor inaccuracies in the data. The report also misses the opportunity to make some further comparisons between the regions.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could have been used.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

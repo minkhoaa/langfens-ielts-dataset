@@ -1,0 +1,21 @@
+{
+  "id": "b5c57f0c-2ce7-4b6f-9dc9-bb747edae6d9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7145 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts illustrates the proportion of data about computer ownership, with a further classification by level of education, from 2002 to 2010.\nOverall, computer ownership rose constantly over the period, with people with higher levels of education having higher levels of computer ownership.\nTaking a closer look at the data, computer ownership amongst the whole population stood at around 50% in 2002, and this figure rose gradually by roughly 5% each year to reach approximately 75% in 2010.\nThroughout the period, those with higher levels of education were more likely to own a computer. Those with postgraduate qualifications, bachelor’s degrees, and college qualifications had rates of computer ownership of roughly 75%, 70%, and 55% in 2002, respectively, revealing a clear correlation between qualifications and computer ownership. By 2010, rates of ownership had increased by similar amounts for these three groups to around 95%, 90%, and 87%, respectively. In contrast, high school graduates and those without a high school diploma started the period with much lower rates, at 38% and 18%, but these percentages increased dramatically to reach 70% and 45% in 2010, respectively.",
+  "word_count": 184,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the graphs about computer ownership between 2002 and 2010 and by education level in 2002 and 2010. There are minor inaccuracies in the data, such as stating that computer ownership was around 50% in 2002 when it was closer to 60% according to the description.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some instances where the information could be presented more clearly and concisely, such as in the comparison of ownership rates among different education levels.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses it accurately to describe the trends in computer ownership over the specified period. There is a variety of vocabulary used to discuss the data, enhancing the overall quality of the report.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly accurate, with only a few minor errors in punctuation and word choice. Overall, the report shows a good command of grammar and sentence structure."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

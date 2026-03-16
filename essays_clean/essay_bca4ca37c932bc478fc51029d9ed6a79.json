@@ -1,0 +1,21 @@
+{
+  "id": "8b484949-a05c-41be-abcc-5a627330cf45",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3003 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table illustrates the cross-country residency distribution of citizens from five European nations in 2011.\nOverall, British nationals exhibited the highest level of migration, contrasting starkly with Poland, which recorded the lowest migration rates. Spain, meanwhile, saw the least influx of migrants during the stated period.\nBritish citizens notably dominated migration statistics, with substantial numbers residing in Germany (297,000) and Italy (550,000), aggregating to a remarkable total of 1,037,000 across all countries. Conversely, Polish citizens represented the least migratory population, with a mere 4,400 residing in Germany and a paltry 6,000 across all nations.\nFurther analysis reveals a strikingly low migration rate among Spanish nationals. Merely 86,000 Spaniards resided in Poland, contributing to a cumulative total of 861,000 across all countries. Conversely, Spain experienced the smallest influx of migrants, with only 760 Britons and 670 Italians settling in the country, resulting in an aggregate of 202,170 individuals across all nations, and the data underscores a total of 3,298,000 individuals who relocated within these European nations in 2011.",
+  "word_count": 168,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report effectively addresses the task by summarizing the key information presented in the table. However, there are a few minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is well-organized and coherent, with a clear progression of ideas. The use of transition words could further enhance the cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and precise word choice. Some more sophisticated vocabulary could be used to elevate the lexical resource further.",
+    "grammar": "There is a wide range of grammatical structures used accurately throughout the report. Some minor errors in sentence structure and punctuation are present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

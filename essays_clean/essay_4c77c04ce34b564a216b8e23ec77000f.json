@@ -1,0 +1,21 @@
+{
+  "id": "7f559da0-40ea-4502-95f2-bcb867562e62",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #736 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the volume of goods transported in the UK between 1974 and 2002 via four different modes of transportation.\nOverall, road transport consistently accounted for the highest tonnage of goods, reaching the highest point in 1998, while pipeline transport consistently had the lowest volume of goods transported, with minimal growth. Water transport fluctuated , and rail transport showed a steady increase.\nThroughout the period, road transport maintained the highest tonnage of goods transported, starting at around 70 million tonnes in 1974, fluctuating notably, and slightly increasing towards the end of the period. Conversely, pipeline transportation showed a steady increase from approximately 5 million tonnes to about 22 million tonnes.\nDuring the same time frame, water transport experienced a sharp increase to approximately 58 million tonnes in 1978, maintained a relatively stable volume of transportation for several years before experiencing significant growth. However, rail transport fluctuated by 20 million tonnes over a decade before stabilizing at 40 million tonnes by the end of the period.",
+  "word_count": 167,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the specific data reported, such as the tonnage for water transport in 1978 and the starting tonnage for road transport in 1974.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and logical progression of ideas. However, there are a few instances of repetition and some awkward phrasing that slightly affect the overall cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and mostly accurate word choices. However, there are a few instances where more precise and varied vocabulary could have been used to describe the trends in transportation.",
+    "grammar": "There is evidence of a wide range of grammatical structures used with a good level of flexibility and control. However, there are some errors in subject-verb agreement and tense consistency that slightly impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

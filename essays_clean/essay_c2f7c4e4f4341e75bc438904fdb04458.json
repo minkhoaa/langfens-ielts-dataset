@@ -1,0 +1,21 @@
+{
+  "id": "f9294345-8442-4aaa-8e5d-75a2d63e40ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The given diagram depicts the stages involved in the making of a violin by hand.\nOverall, it is clear that it takes nine steps, starting from cutting a required shape out of wood to getting a violin ready.\nThe process begins when a thin piece of wood is cut to the required shape with the help of a saw. At the same time, a replica is also made which goes at the back. An f-hole is then made on the either side of the front part with the help of a cutting tool. Then a bass bar is attached to the middle of the front part using glue.\nFollowing this, a heating tool is used to shape the rib strips to the required shape. After that, the front part, the back part, and the ribs are attached together with the help of glue. A neck is then attached to the body of the violin which also contains a scroll above it. Some required additional parts are also fixed to the violin. Finally, varnish is applied and the violin is complete.",
+  "word_count": 180,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process of making a violin by hand are well summarized, and comparisons are made where relevant. However, there are minor inaccuracies and omissions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically presented. Paragraphing is generally well-managed, but there are a few instances where the flow could be improved.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the process of making a violin. Some terms could be more precise, and a higher level of sophistication in word choice would enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are minor errors in punctuation and grammar, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

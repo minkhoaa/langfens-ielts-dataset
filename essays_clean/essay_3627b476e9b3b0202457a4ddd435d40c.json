@@ -1,0 +1,21 @@
+{
+  "id": "a24fa139-40cb-4756-8292-2b45cc01b54a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6302 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of the population rate of four different age groups in New Zealand between 1950 and 2050.\nOverall, the population growth of the age range 38-45 and over 65 was higher in the past and is expected to remain higher until 2050 when compared to the other two age groups, where the children’s population rate overtook the 25-34 age group after 2000.\nStarting in 1950, the over 60 age group had the highest population size of approximately 60%, along with the age group of 38-45 being in the second position with about 25% of the population. Both age groups rose moderately to around 70% and 50%, respectively, before witnessing a decline to 60% and 40% in the same order. The rate of both age ranges is expected to remain somewhat constant until 2050.\nOn the other hand, the age group of 0-14 and 25-34 showed a population rate of 5% and 25%, respectively, in 1950 and reached a similar rate of about 10% in 2000. After this period, the children’s age group overtook the 25-34 age group and is assumed to remain higher by reaching an estimated figure of 20% in 2050. Surprisingly, the population rate of the 25-34 age range is predicted to reach an all-time low figure (close to 0%).",
+  "word_count": 217,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the data presented in the line graph, but there are some inaccuracies in the description of the age groups. The report focuses on specific age ranges rather than the comparison between two specific years as indicated in the task.",
+    "coherence": "The report is well-organized with clear paragraphs discussing different age groups. Transition words could be used more effectively to enhance coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could improve the lexical resource.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. Some minor errors in verb tense consistency and word form are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

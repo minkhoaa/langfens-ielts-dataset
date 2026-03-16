@@ -1,0 +1,21 @@
+{
+  "id": "ef062326-23cf-468a-a601-1860fc08fb13",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4976 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provides information about the proportion of indvididuals in the United Kingdom, who consumed five types of fruits and vegetables daily in between 2001 and 2008\nOverall, it is evident that the consumption rate of fruits and vegetables in women, men and children significantly increased over the eight year period. Additionally, women were recorded to have had more variety of fruits than children.\nAt the begining of the period, the amount of women who had fruits and vegetable each day stood at about 20%.However, this figure rose dramatically over the years, until it peaked to over 30% in 2006 and then sloightly falling to about 30% in the final year.\nThe period started with merely over 10% of men and 15% of children eating fruits and vegetables, and this figure remained relatively constant over the first three years. Subsequently, the following years saw a significant rise until 2006, reaching a peak of 20% and 25%, respectively.",
+  "word_count": 158,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by providing an overview of the data presented in the bar chart. However, there are some inaccuracies and omissions in the specific details mentioned, such as the percentages of men, women, and children consuming five portions of fruits and vegetables per day.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information, leading to some confusion in the presentation of data.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in word choice, and some sentences could be phrased more precisely.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense consistency, and subject-verb agreement. Punctuation is also not consistently accurate."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

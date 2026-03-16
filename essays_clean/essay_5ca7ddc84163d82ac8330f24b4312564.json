@@ -1,0 +1,21 @@
+{
+  "id": "5c77022f-478f-4a6b-8d7f-8ecde707cc51",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6309 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph illustrates the proportion of four different age groups in New Zealand between 1950 and 2050.\nOverall, there is a prediction of a rise in the proportion of New Zealand residents aged 14 and under and 38 to 45 years old, while a decline is anticipated to be seen in the figures for those who are over 65 and 25 to 37 years old. Despite this, people aged 65 and plus consistently had by far the highest figures throughout the period given.\nIn 1950, the percentage of people aged 14 and under started at around 5%, after which it maintained this level until 1990 before increasing to 10% in 2000. Similar changes, but to greater extents, were also seen in the figures for those aged 38 to 45 years old and 65 and plus, which grew from 25% to 40%, and from 60% to about 63% in the first 50 years, respectively. Meanwhile, 20% of residents in New Zealand were 25 to 37 years old in 1950, with a subsequent fall to 10% in 1990 and leveling off 10 years later.\nBy 2050, while the proportion of people aged 38 to 45 years old is expected to witness almost no change, the portion of people aged 14 and below is forecasted to rise to 20%. Conversely, the figures for those who are senior citizens and people aged 25 to 37 years old are predicted to continue to decrease, ending at 55% and around 0%, respectively.",
+  "word_count": 247,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed analysis of the age groups in New Zealand from 1950 to 2050, which is not in line with the task of describing a bar chart comparing data from 1990 and 2010. However, the overall trends and changes over time are well-covered.",
+    "coherence": "The report is well-organized with clear paragraphs discussing different age groups and their changes over time. Transition words could be used more effectively to enhance coherence.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the age groups and their proportions. Some more specific and varied vocabulary related to data interpretation could further enhance the lexical resource.",
+    "grammar": "There is a good mix of complex structures used accurately throughout the report. Minor errors in prepositions and article usage are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a9350f8b-6264-443e-bafe-5323b784b330",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the different types of courses, which were followed by the students during the years of 1984, 1994 and 2004. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts give details about the different types of courses that students studied in 1984, 1994, and 2004.\nOverall, it can be seen that the most common mode of studying was via face to face courses, while online courses were the least common way to study. It is also noted that in 1984 online courses were not available.\nIn 1984, 67% of all students studied via face to face courses, while 20% studied via correspondence, and 13% mixed media courses. Online courses were not available at the time. 10 years later, studying face to face courses was slightly less popular, at 54%, while the percentage of students studying by correspondence remained at 20%.15% of students studied mixed media courses and 11% of students were now studying via the internet.\nStudying face to face continued to become less popular by 2004, with 40% of students choosing that mode of study, while mixed media courses were becoming far more popular, at 35%. Studying online and by correspondence had both decreased in popularity also, reaching 10% and 15% respectively.",
+  "word_count": 177,
+  "band_overall": 6.0,
+  "band_task_response": 7.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. There is a minor omission in the report, as it does not mention that the percentage of students studying by correspondence decreased from 20% in 1994 to 15% in 2004.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of information could be improved.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. The language is clear and concise.",
+    "grammar": "There are a few grammatical errors in the report, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

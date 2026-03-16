@@ -1,0 +1,16 @@
+{
+  "id": "6d750fe2-0b61-43b2-b572-02d010fa953d",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #479 from karanzrk/ielts",
+  "essay_text": "The diagram shown gives a pictorial view of the process of electricity generation via solar panels for domestic use. The energy is transferred through 5 major points, as shown by the diagram.\nOverall, the process starts with energy absorption from the sun. The subsequent stages are followed to generate and distribute electricity in the household, with the last stage being the storage and reuse of stored electricity by the utility grid.\nFirstly, the solar panels which have been placed at appropriate locations for receiving sunlight absorb the sun's energy. This energy is converted to DC current, which is in turn converted to AC current by the inverter. This inverter is responsible for production and electricity control.\nAfterwards the electricity is transferred to the electrical panel which distributes the acquired electricity throughout the home for use. Not all of the electricity is put into use and this excess is sent through the utility meter to the utility grid for storage. In the event that the household consumption exceeds the amount produced by the solar panel, the utility grid provides electricity through the utility meter to meet the deficit.",
+  "word_count": 187,
+  "band_overall": 2.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

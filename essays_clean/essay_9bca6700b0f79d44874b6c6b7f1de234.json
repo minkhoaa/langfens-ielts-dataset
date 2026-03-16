@@ -1,0 +1,21 @@
+{
+  "id": "8916a05e-75cc-4e0d-80f2-7d2da3d73cd1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1153 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two bar charts give information about the figures of 60-to-64-year-old employees in both genders in four nations, including Belgium, USA, Japan, and Australia in 2 certain years, 1970 and 2000.\nOverall, it can be seen from two graphs that the proportions of men deciding to make a living in age 60 to 64 were much higher than those of women. In addition, Japan led with the percentage of both male and female senior workers, compared with those of the three remaining countries.\nIn the chart showing the percentage of old male workers, in 1970, Japan got the first position with 85%, followed by Belgium, with 79%, Australia, with 76%, and the last position belonged to the USA, with 73%. Over the period of 30 years, in 2000, the number of old male workers in four countries experienced a significant decrease. However, the position of the first country having the most senior workers still remained the same, it was Japan with 74%, followed by the USA with 55%, and Australia with 47%. Belgium recorded the most dramatic fall with 19% in 1970, which was about 4 times lower.\nIn the percentage of old female workers chart, Japan was the leader with 43%, compared to Belgium with 8% in 1970. Additionally, the USA was at 36%, followed by Australia with 16% before increasing to 39% and 18% in 2000, respectively. However, in the same year, Japan and Belgium had a tendency to fall to 40% and 7%, respectively. Moreover, the figure of Japan was 5 times higher than that of Belgium in both 2 milestones of time.",
+  "word_count": 266,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features presented in the charts, highlighting the percentages of men and women aged 60-64 in employment in four countries in 1970 and 2000. However, there are some inaccuracies in the data presented, such as mentioning Belgium with 8% for women in 1970 instead of the actual 7%. Additionally, the comparison between the countries could be more detailed.",
+    "coherence": "The report is generally well-organized and coherent. The introduction and overview are clear, and there is a logical progression of ideas. However, there are some issues with cohesion, such as the abrupt transition between paragraphs and the lack of cohesive devices to link ideas more effectively.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a mix of simple and complex structures effectively. However, there are instances of repetition ('old male workers') and some inaccuracies in word choice ('deciding to make a living' instead of 'in employment'). More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing flexibility and control. However, there are some errors in subject-verb agreement ('the proportions of men deciding') and prepositions ('with 8% in 1970'). Proofreading for such errors would improve the grammatical accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

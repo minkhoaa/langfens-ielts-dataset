@@ -1,0 +1,21 @@
+{
+  "id": "78f96326-1d6a-4e48-9978-ce53db194825",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10894 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart below illustrates the percentage of earnings that was received by the top one per cent of the population in seven different countries from 1975 to 2015. Looking from an overall perspective, it is evident that wealth had an increased trend, particularly in the United States, Canada, Germany and the United Kingdom. Other nations also increased overall though they were hardly noticeable.\nIn the group with the greatest increases, the United States rose from 8 percent to 9 percent in the period from 1975 to 1985 before a significant jump to 13 percent in 1990. The figures for the United States continually fluctuated for several years and finished at approximately 18%. The rises for Germany, the United Kingdom, and Canada followed a similar trend with the beginning under 10% and all three countries ended at a decline of about 13% in 2015.\nIn the nations with lower rises, both France, Japan and Italy had a similar slump of about 2% to 7% in the first ten years, before the climb to nearly 8% in 1990. In 1990, France and Japan fell again to about 7% while Italy had a gradual upward. All three nations started increasing slightly to below 10% at the end of the period.",
+  "word_count": 208,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task to some extent by providing an overview of the income share trends in the mentioned countries over the 40-year period. However, there are some inaccuracies and omissions in the specific details of the data, and the trends are not consistently described for all countries.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and some use of cohesive devices. However, there are instances of unclear reference to the data and some repetition of ideas, affecting the overall coherence.",
+    "lexical": "There is a range of vocabulary used, but it is not always accurate or precise in conveying the intended meaning. Some inaccuracies and imprecise word choices affect the overall lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are some errors in subject-verb agreement, tense usage, and word forms. Punctuation is generally accurate, but there are instances of awkward phrasing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

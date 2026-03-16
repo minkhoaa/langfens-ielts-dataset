@@ -1,0 +1,21 @@
+{
+  "id": "1401f2c3-0d4d-4b25-923e-95a1cb27ed0a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process for producing sugar from sugar cane.\nOverall, there are totally 7 stages to make sugar via sugar cane. The first two stages represent for growing and harvesting sugar canes, and the other stages are for manufacturing sugar.\nAt the first stage of the process, it takes 12-18 months for sugar canes to fully grow. Secondly, the adult plants are then harvested by two methods, using agricultural machines, and cutting down by workers. During the third stage, the harvested sugar canes are transformed into juice by crushing in grinding machine.\nAt the fourth stage of the process, limestone filter is used to purify the juice. After that, the purified juice is heated in evaporator, becoming boiling syrup during the fifth stage. At the sixth stage, centrifuge is applied to separate sugar crystals from syrup. Finally, the syrup becomes sugar after drying and cooling in a tank.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main stages of the sugar production process from sugar cane. However, there is a slight lack of comparison between the stages as requested in the task.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made to enhance coherence further.",
+    "lexical": "There is a good range of vocabulary used to describe the different stages of the sugar production process. However, some inaccuracies and repetitions are present, and a more varied choice of vocabulary could be beneficial.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some grammatical errors and awkward phrasings that slightly affect clarity. More varied sentence structures and improved grammatical accuracy would enhance the overall quality of writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

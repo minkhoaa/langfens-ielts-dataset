@@ -1,0 +1,21 @@
+{
+  "id": "5a6c6fdb-8563-46c0-835a-ba636a623b2f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8858 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph displays the consumption of fish, lamb, beef and chicken in a European country between 1979 and 2004.\nOverall, an increase in chicken consumption can be seen throughout the years, while lamb and beef have been decreasing.\nTo begin with, the most eaten type of meat in 1979 was beef, averaging around 220 grams per week, followed by chicken and lamb, both being approximately 150 grams per week. Finally, the least preferred type of food in 1979 was fish, only having barely above 50 grams per week. Out of all the meats mentioned, only chicken had seen a steady increase in consumption, reaching 250 grams per week in 2004. Interestingly, a sudden drop in beef consumption can be seen between 1979 and 1984, reducing to below 200 grams per week. However, in 1984 it rose back to popularity and remained so until 1989, when chicken surpassed it in consumption.\nBeef and lamb, however, have only lessened in consumption throughout the years, with only 130 and 70 grams being consumed per week, respectively. Additionally, fish has been eaten least in both 1979 and 2004, with only around 50 grams being utilized per week.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task and demonstrates a good understanding of the data. Minor inaccuracies in data interpretation are present, but do not detract significantly from the overall quality.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. Cohesion is skillfully managed.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. While the language is generally sophisticated, there is room for more precise word choices in a few instances.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, minor grammatical errors are present, as noted by the grammar checker. These errors do not significantly impede understanding but could be improved for greater accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

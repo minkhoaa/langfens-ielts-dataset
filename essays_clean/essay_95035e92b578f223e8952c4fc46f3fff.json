@@ -1,0 +1,21 @@
+{
+  "id": "0cb19c74-4a93-4740-bbc4-19a4b90b3ed3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12005 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the success rates of boys and girls in various high school competency exams from 2010 to 2011.\nOverall, girls outperformed boys in most subjects, with both genders showing strong performance in Computer Science, Mathematics, and Foreign Languages, including French, German, and Spanish.\nIt is notable that the percentage of girls passing the Chemistry exam was more than double that of boys, at 30.2% compared to 14.1%, and this was also the subject with the lowest pass rate among boys. Similarly, girls were significantly ahead of boys in Computer Science, with 56.3% compared to 42.1%, marking the highest pass rate for girls. Approximately 10% more girls passed History, at 25.6%.\nGirls marginally performed better than boys in Physics, Mathematics, and Foreign Languages. The last two subjects saw a high pass rate for both genders, at practically 50%, while Physics stood at around 35%. The only subject where boys fared better was Geography, with a pass rate of 30.4% as opposed to girls’ 20.1%.",
+  "word_count": 165,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the bar chart. It effectively addresses all aspects of the task, demonstrating a clear understanding of the information.",
+    "coherence": "The report is well-organized and logically structured. The information flows smoothly, with clear transitions between paragraphs and sentences. The use of cohesive devices enhances the overall clarity and readability.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The use of synonyms and varied sentence structures adds to the sophistication of the language.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The use of complex sentences and varied punctuation contributes to the overall fluency and clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

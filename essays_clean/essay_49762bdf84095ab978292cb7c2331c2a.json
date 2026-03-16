@@ -1,0 +1,21 @@
+{
+  "id": "7ae2648d-829a-4b34-9954-a262c61422a3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The bar chart illustrates the revenues from selling bathing suits in in New York in the first half of 2012. The line chart shows the fluctuation in temperature during the same period.\nIt is noticeable that, bathing suits’ sales flourished during spring, particularly April, when the temperature was quite reasonable, compared to sales in the early of the year or after April.\nDuring the first three months of 2012, when the temperature was below 40 degrees, bathing suits market showed a small increase month after another, with sales ranged between 150 and 200 thousands. However, In April, the weather offered a moderate climate at about 50 degrees, and revenues from purchasing bathing clothes rose dramatically to a peak of nearly 300 thousands.\nFrom May onwards, the sales fell significantly reaching about 20 thousand in June, which was less than 10% of the revenues in April,. Notably, the temperature during these months was considerably high, at above 60 degrees.",
+  "word_count": 158,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the bar and line charts, highlighting the relationship between bathing suit sales and average temperatures. However, the report could benefit from a more precise comparison of the data and a more balanced coverage of the information presented.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. There is effective use of cohesive devices to link ideas within and between sentences. However, there are some minor lapses in coherence and cohesion, particularly in the comparison of data and the progression of ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and accurate word choices. However, there is room for improvement in the selection of more sophisticated and varied vocabulary to describe the trends and comparisons in the visual data.",
+    "grammar": "There is evidence of a wide range of grammatical structures used with reasonable flexibility and accuracy. However, there are some errors in sentence structure, verb tense consistency, and preposition usage that affect the overall fluency and precision of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

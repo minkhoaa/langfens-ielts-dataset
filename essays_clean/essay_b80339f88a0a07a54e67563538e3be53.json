@@ -1,0 +1,21 @@
+{
+  "id": "751af377-4d3e-4222-a61d-bd4e226c16bb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The chart illustrates the process of generating electricity from geothermal energy.\nOverall, there are 5 main stages of producing electricity, beginning with pumping down cold water and ending with the product coming from a generator.\nThe process starts with cold water being poured into a reservoir, which is attached to a 4.5km pipe located underground. Then, the water travels down into the injection well, followed by the geothermal zone. In the second step, the flow follows the zone that contains hot rocks with the purpose of raising the water’s temperature.\nSubsequently, the heated water is transferred to the production well before being pumped up through a pipe to be put in a condenser. After the water transforms into steam in the condenser, the product is directly led to a turbine. As a result, the steam motivates it to operate and power the generator. At the last stage, electricity is produced and distributed for various aims.",
+  "word_count": 155,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the information presented in the diagram.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between stages and a logical flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and sophisticated language choices in some instances.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures, with no noticeable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

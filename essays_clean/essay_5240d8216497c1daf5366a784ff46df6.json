@@ -1,0 +1,21 @@
+{
+  "id": "3cadc556-b7eb-475b-8b4c-c98a9ff35def",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph illustrates data about total music sales by three methods — streams, downloads, CDs purchased — in percentage over an eight-year period, between 2011 and 2018.\nOverall, downloads and purchasing CDs decreased, while the trend of streams saw a considerable growth.\nIn 2011, people bought CDs, and it was the highest sale among other two methods, about 55 percent. The trend of downloads was 30 percentage. During 2013, those two types of music sales crossed at 40 percent. Downloads increased slightly between 2014 and 2015. From 2015 until 2018 downloads and CDs purchased went down, and in 2018 the trends reported 30% and about 25% respectively.\nWhereas in the first year of the period the type of stream music was not preferred as much as other two methods, and just 5% were sold. In 2014 the preference towards streams increased by 10 percentage. The trend reported a significant growth about 20% in 2015, and in 2017 it jumped to 30 percent. Finally, in the end of the period streams reached it’s highest peak with 40%.",
+  "word_count": 177,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the graph, covering the percentage of total music sales by method from 2011 to 2018. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized with a clear introduction, body, and conclusion. There is a logical progression of ideas, but some information could be better connected for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in music sales. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some errors in subject-verb agreement, verb tense consistency, and word choice that impact the grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

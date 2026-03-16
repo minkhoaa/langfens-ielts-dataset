@@ -1,0 +1,21 @@
+{
+  "id": "ada01fd9-d853-4535-9c10-89513cad2dfb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The diagram illustrates the process of the water cycle, detailing how water returns to the ocean.\nOverall, the cycle begins with the evaporation of water from the ocean, leading to condensation and cloud formation, followed by precipitation. Following its infiltration into the ground or flow into lakes, this precipitation may cause saltwater intrusion in coastal areas.\nInitially, water from the ocean evaporates due to the heat from the sun , contributing approximately 60% of the total water vapor in the atmosphere. This water vapor then rises and cools, leading to the formation of clouds through condensation.\nWhen the clouds are dense enough, they release precipitation, which can be either snow or rain. This precipitation falls on a variety of surfaces, including as the ground and lakes. Some of this water flows over the land as surface run off, eventually returning to the ocean, while some infiltrates the ground, becoming groundwater. Saltwater intrusion may occur in coastal locations when rainwater flows through the ground, then the groundwater returns to the ocean again, closing the cycle.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the water cycle, accurately describing the main stages and their connections. There is a minor inaccuracy in the percentage of water vapor from the ocean, but the overall understanding is strong.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the transitions between them are smooth.",
+    "lexical": "The report uses a good range of vocabulary related to the water cycle. The language is precise and appropriate for the task.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures. The sentences are varied and complex, and the punctuation is flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

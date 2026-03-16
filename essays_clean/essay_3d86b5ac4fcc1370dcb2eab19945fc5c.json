@@ -1,0 +1,21 @@
+{
+  "id": "1eac7643-bc55-4c72-81e4-16332366eda8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10359 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the proportion of tourists who have visited four different places in Scotland over a period of 30 years.\nIt is clear that while the percentage of people who visited zoos and castles went up, the opposite was true for aquariums and festivals. It is also notable that castles were Scotland’s most favored tourist attraction for most of the period.\nIn 1980, the figure for castle visitors was over 25%, while the zoos had 10%. Over the next 20 years, the percentage of tourists who chose to visit castles reached a peak at nearly 45%. In addition, the years 1995 to 2010 witnessed a gradual drop by 30%. By contrast, zoos fluctuated steadily from around 10% to 15% during the first 20 years, the proportion of zoo visitors then increased significantly to 20% for the next 10 years.\nRegarding the remaining categories, aquariums almost hit the highest point of nearly 35% in 1985 and then witnessed a considerable decline at 10% in the coming years. Likewise, festivals used to be the most popular attraction in 1980 with less than a third and also experienced a slow drop at roughly 25% at the end of the period.",
+  "word_count": 199,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it misses some key details and makes a few inaccuracies. For example, the report states that the percentage of people who visited zoos and castles went up, but the zoo's percentage fluctuated. Also, the report states that castles were Scotland's most favored tourist attraction for most of the period, but the festival was more popular in 1980.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not quite accurate or precise. For example, the report uses the word 'considerable' to describe a decline, which is not quite the right word.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

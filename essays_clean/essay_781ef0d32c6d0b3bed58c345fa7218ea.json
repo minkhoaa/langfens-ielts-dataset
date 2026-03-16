@@ -1,0 +1,21 @@
+{
+  "id": "9ae202f6-ac22-4659-9410-97ed78eb9fd7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7580 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart shows the changing patterns in various kinds of transport used by travellers in a European City during the period from 1960 to 2000.\nOverall, the use of cars as a means of transport dramatically increased, while that of other kinds of transport fell.\nIn detail the year 1960, the proportion of travellers using cars as a method of transport was the lowest figure, at only about 7%, followed by significant growth before ending the period at the highest figure, at 37%\nIn detail the year 1960, the car was the least-used method of transport, with only about 7% population of travellers using this method, but the figure for cars then significantly grew to reach a peak of 37% in 2000. By contrast, walking used to be the most common transport mode in 1960, with nearly 35% of travellers transporting by foot, followed by a dramatic drop to over 15% before ending the period at around 8%.\nDuring this same period, the percentage of bicycle-using also fell from 27% in 1960 to 7% in 2000. On the other hand, the figure for buses witnessed an erratic change, which started at 20% in 1960 and then rose to hit the point at 27% in 1980 before falling back to about 18% at the end of the period.",
+  "word_count": 218,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the bar chart and makes relevant comparisons. However, there are some inaccuracies in the data presented, such as the percentages for car and foot transport in 1960 and the percentage change for bicycles from 1960 to 2000.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. Some sentences are repetitive and could be more concise for better coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions affect the overall lexical resource score.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings that impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

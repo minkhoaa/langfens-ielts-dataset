@@ -1,0 +1,21 @@
+{
+  "id": "114e8076-7f96-4a33-a610-a6ac6b45d838",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2243 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart compares poverty rates among a number of categories of australian families in 1999.\nIt is clear that single parents were the poorest among all classes in the given date. In contrast, aged couples showed the least proportion of poverty.\nLooking at the table in more detail, it is noticeable that about 1.9 million households were classed as poor, which made 11% of the whole population in 1999. Single individuals, both with or without a child, experienced the highest percentages of poverty, at 21% and 19% respectively. 12% of couples who had children with the highest number of people among all (under one million) were also thought to be in hard economic conditions. While couples with no children experienced 5% less poverty.\nAged individuals were considered to be in a significantly better conditions; however, single elderly people, showes 2% higher rates in comparison to couples whom only 4% suffered from being poor.",
+  "word_count": 153,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but misses some key details and comparisons. For example, it doesn't mention the specific poverty rates for single aged persons and aged couples, and it doesn't compare the poverty rates of single parents with those of couples with children.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

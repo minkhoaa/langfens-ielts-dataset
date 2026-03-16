@@ -1,0 +1,21 @@
+{
+  "id": "ba0d7a6e-559c-49b1-a5fe-35172dfe42e2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram illustrates on the process involved in the production of recycled paper.\nOverall, there will be total of 4 stages involved, starting from the collection of used papers and rolling into recycled papers at the end.\nFirst of all, used papers were collected and transported via conveyor belts to water-chemical tank where process of making pulp takes place. Then second stage involves the removal of unfiltered pulp from previous process by passing through the oval shaped filter mesh.\nIn the next stage, filtered pulps were collected in a small tank and then it will be dissolved with water and soap solvent as part of cleaning procedure. In this step, air will be passed through a small valve to the soap water tank where the inks present in paper will be worn out. After that, it will be passed through the water and chemical tank as part of secondary level of cleaning. And the last stage involves the production of paper, by passing cleaned pulp from before process to a conveyor belt which had a heated roller where it will get converted as flat roll of papers as a final product.",
+  "word_count": 191,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of how recycled paper is made with an overview and detailing the four main stages. However, there are some inaccuracies and omissions in the description of the process.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used to describe the process of making recycled paper. However, there are some inaccuracies and repetitive word choices that could be improved.",
+    "grammar": "A variety of grammatical structures are attempted, but there are some errors in sentence structure, verb tense, and word form. Punctuation and grammar need improvement for higher accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

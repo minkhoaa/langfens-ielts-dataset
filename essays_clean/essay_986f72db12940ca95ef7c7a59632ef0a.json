@@ -1,0 +1,21 @@
+{
+  "id": "18de0f37-5b2b-4e2a-a905-460d0819bc64",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1589 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provided compares the number of trips made by children in a specific country for school transportation in the years 1990 and 2010. Different modes of transport are represented on the x-axis, while the y-axis displays the number of trips made per year in millions.\nIn 1990, the highest number of trips was made by car, reaching approximately 12 million. However, by 2010, there was a noticeable decrease in car trips. Walking trips also experienced a slight decrease between the two years.\nOn the other hand, cycling trips remained relatively stable over the two decades, with a subtle increase observed. Trips using a combination of bus and walking showed a small decline from 1990 to 2010.\nThe most significant change occurred in bus trips, which saw a notable decrease from around 5 million trips in 1990 to approximately 2 million in 2010. This decrease demonstrates a significant shift in the preferred mode of transportation for school trips.\nOverall, the graph highlights a substantial decline in car and bus trips, possibly indicating a shift towards more sustainable modes of transportation such as walking and cycling. These findings suggest a growing emphasis on promoting active transportation methods among children in this particular country.",
+  "word_count": 203,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear summary of the main features and makes relevant comparisons between the data from 1990 and 2010. The word count is appropriate, and the key information is effectively presented.",
+    "coherence": "The report is well-structured with clear paragraphing. Ideas are logically organized, and transitions are used effectively to guide the reader through the comparisons. Overall, coherence and cohesion are strong.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the data and trends. The language is precise and demonstrates a sophisticated control of lexical resources. Some minor improvements could be made by incorporating more varied vocabulary.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. The sentences are well-constructed, and there are minimal errors in grammar and punctuation. Overall, the report showcases a high level of grammatical range and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

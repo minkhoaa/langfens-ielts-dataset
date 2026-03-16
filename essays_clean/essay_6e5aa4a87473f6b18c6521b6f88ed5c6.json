@@ -1,0 +1,21 @@
+{
+  "id": "bd866711-81af-408c-876b-61f2da8e74c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10480 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table depicts the weekly food consumption per person in an unspecified European country in three years 1992, 2002 and 2012.\nLooking at the table from an overall perspective, it is readily apparent that vegetables were consumed the most in a person’s diet. Over the years, meat consumption decreased, whereas those of the other foods witnessed a climb.\nRegarding vegetables, 2140 grams were included on a weekly basis in a person’s diet in 1992, which was followed by a steady rise to 2220 grams per week in 2012. Next came meat with 1148 grams being consumed in 1992. Its amount grew slightly to 1211 grams in 2002 and thereafter, dropped back to 1132 grams.\nWheat, bean and cheese were weekly consumed under 1000 grams. In 1992, 837 grams of wheat and 532 grams of beans were eaten every week in this country . 20 years later, these amounts went up to 911 and 590 grams respectively. Cheese consumption was the lowest with only 113 grams in 1992 and 125 grams in 2012.",
+  "word_count": 173,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by providing an overview of the food consumption per person weekly in an unspecified European country in 1992, 2002, and 2012. However, there are minor inaccuracies in the specific data mentioned, such as the incorrect amount for wheat consumption in 2002 (911g instead of 920g) and the absence of data for 2012. Overall, the response fulfills the task requirements with only a few lapses in content.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and presented in a sequential manner. Paragraphing is effectively managed, contributing to the overall coherence. However, there are a few instances where the data provided does not align accurately with the information in the table, leading to minor lapses in coherence and cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and mostly accurate word choices. However, there is some repetition of vocabulary, and a few inaccuracies in the use of specific data (e.g., 911 grams instead of 920 grams for wheat consumption in 2002). Overall, the lexical resource is fairly varied and used with reasonable control.",
+    "grammar": "The range of grammatical structures used is quite wide, and there is evidence of control and flexibility in the use of grammar throughout the report. Punctuation and grammar are generally used correctly, contributing to the overall clarity of the response. However, there are a few minor errors in sentence structures and verb tenses."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

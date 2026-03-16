@@ -1,0 +1,21 @@
+{
+  "id": "e642764a-e8ff-480e-ba99-d55969258544",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram delineates the sequential process involved in the recycling of plastic bottles, illustrating each distinct stage from collection to the production of new items.\nIn summary, this eight-step process initiates with the deposition of plastic bottles into collection bins and culminates in the manufacturing of various products, highlighting the systematic flow of materials and transformation throughout recycling.\nThe process commences with individuals depositing empty plastic bottles into designated collection bins, followed by the collection of these materials by a recycling truck, which transports them to a processing facility. Upon arrival at the recycling center, a sorting process ensues, where workers meticulously differentiate plastic from other materials, such as glass. Subsequently, the sorted plastics are subjected to compression, forming solid blocks which are then crushed by mechanical wheels. This crushing stage produces small pellets, which are subsequently cleansed in a pool of liquid to ensure the removal of any contaminants.\nOnce the pellets are adequately cleaned, they are heated to a specific temperature, enabling their transition back into a raw material state. This raw material is subsequently utilized by manufacturing companies to create various products, including clothing, bags, pens, containers, and new plastic bottles. Ultimately, these newly manufactured items are made available for sale in the market, facilitating the continuous cycle of plastic bottle recycling and consumption.",
+  "word_count": 217,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the diagram, accurately describing all stages of the plastic bottle recycling process. All main features are covered and comparisons are implicitly made through the description of the sequential process.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information from one stage to the next is clear and natural. The use of cohesive devices enhances the overall coherence.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and reflects a high level of control over lexical features.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used with complete accuracy and fluency. The grammar is impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

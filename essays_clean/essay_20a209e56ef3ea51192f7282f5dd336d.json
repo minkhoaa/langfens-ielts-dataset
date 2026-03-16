@@ -1,0 +1,21 @@
+{
+  "id": "46eee98b-6a62-4a27-8b4b-53cf34d6413c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1743 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the previously recorded and the forecasted population (in billions) for both China and India over a time frame extending from the year 2000 to 2050. In general, at the beginning of the century, China’s population was 1.25 billion, exceeding its counterpart by 250 million. However, by 2030 it is expected that the number of India’s citizens will surpass that of China, and by the year 2050 the difference will be 200 million people in favor of India.\nThe figure of China’s residents grew at a gradual leisurely rate in the first quarter of the century, reaching roughly over 1.45 billion people by 2025. For the following decade, it is estimated that the records will remain at a plateau. From 2030, a slow regression will take place as the figures will decrease by 0.45 billion for the next 15 years.\nIn contrast, India will witness a a steady and considerable growth of it’s inhabitants for the 5 decades. The population will spike from 1 billion in the year 2000, to 1.6 billion in the year 2050.",
+  "word_count": 179,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the population trends for India and China from 2000 to 2050 as shown in the graph. However, there are some inaccuracies in the data mentioned, such as the specific population numbers and the rate of change. The report also fails to mention the markers used for each country's population line on the graph.",
+    "coherence": "The report is mostly coherent and organized into paragraphs, but there are some issues with cohesion. Some sentences are overly complex and could be simplified for better clarity. Additionally, there are minor issues with linking words and transitions between ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are instances of inaccuracies and awkward phrasing. Some words could be chosen more precisely to convey the intended meaning. More sophisticated vocabulary could also be used to enhance the overall lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are noticeable grammatical errors, such as subject-verb agreement issues and awkward phrasing. Punctuation is generally accurate but could be improved for better clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

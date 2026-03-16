@@ -1,0 +1,21 @@
+{
+  "id": "ce7d231a-6216-4a43-8a5b-0992b1a0d94b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7491 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of rounds made by children to school from their homes in a country in 2 different years (1990 and 2010) by 5 different means of transport (cars, walking, cycling, bus, and walking and bus. Units are measured in millions.\nOverall, the maximum number of trips were made by walking in 1990 and by cars in 2010, while the minimum number of trips were made by cars in 1990 and by cycles in 2010. There is a significant difference between the number of trips by every means of transport in both years except for bus.\nIn 1990, over 12 million trips were made by walking and slightly more than 4 million by cars. The number of trips using other means were mostly around 5.5 million to 7 million.\nOver 11 million trips were made by cars and only 2 million by cycles in 2010. Children made 6 million trips by walking, while only 3 and 5 million by walking and bus, and by bus repectively.",
+  "word_count": 170,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, it could be improved by including more specific details about the changes in each mode of transport.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

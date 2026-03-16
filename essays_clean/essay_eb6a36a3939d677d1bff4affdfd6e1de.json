@@ -1,0 +1,21 @@
+{
+  "id": "501dd122-8b45-4a74-a859-1ec6eb7ec6a2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The provided diagram shows the comparison between water cycle in forested and urban areas. In general, the main differences is that the lack of tree reduced the overall process in urban areas which lead to increased erosion and polluted runoff\nWhen rain is pouring in forested area, water will be infiltrate from the permeable topsoil to the less permeable subsoil on rock. Later the absorbed water will be flowing in the baseflow above the water table. In the baseflow, some of the water will be evaporated through evaporation and transpiration from trees. The excess water doesn’t get absorbed later will flow to the runoff.\nIn urban area, the lack of tree will cause the water infiltration process to be reduced. This mean less water is going to be absorbed by the soil and more water going to flow in the surface. The lack of tree will also lead to reduce the evaporation and transpiration rate. The combination of all this reason will increase the soil erosion and increased the polluted runoff.",
+  "word_count": 171,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the water cycle in forested and urban areas and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the description of the processes.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure. However, there are some issues with repetition and a few awkward phrasings that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and preposition usage that impact the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

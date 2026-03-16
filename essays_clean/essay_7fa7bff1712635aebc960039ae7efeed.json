@@ -1,0 +1,21 @@
+{
+  "id": "b6050e03-5285-4909-9a2a-ac9344d8aa90",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrated a blueprint of a modern landfill for household wastes\nOverall, there are 3 main designs of a landfill: the construction, the working method, and the closure. It can be seen that a two-layer base in which household refuse is kept and toxic liquids are removed from the landfill by the use of a system of pipes.\nSo as for the construction of a landfill, commences with a giant man-made hole dug into ground above a bed of natural rock. Once the hole has been dug, it is then lined with a thick layer of clay, followed by a layer of synthetic material which helps to stop toxic waste substances from leaching into the surrounding earth. Drainage pipes and a drainage tank are also installed in order to remove the toxic waste liquids from the bottom of the landfill\nOnce the landfill has been built, it is ready to be filled with household waste. When used, the landfill is filled up with household waste, with the leachate being extracted and eventually flowing out of the site in liners. Finally comes to the steps in which once the rubbish has been converted into a mud-like compound, the landfill is sealed with clay, and gasses that are emitted as a result of the conversion is eventually pumped out of the hole",
+  "word_count": 222,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the landfill design. However, it misses some details, such as the purpose of the synthetic material and the role of the drainage pipes in the closure stage.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow, particularly in the final paragraph. The use of 'so as for' and 'comes to the steps' is awkward and could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices. For example, 'toxic waste liquids' could be replaced with 'leachate' for greater clarity.",
+    "grammar": "The report demonstrates a good command of grammar, but there are some errors in sentence structure and punctuation. The use of commas and semi-colons could be improved for greater clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

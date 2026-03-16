@@ -1,0 +1,21 @@
+{
+  "id": "62e8b3fd-cce3-461d-9e43-09ec6638afb8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The diagram illustrates the way in which bricks are produced for the building industry.\nOverall, bricks originally formed from clay that pass through four stages (rolling, moulding, drying, heating, and cooling) before being packaged and ready for delivery. While the technique for moulding can be done with two methods, using a wire cutter or mould shaper.\nIn the first stage of making bricks, a digger machine is used to obtain clay from the ground. Then the clay will be place onto a metal grid, which is used to crush the clay into smaller pieces with the assistance of a roller. Then the crushed clay will be combined with salt and water before placing it into a wire cutter or mould shaper.\nAfterwards, the bricks are placed inside an oven to dry which take one to two days. The next stage is the heating and cooling process. They are heated inside a kiln at a moderate then high temperature (ranging 200c to 1300 c), followed by a cooling process in a chamber for 48 to 72 hours. Finally, the final product is ready to be packaged and sent for delivery.",
+  "word_count": 189,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, covering the main stages of the brick manufacturing process. However, there are a few minor inaccuracies and omissions in the description of the process.",
+    "coherence": "The report is generally coherent and cohesive, with clear progression of ideas. However, there are some issues with paragraphing and a few instances of repetition.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, there is some repetition of vocabulary.",
+    "grammar": "There is evidence of a fairly wide range of grammatical structures, but there are also several grammatical errors and inaccuracies in sentence structures. Punctuation is generally used correctly, but there are some errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

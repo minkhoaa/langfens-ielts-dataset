@@ -1,0 +1,21 @@
+{
+  "id": "6ac4ae23-9115-4a30-ae05-94d361286fa0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6812 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presents a comparison of birth rates in China and the United States from 1920 to 2000.\nThe graph reveals distinct patterns in birth rate trends for both countries, with the United States exhibiting a generally gradual decline, while China experienced significant fluctuations, including a sharp spike in the mid-20th century.\nIn the United States, birth rates remained relatively stable between 1920 and 1940, hovering around 17 births per 1,000 people. A slight decrease occurred in the following decade, reaching a low point of approximately 14 births per 1,000 in 1945. Subsequently, the birth rate rebounded to its highest point of 18 births per 1,000 in 1950 before gradually declining to roughly 14 births per 1,000 by the end of the period analyzed.\nChina’s birth rate exhibited a more pronounced and dynamic trajectory. After a modest increase from 1920 to 1935, reaching approximately 15 births per 1,000, it experienced a steep decline to around 5 in the following five years. Following this drop, birth rates witnessed a dramatic surge in the late 1950s and early 1960s, peaking at over 20 births per 1,000. This spike was followed by a significant decline over the next five years before leveling off at approximately 10 births per 1,000. By 2000, China’s birth rate had fallen dramatically to a mere 2 births per 1,000.",
+  "word_count": 222,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data, particularly regarding the birth rate in China in 2000.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. However, there are a few instances where the language could be more precise.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4c0e71fe-a022-41e7-a0df-5c173058d15e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5021 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given diagram show a layout a two different student room at an Australian University\nOverall, the main differences between the two rooms are the prices, the sizes, the facilities and the number of people each room can accommodate. As can be seen from the diagram, the larger room is more expensive and has more facilities while the other has less facilities and is a bit smaller than the expensive one.\nThe first room has a cost of $200 per week and is suitable for only one person and its size is 6mx2.5m. On the other hand, the second room is a bit larger which costs $350 per week, its size is 6mx4m and suitable for two people.\nThe first room consists of one bed, one study desk and a television. On the other hand, the larger room has two beds, two study desks, two cupboards, a bookshelf and has a table and chairs.\nBoth rooms have similar kitchen and bathroom facilities.",
+  "word_count": 162,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the two student rooms and highlighting their main differences. However, some minor inaccuracies and omissions are present, such as the incorrect room sizes and the lack of mention of some facilities like the microwave and stove.",
+    "coherence": "The report is generally well-organized and easy to follow, with each paragraph focusing on a specific aspect of the rooms. However, some cohesion could be improved, and transitions between paragraphs could be smoother.",
+    "lexical": "The vocabulary is adequate, but not particularly precise or sophisticated. Some word choices, such as 'a bit smaller' and 'a bit larger', could be more accurate. Additionally, there is some repetition of vocabulary, such as the use of 'room' and 'facilities' multiple times.",
+    "grammar": "The grammar is generally accurate, with only minor errors, such as the incorrect use of the article 'a' in 'a layout a two different student room'. Sentence structures are simple and could be more varied to improve cohesion and coherence."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

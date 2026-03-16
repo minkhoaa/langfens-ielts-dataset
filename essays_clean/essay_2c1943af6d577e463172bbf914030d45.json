@@ -1,0 +1,21 @@
+{
+  "id": "36e604c6-a1ee-440a-b803-9ff9c9cdf235",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #926 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the production levels of the crucial fuels in the UK over a span of 19 years, starting from 1981.\nOverall, the data reflects a fluctuating production rate for petroleum, throughout the entire period, followed by coal with a downward trend, and surpassed by natural gas which showed a notable increase in production levels.\nLooking at the data sets in more detail, Petroleum displayed the most significant rate fluctuations among the three fuels. Starting at around 90% in 1981, hovered at 140% from 1984 to 1987, then slightly decreased to approximately 100% by 1991, reaching over 140% by the conclusion of the period in 2000.\nCoal witnessed a decline in production to below 40% in 1984 and peaked at nearly 60% in the mid-1990s before gradually falling. Conversely, natural gas showed a consistent rise in production rate, starting at 38% in 1981 and steadily climbing up to about 100% at the end.",
+  "word_count": 156,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the graph, highlighting the fluctuating production rates of petroleum, the downward trend of coal, and the notable increase in natural gas production. However, there are some inaccuracies in the specific data mentioned.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Minor improvements can be made to enhance coherence further.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The language is precise and demonstrates a good level of control. Some more sophisticated vocabulary could be included for a higher score.",
+    "grammar": "A variety of grammatical structures are used accurately, contributing to the overall clarity of the report. Minor errors are present but do not hinder understanding. To improve, more complex structures could be incorporated."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "45297752-5df6-46a5-b1b0-90643ec3b87a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2806 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares underground railway systems in six cities based on their opening year, route length, and annual passenger numbers.\nOverall, London is the oldest and longest system, while Tokyo serves the most passengers. Kyoto and Los Angeles, being the most recent systems, are the smallest in both size and usage.\nLondon, opened in 1863, has the longest network at 394 kilometers but serves fewer passengers (775 million) than Tokyo and Paris. Tokyo, with a route length of 155 kilometers, accommodates the highest passenger volume at 1,928 million annually, far surpassing Paris, which serves 1,191 million despite a slightly longer system (199 kilometers).\nBy contrast, Washington, DC (126 kilometers) carries just 144 million passengers yearly, while Kyoto and Los Angeles, with much shorter networks (11 and 28 kilometers, respectively), handle under 50 million passengers each.\nIn summary, older systems like London are larger, while newer systems like Kyoto and Los Angeles are smaller with fewer passengers. Tokyo excels in efficiency, serving the most commuters annually.",
+  "word_count": 165,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

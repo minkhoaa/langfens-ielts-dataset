@@ -1,0 +1,16 @@
+{
+  "id": "3c7d04aa-5866-4a01-b6db-efe2638c376d",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "**IELTS Writing Task 1:** The graph below shows the average monthly change in the prices of three metals during 2014.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the percentage change in the prices of copper, nickel and zinc during year 2014, compared with previous month.\nOverall, Nickel experienced a sharply decrease early in the year, while Copper remained relatively stable. Zinc showed fluctuations, with a notable increase at the end of the year.\nNickel's prices was the highest in January with 6% but then decreased rapidly to below 1% in May and hit the lowest point with negative 3% in June. The prices of Nickel remained under 1% from May to October and then lightly reached 1% at the end of the year.\nZinc had lowest price in January with only 1% but reached its peak in February with 3%. Zinc then met the downward trend for almost rest of the year but rose to the highest with 2% in December. Copper had the most stable price throughout the year which fluctuated around below 0% to 2%.",
+  "word_count": 154,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "104f1ac9-2011-4a14-bad5-ae36d58edb60",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10912 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts illustrate the distribution of water usage for agricultural, industrial, and domestic purposes across six different regions of the world.\nOverall, North America and Europe have the highest consumption of water for industrial purposes, while the remaining continents predominantly utilize water for agricultural purposes.\nIn terms of industrial water usage, Europe stands out with the highest percentage at 53%, followed by North America at 39%. For agricultural purposes, South America leads with 71%, while North America and Europe trail at 48% and 53% respectively. Regarding domestic water consumption, North America, South America, and Europe have percentages of 13%, 10%, and 19% respectively.\nMoving on to Africa, Central Asia, and South-East Asia, Central Asia demonstrates the highest reliance on water for agriculture at 88%, surpassing Africa and South-East Asia at 84% and 81%. However, these regions exhibit the lowest utilization of water for domestic purposes at 7%, 9%, and 9% respectively. Industrial water usage in these areas is reported at 5%, 7%, and 10%.",
+  "word_count": 166,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

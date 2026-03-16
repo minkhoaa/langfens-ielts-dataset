@@ -1,0 +1,21 @@
+{
+  "id": "8add4a03-5a74-43e3-afd0-a626123851ff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the procedure involved in the production of recycled paper, highlighting each stage from the initial collection of used paper to the final output.\nOverall, the process comprises several distinct phases, beginning with the preparation of used paper and culminating in the creation of recycled paper through a series of treatments and mechanical processes.\nInitially, the recycling process commences with the collection of used paper, which is transported via a conveyor belt into a designated machine. In this machine, the paper is treated with a solution of water and chemicals, facilitating its transformation into pulp. Subsequently, the pulp undergoes filtration, during which an arrangement of clean water and soap is introduced. This step is crucial in removing ink from the paper, and it is aided by an air pump that helps to ensure a thorough cleansing.\nFollowing the purification of the pulp, it is subjected to a drying phase utilizing heated rollers. This method effectively removes any remaining moisture, resulting in the final product: recycled paper. The entire cycle, as depicted, is emblematic of the recycling process as it existed in 1989, demonstrating the systematic approach taken to repurpose used paper into a reusable commodity.",
+  "word_count": 197,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the main features and making some comparisons. It could be improved by explicitly comparing the different stages of the process, for example, by mentioning the contrast between the initial preparation and the final drying phase.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next. The use of cohesive devices is effective and helps to create a clear and logical progression of ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, using a variety of words and phrases to describe the process. The language is accurate and appropriate for the task.",
+    "grammar": "The report is grammatically accurate and uses a wide range of grammatical structures. The sentences are well-constructed and varied, and the punctuation is correct."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2c1f0ff0-e6db-4fc1-83f9-1811eb2ef62f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "A glance at the given diagrams depicts the step-by-step process of brick production for the building industry.\nOverall, it is clearly obvious that there are seven prominent stages in this process, initiating with digging the clay and culminating in the delivery of bricks.\nIn the first stage of the process, the clay is dug by an excavator and then put on a metal grid of a roller. After that, it is mixed with sand and water before being cut by a wire cutter or molded into bricks.\nThe next step begins when the bricks are transported to three separate kilns where they experience further processing. Following this, the bricks are cooled for 2 to 4 days in a cooling chamber. they are first heated at a high temperature (between 870 to 1300 degrees) before being moderated at a lower temperature (from 200 to 980 degrees). Subsequently, they are dried in an oven lasting from 24 to 48 hours. Then, the bricks are packaged and delivered by truck, ready for sale.",
+  "word_count": 170,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it could be improved by mentioning the specific types of kilns used and the duration of the firing process.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the transitions between paragraphs are smooth.",
+    "lexical": "The report uses a good range of vocabulary, but it could be improved by using more specific and technical terms related to brick production.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are well-constructed and varied."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

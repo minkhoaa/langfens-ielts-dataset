@@ -1,0 +1,21 @@
+{
+  "id": "5238a453-1609-4055-ac47-16b5a75f1174",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think that children should not watch television because it has negative effects, while others believe that televison helps children. Discuss both views and give your opinion.",
+  "essay_text": "The diagram illustrates information on the production of waste in six  states from 1980 to 2000. Overall, the US produced more in 20 years whereas Ireland and Portugal did less.\r\n\r\nFirst and  foremost, in 1980, the US and Korea had the highest number of waste production with 131 and 28  million tonnes respectively. However, during the same period, Portugal and  Ireland produced less with 2 and 0.6  million tonnes  respectively.  Korea had no figures recorded for the year 1980.\r\n\r\nA decade later, 5 countries had a rapid increase in their manufacturing with the US still leading and having a greater rise  from 131 to 151 million tonnes. In the same year, both Portugal and Poland increased by 1 million. However, Ireland had no recorded numbers in the same period.\r\n\r\nIn the last 10 years,  5 countries continued improving their manufacture except for Korea which plummeted from 31 to 19 million. In the same year, the US  had the greatest increase in production from 151 to 192 million .",
+  "word_count": 168,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It discusses waste production, not the effects of TV on children. This is a fundamental failure. Score: < 4.5 (likely 2 or 3, but the guidelines say label as \"<4.5\" if clearly below acceptable basic level).",
+    "lexical": "Vocabulary is okay (\"illustrates\", \"rapid increase\", \"plummeted\", \"manufacturing\"). Some errors (\"manufacture\" used as a noun instead of \"manufacturing\" or \"production\" in some contexts, \"number of waste production\" - uncountable noun issue). It's around Band 6."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think that children should not watch television because it has negative effects, while others believe that televison helps children. Discuss both views and give your opinion.\" (This is a Task 2 prompt).\n    *   **Essay Content:** The user provided a description of a diagram/chart about waste production in six states (US, Korea, Portugal, Ireland, Poland, etc.) from 1980 to 2000. (This is clearly a Task 1 response).\n    * ",
+  "_original_topic": "Some people think that children should not watch television because it has negative effects, while others believe that televison helps children. Discuss both views and give your opinion.\n\nThe diagram illustrates information on the production of waste in six  states from 1980 to 2000. Overall, the US produced more in 20 years whereas Ireland and Portugal did less.\r\n\r\nFirst and  foremost, in 1980, the US and Korea had the highest number of waste production with 131 and 28  million tonnes respectively. However, during the same period, Portugal and  Ireland produced less with 2 and 0.6  million tonnes  respectively.  Korea had no figures recorded for the year 1980.\r\n\r\nA decade later, 5 countries had a rapid increase in their manufacturing with the US still leading and having a greater rise  from 131 to 151 million tonnes. In the same year, both Portugal and Poland increased by 1 million. However, Ireland had no recorded numbers in the same period.\r\n\r\nIn the last 10 years,  5 countries continued improving their manufacture except for Korea which plummeted from 31 to 19 million. In the same year, the US  had the greatest increase in production from 151 to 192 million ."
+}

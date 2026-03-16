@@ -1,0 +1,16 @@
+{
+  "id": "a069ccb6-11d7-4828-8bdd-6e825fa20b6e",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #475 from karanzrk/ielts",
+  "essay_text": "The diagram demonstrates how solar panels generate electricity for domestic use. Overall, the system comprises of 5 main parts, each with their own functions.\nThe solar panels set on the roof undertake the most important task, energy transformation. They receive heat radiated from the sun and transform it to electricity, of which the form is DC current. Then an inverter will turn the DC current into AC current, controlling the production of electricity meanwhile. The electrical panel serves as the distributor transferring the electricity to the user's house.\nUtility meter is an amazing device which is able to have any excess electricity flow back to the grid through the meter. It is very considerate of the designer of the system, that they invented the utility grid, which serve as an important supplement to the solar panels, ensuring adequate electricity would be provided even once you use too much electricity that exceed the provision by the solar panels.",
+  "word_count": 157,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

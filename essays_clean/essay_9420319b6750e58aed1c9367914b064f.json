@@ -1,0 +1,21 @@
+{
+  "id": "4eafb619-c6f0-4d1e-9521-a5090a5651ae",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given maps compare two types underground tunnel system use by cars in two different Australian countries.\nOverall, it can be seen that the two tunnels have different location to build. The cost, size, and age of each tunnel also show a very significant difference.\nIn the first picture, the cost of tunnel is lower than the other, the amount is $555 million. This tunnel is also older because it was built in 1986-1998 and smaller than the second, 2.2 m long and 1.5 meters wide. It is built and located under the sea, bellow the sea bridge.\nThe second picture, the tunnel was costs more, which is a total of $1.1 billion dollars. The age is younger than the first tunnel, which built in 2002-2006. Besides it is wider, where the width is 2.5 meters and the length is 3.6 meters, so it can be pass by a lot of cars than first tunnel. It is made under the main road of the city.",
+  "word_count": 165,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the tunnels, but it misses some key details and makes a few inaccuracies. The report could be improved by including more specific information about the location and construction of the tunnels.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. The report could be improved by using more cohesive devices and by ensuring that sentences are grammatically correct.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inaccurate or inappropriate word choice. The report could be improved by using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

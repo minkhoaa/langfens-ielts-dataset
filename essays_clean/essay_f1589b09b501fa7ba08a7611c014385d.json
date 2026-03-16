@@ -1,0 +1,21 @@
+{
+  "id": "c7ccf5e7-2853-4534-b472-32afd42c88d2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5706 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table depicts data and forecasts about differences in proposition of the people aged 65 and more in Canada, Germany and the UK between 1988 and 2030.\nOverall, it can be seen that all countries predict to increase the population till 2030, while Germany would be the hightest aged 65 and more population among the three countries. Interestingly though, the UK had the same population from 1988 to 2000.\nLooking at the details, Canada and Germany had similar increasing pattern, around 5% increase from 1988 to 2000. Then, both countries forecast to increase around 5% in 2030. Germany is predicted to have the highest population of aged 65 and more in 2030, at 30.42%.\nOn the other hand, the UK’s population of aged 65 and more was remain constant from 1988 to 2000, at 14%. Then, in 2030, population of the UK is predicted to increase by 6%, which would accounted for 20.35%. However, population of the UK is forecasted as the lowest among the three countries.",
+  "word_count": 167,
+  "band_overall": 5.0,
+  "band_task_response": 6.5,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the analysis.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which affects the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise word choice and repetition.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and accuracy of the message."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8a1a8d77-436b-4dd3-ae2a-ccd1131c181c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the development of prehistoric and modern horses over the span of 40 million years with special emphasis on the formation of the feet.\nFrom an overall perspective, it is very apparent that as the horses became larger in size, their feet underwent morphological changes, particularly in their size and structure. Their legs elongated and broadened, showcasing a change from four phalanges to a fused hoof.\nBeginning from the prehistortic horse that lived approximately 40 million years ago named Eohippus, their body is distionguahable by it’s petite size and a feet containing four phalanges. Over the next 10 million years, Eohippus evolved into Mesohippus. These horses exhibited a larger body with a longer neck and longer legs, resembling the current day horses. In addition, their feet developed into three digits with the middle one being bulkier and slightly longer.\nLiving around 15 million years ago, Merychippus marks another evolution towards modern-day horses, their foot structure evolved to emphasize the central digit, which became enlarged and elongated. They also developed longer legs. This leads directly to the modern day evolution of horse which is largest in size, a full mane, and a single hoof which is a result of the fused digit.\nIn conclusion, the horses in the current period is in the fourth stage of the evolution where the notable development over the span of 40 million years is the increase in body size and the changing in the size and structure of the feet.",
+  "word_count": 247,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the diagrams and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the information presented.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inappropriate or inaccurate word choice.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and punctuation. These errors affect the clarity and accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "950bea13-6ea4-4cd0-8da8-701eed1e0504",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The process of producing tomato ketchup is illustrated in the diagram provided. Initially, ripe tomatoes of high quality are carefully harvested to ensure freshness. This production can be divided into two primary stages: harvesting and processing.\nInitially, workers gather mature tomatoes and place them in baskets. Subsequently, the tomatoes undergo a grading process to separate high-quality fruits from inferior ones. Only the top-quality tomatoes are then transported to the factory for further processing.\nUpon arrival at the factory, the selected tomatoes undergo a meticulous peeling process to remove skins, seeds, and stalks, leaving behind the valuable tomato pulp. This pulp is subsequently processed into ketchup by incorporating essential condiments such as salt, sugar, and vinegar. The mixture is then boiled and allowed to simmer for two hours to enhance flavor and texture.\nNext, the prepared ketchup is carefully poured into glass bottles, which undergo rigorous labeling and thorough quality inspections before being packaged and dispatched to markets and stores.\nFinally, consumers purchase the finished tomato ketchup products for various culinary uses, marking the end of the production cycle.",
+  "word_count": 178,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it could be more detailed in describing the specific steps involved in the processing stage. For example, the report could mention the use of a mashing machine and the removal of lumps from the puree.",
+    "coherence": "The report is well-organized and easy to follow. The use of clear topic sentences and linking words ensures a smooth flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but it could be more varied and sophisticated. For example, the report could use more specific terms to describe the different stages of the process.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency. The use of complex sentences and varied sentence structures adds to the overall quality of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

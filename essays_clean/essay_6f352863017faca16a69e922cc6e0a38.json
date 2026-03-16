@@ -1,0 +1,21 @@
+{
+  "id": "634c8fa6-fd7b-44e3-9186-b00a808cf9e0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10742 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates variations in the birth and death rates in New Zealand from the year 1901 to the present day and extrapolating to the year 2101 in the future.\nOverall, birth rates were steadily increasing for the majority of the 20th century, then they started to fluctuate for a while and are expected to gradually decrease for the rest of the given period. Death rates, however, had a rising trend for the past 120 years, but they are expected to taper off eventually.\nIn 1901, newborns were more than twice as many as dead people in New Zealand, with an estimated 20 thousand babies. From this point onwards, birth rates climbed rapidly while experiencing some minor ups and downs, reaching a peak of nearly 65 thousand babies in 1961. In the same period, death rates rose as well, although not at the same pace as birth rates, and they are anticipated to do so until they reach close to 60 thousand dead people by 2061. During the same century, birth rates fluctuated massively leading to the current time, as they reached 50 thousand newborns in 2021, and are expected to be slightly less than that in 2061. From then on, however, the number of newborns each year is going to decline gradually, while that of the dead is going to level off, where they will finish the two-century period at approximately 42 and 58 thousand, respectively.",
+  "word_count": 237,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the main features of the graph, covering the trends in birth and death rates over the specified period. However, there are some minor inaccuracies and deviations from the information presented in the graph.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect sentences and ideas. Some minor lapses in coherence and cohesion are present.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The language is mostly precise and accurate, contributing to a clear and coherent presentation of information.",
+    "grammar": "A variety of grammatical structures are employed with good control. The report demonstrates a high level of grammatical accuracy with only minor errors present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

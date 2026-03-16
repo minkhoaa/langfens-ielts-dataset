@@ -1,0 +1,21 @@
+{
+  "id": "f7d28ae8-b380-4023-af96-cf8593e4c1b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5565 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the percentage of Australian exports to Japan, the US, China, and India between 1990 and 2012.\nIn general view, the trends in export percentage to four countries display significant variations over the years, with Japan experiencing a gradual decline, the US recording a fluctuation with a slight decrease, China witnessing a considerable increase, and India observating a steady rise.\nBeginning with Japan, Australian exports started at above 25% in 1990, declined gradually with minor fluctuations, ended just about 15% in 2012. The percentage of Australian exports to the US was above 10% in 1990, it fluctuated between 8% and about 11% in the next 9 years before declining to approximately 5% in 2012.\nTurning to China, it began at under 5% in 1990, then experienced a sharp rise, especially after 2003, and it surpassed 25% in 2012. Meanwhile, India commenced at just over 0%, it seen a gradual increase, reached its peak at under 10% in 2009, then decreased slowly to about 5% in 2012.",
+  "word_count": 169,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph have been appropriately summarized, and relevant comparisons have been made. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing. Some improvements can be made to enhance the overall flow of the information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could be utilized.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy is needed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

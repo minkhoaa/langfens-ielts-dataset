@@ -1,0 +1,21 @@
+{
+  "id": "b717349a-a2c6-40bc-a648-d4c769160dd6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9020 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts compare the percentage of energy generated from seven different source in one country in the year 1985 and 2003.\nIt is clear that the highest proportion of energy generated from oil and nuclear. By contrast the percentage of energy generated from other and hydrogen was lowest.\nIn 1985, the major source of energy production come from oil at 52% which was almost the half of the proportion and it was decreased and reached at 39% in 2003 . The use of nuclear also declined from 22% to 17 % over the given period.\nOn the other hand, the use of natural gas and coal showed a a increase from 13 %and 8% in 1985 to 23%and 13% in 2003 respectively. The proportion of hydrogen remain same in the given period. Other renewable source increased from 1 % to 4 % over the given period of 18 years.",
+  "word_count": 150,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in energy production, but there are some inaccuracies in the data. The report also misses some key details about the changes in energy production.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. The report also contains some grammatical errors that affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inaccurate or inappropriate word choice. The report could also benefit from using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

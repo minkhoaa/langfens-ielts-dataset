@@ -1,0 +1,21 @@
+{
+  "id": "12b1000d-3eec-4099-8f61-5554cccdd3fb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8999 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Provided is the line graph illustrating three different companies produces the tonnes of waste between 2000 and 2015.\nAs can be seen from the chart, despite some fluctuations, there was a decrease in the amount of waste produced in all three companies examined, with company B witnessing the most dramatic drop. In addition, company C consistently had the lowest figure throughout the period.\nIn 2000, the figure for company C started at 4 tonnes of waste, with a slight rise in the next 10 years. The waste of company C hit a high of approximately 10 tonnes in the final year.\nIn terms of two remaining companies, the figure for company B stood at 9 tonnes, which three times higher than thay of company A in the first year. The waste of company B saw an significant drop from about 10 tonnes in 2005 to just 3 tonnes in the final year. The amount of waste in company A saw a similar pattern, with a slight decline to nearly 9 tonnes in 2015.",
+  "word_count": 173,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are identified, but there are some inaccuracies and omissions in the report. The comparisons between the companies are somewhat limited.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are repetitive.",
+    "lexical": "There is a range of vocabulary used, but there are inaccuracies and some awkward phrasing present. More precise vocabulary could enhance the report.",
+    "grammar": "While a variety of structures are attempted, there are errors in sentence structure, verb tense, and agreement that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

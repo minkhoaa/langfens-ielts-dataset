@@ -1,0 +1,21 @@
+{
+  "id": "5bc713a3-c546-47c0-9e30-d4ba89d2729f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the evolutionary trajectory of the horse, with particular emphasis on the significant modifications in its foot structure. From an overall perspective, it is evident that this species underwent significant evolutionary changes, resulting in a larger body size and the development of a single, elongated hoof in place of its ancestral digits.\nThe available evidence suggests that the Eohippus, an early ancestor of the modern horse, originated approximately 40 million years ago and was characterised by a distinctive paw structure comprising four separate toes. Approximately 30 million years ago, the horse’s evolutionary progression reached the Mesohippus stage, characterised by an increase in body size and the development of three distinct toes.\nThe Merychippus species emerged approximately 15 million years ago and exhibited a greater degree of similarity to the modern horse, displaying a more substantial increase in bulk and a slight elongation in comparison to its predecessors. This direct line of evolution has culminated in the modern horse, which is distinguished by its larger size, a flowing mane and a single hoof resulting from the merging of ancestral digits.",
+  "word_count": 181,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features of the horse's evolution are clearly summarized and comparisons are made effectively between the different stages. Minor details could be added for a higher score.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and stages of evolution. The cohesive devices used are sophisticated and enhance the overall readability.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is precise and reflects a good understanding of the topic. While sophisticated, a few more precise scientific terms could elevate the lexical range further.",
+    "grammar": "The grammar is mostly accurate, with only minor errors noted. A wider range of grammatical structures could be employed to achieve a higher score. The minor errors do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a694fe12-9ff3-48cc-875b-f8f91e7a547c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided illustration outlines the sequential stages involved in the production of sugar from sugar canes.\nOverall, the process encompasses the growth of sugar canes over a period of 12-18 months, the harvesting and extraction of juice, purification of the juice using a limestone filter, evaporation to form syrup, and the final separation of sugar crystals using a centrifuge, following which the juice undergoes drying and cooling.\nThe initial phase of the process involves the cultivation of sugar canes for approximately 12 to 18 months, and subsequently, they are harvested either through automated means or manually. The harvested canes undergo juicing using a specialized machine to extract the juice. The extraction process yields cane juice, which is then subjected to purification through a limestone filter to remove impurities.\nFurther in the process, the purified juice is transferred into an evaporator to remove excess water, transforming it into a syrup-like consistency. This syrup then undergoes separation in a centrifuge, resulting in the extraction of sugar crystals. The final steps involve the drying and cooling of the sugar, after which the finished sugar crystals are ready for packaging and distribution.",
+  "word_count": 188,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a thorough summary of the main features of the sugar production process from sugar canes. The key stages are accurately identified and compared where relevant. The information is well-selected and presented in a clear and organized manner.",
+    "coherence": "The report is highly coherent and cohesive, with ideas logically organized and linked using a range of cohesive devices. Paragraphing is skillfully managed, and the message is effortless to follow.",
+    "lexical": "The report demonstrates full flexibility and precise use of vocabulary. A wide range of vocabulary is used accurately and appropriately, showcasing sophisticated control of lexical features.",
+    "grammar": "A wide range of grammatical structures is used with full flexibility and control. Punctuation and grammar are consistently correct and appropriate throughout the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

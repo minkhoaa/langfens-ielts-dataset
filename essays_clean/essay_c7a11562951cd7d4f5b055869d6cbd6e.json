@@ -1,0 +1,21 @@
+{
+  "id": "37d8fa39-3461-483b-bbf9-0dc3a9a54292",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the process of producing a biofuel named ethanol. Overall, there are seven main steps in the ethanol manufacturing process, beginning with the phenomenon that plants and trees use biological supplements to grow and ending with vehicles that consume ethanol and then release carbon dioxide into the atmosphere.\nAt the first stage of the diagram, sunlight and carbon dioxide are absorbed by vegetation to develop what is called photosynthesis. Once they have been harvested, the collected products undergo a pre-processing process that cuts them into strands of cellulose.\nIn the next step, the cellulose strands are transferred to a laboratory for processing to manufacture sugars, which are then combined with microbes to convert them into ethanol. This ethanol is then used as a fuel to power transportation with combustion engines, such as planes, trucks, or private cars. These vehicles will burn up the ethanol and release carbon dioxide into the atmosphere. To reiterate this process, the emissions continue to circulate in the air, and the trees and plants, in turn, consume this as their food, and the cycle restarts.",
+  "word_count": 182,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing or the transportation of ethanol.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow smoothly and the ideas are connected logically.",
+    "lexical": "The report uses a good range of vocabulary, but some terms could be more precise. For example, 'biological supplements' could be replaced with 'nutrients' or 'energy' for clarity.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

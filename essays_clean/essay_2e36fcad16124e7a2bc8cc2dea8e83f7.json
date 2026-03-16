@@ -1,0 +1,21 @@
+{
+  "id": "efa976be-dda6-47b3-8f4a-dc1c0a289d95",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts provide data on the annual expenses in different sectors incurred by a specific UK school in 1981, 1991, and 2001.\nOverall, the majority of the school’s funds were allocated to teachers’ salaries every year, with the lowest expenditure observed in the insurance sector.\nOver time, the proportion of funds allocated to insurance gradually increased from 2% in 1981 to 8% in 2001. Meanwhile, spending on workers’ salaries decreased from 28% in 1981 to 22% in 1991, further dropping to 15% in 2001.\nIn 1981, 40% of the funds were spent on teachers’ salaries, which increased to 50% in 1991 before slightly decreasing to 45% in 2001. The allocation for resources and books was 15% in 1981, which then dropped to 9% over the twenty-year period, marking the lowest spending between 1981 and 2001.\nAdditionally, furniture and equipment received 15% of the funds in 1981, which was three times higher than the 5% allocated to this sector. Subsequently, the figure significantly increased to 23% in 2001",
+  "word_count": 168,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the data are well summarized, and comparisons are made where relevant. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is well-structured with clear paragraphing. Ideas are logically presented, but there are a few instances where cohesion could be improved for smoother transitions.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the data. Some minor improvements can be made to enhance the precision and sophistication of the language used.",
+    "grammar": "There is a good range of grammatical structures used with mostly accurate punctuation and grammar. Some minor errors are present, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

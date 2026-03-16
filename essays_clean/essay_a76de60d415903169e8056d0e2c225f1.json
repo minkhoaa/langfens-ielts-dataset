@@ -1,0 +1,21 @@
+{
+  "id": "5fdfa0fe-1844-4875-8abd-4b6d2dd0ee14",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram showcases the production of olive oil.\nOverall, the oil manufacturing process can be divided into 3 parts. The first step is the collection and preparation of the necessary materials; the second is producing; and the last step is exporting to customers.\nIn the first process, olives are raked down and stored in vats for 2-3 days. After which, they are run through cool water, prepared to be pressed and turned to oil. In the second process, the olives are crushed by hammers in a machine. The olive stones are separated and contained in a container, while the remaining paste is then pressed and filtered in a hydraulic press. After which, the paste is fully turned into an oil substance.\nIn the last part of the olive oil production process, the freshly pressed and filtered oil is then put in a centrifuge to forcefully be separated into water and oil. The latter is then bottled and ready for distribution to customers.",
+  "word_count": 162,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of olive oil production. Minor details are omitted, but the overall summary is clear and sufficient.",
+    "coherence": "The report is well-organized and easy to follow. The three-part division helps structure the information effectively. Minor improvements in transition words could enhance flow.",
+    "lexical": "The vocabulary used is appropriate and mostly accurate. A slightly wider range of vocabulary could be used to enhance the description.",
+    "grammar": "While the grammar is largely correct, minor errors are present. Improving grammatical accuracy will enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

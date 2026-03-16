@@ -1,0 +1,21 @@
+{
+  "id": "3aded715-9e5b-4fe7-85b9-26ad3162cd5b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages required to produce coffee products from coffee beans",
+  "essay_text": "The diagram depicts how coffee products are produced from coffee beans.\nOverall, the diagram clearly shows a man-made, linear process consisting of eight distinct phases, beginning with the harvesting of coffee beans and culminating in the purchase of the products by customers.\nThe initial stage of the process is that coffee beans are harvested on the farm by farmers once per year. After the harvesting stage, they are processed in a special mechanized system in the factory. After being dried for one to three days under sunlight, the coffee beans are delivered to another machine to be hulled. Once that stage is finished, the beans are then roasted by workers, which takes approximately between ten and twenty minutes.\nOnce all the coffee beans have undergone the processing stage, they are transferred to an automatic system to be packed into paper or plastic bags. After being loaded onto trucks to supermarkets or shops, the coffee products are purchased by customers to make a nice cup of coffee.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response appropriately addresses the task by describing the various stages of coffee production as shown in the diagram. Minor inaccuracies are present, such as the mention of a mechanized system for processing instead of a complete test success, but they do not significantly impact the overall understanding.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body, and conclusion. The information is logically presented, and there is a good use of cohesive devices to connect ideas. Paragraphing is effectively managed, contributing to the overall coherence.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the coffee production process. The report demonstrates a good control of lexical resources with precise word choice. Some minor improvements could be made by incorporating more specific terminology related to coffee production.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. The sentences are well-constructed, and there are only minor errors in grammar and punctuation. Overall, the report showcases a strong command of grammar and sentence structure."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2a45bf0c-6f9b-433a-a085-fac26279f78d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6383 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives information about the joblessness levels in two different countries namely the US and Japan from March 1993 to March 1999.\nOverall, there was an increase in the rate of unemployed people in Japan, whereas the opposite was true in the cases of the US during the period shown.\nAt the beginning of the period, the percentage of jobless people in the US was about 7.0%, while the figure for Japan was significantly lower, at around 2.4%.\nDuring the remaining period, Japan saw a significant increase in unemployment, while the US showed the opposite trend. In the first two years, the unemployment rate in the US dropped sharply, to only 5.4%, then remaining unchanged until and continued to decrease slightly to 4.1% in 1999. During the same period, Japan’s unemployment figures increased significantly and by early 1998 had overtaken the US and reached a peak of nearly 5%.",
+  "word_count": 151,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends in the graph. However, there are some minor inaccuracies in the data, and the report could be more precise in its description of the fluctuations.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured, and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains some minor grammatical errors, which could be improved with careful proofreading."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

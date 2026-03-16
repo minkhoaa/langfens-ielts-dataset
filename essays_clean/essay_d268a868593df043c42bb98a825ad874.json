@@ -1,0 +1,21 @@
+{
+  "id": "54db4e25-4775-47c5-a84f-36ad39e6cbc3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8942 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the amount of wheat exported to three countries (Australia, Canada, and the European Community).\nOverall, while Canada and the European Community witnessed a rise in exports over time, Australia’s trajectory took the opposite direction, consistently exporting less wheat than the other two countries.\nIn detail, the European Community exported a significant amount of 18 million tonnes of wheat, closely followed by Canada at 19 million tonnes in 1985. The following year saw a slight dip for both regions, with the European community exporting around 14 million tonnes and Canada’s exports decreasing to slightly below 16 million tonnes. Subsequently, the European community experienced a marginal increase in exports, reaching 15 million tonnes, which remained unchanged for a year. However, wheat exports experienced a gradual increase, reaching around 21 million tonnes in the subsequent three years. Canada’s export amount surged to its all-time high of 25 million tonnes in 1988, followed by a sharp decline to around 14 million tones in 1989, after which it bounced back to almost around 19 million tonnes by the end of the period.",
+  "word_count": 181,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, comparing wheat exports for Australia, Canada, and the European Community over the given period. However, there are some inaccuracies in the specific data mentioned, such as the quantities of wheat exported in certain years.",
+    "coherence": "The report is generally well-organized with a clear structure and logical progression of ideas. However, there are some issues with coherence and cohesion, such as the inconsistent use of verb tenses and the lack of smooth transitions between sentences and paragraphs.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. Additionally, more sophisticated vocabulary could enhance the overall quality of the writing.",
+    "grammar": "While the report demonstrates a variety of grammatical structures, there are errors in sentence construction, verb tense consistency, and subject-verb agreement. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

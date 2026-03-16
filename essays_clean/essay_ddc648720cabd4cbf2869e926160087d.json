@@ -1,0 +1,21 @@
+{
+  "id": "b30adc38-1ac7-4f26-83c6-e38ae9b3ff6a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of Australian exports to four countries—Japan, the US, China, and India—over the period from 1990 to 2012.\nOverall, Japan was the leading importer of Australian goods at the beginning of the period, but by the end, China had surpassed it. In contrast, the US and India exhibited lower export percentages, with India remaining the smallest importer for the majority of the period.\nAlthough Japan initially dominated as the primary importer, it experienced a steady decline throughout the period. In 1990, Japan accounted for approximately 26% of Australia’s exports. However, this figure gradually diminished, reaching around 17% by 2012. Conversely, China followed an opposite trajectory. Starting at a mere 3% in 1990, it showed a consistent rise over the next 15 years. Between 2005 and 2010, China’s export percentage surged dramatically from 11% to 25%, overtaking both the US and Japan. By the end of the period, China’s export share peaked at nearly 28%.\nThe US and India displayed comparatively lower trends. In 1990, the US accounted for about 11% of Australian exports, while India had a minimal 2%. The US export percentage fluctuated around 10% until 2000, after which it began a downward trend, reaching a low of 5% by 2010. Meanwhile, India saw an initial increase to 7%, surpassing the US. However, by the end of the period, India’s share had decreased to 5%, with the US slightly higher at approximately 7%",
+  "word_count": 239,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the percentages of Australian exports to Japan, the US, China, and India from 1990 to 2012. The overview and specific details are well-covered, but there are some discrepancies in the data mentioned.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor issues with the flow of information and the use of cohesive devices.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and most of it is used accurately. There is a good variety of vocabulary to describe trends and percentages. Some minor inaccuracies and repetitions are present.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The majority of sentences are grammatically correct, but there are a few instances of errors in sentence structure and tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

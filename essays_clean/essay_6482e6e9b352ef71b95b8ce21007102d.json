@@ -1,0 +1,21 @@
+{
+  "id": "c9384d0a-74fa-4930-83a6-7638bf8064d6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram illustrates the biological clock of the Monarch butterfly.\nOverall, the Monarch butterfly undergoes four different main stages thoughout its lifetime, namely egg, larval, pupal and adult.\nThe butterfly of Monarch’s wheel of life starts with its eggs being laid on a type of flower called milkweed by an adult butterfly. These eggs then go through a 14-day period before entering its larval stage by hatching into a newly larva. After that, this newly-born turns into a caterpillar, sustaining itself by the kind of flower that it was born on, which is the milkweed. In the final step of its larval stage, caterpillars hide themselves in a cover attached to the plant.\nAfter a duration of 10 days, the previous larva takes a step into the pupal stage, beginning with it becoming a chrysalis. This chrysalis then moults out of its hard case to be an adult butterfly and migrate to the south. 6 months later, the Monarch butterfly continues its migration but to the opposite direction (the north). Here, they start mating and laying eggs, returning back to the begining of their life process.",
+  "word_count": 186,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the life cycle, but misses some details about the adult stage, such as the migration south and the mating and egg laying.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, which affects the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

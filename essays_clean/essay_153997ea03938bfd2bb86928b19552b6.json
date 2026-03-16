@@ -1,0 +1,21 @@
+{
+  "id": "3bf99c98-69f0-4436-8ca3-de3f54e84f41",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8877 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the usage of 4 varieties of meat in European region from 1979 to 2004.\nOverall, the graph shows that in the period of 25 years beef and lamb were not preferable meat, while chicken began to gain popularity. The consumption of fish was without significant changes.\nIn 1979, it is clear that beef was the most eaten meat with the highest point of 220 grams per person per week. But over the above-mentioned period, the dramatic drop in consumption to about 120 grams can be seen. Whereas lamb was less popular among people and 150 grams was consumed per person per week. Till 2004 the consumption of lamb was reduced to approximately 70 grams per person per week and met its lowest point at that time.\nAt the same time, the chicken graph showed an opposite trend. It rapidly increased from 1979 and 2004. From about 140 grams it climbed up 250 grams per individual per week. However, fish was the least popular but showed stability. It started from about 60 grammes per person in 1979 and slightly went down to less than 50 grammes per week in 2004.",
+  "word_count": 193,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the graph, highlighting the trends in meat consumption over the 25-year period. However, there are some inaccuracies and omissions in the specific data mentioned, such as incorrect values for beef consumption and missing details about fish consumption.",
+    "coherence": "The report is generally well-organized with clear paragraphs discussing each type of meat. There is a logical progression of ideas, but some sentences could be more smoothly connected to enhance coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in meat consumption. However, there are some inaccuracies in the use of specific terms and a few awkward phrasings that slightly affect the overall lexical resource.",
+    "grammar": "The report demonstrates a variety of grammatical structures and generally accurate use of grammar. However, there are some errors in verb tense consistency and preposition usage that impact the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

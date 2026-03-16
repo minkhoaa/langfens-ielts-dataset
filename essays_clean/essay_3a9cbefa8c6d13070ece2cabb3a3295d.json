@@ -1,0 +1,21 @@
+{
+  "id": "3deb1ffb-35aa-4ba7-a476-bcd55b80afbc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #422 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The displayed line graph depicts the volume of the premier fuels produced in the United Kingdom from 1981 to 2000. Looking at the details, there was a dramatic decrease in use of petroleum and coal for certain periods, while natural gas’s usage has experienced a stable rise.\nIn 1981, about 95,000,000 tonnes of petroleum was utilized in the country marking the highest beginning among the other two. It jumped to 140,000,000 in 1984 and remained steady until decreased dramatically to 100,000,000 in 1990. However, the fall did not stay for a long time as it began to rise significantly in 1992 until 2000.\nOn the other hand, coal’s usage started from 80,000,000 tonnes in 1981 denoted a drop which was extremely shown between 1982 and 1983. It fell from about the initial number to under 40,000,000. Despite the increase in the next two years to the average number of 60,000,000 tonnes, the use of coal considerably fell until 2000.\nThe utilization of natural gas started in 1981 at 40,000,000 and stayed consistently until 1991. It commenced to climb moderately until reached a peak in 2000 at the highest number, 100,000,000.",
+  "word_count": 190,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, highlighting the trends in fuel production over the specified period. However, there are some inaccuracies in the data presented, such as the actual units used in the graph and some misinterpretations of the trends.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. There is a good use of linking words to connect sentences and ideas. However, there are some instances of repetition and awkward phrasing that slightly affect coherence.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and awkward word choices that detract from the overall lexical resource. Some terms could be more precisely used to describe the data presented in the graph.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are noticeable grammatical errors, especially in terms of verb tense consistency and subject-verb agreement. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

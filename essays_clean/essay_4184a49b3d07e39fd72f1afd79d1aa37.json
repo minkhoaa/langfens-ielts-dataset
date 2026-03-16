@@ -1,0 +1,21 @@
+{
+  "id": "bd919a76-8a76-435c-aae8-746ad963bc4f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4504 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the percentage contributions in three different categories, namely, agriculture, industry, and services, between 1960 and 2000.\nOverall, the agriculture sector’s contribution to GDP decreased dramatically, whereas the services sector’s contribution increased steadily. Moreover, the industry sector remained largely unchanged over the period.\nLooking first at the agriculture and services categories, in 1960, agriculture was by far the highest contributor to India’s GDP, with around 62%. Thereafter, the figure dramatically dropped to its nadir of about 13% in 2000. As a result of this fall, the agriculture sector declined from first to last place. By contrast, the services sector, which accounted for a relatively low part of the GDP contribution of approximately 18%, climbed to more than 60% in 2000.\nTurning to the remaining category, the industry sector remained a steady contributor to India’s GDP throughout the period. It grew marginally from about 16% in 1960 to nearly 30% in 1980, then dropped down to only around 12% in 2000.",
+  "word_count": 162,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the bar chart are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between the sectors over time are generally clear.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some minor issues with paragraphing and linking ideas.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, and the report demonstrates good control of grammar. Some errors are present, but they do not impede understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

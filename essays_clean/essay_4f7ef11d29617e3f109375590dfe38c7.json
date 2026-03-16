@@ -1,0 +1,21 @@
+{
+  "id": "8394b0ae-4bdb-43b2-89d1-44395109f0b6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9858 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the frequency of people in the USA eating at fast-food outlets from 2003 to 2013.\nOverall, a significant portion of the US population ate at fast-food restaurants either weekly or a couple of times a month, while small amount of people dined outside daily or avoided eating fast-food entirely.\nIn 2003 and 2006, about 31% to 33% of Americans ate at fast-food centers once a week, which decreased to around 27% in 2013. There was a notable percentage of people who ate at fast-food places once or twice a month, with a decline from 30% in 2003 to 25% in 2006, and then increased to almost 33% in 2013.\nThe proportion of those dining at fast-food joints several times a week ranged between 15% and 20%, while those who visited a few times a year showed an increase from approximately 13% to 15% over the years. On the contrary, the frequency of people dining at fast-food establishments everyday or those who never visited them remained below 5% in all the three years.",
+  "word_count": 176,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features presented in the chart, highlighting the changes in eating habits over the years. However, there are some inaccuracies in the specific percentages mentioned, and the comparisons could be more precise.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor issues with coherence arise from inaccuracies and inconsistencies in the data presented.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present. More varied and precise word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, showcasing a good level of grammatical range. The report is mostly grammatically accurate, but there are a few errors in sentence construction and verb tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

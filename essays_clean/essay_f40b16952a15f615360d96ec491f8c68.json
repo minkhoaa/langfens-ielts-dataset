@@ -1,0 +1,21 @@
+{
+  "id": "4c0c760f-2666-4013-b4b0-6358ed93aa95",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pictures illustrate the sugar production from sugar cane. Overall, there are seven stages in the diagram, from growing sugar canes for 12 to 18 months to drying and cooling the ready sugar crystals.\nFirst of all, it takes 12 to 18 months for the sugar cane to grow. Once the plants have grown sufficiently, it is then harvested, either mechanically or manually. After that, by crushing the sugar canes ,using specific machine the liquid what so-called juice is extracted.\nFollowing this, in order to purify the juice, it is required to filter through limestone filtration system. The next step is that the juice is placed in an evaporator, where the heat is applied until it turns into syrup. Once the syrup has been ready, it is then separated into sugar crystals in a centrifuge. Finally, in order to get the end product, sugar crystals go through a drying and cooling process.",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the sugar production process are covered, but some details are missing, such as the boiling stage and the separation of molasses from crystals. More comparisons could be made between the stages.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear progression of ideas. Paragraphing is well-managed. Some minor issues with linking words and transitions.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tenses and word forms. More complex structures could be used for better accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

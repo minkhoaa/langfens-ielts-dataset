@@ -1,0 +1,21 @@
+{
+  "id": "70866e4d-febc-43b3-a325-48bd8c7d4f93",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10470 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table shows information about food consumption in a European country in between 1992 and 2012. The numbers are measured per person per week in grams.\nOverall, during the given period, consistently increase experienced in meat and mostly vegetables with outstanding high numbers from the rest. Wheat, bean and cheese consumption also witnessed constantly increase but much lower than those mentioned earlier.\nMeat and vegetables were top ranking products by showing higher figures throughout the period. Starting at 2140 in 1992 and ending up with 2220 in 2012, overall 80 grams increase experienced in vegetables consumption. Similarly, meat also showed increase during 1992 and 2012, but dropped slightly to 1132 in 2012.\nIn contrast, the remaining food products had much smaller numbers. Stable increase was seen by wheat with beginning 837 in 1992 and finishing 977 in 2012. Additionally, bean also showed overall increase with starting 532 and ending with 590 between 1992 and 2012 with no fluctuation. Unfortunately, cheese also bucked the ending trend with remaining 125 grams between 2002 and 2012 with no",
+  "word_count": 175,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and lacks a clear comparison between the different food groups.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The paragraphing could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

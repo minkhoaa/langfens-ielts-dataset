@@ -1,0 +1,21 @@
+{
+  "id": "ef7562be-bc43-4ab9-ae4a-bcb59110dbc0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6955 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The maps depict changes in the Town Center between 1990 and the present day. Overall, the town’s layout remains consistent with three parallel rows of facilities, though significant transformations have occurred within each row, except for the middle one.\nIn 1990, the northern section of the town featured six facilities: a Newsagent, a grocery store, a bakery, a butcher’s stall, a cafe, and a children’s center. Today, this area predominantly comprises a shopping mall and a children’s center. Moving southward, the second row remains largely unchanged, hosting a parking lot, a library, and a Town Hall.\nTo the south of the map, where residential houses stood in 1990, modern apartment blocks now provide housing. Both Newton Street to the west and Oldfield Street to the east maintain their original routes, with moderate adjustments to parking arrangements. Notably, recent renovations have introduced pedestrian-friendly features, including numerous safe lanes for crossing streets.\nIn conclusion, the Town Center has undergone substantial modernization, enhancing safety and convenience for its residents.",
+  "word_count": 166,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but could be more specific about the changes in the southern row. For example, it could mention that the second bank has been replaced by an apartment block and a cafe.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the transitions between paragraphs are smooth.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its descriptions. For example, instead of 'moderate adjustments to parking arrangements,' it could use a more specific term like 'increased parking spaces' or 'reduced parking spaces'.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

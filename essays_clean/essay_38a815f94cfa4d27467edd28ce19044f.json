@@ -1,0 +1,21 @@
+{
+  "id": "dd01bb3c-c1bf-4316-b62c-777d6f68cebe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10861 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart compares the proportion of people penetrating the Internet in three countries: the USA, Canada, and Mexico between 1999 and 2009.\nIt is noticeable that the number of users in each country increased over the period shown. Overall, the USA and Canada persistently had higher user populations, compared to Mexico. Moreover, Canada witnessed dramatic growth at the end of the period.\nBy 1999, the USA accounted for the highest rate of people accessing the Internet, around 20%. Canada and Mexico ranked in the lower positions, at 10% and 5% respectively. By the middle of 2005, the USA and Canada continued to attain great penetration, and converged at a similar level, nearly 75%, while Mexico had just had 25% of users.\nIn 2009, Canada emerged as the country with almost 100% people adopting the Internet, surpassing the USA and Mexico, by around 80% and 40% respectively. This figure highlights the tremedous growth of Canada, where it eventually gained dominance in three countries.",
+  "word_count": 163,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview and comparison of the data presented in the graph, but there are some inaccuracies and omissions in the details. The trends and comparisons are not always accurate, and some key information from the graph is missing.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and relevance, as well as a lack of clear paragraphing.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report could benefit from more precise and varied vocabulary choices to better describe the trends shown in the graph.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy and sentence construction is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

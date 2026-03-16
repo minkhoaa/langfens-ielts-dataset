@@ -1,0 +1,21 @@
+{
+  "id": "87d3f230-023c-4a3e-9279-fdcc499342e4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12594 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This chart shows the projected annual attendance in Grandville Stadium after the improvements in 2019 and is especially focused on theater, sporting events, and concerts to show the predicted number of attendees in 2017, 2020, and 2030.\nAs the chart shows, I can see that they are willing to increase the number of attendees in the stadium after the improvements in all types of events.\nIt is also shown that sporting events already have the highest number of attendances in the stadium with around 150,000 attendees, and they still want it to be the highest with a small increasing rate between 2017 and 2030, while concerts have the second highest number of attendances in 2017, which is approximately 25,000 attendances, and they want this number to increase at a really big rate to reach over 100,000 attendances in 2030. And not to forget the theater, which has a really small number of attendances—almost 20,000—but will increase at a greater rate than sporting events until 2030 so that it could reach almost 50,000 attendances.",
+  "word_count": 173,
+  "band_overall": 7.5,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the projected attendance trends, but it misses some key details from the visual information. For example, the report does not mention the specific attendance figures for 2017, 2020, and 2030, which are crucial for understanding the projected growth.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some choices could be more precise and sophisticated.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The grammar is accurate and the sentences are well-constructed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

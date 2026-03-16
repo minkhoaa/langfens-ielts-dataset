@@ -1,0 +1,21 @@
+{
+  "id": "bcdc30a4-b1d4-4868-97f5-1a35283c13f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The two bar charts illustrate changes in the number of marriages and divorces in the USA, as well as the marital status of adult Americans, between 1970 and 2000. The marital status is categorized into four groups: married, not married, widowed, and divorced.\nThe data shows that the number of marriages declined from 1970 to 2000, although it remained higher than the number of divorces throughout the period. Additionally, the proportion of married individuals was the highest among the marital statuses in both 1970 and 2000.\nExamining the chart on the ‘Number of Marriages and Divorces in the USA,’ we see that the number of marriages remained stable at 2.5 million from 1970 to 1980 but gradually decreased to 2 million by 2000. In contrast, the number of divorces increased moderately from 1 million in 1970, peaking at approximately 1.5 million in 1980, before declining back to 1 million by 2000, a level similar to that at the start of the period.\nTurning to the ‘Marital Status of Adult Americans,’ the proportion of married individuals was the highest in both 1970 and 2000, accounting for 70% and around 60% respectively. The category of never married followed, rising from approximately 12% in 1970 to 20% in 2000, an increase of 8 percentage points over the period. Similarly, the percentage of divorced individuals increased from about 2% in 1970 to around 8% in 2000. However, the percentage of widowed individuals declined from roughly 6% in 1970 to 5% in 2000.",
+  "word_count": 248,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared appropriately.",
+    "coherence": "The report is very well-organized and easy to follow. The flow of information is logical and smooth.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

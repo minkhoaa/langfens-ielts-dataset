@@ -1,0 +1,21 @@
+{
+  "id": "d1c2b3e5-76fa-49ce-b177-501bfd95ec20",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1149 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar charts illustrate the percentages of men and women aged 60-64 in employment in four countries (Australia, Japan, the USA, and Belgium) in 1970 and 2000.\nOverall, it can be noted that more men were working as compared to women in both years in all four countries. Still, Japan had the highest percentage of men and women in workforce aged 60-64 in both years among all other nations. Astonishingly, a slight bump was noticed in women employment in the USA from 1970 to 2000.\nIn 1970, 84% of Japanese men aged 60-64 were working, in contrast to 43% of women, that dropped in 2000 to 76% and 40% of men and women, respectively. Followed by the USA, where 73% of men were employed in 1970 and 55% were employed in 2000. Whereas, women employment of same age group was at 36% in 1970, but an eccentric bump was noticed in 2000 where it increased to 38%.\nThe biggest change in employment rate was in Belgium, where it dropped from 79% of men in 1970 to only 19% of men in 2000.",
+  "word_count": 183,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data presented in the charts. However, there are some inaccuracies and omissions in the comparison between the years and countries. The word count is also slightly below the minimum requirement.",
+    "coherence": "The report is generally well-organized and coherent. There is a logical flow of information, and paragraphs are used effectively. However, there are some issues with cohesion, such as the transition between ideas and the use of linking words.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some inaccuracies and awkward phrasings that affect the overall lexical resource score. Some terms could be more precisely used, and there are instances of repetition.",
+    "grammar": "There is a variety of sentence structures used in the report, but there are errors in grammar and punctuation that impact the clarity of the writing. More attention to subject-verb agreement and verb tense consistency is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

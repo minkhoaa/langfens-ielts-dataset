@@ -1,0 +1,21 @@
+{
+  "id": "1f4a9004-8875-49cb-9c1d-a0ac36768e32",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages required to produce coffee products from coffee beans",
+  "essay_text": "Given is the diagram depicting how coffee products from coffee beans are produced.\nOverall, it can be clearly seen that the diagram is a man-made, linear process, which consists of eight distinct phases, beginning with harvesting coffee beans, culminating with the products being purchased by customers.\nThe initial stage of the process is that coffee beans are harvested on the farm by farmers once per year. After harvesting stage, they are processed in a special mechanzied system in the factory. Having been dried for one to three days under the sunlight, coffee beans are delivered to another machine to be hulled. When that stage is finished, these beans are then roasted by workers, which takes approximately between ten and twenty minutes.\nOnce all coffee beans have been experienced the processing stage, they are transferred to a automatic system to be packed into paper or plastic bags. After being loaded onto lorries to supermarkets or shops, the coffee products are purchased by customers in order to make a nice cup of coffee",
+  "word_count": 171,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the various stages of coffee production. However, there are some inaccuracies and omissions in the report, such as not mentioning the delivery and purchase stages explicitly.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information, making it slightly challenging to follow in some parts.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors and awkward constructions that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

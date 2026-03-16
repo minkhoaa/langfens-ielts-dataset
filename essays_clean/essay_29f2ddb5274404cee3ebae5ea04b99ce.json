@@ -1,0 +1,21 @@
+{
+  "id": "cf314ad9-98dd-4cf7-ad2b-037f35220fbe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12015 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates data about the proportion of male and female students who passed their high school graduation exams in six different subject from 2010 to 2011.\nAs can be seen from bar graph, Computer Science was the most favorable subject among the students, as most of them passed the competency exam. However, most of the people of each gender failed from Chemistry over the period.\nIn detail, Computer Science, one of the aforementioned subjects, had the highest competency rate with just above 56% of boys, and roughly 42% of girls. The second highest rates can be seen from the figures of Mathematics, which are almost half of boys and approximately 48% of girls. Moreover, just above 47% of boys, and just below 47% girls who entered the graduation exam of Foreign Languages, which include French, German and Spanish had passed.\nIn contrast to other subjects, Physics exams had approximately 37%, and nearly 35% of competency rate for boys and girls, respectively. In addition, roughly a quarter of boys and almost a quarter of girls passed from History exams, while the figures for Geography were a one-fifth, and just above 30% of boys and girls.Unfortunately, most of the students failed from the Chemistry exam, and only 30% of boys and roughly 14% of girls passed the exam.",
+  "word_count": 219,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some details. It would be helpful to mention the overall trend of higher pass rates for girls in most subjects.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, which affects the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.",
+    "grammar": "The report contains some grammatical errors, which affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

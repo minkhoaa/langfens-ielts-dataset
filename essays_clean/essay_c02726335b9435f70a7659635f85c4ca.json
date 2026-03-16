@@ -1,0 +1,21 @@
+{
+  "id": "8e1f2194-4334-4351-8295-4b538fc61c22",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The provided pie charts illustrate the average percentages of sodium, saturated fats, and added sugars in typical meals, namely breakfast, lunch, dinner, and snacks, in the USA. The units are measured in percentage.\nOverall, it is evident that dinner contains the highest percentage of sodium at 43%, followed by 37% saturated fat and 42% added sugar. Additionally, snacks have the highest percentage of added sugar at 42%, while lunch and breakfast show similar percentages of these nutrients.\nIn detail, dinner stands out with the highest proportion of sodium at 43%, followed by 37% saturated fat and 23% added sugar. Snacks also contain a notable amount of added sugar at 42%, while the levels of saturated fat and sodium are comparatively lower at 16% and 14% respectively. Breakfast comprises equal proportions of sodium and sugar at 14% and 16% respectively, while the percentage of saturated fat is 21%.\nMoving to lunch, the proportions of sodium and saturated fat are notably similar at 29% and 26% respectively, with added sugar at 19%. Additionally, it is noteworthy that both lunch and breakfast have lower percentages of these nutrients compared to dinner and snacks.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the average percentages of sodium, saturated fats, and added sugars in typical meals as shown in the pie charts. The overview and detailed comparisons are well-covered, but there are a few minor omissions in the specific data mentioned.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is effective use of cohesive devices to connect ideas. Paragraphing is skillfully managed. However, there are a few instances where the cohesion could be improved for smoother transitions.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of flexibility in vocabulary use, and the control of lexical features is sophisticated. However, there is room for even more varied and nuanced vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally accurate and appropriate throughout the report. However, a few minor errors and awkward phrasings are present, which slightly affect the overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

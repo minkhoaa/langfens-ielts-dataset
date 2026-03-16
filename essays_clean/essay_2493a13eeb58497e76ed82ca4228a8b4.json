@@ -1,0 +1,21 @@
+{
+  "id": "66298f1c-12cd-459f-a0dd-bb9ac2e1d4f6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12545 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the production rates of three primary fuel types in the UK from 1981 to 2000. It is evident that Petroleum has been the prominent choice of fuel usage in the UK throughout the years.\nThe usage of fuel energies was at its lowest point in 1981, with natural gas being used the least with 40 units, and coal and petroleum taking the lead with 80 and almost 100 units of energy respectively. Moreover, we can observe a significant increase in petroleum usage in 1986 with 140 energy unit ,while, the use of natural gas as means of fuel remained relatively the same in 1986 through 1991 with 41 energy points. Contrary, the coal production levels dipped significantly in 1986 with 40 energy units and displayed stability in 1991 with approximately 60 energy points. Additionally, the coal-producing levels saw a downward trajectory from that year, reaching at its lowest point in 2000 with 35 units.\nOverall, the manufacturing of petroleum experienced a slight dip in 1991, and then showed an uptrend and took the lead till 2000 with 140 energy units. Similarly, the production rates picked up pace from 1992 through 2000 with 100 units, as the second leading prominent energy manufacturer in the UK.",
+  "word_count": 207,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in fuel production, but misses some key details and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

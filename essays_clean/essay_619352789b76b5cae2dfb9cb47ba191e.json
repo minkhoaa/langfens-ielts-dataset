@@ -1,0 +1,21 @@
+{
+  "id": "4c977212-7ca0-4870-bf00-d5de8267bf67",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9693 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graphs illustrate the total number of people working in three different sectors across four countries from different continents between the years 1980 and 2010.\nIt is depicted that in the year 1980, the secondary sector was the most dominant as compared to the other two sectors. Germany is the country that adopted the industry segment from the start of 1980, having 60% of people working in it, followed by Japan and the USA, which share an equal proportion of the working population with just over 50% and less than 55% for the financial year 1980. Lastly, China has the lowest percentage among all three countries, having just 40%, which is comparatively 20% and 13% lower than Germany and Japan, USA respectively. Countries except Japan, have equal sharing in their tertiary sector with just over 50%, and lower than 40% for Japan. China is the only country that has the highest proportion in the primary sector slightly above 70%\nFurthermore, with the advancement in each sector, the data has fluctuated in the year 2010. The secondary sector of Japan and Germany has escalated substantially to 80% compared to 1980 data. However, other sectors have declined drastically. The USA has 70% of people working in the industry which slight increase from 1980. Likewise, China has drastically declined in its agriculture and service sectors over the past 3 decades.",
+  "word_count": 228,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts, but it misses some key details and comparisons. It also makes some inaccuracies in the data.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some instances where the flow of ideas could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains some grammatical errors that affect the clarity of the message."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

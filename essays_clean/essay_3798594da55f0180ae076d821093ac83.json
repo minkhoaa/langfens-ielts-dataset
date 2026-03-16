@@ -1,0 +1,21 @@
+{
+  "id": "a37ff230-1816-4bb2-a5bb-66821ac6eee7",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinions?",
+  "essay_text": "As can be seen from the diagram, the process of generating electricity in a geothermal power plant includes five main steps from pumping cold water to underground to producing electric power.\r\n\r\nTo begin with, cold water on the surface of the earth is pumped down to the injection well which is at the depth of 4.5 km. At this point, water is heated by hot rocks in geothermal zone so that cold water becomes hot one and it will be contained in the production well. The next step is that hot water is pumped up to the surface of the globe and is ready for condensing.\r\n\r\nThe following step is that condensed water is changed to be stream which is the power activating a turbine. After that, this active turbine generates the power to start electric generator. As a result, electricity is formed and stored at a high tower in the geothermal power plant",
+  "word_count": 154,
+  "band_overall": 5.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 6.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "This is a complete failure to address the task. The essay is off-topic. The score must be very low. According to the guidelines, \"If a criterion falls clearly below an acceptable basic level... label that criterion as '<4.5'\". Specifically, Band 3 or 4 is appropriate for \"Does not adequately address any part of the task\" or \"Does not address the task.\" I will assign a Band 3.0 because there is no attempt to answer the specific question asked, even though the English is coherent in itself.",
+    "lexical": "The vocabulary is specific to the topic (geothermal, injection well, turbine, condensing). There are some minor errors (\"stream\" instead of \"steam,\" \"surface of the globe\" is a bit odd, usually \"earth's surface\"). It's decent. Band 6.0."
+  },
+  "level": "B2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinions?\"\n    *   **Essay Content:** The user has written an essay describing a process (geothermal power plant).\n    *   **The Problem:** The essay content is completely unrelated to the prompt. The prompt asks for an opinion on AI and jobs (Task 2), but the text describes a geothermal power plant process (Task 1).\n\n2.  **Dete",
+  "_original_topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinions?\n\nAs can be seen from the diagram, the process of generating electricity in a geothermal power plant includes five main steps from pumping cold water to underground to producing electric power.\r\n\r\nTo begin with, cold water on the surface of the earth is pumped down to the injection well which is at the depth of 4.5 km. At this point, water is heated by hot rocks in geothermal zone so that cold water becomes hot one and it will be contained in the production well. The next step is that hot water is pumped up to the surface of the globe and is ready for condensing.\r\n\r\nThe following step is that condensed water is changed to be stream which is the power activating a turbine. After that, this active turbine generates the power to start electric generator. As a result, electricity is formed and stored at a high tower in the geothermal power plant"
+}

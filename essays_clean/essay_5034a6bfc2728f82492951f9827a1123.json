@@ -1,0 +1,21 @@
+{
+  "id": "83f7918b-4e62-4503-b0a7-3dc0929c3aff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The diagram illustrates the process by which ketchup is made in just a few steps.\nOverall, the process consists of 15 consecutive stages, commencing with picking tomatoes and culminating in enjoying the meal.\nInitially, the ripe tomatoes are picked and put in baskets. Once they have been sorted into good and bad, the tomatoes are loaded into a lorry in order to be delivered to the factory. At this point, the stalks, seeds, and skins of the tomatoes are removed and put into a container where they are crushed by pressure. Meanwhile, sugar, vinegar, and salt are added to the crushed tomatoes before the boiling starts, after which the liquid is left for 2 hours.\nFollowing this, the ketchup is poured into bottles and then undergoes the labeling and quality control processes. After being packed into boxes, they are ready to be sent to the supermarket, where consumers can buy the end products to enjoy with fast foods such as hamburgers and fries.",
+  "word_count": 163,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some details from the visual information. For example, it doesn't mention the use of a truck to transport the tomatoes to the factory, and it doesn't mention the specific purpose of the quality control step.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but it could be more specific in places. For example, instead of saying 'liquid,' the report could use the term 'ketchup' to be more precise.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

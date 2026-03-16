@@ -1,0 +1,21 @@
+{
+  "id": "b4382f9e-7a0a-44d6-841a-f96f79bd5c22",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram presents information on how the horse evolved over a span of 40 million years.\nOverall, the early Eohippus species went through four stages of development with significant changes in their foot structure and body size, eventually transferring into the modern horse we know today.\nAround 40 million years ago, although the primitive Eohippus displayed typical horse characteristics such as a tail, a long neck, and four legs; its feet were different, with straight feet and four elongated toes. Over the next 10 million years, this species referred to as the Mesohippus chracterized a reduced number of toes to three, the larger middle toes among the two remaining, and a sparse mane along the top of its neck. These features were similar to the Merychuppus, which appeared in 15 million years subsequently. Finally, the modern-day horse fused to become a hoof and the leg joint was angled.\nRegarding the body dimension, the Eohippus was much smaller, about half the height and length of the present-day horse. Over time, the body size gradually increased in the Mesohippus and Merychuppus, eventually reaching the size of today’s horse.",
+  "word_count": 186,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the horse's evolution and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the content, such as the specific changes in foot structure and the absence of a comparison between the modern horse and its ancestors.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are a few instances where the cohesion could be improved for smoother transitions between sentences and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is a good attempt at using a variety of lexical features, although some minor inaccuracies and awkward phrasings are present.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. The report exhibits mostly correct and appropriate use of punctuation and grammar, although there are a few instances of errors and awkward constructions."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

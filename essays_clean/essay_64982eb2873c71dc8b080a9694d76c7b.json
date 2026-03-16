@@ -1,0 +1,21 @@
+{
+  "id": "0dfba8e9-4cc2-4d29-9954-bbab1ab5065e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the results of a survey conducted by a university on the opinions of full-time and part-time students about its services.",
+  "essay_text": "A glance at the figures provided reveals the findings of a survey carried out by a university about the viewpoints of full-time and part-time students regarding IT support, as well as current opening hours. Overall, the full-time students were happier than the part-time students about IT support, nevertheless, a greater majority of part-time students were satisfied with IT opening hours compared with full-time students.\nThe results illustrated that 55 percent of full-time students were very happy with IT support, while the figure for part-time students was 20 percent. Also, the percentage of students who were quite satisfied with IT support was 32 and 35 for full-time and part-time students, respectively. Accordingly, 45 percent of full-time students were not happy at all with this part, whereas the proportion of full-time students who were not satisfied at all was just 13 percent.\nThe full-time and part-time students that were very happy about the current opening hours of IT were 67 and 72 percent, respectively, while 32 percent of full-time students and 23 percent of part-time ones were quite satisfied with the current situation. Also, just 1 percent of full-time students and 5 percent of part-time students were not happy at all from current opening hours.",
+  "word_count": 203,
+  "band_overall": 6.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the survey results. However, there are some minor inaccuracies in the data, such as the percentages mentioned in the report not matching the exact figures in the charts.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the survey results. However, some of the sentence structures are a bit repetitive, and the transitions between paragraphs could be smoother.",
+    "lexical": "The report uses a range of vocabulary, but some of the word choices are not entirely accurate (e.g., 'viewpoints' instead of 'opinions'). Additionally, there is some repetition in vocabulary, and more precise and nuanced language could be used to describe the survey results.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors in punctuation and verb tense consistency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

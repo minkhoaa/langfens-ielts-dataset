@@ -1,0 +1,21 @@
+{
+  "id": "518e9084-ad51-4424-9c2a-575a872f1a51",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12012 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the information about the percentage of genders in particular education center who got better grades such as A or B+ in various subjects.\nForm an overall perspective, it can be seen that girls score more than boys in almost all the subjects except one.\nLooking in detail, in Mathematics and Foreign languages, almost half percent of both students achieved excellent marks whereas major difference was shown in chemistry in which girls were 15% more with 30.2% as compared to boys with 14%. Analyzing the geography subject, there were two girls and three boys out of ten who got highet grades as well as it was the only field in which boys were able to score more than girls.\nMoreover, the majority proportion of girls got good score in a computer science while more than 50% boys didn’t received A or B+ in it. In a physics and history, almost same number of students passed with good score as in physics, 36% girls and 34% boys as well as 25% girls and 22% boys in history performed better.",
+  "word_count": 181,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it misses some key details and comparisons. For example, it doesn't mention the subject where boys scored higher than girls, and it doesn't fully compare the performance of boys and girls in all subjects.",
+    "coherence": "The report is generally coherent, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the message.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or inappropriately. The language is not always precise or sophisticated.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message. The use of punctuation is also inconsistent."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

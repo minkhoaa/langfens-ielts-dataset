@@ -1,0 +1,21 @@
+{
+  "id": "8d188ab7-12bf-4af8-a4df-d793376ac0a1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of making carbonated drinks. There 5 stages needed to produce carbonated beverages.\nStage 1 “Water cleaning” starts by filtering raw water into the water softener. Softened water gets mixed with chemicals and gets pumped into the 2nd stage of the producing process of carbonated beverages.\nWater derived from Stage 1 gets heated in the electric heaters and is then transferred to the cooling pipe. Furthermore, the cooled water is mixed with carbon dioxide (CO2) to produce the base of the carbonated drink which carbonated water (H2O).\nThe process of Stage 3 has started when carbonated water is blended with coloring, syrup and flavor in the mixing tank. The end product is then filtered to enter the next stage “Stage 4”\nThe solute is then bottled into cans and bottles. Finally, the long process of carbonated beverages has got into its last stage “Packaging”. Filtered and canned beverages are neatly packaged into cardboard boxes to get delivered to supermarkets marking the end of the production process of carbonated drinks.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the process of making carbonated drinks, covering the five stages. However, there are some inaccuracies and omissions in the description of the stages, such as the details of heating and evaporation in Stage 2 and the inclusion of filtering in Stage 4. Additionally, the report could benefit from more comparisons between the stages to fully address the task.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas and the use of linking words to connect the stages. However, there are some instances of repetition and awkward phrasing that slightly affect the overall coherence and cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the process of making carbonated drinks. However, there is room for improvement in the selection of more precise and varied vocabulary, as well as the accurate use of technical terms related to the production process.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a fairly wide range of grammatical structures. However, there are some errors in sentence construction, verb tense consistency, and punctuation that slightly impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

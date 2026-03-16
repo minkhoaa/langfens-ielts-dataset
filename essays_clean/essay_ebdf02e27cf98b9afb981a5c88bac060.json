@@ -1,0 +1,21 @@
+{
+  "id": "26a1b17e-7de3-4e98-bc33-d456bd60196c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagram below depicts the production of electricity using geothermal energy. Each step contains a descriptive explanation of how cold water can be converted to steam used in powering up the turbine, which fuels the generator that produces electricity.\nOverall, these 5 steps show how cold water can pass through a geothermal zone and be evaporated as steam to be powered by a turbine. The Turbine generates electro-magnetic waves necessary for converting electricity which fuels the generator, hence charging up the geothermal power plants.\nThe first step allows cold water to pass through the pipeline underground as deep as 4.5km into the injection well. The injection well lets the water flow through the hot rocks, raising the temperature of the water into the production well. Hot water is processed out of the production well and pumped out of the underground into the condenser.\nIn the fourth and final stage, the condenser converts hot water into steam used by the turbine to create electromagnetic waves. The electromagnetic waves fuels the generator to produces electricity then channel the power to the geothermal power plant.",
+  "word_count": 182,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good summary of the main features of the geothermal energy process and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is mostly well-managed, but there are a few instances where the flow could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and a more sophisticated choice of words could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings that affect the overall accuracy. Punctuation is generally correct, but there are areas that could be improved for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

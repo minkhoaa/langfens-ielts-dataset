@@ -1,0 +1,21 @@
+{
+  "id": "9728d3d5-2217-475b-ab0e-ad78a9007aef",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2568 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents trends in mobile phone features usage from 2006 to 2010.\nKey observations include stable high usage of basic functions like making calls, with a slight decrease by 2010. However, it still remained as the most common functions on the phone. Features such as taking photos and sending/receiving text messages show consistent growth, reaching 76% and 79%, respectively, by 2010. The popularity of playing games saw a significant rise from under 20% in 2006 to nearly a half in 2008, but then decreased slightly by 2010. Internet usage data was not available in 2006, but 4 years later, it surged to a significant fraction, reflecting increasing connectivity trends. Playing music and recording video also gained traction over the years, with recording video showing a substantial jump from a minimal percentage in 2008 to precisely 35% in 2010.\nOverall, the data illustrates evolving consumer preferences towards multimedia and internet-enabled features on mobile phones during this period.",
+  "word_count": 157,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the table.",
+    "coherence": "The report is well-structured and easy to follow. The information is presented logically and smoothly.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately, demonstrating a sophisticated command of language.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation, with only minor errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

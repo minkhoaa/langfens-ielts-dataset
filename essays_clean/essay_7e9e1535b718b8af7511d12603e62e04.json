@@ -1,0 +1,21 @@
+{
+  "id": "4dc3b36c-8858-4742-a3ae-562bbd48f5eb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11336 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how the average prices of these three metals (zinc, copper, and nickel) in 2014.\nOverall, these three metals experience similar changes during 2014. While the nickel prices experienced a significant fluctuation during this year, whereas, copper prices remained stable. Zinc was highest at the end of the year, and other two metals almost remained the same.\nFurthermore, In January nickel prices were at highest to 6% compared to zinc which is at 1% and copper at 2% respectively. However, change in nickel prices dropped to 1% in March and it fell dramatically to -3% in June, whereas, zinc Prices reached a peak at 3% in the month after, then ever dropped to -1% in the middle of the year and then initial change occurred till December at 2%.\nAdditionally, copper was the only metal that remained same from 2% in January and then slightly decreased to -1% in the middle of the period, and this continually slightly rose till December. Although zinc was the smallest change in price in January, it became the highest of these three metals at the end of the year.",
+  "word_count": 188,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it could be more detailed and specific in its analysis. For example, it could mention the specific months when the prices of each metal reached their highest and lowest points.",
+    "coherence": "The report is generally coherent, but the flow of ideas could be improved. Some sentences are grammatically incorrect and make it difficult to follow the argument.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

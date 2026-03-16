@@ -1,0 +1,21 @@
+{
+  "id": "643a28a6-c23e-4b47-a16a-ff71a9e0bbac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram above represents the production process of orange juice\nOverall, it consists of malicious procedures that lead to the final product. We can evidently see that the process is machinery based and requires a variety of stages to be completed. There are two types of product that can be stored as the result of manufacturing, regular orange juice or concentrated one.\nIt all starts with the transportation of fresh oranges to the factory. After that they are being washed by the help of specific machines. Then it is the extraction porcess that lead to two results, waste solid and fresh juice. The first one is redirected to the animal feed and the main one is sent to packaging which is followed by the transportation to the shops\nMoving on, to the concentrating juice production. It all starts from transporting fresh juice to the evaporating factory. When the juice is evaporated and the water is blown away, The final product goes to final parts such as canning and transportation to the warehouse. After that, it is also transported to the factory where it undergoes the mixing process with water, which then finally eads to packaging and sending it to the shop",
+  "word_count": 201,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate. The report could be more concise and focused on the key stages.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by grammatical errors and awkward phrasing. The use of paragraphs could be improved.",
+    "lexical": "The report uses a range of vocabulary, but some words are not used accurately or appropriately. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

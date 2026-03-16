@@ -1,0 +1,21 @@
+{
+  "id": "fd9a49cb-36f0-48f2-9ab0-bd134e19b94b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The given flow chart demonstrates the way ceramic pots are produced. Overall, there are several steps in the process, beginning with the exploitation of unhandled materials and culminating in finished products.\nThe process begins with exploiting raw materials which are then transferred to the factory by trucks for further steps. After being sent to the mills, the materials are put in a grinder to be crushed into powder. Once being finely ground, the powder is combined with water in a mixing machine before being piped into molds which shape the mixture into pots. These molds are left to dry for around 4 to 6 hours. Subsequently, the dried clay pots are taken out from the molds and are ready for next stages.\nThe following phase of the process is that the clay pots are put into an oven and are baked under 1000 degrees celsius to remove remaining water molecules. After being heated, these pots are colored and put into the oven one more time. They are fired again to become more durable and ready for future consumption.",
+  "word_count": 178,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the process of manufacturing ceramic pots as shown in the diagram. There are minor inaccuracies and omissions, such as not mentioning the assembly step after shaping the pots in molds and missing the final step of creating finished pots after color firing.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. Paragraphing is well-managed. However, there are some minor issues with cohesion, such as the transition between the drying stage and the next phase of the process.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the manufacturing process of ceramic pots. Some terms could be more specific, and there are a few instances of repetition ('pots'). Overall, the vocabulary use is precise and appropriate.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. There are minor errors in sentence structure and word choice, but they do not impede understanding. Punctuation and grammar are mostly accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

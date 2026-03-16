@@ -1,0 +1,21 @@
+{
+  "id": "3daec766-869b-4fcc-a91f-bbebad86d994",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10566 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart displays the changes in three different types of criminal activities in Manchester center from 2003 to 2012. Overall, it is apparent that burglary and car theft had contrasting trends whereas robbery remained having the lowest crime rate.\nFirstly, it is evident that burglary initially had the highest criminal rate in 2003 with a whopping 3400 cases. However, the amount of burglary cases started to decline dramatically in 2005. Despite having reached its lowest point in 2008, it then started to rebound in 2009 from having only 1000 recorded criminal cases to 1500 cases. After its rebound, the trend for burglary remained stable until 2012.\nIn contrast, the trend for car theft was the opposite of burglary as it gradually increased throughout the years. In addition, there were only 2300 cases recorded as car theft in 2003, and the number started to grow and reached 2800 cases in 2012. Compared to burglary and car theft, robbery had the most stable trend and was recorded as the most insignificant crime.",
+  "word_count": 171,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the chart. However, there are some inaccuracies in the data, particularly regarding the car theft figures. The report also misses some key details, such as the peak in burglary in 2004.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the ideas flow logically. However, there are a few instances where the language could be more concise and precise.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where the language could be more sophisticated and precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that detract from the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

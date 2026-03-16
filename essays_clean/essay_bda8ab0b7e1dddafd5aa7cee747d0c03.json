@@ -1,0 +1,21 @@
+{
+  "id": "29a92e33-aedd-4e05-8b9c-1065b3404095",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that robots are very important to human's future development, while others think they are dangerous and have negative effects on society. Discuss both views and give your opinion.",
+  "essay_text": "It is true that automation has brought convenience and boosted productivity to some extent. However, risks still lurk in the blind acceptance of these epoch-making inventions. In my opinion, although we could not resist the advancement of technology and the resultant benefits, sound measures should still be conducted to eliminate the harm caused by an automated workforce such as robots or artificial intelligence.\r\n\r\nAdmittedly, artificial intelligence is indeed bringing prosperity to society. To start with, in assembly lines human workforce could be spared from the onerous and repetitive tasks with the help of robots, which could improv",
+  "word_count": 97,
+  "band_overall": 6.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "* Starts discussing AI bringing prosperity. Mentions assembly lines, sparing humans from onerous/repetitive tasks. Cuts off.\n        *   *Missing:* The rest of Body 1, Body 2 (View 2 - Dangers), and a Conclusion.\n\n3.  **Determine Scoring Strategy for an Incomplete Essay:**\n    *   *Task Response (TR):* The essay is significantly under length. It addresses one view partially and gives an opinion, but fails to address the second view (dangers) or fully develop the first. It is incomplete. Under the official descriptors, if it is under length, it is penalized. If it's *very* short (which this is, likely <150 words), the score is capped. Usually, under length = penalty. If it's noticeably short, TR is limited. Given it cuts off mid-sentence, it's impossible to score high. I will estimate based on what is there, but apply a heavy penalty for being incomplete. Let's assume the user wants feedback on *what is written*, but I must warn them about the length. *Self-correction:* The prompt asks me to evaluate the essay. I cannot give a fair score to an unfinished text. However, I must act as an examiner. An examiner would see this as \"Under length\" and penalize heavily. I will provide scores based on the *quality* of the writing visible, but add a massive disclaimer about the length/incompleteness affecting the final score significantly. Actually, standard practice for incomplete responses is a low TR score.\n    *",
+    "lexical": "* Vocabulary is strong (\"blind acceptance,\" \"epoch-making,\" \"onerous,\" \"repetitive,\" \"improv[e]\"). This is Band 7+ level vocab.\n    *"
+  },
+  "level": "B2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A partial essay (it cuts off at \"improv\") on the topic of robots/AI (benefits vs. dangers).\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Score",
+  "_original_topic": "Some people think that robots are very important to human's future development, while others think they are dangerous and have negative effects on society. Discuss both views and give your opinion.\n\nIt is true that automation has brought convenience and boosted productivity to some extent. However, risks still lurk in the blind acceptance of these epoch-making inventions. In my opinion, although we could not resist the advancement of technology and the resultant benefits, sound measures should still be conducted to eliminate the harm caused by an automated workforce such as robots or artificial intelligence.\r\n\r\nAdmittedly, artificial intelligence is indeed bringing prosperity to society. To start with, in assembly lines human workforce could be spared from the onerous and repetitive tasks with the help of robots, which could improv"
+}

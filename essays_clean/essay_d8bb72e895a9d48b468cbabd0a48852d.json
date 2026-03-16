@@ -1,0 +1,21 @@
+{
+  "id": "c7ea1b75-5072-4092-aa50-de708d216ad0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The illustrations provide insight into the intricate steps followed during the process of producing a beloved dairy product. Broadly speaking, this process comprises 6 key stages, commencing with the domestication of cows and culminating in consumption.\nThe first stage involves milking cattle every 12 hours using specialized machinery before storing the extracted milk in a refrigerator. Following this step, the chilled dairy is dispatched to a milk manufacturing factory in order that it can either undergo churning to be transformed into solid products such as cheese, cream and butter or be kept as milk.\nOnce the liquid product has been pasteurized properly to rid it of any health-threatening bacteria it might have, the finalized beverage is delicately packaged by machine. Ultimately, the finished products that are rich in calcium, whether it be in liquid or solid form, are transported to their selling destinations where they enter the mass-consumption stage of this process.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well by providing an overview of the milk production process with some inaccuracies and omissions. The report covers the key stages but misses mentioning cows grazing, milk tanker delivery, and supermarket distribution as shown in the diagram.",
+    "coherence": "The report is coherent and cohesive, with a clear progression of ideas and well-structured paragraphs. Transition words are used effectively to guide the reader through the stages of milk production.",
+    "lexical": "The report demonstrates a good range of vocabulary with precise and accurate use of words related to milk production. Some sophisticated vocabulary is used to describe the process effectively.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are minor errors, but they do not impede understanding. Punctuation is used correctly, enhancing the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

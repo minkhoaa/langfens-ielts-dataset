@@ -1,0 +1,21 @@
+{
+  "id": "c2ac3b6f-cd09-47f6-9825-923020b04531",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "some people  think that robots are very important to humans future development  while others think they are dangerous and have negative effects on society . discuss both views and give your opinion.",
+  "essay_text": "The chart illustrates the percentage of separated spouses in Finland and Denmark between 2011 and 2015. \r\n\r\nOverall, the features of Sweden slightly declined throughout the period. Despite that, the number of divorced families in Finland surged moderately over 4 years. The total proportion of divorces in Sweden outweighed the whole amount of Finland’s. \r\n\r\nIn 2011 the separation rate was around 43 per cent in Sweden. Then, the value demonstrated a growth which approximately 5 per cent and reached its highest feature in 2012. After that, the divorce data in Sweden fell gradually and decreased to about 36 per cent in 2015. \r\n\r\nFinland’s rates were nearly 40 and, 36 per cent in 2011 and 2012 respectively. After that time the value increased to around 42 per cent in 2014. Additionally, the rate remained the same in 2015. Moreover, Finland’s rate was higher than Sweden’s in 2015 around 3 per cent.",
+  "word_count": 149,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is completely off-topic. It does not address the prompt about robots at all. It describes a chart that isn't even fully described correctly (mentions Denmark in intro, describes Sweden/Finland in body). This is a severe failure. Score: < 4.5 (specifically, Band 2 or 3 because it's memorized or completely irrelevant).",
+    "lexical": "Vocabulary is okay for a Task 1 essay (separated spouses, surged moderately, outweighed, proportion). Some errors (\"highest feature\", \"value demonstrated a growth which approximately 5 per cent\"). It's roughly Band 5/6 level."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"some people think that robots are very important to humans future development while others think they are dangerous and have negative effects on society . discuss both views and give your opinion.\" (This is a Task 2 prompt).\n    *   **Essay Content:** The user provided a response to a *Task 1* prompt (The chart illustrates the percentage of separated spouses in Finland and Denmark between 2011 and 2015).\n    *   **Mismatch:** The use",
+  "_original_topic": "some people  think that robots are very important to humans future development  while others think they are dangerous and have negative effects on society . discuss both views and give your opinion.\n\nThe chart illustrates the percentage of separated spouses in Finland and Denmark between 2011 and 2015. \r\n\r\nOverall, the features of Sweden slightly declined throughout the period. Despite that, the number of divorced families in Finland surged moderately over 4 years. The total proportion of divorces in Sweden outweighed the whole amount of Finland’s. \r\n\r\nIn 2011 the separation rate was around 43 per cent in Sweden. Then, the value demonstrated a growth which approximately 5 per cent and reached its highest feature in 2012. After that, the divorce data in Sweden fell gradually and decreased to about 36 per cent in 2015. \r\n\r\nFinland’s rates were nearly 40 and, 36 per cent in 2011 and 2012 respectively. After that time the value increased to around 42 per cent in 2014. Additionally, the rate remained the same in 2015. Moreover, Finland’s rate was higher than Sweden’s in 2015 around 3 per cent."
+}

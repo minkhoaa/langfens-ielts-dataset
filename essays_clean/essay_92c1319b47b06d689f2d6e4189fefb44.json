@@ -1,0 +1,21 @@
+{
+  "id": "4edb20a4-bd28-4bdf-9118-f73ad1f1d1af",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given chart illustrates the proportion of costs for purposes in a UK school between 1981 and 2001\nOverall, there was a mixed change among the five main features with only the rate of insurance experienced an upward trend while the proportion of other worker’s salaries witnessed a downward tendency. Meanwhile, the remaining figures fluctuated over the given period.\nThe rate of fees for insurance rose steadily from 2% in 1981 to 3% in 1991, then up to 8% in 2001. In contrast, Other worker’s salaries had the opposite changes compared with insurance. In other words, the percentage of salaries for other workers decreased about 7% to 8% each decade which were 22% and 15%, respectively\nThe proportion remaining featured involved teacher’s salaries, resources and furniture and equipment fluctuated. To be specific, the percentage of teacher’s salaries rose dramatically from 40% in 1981 to 50% in 1991 before had a drop to 45% in 2001. The rate of costs for recourses increased slightly from 15% in the first year to 20% in 1991 which was followed by a surge to 9% in 2001. Lastly, the percentage of furniture and equipment decreased significantly from 15% in 1981 to 5% in 1991, then rose remarkably to 23% after another decade",
+  "word_count": 208,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The task is mostly addressed, but there are some inaccuracies and omissions in the report. The overview is clear, but some specific details are not entirely accurate.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some awkward phrasing that affect the flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward constructions throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

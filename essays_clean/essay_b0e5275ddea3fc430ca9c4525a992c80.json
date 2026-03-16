@@ -1,0 +1,21 @@
+{
+  "id": "859c4829-3b41-4abe-a9b4-7cbe70e295d6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1104 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the percentage of the UK population (over 4 years old) in terms of radio and television audiences in each hour every day in October to December 1992.\nOverall, both media had their peak hour with some fluctuations before and after reaching their highest point. People preferred to listen to radio in the morning and watch television at night.\nFor radio, the percentage of audiences experienced its lowest point, nearly 5%, in the starting hour, which was 6 am. The figure grew until its peak, which was almost 30%, before gradually declining to around 5% at the end of the period, which was 6 am the next day.\nAlmost nobody watched television at 6 am. However, people started to watch in the next hours and reached its highest point, which was almost 50%, at 8 pm. The highest number of television audiences outnumbered radio. But, people in the UK who watched television slowly decreased until the end of the period. The number slightly fell to nearly 5% at 6 am the following day.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. It could be improved by including more specific details about the trends, such as the rate of change in audience numbers.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms. There is some repetition of words and phrases, which could be improved.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly. There are no noticeable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

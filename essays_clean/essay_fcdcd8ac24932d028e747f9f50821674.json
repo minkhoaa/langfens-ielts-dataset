@@ -1,0 +1,21 @@
+{
+  "id": "10bc9a7a-2a72-4376-8be4-9d6082b998ce",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9615 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart describes the distribution of people who donated in Britain, across the different age groups in the years 1990 and 2010.\nOverall, people within the age group of 51 to over 65 exhibited an increasing trajectory in the proportion of donations, with the exception of the 18 to 50 age groups, which showed an opposite trend at the end of the given period.\nStarting with the increases, donations from the two age groups 51-65 and over 65 showed a steady rise. These groups began with 35% and almost 32%, in 1990, and these figures increased slightly to approximately 40% and 35%, respectively.\nMoving to the percentage of the rest groups, in 1990, the age group of 18-25 contributed around 17% and this figure declined significantly to around 5%, which was the lowest proportion in the years. The citizens in the group aged between 26-35 and 36-50 made up just over 30% and almost 42%, respectively. However, after 20 years, both groups had a slight fall by over 20% and 35%.",
+  "word_count": 172,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the data. The report also misses some key points, such as the fact that the 18-25 age group had the lowest percentage in both years.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are some instances where the language could be more precise.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fdf4d415-60d6-442a-b5b4-74a87c07abec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6030 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given tables depict the ranges of temperature as well as the hours of sunrise and sunset in two cities: London and Sydney at the end of December 2018.\nOverall, it is clear that the temperatures and the hours of daylight of Sydney were higher than that of London at the same time.\nLooking in detail, the temparature in Sydney exhibited a slight rise over three days, with the lowest temperature ranging from 17 to 19 degrees Celcius and between 26 to 31 degrees Celcius for the highest one. Additionally, the sunrise and sunset times went up slightly, which was 1 minute higher than the previous days.\nRegarding London, temperatures were much lower, varying from 2 to 5 degrees Celcius for the lowest and between 9 to 13 degrees Celcius for the highest. In addition, the sun rose and set at almost the same time in three days, roughly 08:05 to 15:59 respectively.",
+  "word_count": 153,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more detailed in its comparisons. For example, it could mention the specific temperature differences between the two cities.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its language. For example, instead of 'slightly rise', it could use 'gradually increase'.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

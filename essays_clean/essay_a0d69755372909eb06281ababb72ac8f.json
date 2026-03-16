@@ -1,0 +1,21 @@
+{
+  "id": "347e16af-cb42-489d-8614-668a4d69649a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The bar and line chart illustrate bathing suit sales (in hundred thousand US dollars) and average temperatures (in Fahrenheit) in New York City from January to June 2012.\nOverall, sales and temperature exhibit a strong positive correlation in the first four months, with higher temperatures driving increased revenue. However, after reaching a peak in April, sales decline significantly, despite continued temperature growth.\nIn January, sales stood at $100,000, with an average temperature of 35F. Sales remained relatively low in February, despite a slight temperature increase. However, as temperatures rose to 45F in March, sales climbed to approximately $160,000. April experienced the highest sales, exceeding $300,000, as temperatures reached 55F.\nSurprisingly, May and June show a sharp decline in revenue, despite continued warming. Sales fell to $100,000 in May, even though temperatures increased to 60F. By June, when temperatures peaked at nearly 70F, sales dropped below $50,000, suggesting that external factors, such as seasonal purchasing trends, influenced demand.\nIn summary, while temperature plays a key role in driving sales, it is not the sole factor, as evidenced by the dramatic decline in May and June despite rising temperatures.",
+  "word_count": 187,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the chart and making relevant comparisons. Minor inaccuracies in sales figures do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and skillful use of cohesive devices create a seamless reading experience.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The report demonstrates a high level of lexical precision and control.",
+    "grammar": "The report is virtually error-free, demonstrating a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

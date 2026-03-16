@@ -1,0 +1,21 @@
+{
+  "id": "a5d0d866-a45a-4081-85dd-57421613a71a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9831 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the contributions of three different sectors to India’s domestic product over a span of 40 years.\nOverall, in the beginning of the 1960s, Agriculture was the most significant sector among the three. However, by the end of the decade, Services had replaced it as the leading contributor.\nIn 1960, the Agriculture sector had the highest percentage, at approximately 63%. However, from 1960 to 1980, it experienced a gradual decline of roughly 10% per year. By 1990, Agriculture’s contribution had dropped to only 30%. In 2000, cultivation accounted for 15% of India’s GDP.\nAs for Industry and Services, both sectors started around 15% in 1960. Between 1960 and 1980, there was a gradual increase in manufacturing and services, with a 3% difference. Industry reached a plateau at around 25% by the end of the 1980s. On the other hand, Services showed significant growth, becoming the leading sector by contributing approximately 63% to the GDP in 2000.",
+  "word_count": 159,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the sector contributions to India's GDP from 1960 to 2000. However, there are some inaccuracies and omissions in the data presented, such as incorrect percentages and missing details for certain years.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but there are some issues with paragraphing and the organization of information, which could be improved for better cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of terms. However, there are instances of imprecise word choices and some repetition that could be refined for a more sophisticated lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. The grammar and punctuation are generally accurate, but there are a few errors that affect the overall fluency and precision of the language."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

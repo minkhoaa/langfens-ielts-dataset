@@ -1,0 +1,21 @@
+{
+  "id": "b9dc8f42-5ef5-4880-9e21-556478e0e1f3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows the manufacturing process for making sugar from sugar cane.\nSummarize the information by selecting and reporting the main features, and make comparison where relevant.\nThe diagram illustrates process of manufacturing sugar from sugar cane. Overall, the process has seven different stages which can be divide in two set of stages: stages of cultivation and stages of mechanical processing of sugar cane.\nIn the first set of stages, sugar cane is sown and grown until it reaches the age of at least 12 and at most 18 mounts. After that period of time, the plants can be harvested either by machines or manually by laborer. Being harvested, the sugar cane is sent to further processing with the machine’s.\nThe second set of stages begins with processing of the sugar cane with a crushing machine that presses and crushes sugar cane plants to extract the juice. After that, the juice is filtered through limestone filter in order to produce purifying juice. Next, juice thus obtained is placed in evaporator where it is heated. In this stage of the manufacturing process, the juice turns into syrup. In order to separate sugar crystals from it, the syrup is putted in centrifuge. In the last stage, the product of sugar is dried and cooled.",
+  "word_count": 212,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the main features of the manufacturing process for making sugar from sugar cane. However, there are some inaccuracies and omissions in the report, such as mentioning seven stages instead of six and inaccuracies in the description of the stages. The comparisons between the cultivation and mechanical processing stages are somewhat relevant but could be more detailed.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information could be improved for better coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices to enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are attempted, but there are some errors in sentence structure, verb tense consistency, and word usage. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

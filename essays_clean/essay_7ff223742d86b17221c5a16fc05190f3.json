@@ -1,0 +1,21 @@
+{
+  "id": "905d3fa3-100e-4a28-aa81-27808d740bb4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram depicts how rainwater is harvested, treated, and stored for the purpose of drinking water.\nOverall, there are five key stages in the process of harvesting rainwater for drinking, beginning with the capture of water when it rains, and ending with clean drinking water available inside people’s homes.\nFirstly, when it rains, water is captured on the roofs of people’s homes. The water runs down the roof and into the gutters, where it then flows into drainage pipes attached to the side of the houses. All drainage pipes from the houses flow into one larger system, from where the water is then run through a water filter. Once the water is filtered, it then flows into large storage tanks where it is held until a later time.\nFrom the storage tanks, the water is transferred to a treatment tank where chemicals are added to it. The water is then ready to be delivered via pipes that flow from the treatment tanks to the taps inside people’s homes.",
+  "word_count": 168,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of rainwater collection, treatment, and storage for drinking water. However, the report could have included more details about the specific stages mentioned in the description, such as the water filter and drainage pipes.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. Paragraphing is well-managed. However, there are some minor lapses in coherence, such as the lack of detailed explanation for each stage of the process.",
+    "lexical": "There is a good range of vocabulary used to describe the process of rainwater collection and treatment. However, more specific and technical vocabulary related to water treatment and filtration could have been included for a higher score.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are only minor errors in punctuation and grammar, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

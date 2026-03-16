@@ -1,0 +1,21 @@
+{
+  "id": "c58b1f23-b942-4666-8189-f98ab0a1dd5d",
+  "source_url": "https://huggingface.co/datasets/vietanh0802/ielts_writing_training_data_prepared",
+  "task_type": "TASK_2",
+  "topic": "Essay #340 from vietanh0802/ielts_writing_training_data_prepared",
+  "essay_text": "Nowadays some people tend to have the idea that we should not try to solve the climate change problem but adapt to it .I disagree with this statement\n\n   I tend to think that climate change is a major problem which should be solved as soon as possible otherwise it will cause more damage to the environment than it has already done but it is not so easy to deal with it and a possible option is to reduce the impact of temperature change on the environment But the first issue is that it is a damage for government finance ,for example, to avoid a sea level rise the government should build a wall which requires a great budget . Secondly,it cannot protect us entirely, one day the wall we built will fall or the sea level will rise even higher. Climate change not only a sea level rise but also we can get out of supply because of unsuitable weather for plants and even if we will grow them in greenhouses this requires heat so we should burn fossil fuels, as a result, we cause gas emissions and consciously support the climate change problem\n\n    In conclusion, liquidating the root of damages is far more effective than defending from it",
+  "word_count": 209,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "**4**\n\n- The essay adequately addresses the task and presents a clear stance on the topic.\n- Ideas are relevant and coherent, addressing aspects of the task prompt.\n- However, the essay could have provided more substantial arguments and evidence to support the stance.",
+    "coherence": "**4**\n\n- Transitions between sentences and paragraphs are generally smooth, maintaining a logical flow of ideas.\n- Connecting words and phrases are used effectively to maintain coherence.\n- The essay has a clear and structured organization, with an introduction, body paragraphs, and a conclusion.",
+    "lexical": "**3.5**\n\n- The essay demonstrates a limited range of vocabulary, with some repetitive and generic terms used.\n- There are some errors in vocabulary usage, such as \"liquidating\" instead of \"eliminating.\"\n- Suggested corrections:\n    - \"liquidating the root of damages\" -> \"eliminating the source of damage\"\n    - \"unsuitable weather for plants\" -> \"inclement weather conditions for agriculture\"",
+    "grammar": "**3.5**\n\n- The essay exhibits some variety in sentence structures, but there are some grammatical errors throughout.\n- Errors include incorrect verb forms, such as \"it cannot protect us entirely, one day the wall we built will fall\" (should be \"...the wall we build will fall\") and missing articles, such as \"we can get out of supply because of unsuitable weather for plants\" (should be \"...due to unsuitable...\").\n- Suggested corrections:\n    - \"it cannot protect us entirely, one day the wall we built will fall\" -> \"it cannot protect us indefinitely; eventually, the wall we build will collapse\"\n    - \"we can get out of supply because of unsuitable weather for plants\" -> \"we may experience food shortages due to unsuitable weather conditions for agriculture\""
+  },
+  "level": "B1",
+  "quality_tier": "scored"
+}

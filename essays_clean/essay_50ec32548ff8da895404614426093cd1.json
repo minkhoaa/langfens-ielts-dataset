@@ -1,0 +1,21 @@
+{
+  "id": "eac58627-64d6-4ca8-87c4-4b9e24a12fd4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given diagram detailed indicates the information regarding the artificial process of paper recycling. Looking from an overall perspective, it is readily appearent that the process comprises four main steps, initiating with making pulp from used paper, and culminating with fully recycled paper.\nAs the process commences, used paper being conveyed on a conveyor belt into a large chamber, where contains a mixture of water and chemicals to clean the paper and break it down into fibre to form pulp. This pulp is then filtered to eliminate unwanted particals. After that, the filtered pulp enters cleaning stage, where it is deinks with water and soap in another chamber. During this stage, an air pump is installed, creating bubbles so that the ink is caused to rise on the surface, from where the ink is removed through another pipe.\nThe process moves to the final stage. During the pulp is cleaned and passed through two heated rollers, which squeeze out water and produce rolls of recycled paper",
+  "word_count": 166,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the paper recycling process, covering the main features and steps involved. However, there are some inaccuracies and omissions in the report, such as missing the mention of the date 1989 and not comparing relevant information. To improve, ensure all key details are included and make comparisons where necessary.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is well-managed, aiding the overall readability. However, there are some issues with sentence structure and transitions that slightly affect the flow. To enhance coherence and cohesion, work on smoother transitions between ideas and sentence structures.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating an attempt at precision. However, there are instances of inaccuracies and repetition ('deinks' instead of 'deinked'). To improve lexical resource, aim for more accurate and varied word choices, ensuring precise vocabulary usage.",
+    "grammar": "The report shows a mix of complex and simple sentence structures, showcasing some variety. However, there are grammatical errors present, such as subject-verb agreement ('the pulp is cleaned and passed') and tense consistency issues ('initiating with making pulp'). To enhance grammatical range and accuracy, focus on maintaining consistent verb tenses and improving sentence structure."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

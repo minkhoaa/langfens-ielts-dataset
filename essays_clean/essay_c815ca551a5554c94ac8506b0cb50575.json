@@ -1,0 +1,21 @@
+{
+  "id": "98bcb56d-21bb-442e-93b3-b527a5076c8e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6281 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph shows information about the age of the people in a particular country named Iceland from the year 1990 to 2020. The units have been calibrated in percentage.\nOverall, we can clearly say that the age group 25-54 is dominating from the beginning to the end of the given time interval. It is also noteworthy that the age group 15-24 is gradually reducing.\nIn 1990, ages 0-14 accounted for approximately 30%, ages 15-24 constituted about 15-20%, ages 25-54 comprised around 45%, ages 55-64 made up roughly 8%, and ages 65 and over occupied about 10%. In 2000, ages 0-14 decreased to about 25%, ages 15-24 remained around 15-20%, ages 25-54 increased to almost 50%, ages 55-64 stayed at 8%, and ages 65 and over rose to nearly 12%.\nIn 2010, ages 0-14 further dropped to approximately 20%, ages 15-24 stayed around 15-20%, ages 25-54 decreased to about 45%, ages 55-64 increased to nearly 10%, and ages 65 and over climbed to almost 15%. Lastly, in 2020, ages 0-14 stayed at 20%, ages 15-24 remained around 15-20%, ages 25-54 decreased to roughly 40%, ages 55-64 increased to around 12%, and ages 65 and over rose to roughly 20%.",
+  "word_count": 199,
+  "band_overall": 5.5,
+  "band_task_response": 5.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies and omissions in the reporting of specific data points, such as the percentages of age groups in certain years.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and linked. However, there are some instances of repetition and the use of imprecise language, which slightly affect the overall coherence and cohesion.",
+    "lexical": "There is a range of vocabulary used, but it lacks precision and accuracy in some instances. Additionally, there is a need for more varied and sophisticated vocabulary to enhance the lexical resource.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are some errors in sentence structure, tense usage, and word choice. More attention to grammatical accuracy and sentence complexity would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3b301667-e38a-4bcd-b30c-4960ec46f4ae",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6361 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts illustrate the average intake of three types of nutrients, namely sodium, saturated fat, and added sugar, in various meals, all of which can have adverse effects on health if consumed excessively.\nOverall, the data indicates that dinner contains the highest proportions of sodium and saturated fat, whereas snacks encompass the largest share of added sugar. Conversely, breakfast shows the least amounts of these nutrients.\nThe dinner meal stands out with 43% sodium and 37% saturated fat, significantly surpassing the values for lunch, which were slightly below a quarter. In snacks, 14% sodium and 21% saturated fat were consumed. Comparatively, breakfast had lower percentages of 14% sodium and 16% saturated fat.\nIn contrast, added sugar constituted nearly half of the intake during snacks at 42%, whereas it only made up 16% during breakfast. Dinner had 23% added sugar, following by lunch at just under a fifth, which was 19%.",
+  "word_count": 152,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the data presented in the pie charts. The overview provided is clear and covers the main trends observed in the charts. However, there could have been a more detailed comparison of the data across the different meals.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and across sentences. Some minor improvements could be made in transitioning between the comparisons of different nutrients.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating precision and flexibility. The terminology related to nutrients and meals is accurate. To enhance lexical resource further, more varied synonyms and expressions could be incorporated.",
+    "grammar": "A wide range of grammatical structures is employed with accuracy. The report showcases complex sentences and appropriate use of punctuation. To reach a higher score, a more diverse range of sentence structures could be utilized."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

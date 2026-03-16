@@ -1,0 +1,21 @@
+{
+  "id": "46360a32-394a-4040-8404-972fc60c1036",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The bar charts illustrate data on power produced by the United States in 2009 and 2019 utilizing renewable and non-renewable resources. Units are measured in billion kilowatt-hour.\nOverall, there has been a significant increase in the dependency of reusable sources in 2009 compared to 2019 although non-renewable dominate the entire decade. Natural gas and coal are the most used sources while geothermal accounts for the least.\nFrom the graph, it is evident that three of the renewable sources listed namely renewables, natural gas, and nuclear have increased in their usage over the 10 years. Natural gas shows a considerable rise from 921 to 1582. The remaining two of the list namely petroleum and coal have shown a decrease in their utilization mainly due to environmental issues they cause. Petroleum shows a slight decrease by 3 while coal drops from 1756 to 966.\nConsidering the usage of renewable resources, wind energy and solar showcases a rapid rise from 94 to 300 and 1 to 75 respectively while Hydroelectric attains a plateau with a value of 273. There has been a tiny deviation in geothermal and plant or animal wastes that is made put in use for energy which accounts for 15 to 16 for geothermal while 54 to 58 for plant or animal matters.",
+  "word_count": 213,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the bar graphs, comparing the data between 2009 and 2019. However, there are some minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. There is good use of cohesive devices to connect ideas. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to energy sources and trends. Some inaccuracies and repetitions are present, and there is room for improvement in using more precise and varied vocabulary.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a good range of grammar. However, there are some errors in sentence construction, verb tense consistency, and preposition usage that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

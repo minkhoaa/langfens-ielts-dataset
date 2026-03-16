@@ -1,0 +1,21 @@
+{
+  "id": "c9c0b505-ccaf-4c28-b5a8-7b52c63261d4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10641 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given diagram illustrates the proportion of unemployment in the age from 15 to 24 in comparison with the total one over five distinct European nations in 2005.\nOverall, it is evident that the number of unemployment young individuals among five countries was remarkably higher than the other. Italy and Hungary observed a considerable gap between the young unemployment and the overall one.\nStarting with Poland, the total percentage of underworked people accounted the highest, at around 37%, approximately 12% lower than the joblessness youngsters. Likewise, Italy and Hungary total unemployment were 15% and 12% respectively, around half times lower than the young individuals, at 28% and 24% each\nFor Germany, this country witnessed a minor gap between types of unemployment. The figure recorded for youngster without jobs was 22%, minimally higher than total proportion of unemployment, at 20%. Similarly, Denmark’s total unemployment constituted the smallest according to the graph, with 13% for young generation and 7% for the gross unemployment",
+  "word_count": 161,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the specific percentages for each country, which is a key aspect of the task. The report also makes some errors in interpreting the data, such as stating that Italy and Hungary have a 'considerable gap' between youth and overall unemployment, when the gap is actually quite small.",
+    "coherence": "The report is generally well-organized, but there are some issues with coherence and cohesion. The report jumps between countries without a clear structure, and some sentences are grammatically incorrect, making it difficult to follow the message.",
+    "lexical": "The report uses a good range of vocabulary, but there are some errors in word choice and collocation. The report also uses some unnecessarily complex language, which makes it difficult to understand in places.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. The report also uses some incorrect tenses and verb forms."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

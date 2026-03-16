@@ -1,0 +1,21 @@
+{
+  "id": "59a5d8b6-215a-426a-989b-51eac9054fff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4646 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph compares how much a monthly contract costs on average for four mobile providers in a certain European country between January and September in 2002 (units are measured in euros).\nLooking from an overall perspective, it is readily apparent that three mobile operators experienced overall upward trend by varying degrees while the figure for Sim TX declined slightly by the end of the period after erratic changes.\nIn January the difference in monthly average expenditure of four mobile companies was between 5 and 15 euros, wherein cost of Domo had dominance whereas those of Alfa had the lowest point, respectively. Both of them maintained upward trend throughout the period in spite of some fluctuations. It is worth mentioning that the biggest rise belonged to Alpha.\nAlthough there were somehow similar numbers for Lex and Sim TX (considerably more than 10 euros for Lex and just under 10 euros for Sim TX), over the next 4 months they saw more or less resembling fluctuating trends. The figure for Sim TX started to decline noticeably reaching its lowest point slightly lower than its initial point at roughly 7 euros after topping to slightly under 15 euros in June. As for that of Lex, it continued its upward trend until it reached it peak at approximately 18 euros despite of the fact that it dipped slightly to some 1 euro in June.",
+  "word_count": 232,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details and trends. For example, it doesn't mention the peak cost of Domo in September.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less clear.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

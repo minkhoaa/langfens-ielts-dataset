@@ -1,0 +1,21 @@
+{
+  "id": "8a0b8024-260b-4021-985d-669a4dc20cd3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8533 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of female members of parliament in five different countries: Germany, Italy, France, the UK, and Belgium.\nOverall, the percentage of female members of parliament in all these countries showed an upward trend from 2000 to 2012. Italy had the highest proportion of female members in 2012, while the UK and Belgium had the lowest.\nAmong the countries with a higher percentage, Germany, Italy, and France experienced modest increases from 2000 to 2012. For instance, France’s proportion rose from 25% to around 32%, and Germany saw a 5% increase to nearly 37% by 2012. Italy surpassed Germany, starting at close to 27% and reaching a peak of 39% by the end of the period.\nIn contrast, Belgium had a significant increase from about 17% to 24% over 8 years before dropping slightly to approximately 23% in 2012. The UK had the lowest percentage of female members in 2000, at about 3%. However, by the end of the period, the UK had increased to around 3%, similar to Belgium’s figure.",
+  "word_count": 174,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the line graph, discussing the trends in the percentage of female members of parliament in the five European countries over the specified period. However, there are some inaccuracies in the data presented, such as incorrect percentages for some countries and inaccurate comparisons between them.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs discussing each country's trend, and a conclusion summarizing the overall findings. The use of cohesive devices could be improved to enhance the flow of ideas and connections between sentences.",
+    "lexical": "The report demonstrates a good range of vocabulary related to describing trends and percentages. However, there is room for improvement in using more precise and accurate vocabulary to describe the data presented in the line graph.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a good level of grammatical range. Some errors in sentence structure, verb tense consistency, and word choice impact the overall accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

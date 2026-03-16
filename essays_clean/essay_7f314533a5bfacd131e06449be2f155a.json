@@ -1,0 +1,21 @@
+{
+  "id": "442dcf69-9175-445b-92fb-a4a94fae96a2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.",
+  "essay_text": "The two given graphs illustrate the percentage of households using three electrical appliances—washing machines, refrigerators, and vacuum cleaners—in a specific country between 1920 and 2019. Additionally, they show the number of hours each household spent on housework per week.\nOverall, the graphs indicate that the usage of all three electrical appliances increased significantly over the period. Meanwhile, as households adopted these appliances, the time spent on housework declined substantially.\nIt is evident from the graphs that all appliances experienced a notable rise in usage by 1940. The refrigerator saw a continuous increase, reaching 100% penetration by 1980. Similarly, vacuum cleaner usage rose significantly from around 50% in 1940 to its peak in 2000.\nOn the other hand, the washing machine exhibited a more moderate increase compared to the other two appliances. Its usage steadily rose until 1960, peaking at 70%, before experiencing a slight decline around 1980. However, it resumed its upward trend and exceeded 70% by 2019.\nIn contrast, the number of hours spent on housework dropped dramatically from 50 hours per week in 1920 to about 20 hours by 1960. After that, it continued to decline consistently, reaching its lowest point in 2019.",
+  "word_count": 195,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the data. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. While sophisticated, a few more precise word choices could elevate the lexical range further.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "55620ab8-b48a-4e96-b3ed-dded86778f0a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The two charts represent the use of energy by an average Australian household and emission of greenhouse gas from the use of energy respectively. Heating and water heating are the two main uses of energy and thus contributing to a significant proportion of emission as by-product from the consumption of energy.\nHeating uses slightly less than a half the energy but leads to as less as 15% of the total emission of the greenhouse gas. Followed by heating is the water heating, consuming up to one-third of the energy and leading to 32% of the hazardous emission.\nStrikingly, the refrigerator uses only 7% of the total energy but pollutes in the exactly double proportion. Meanwhile, the relation between use of energy and emission of harmful gas by other appliances also show similar results as only 15% of the energy is consumed while emitting almost a quarter of the total greenhouse gas.",
+  "word_count": 151,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by summarizing the information presented in the charts about Australian household energy use and greenhouse gas emissions. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Some minor issues with transitions and repetition could be improved.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words and phrases. However, there are instances of awkward or inaccurate word choices that affect the overall lexical resource.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. While most of the grammar is accurate, there are some errors in verb tense consistency and word form."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

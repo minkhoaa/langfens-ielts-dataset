@@ -1,0 +1,21 @@
+{
+  "id": "2ccecf41-eb10-4fe4-bc3f-1f02594d78c2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagram show the process of generating electricity by the use of geothermal energy in the power plant.\nOverall, this type of energy is produced at a plant with processes under (using a geothermal zone) and overground (using a condenser, turbine and generator). It begins with cold water and ends with energy sent to the power grid.\nThe process begins with cold water being pumped down the injection well for 4.5 km. As the gold water reaches the end of the well, it is forced into a geothermal zone which consists of hot rocks. The water is then heated by these rocks. The now heated water arrives to the production well where it is pumped up to the surface where it enters the condenser.\nIn the condenser, the water is converted into steam and moves at high pressure to the turbine. The turbine then spins by the power of the steam. The spinning turbine in turn, powers the generator thus producing electricity. This newly generated power is sent to the power grid for distribution.",
+  "word_count": 174,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details about the condenser and the return of water to the injection well.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

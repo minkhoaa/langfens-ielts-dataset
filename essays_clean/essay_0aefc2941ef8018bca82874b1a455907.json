@@ -1,0 +1,21 @@
+{
+  "id": "16e950ea-0929-4cd8-a6c3-90f934353f44",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The pie chart provides information about the revenue sources and expenditures of a USA charity in the year 2016.\nOverall, the majority of the revenue came from food donations, while program services accounted for the most expenditure. Additionally, Total revenue sources exceeded spending.\nIn detail, donated food covers most of the revenue for the charity with 86.6 %. The second most income source was Community Contributions, which was less than one eighth of Donated food with 10.4%. Both combine 97% of the total revenue source. After that Program Revenue made up 2.2% income and followed by other income, government grants, and investment income with 0.4%, 0.2%, and 0.2% respectively.\nSimilarly, program services cover almost 96% of the total outgoings, moreover, fundraising accounted for more than half of the remaining percentage with 2.6%. Furthermore, Management and General was the least expenditure among all. In addition, Total amount of incomes is more roughly $340.000 than whole spendings.",
+  "word_count": 155,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the main features of the revenue sources and expenditures of the charity. However, there are some inaccuracies and omissions in the report, such as not mentioning community contributions in the expenditure section and incorrectly stating that total revenue exceeded spending.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency that slightly affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. Additionally, there are instances of awkward phrasing that could be improved for better clarity and precision.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense, and agreement. Punctuation and word choice could also be refined for better accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

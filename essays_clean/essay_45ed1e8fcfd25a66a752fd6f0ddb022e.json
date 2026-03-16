@@ -1,0 +1,21 @@
+{
+  "id": "851606bb-a98a-45e9-9587-4e11bcdd998e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram elucidates the multifaceted manufacturing process of sugar derived from sugar cane, encompassing seven distinct stages, from cultivation to the final product.\nOverall, the process initiates with the growth of sugar canes over a duration of 12 to 18 months and culminates in the drying and cooling of sugar crystals, which ultimately yields raw sugar.\nInitially, sugar canes are cultivated, a phase that typically spans 12 to 18 months. Upon maturation, the canes are harvested through mechanised or manual methods. They are then dispatched to a milling facility where the crushing process occurs, facilitating the extraction of the juice. Subsequently, this juice undergoes purification via a limestone filter, effectively eliminating impurities to produce a clean liquid ready for further processing.\nOnce purified, the juice is evaporated in a controlled environment to attain a syrupy consistency. This syrup is then subjected to centrifugation, a rapid spinning process that separates the sugar crystals from any residual liquid. In the concluding phase of the process, the extracted sugar crystals are dried and cooled, culminating in the production of raw sugar that is ready for refinement and consumption.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of all stages. Well-structured and comprehensive.",
+    "coherence": "Logical flow of information; excellent use of cohesive devices.",
+    "lexical": "Sophisticated and precise vocabulary used effectively throughout.",
+    "grammar": "Error-free and demonstrates a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

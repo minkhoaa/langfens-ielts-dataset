@@ -1,0 +1,21 @@
+{
+  "id": "6373e8a3-1ad2-40ac-bec5-776dd0714682",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The maps below shows university sports courts in 1990 and now. Summarise the information by selecting and reporting the main features, and make comparisons whereT",
+  "essay_text": "The map gives a visual representation of the outline of the university sports court in 1990 and now.\nOverall, it can be seen that it was decided to build more sports facilities and renovate some of them, while places not related to them, such as a parking lot and a park, were demolished.\nIn 1990, there was a big outdoor pool in the north-east, with the reception and the cafe adjacent to it on its left. The central part was allotted for the changing room, located between the pool and a tennis court. On the right of the court, there was a vast park in the upper corner, facing a parking slot.\nNowadays, the only things that remain untouched are the cafe and the reception, whereas the swimming pool has been converted into an indoor one. Regarding the tennis court, it was expanded and moved to the left. Similarly, the changing room was relocated a little further north, where it is neighbours the new fitness center, constructed in the lower left corner. The park was removed to make room for the basketball court.",
+  "word_count": 183,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and comparisons. There is a minor omission in the description of the tennis court, which is not mentioned as being expanded or moved.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. There is a good use of synonyms and collocations.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3674fbbb-a6b8-438b-b4a7-f81ad4c2ad8b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The table and charts below give information on the police budget for 2017 and 2018 in one area of Britain. The table shows where the money came from and the cgarts show how it was distributed.",
+  "essay_text": "The table gives information about the funding sources for the police budget, while the pie charts describe how it was allocated, both between 2017 and 2018 in one part of Great Britain.\nIt is noticeable that total budget spending on police increased moderately from 2017 to 2018, with the highest source of funding provided by the national government. Meanwhile, the majority of the money is consumed by police salaries.\nUpon a closer look at the sources, in 2017, the police had a total budget of 304.7 million pounds, which climbed minimally to 318.6 million pounds in 2018. More specifically, the national government remained the largest contributor, at 175.5m in 2017, slightly below the figure for the following year (177.8m). while the amount of local tax donations was slightly lower throughout the period, it rose gradually by over 11 million compared to last year, reaching 102.3 million. In contrast, the quantity of other sources remained almost unchanged, at around 38 m.\nCorrespondingly, according to the pie chart information, the proportion of expenditure spending on officer and staff salaries declined slightly from 75% to 69%, but this figure remained the highest. On the other hand, spending on technology witnessed a revered trend, surging enormously to 14% in 2018, which doubled compared to the previous year. While, funding for buildings and transport was unaltered at 17% in each year surveyed, making it the least proportionate expenditure.",
+  "word_count": 233,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information provided in the table and pie charts. There are minor inaccuracies in the data, such as stating 'Great Britain' instead of 'Britain' and some discrepancies in the figures mentioned. Overall, the key points are covered well.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing, as some information could be better organized within paragraphs. Additionally, there are a few instances of repetition that could be avoided.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of lexical resources. The language is mostly precise and accurate, with some sophisticated vocabulary choices. However, there are a few instances of awkward phrasing that could be improved.",
+    "grammar": "A wide range of grammatical structures is used effectively in the report, showcasing flexibility and control. The majority of the grammar is accurate, with only a few minor errors in sentence structure and word choice. Punctuation is generally used correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

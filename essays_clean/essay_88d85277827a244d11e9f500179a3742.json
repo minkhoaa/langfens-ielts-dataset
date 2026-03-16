@@ -1,0 +1,21 @@
+{
+  "id": "9d584e2b-21ed-4cc2-a0e9-c0bb83d4a36b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13155 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram has both a bar chart and a line graph, respectively; while the bar chart represents average rainfall by month in Australia over the past year, the line graph shows monthly rainfall for the last 40 years.\nOverall, both graphs are well matched; however, the past year was drier than average, with unusually low highest rainfall and unusually low rainfall in the summer months. In both cases, the highest precipitation level happened in the first winter month, while the lowest normally happens in September, but it was in August last year.\nMore detailed review shows that the line graph resembles a cosine function, with high humidity at the beginning of winter, when it reaches 80 mm of rainfall, then a long-lasting drop in spring and summer, where the lowest point is September with even less than 20 mm of precipitation. Consequently, starting with September, a rapid rise continues to January and reaches 80 mm of rainfall; then it drops. The bars, on the contrary, are not that constant in direction change, though they still have some similarities in the driest and wettest months, being 70 mm and 10 mm respectively, and continuing with common trends of major changes in direction.",
+  "word_count": 201,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

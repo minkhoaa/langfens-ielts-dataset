@@ -1,0 +1,21 @@
+{
+  "id": "dd18295a-9935-4986-88a7-35f1da8b2f56",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Only government action can solve the housing shortage in big cities. To what extent do you agree or disagree?",
+  "essay_text": "First of all, I believe that this helps to contribute towards the development of a global art community.\r\n\r\nOnly government action can solve the housing shortage in big cities. To what extent do you agree or disagree?\r\n\r\nOnly government action can solve the housing shortage in big cities. To what extent do you agree or disagree?\r\n\r\nOnly government action can solve the housing shortage in big cities. To what extent do you agree or disagree?",
+  "word_count": 75,
+  "band_overall": 2.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The user has not addressed the task at all. The only sentence written is about a \"global art community,\" which is completely off-topic. The rest is just the prompt repeated. This is a severe failure. Score: <4.5 (specifically, Band 2 or 3 - \"Very little response to the task\").",
+    "lexical": "One sentence exists. It uses some okay words (\"contribute\", \"development\", \"community\"), but it's impossible to assess range or precision based on one irrelevant sentence. Score: <4.5."
+  },
+  "level": "A1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Only government action can solve the housing shortage in big cities. To what extent do you agree or disagree?\"\n    *   **Essay Content:**\n        *   \"First of all, I believe that this helps to contribute towards the development of a global art community.\" (This is a random, unrelated sentence).\n        *   The prompt is repeated four times.\n        *   There is no actual essay body, no arguments, no conclusion, and no relevant conte",
+  "_original_topic": "Only government action can solve the housing shortage in big cities. To what extent do you agree or disagree?\n\nFirst of all, I believe that this helps to contribute towards the development of a global art community.\r\n\r\nOnly government action can solve the housing shortage in big cities. To what extent do you agree or disagree?\r\n\r\nOnly government action can solve the housing shortage in big cities. To what extent do you agree or disagree?\r\n\r\nOnly government action can solve the housing shortage in big cities. To what extent do you agree or disagree?"
+}

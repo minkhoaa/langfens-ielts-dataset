@@ -1,0 +1,21 @@
+{
+  "id": "05ac5b79-caa5-4260-90f5-8ec55881d157",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The flow chart shows how waste paper is recycled. Overall, it is easily apparent that there are four main steps in this linear process, from the initial making pulp stage to the eventual production of recycled paper supported by the extensive use of machinery.\nAt the first stage of the paper recycling production, numerous discarded paper boxes are conveyed along a transport belt before being dropped into a tank filled with a mixture of water and chemicals to break down into unfiltered pulp. Next, this pulp undergoes a filtration process to create filtered pulp in a large container followed by a stage of cleaning.\nIn stage three – the washing process, the filtered pulp experiences two mini-phases of cleaning, including washing firstly in a combination of air, ink, water, and soap, and secondly in a mix of water and chemicals to finally produce cleaned pulp. The final stage in the manufacturing is that this pulp is poured onto another conveyor belt, where a drying process occurs facilitated by heated rollers so that removing water and making the end product: the cycled paper",
+  "word_count": 182,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by summarizing the main features of the process of paper recycling. However, there are some inaccuracies and omissions in the report, such as not mentioning the addition of soap and the date shown as 1989, which are important details in the description.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some issues with accuracy and precision in the use of vocabulary and linking devices, which slightly affect the overall coherence and cohesion.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, there is a lack of precise and sophisticated control of lexical features, which hinders the overall lexical resource.",
+    "grammar": "The report exhibits a wide range of grammatical structures with generally accurate use of punctuation and grammar. However, there are some instances of awkward phrasing and errors in sentence structures, which slightly affect the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

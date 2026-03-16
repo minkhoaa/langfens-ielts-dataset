@@ -1,0 +1,21 @@
+{
+  "id": "40d0fb50-e5c0-40b1-a19f-d3fd4ef00883",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line diagram illustrates the proportion of different methods of music sales from 2011 to 2018.\nOverall, there was a slight fluctuation in the percentage of music downloads. On the other hand, the percentage of CDs purchased showed a downward trend, while the opposite was true for music streams.\nIt is evident that initially, the proportion of music streams was the lowest at under 10%, in contrast to nearly 60% for CDs purchased. Over the following five years, the percentage of music streams significantly increased, while the proportion of CDs purchased decreased sharply, both reaching 30% in 2016. This trend continued, making music streams the most preferred method in 2018, with the percentage of CDs purchased hitting its lowest point at 25%.\nAdditionally, there was a change in the percentage of music downloads. Between 2011 and 2014, this percentage experienced a significant growth from 35% to 42% before dropping to the second rank at 30% in the last year.",
+  "word_count": 159,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the information presented in the line graph. All key trends and significant changes are identified and discussed in detail.",
+    "coherence": "The report is well-structured and logically organized. The paragraphs flow smoothly, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including precise and sophisticated terms. The language is accurate and appropriate for the task.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A variety of grammatical structures are used correctly and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

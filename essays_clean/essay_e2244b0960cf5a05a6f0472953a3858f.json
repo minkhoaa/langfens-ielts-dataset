@@ -1,0 +1,21 @@
+{
+  "id": "237ad4ea-30e2-4e3e-b44a-f5fb2285fb0b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1108 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the radio and television audience percentages in the UK across different times of the day in 1992.\nOverall, television programs received higher audience percentages compared to radio shows throughout the day, with both mediums peaking at different times.\nIn the morning, the radio audience percentage starts at 7% and gradually increases to a peak of approximately 26% around 8 am, mainly during the commute hours. Conversely, television programs begin with negligible viewership and see a slight rise to about 7% by 8 am. As the day progresses, radio audience numbers decline by 12% while TV audience figures increase by 9%. This trend continues into the evening, with TV audiences peaking at 45% around 8 pm as people spend time at home, in contrast to only 8% radio listeners during that time.\nDuring the nighttime, both radio and television audiences decrease, reflecting reduced viewership as people wind down for the day. Overall, television maintains a higher audience share compared to radio, showing a consistent popularity throughout the day and particularly during the evening hours.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, addressing the radio and television audiences throughout the day in 1992. However, there are some minor inaccuracies in the specific audience percentages mentioned.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs, and conclusion. The ideas are logically presented, and there is a good use of cohesive devices to connect the information. Paragraphing is effectively used to separate different aspects of the data.",
+    "lexical": "There is a wide range of vocabulary used appropriately to describe the trends in radio and television audiences. The report demonstrates a good command of vocabulary and shows flexibility in word choice. Some minor improvements can be made to enhance the sophistication of the language used.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. The sentences are generally well-structured, and there are only minor errors in grammar and punctuation. Overall, the report showcases a good level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

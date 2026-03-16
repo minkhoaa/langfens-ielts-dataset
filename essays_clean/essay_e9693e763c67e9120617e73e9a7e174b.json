@@ -1,0 +1,21 @@
+{
+  "id": "3e2c1c72-f5f5-454c-8d48-abf474eefb75",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3021 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagrams describe how much electricity was produced from renewable and non-renewable energy sources in 2015 as well as some projections for the year 2040.\nOverall, in 2015, most electricity was generated from fossil fuel while the least amount from solar. In 2040, fossil fuel will remain to be the main source of energy for electricity production, though its contribution along with that of nuclear and other renewables is expected to fall. However, the figures for solar and wind based electricity are predicted to rise. Of particular note is the total energy capacity, which is forecast to double.\nIn 2015, fossil fuel made up virtually two-thirds of the total electricity production, which was nearly three times as much as the figure for the second biggest electricity source – other renewables (23%). In sharp contrast, just about as much electricity was generated from wind as nuclear, at roughly 6%, while a tiny fraction of energy was solar, at 2%.\nElectricity production scheme is predicted to change radically in 2040. Fossil fuel will remain to be the main source of electricity, but its figure will shrink by a fifth, dropping to 44%. On the other hand, the share of solar will grow nine-fold, reaching 18% while that of wind will more than double, constituting 12%. The figures for the remaining categories such as other renewables and nuclear are anticipated to decline negligibly, falling to 21% and 5% respectively. Finally, the total amount of electricity produced will nearly double, going from about 6.7 GW to 11.7 GW.",
+  "word_count": 254,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed comparison of the energy capacity in 2015 and the predictions for 2040, addressing the main features of the pie charts. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is well-organized with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas. Some minor coherence and cohesion issues are present, such as the repetition of certain phrases.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of lexical resources. Some inaccuracies and awkward phrasings are present, but they do not impede understanding.",
+    "grammar": "A wide range of grammatical structures is used accurately. There are some minor errors in punctuation and grammar, but they do not hinder overall comprehension."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

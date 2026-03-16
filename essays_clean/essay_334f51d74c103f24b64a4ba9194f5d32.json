@@ -1,0 +1,21 @@
+{
+  "id": "21591e7e-954a-4ab9-aaad-288cc11d0ff4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7085 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about the consumption of three types of spreads, namely margarine, low-fat and reduced spreads, and butter, over the period from 1981 to 2007, measured in grams.\nOverall, butter and margarine saw a decrease in consumption over the period, while there was a significant rise in the consumption of low-fat and reduced spreads.\nStarting with the highest amount of consumption in spreads, in 1981, butter was the most consumed spread, which stood at around 140 grams. After 5 years, its consumption reached its peak, with almost 160 grams, before declining sharply to around 50 grams in 2007. In contrast, the consumption of margarine started lower than that of butter, with approximately 90 grams. In 1991, this consumption experienced a slight increase to 100 grams, but then this figure followed a downward trend and finished with a considerable decrease at around 40 grams in 2007.\nMoving to the remaining consumption of low-fat and reduced spreads, in the initial years, no one consumed these products, but in 1996, the demand for low-fat and reduced spreads increased, and their consumption experienced a significant growth to peak at about 85 grams in 2001, before declining to 75 grams in 2007. However, this figure was still the most consumed spread by 2007.",
+  "word_count": 211,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the data. The report also misses some key details about the trends.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are some instances of repetition.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

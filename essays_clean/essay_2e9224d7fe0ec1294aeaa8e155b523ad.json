@@ -1,0 +1,21 @@
+{
+  "id": "df1162bf-c719-45c5-8190-65cc3cb51c4b",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "The increase in the production of consumer goods results in damage to the natural environment. What are the causes of this? What can be done to solve this problem?",
+  "essay_text": "It seems incresing the number of products which use by people put environment in danger.There are reasons why this phenomenon happends , besides solutin are avalible to mitigate this issue.  \nTo begin with , the population are incresing day by day ,therefore much more goods should be provided in order to cope with human demands",
+  "word_count": 55,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "Incomplete. It addresses the introduction and starts one cause, but offers no development, no solutions, and no conclusion. It is severely under-length.",
+    "lexical": "Very basic vocabulary with frequent spelling errors (\"incresing\", \"happends\", \"solutin\", \"avalible\"). Some attempt at higher-level words (\"mitigate\", \"phenomenon\"), but misspelled or used slightly awkwardly."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria (TR, CC, LR, GRA).\n    *   **Input:** A short, incomplete essay (only 3 sentences) about the environmental impact of consumer goods.\n    *   **Constraints:** Use 0.5 increments, specific output format (Introduction, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Repl",
+  "_original_topic": "The increase in the production of consumer goods results in damage to the natural environment. What are the causes of this? What can be done to solve this problem?\n\nIt seems incresing the number of products which use by people put environment in danger.There are reasons why this phenomenon happends , besides solutin are avalible to mitigate this issue.  \nTo begin with , the population are incresing day by day ,therefore much more goods should be provided in order to cope with human demands"
+}

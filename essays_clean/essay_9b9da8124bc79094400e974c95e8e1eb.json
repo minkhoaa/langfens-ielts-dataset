@@ -1,0 +1,21 @@
+{
+  "id": "652d6275-3aad-4741-b22d-4147c3b6419b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12872 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of people working part-time in 4 different countries in the United Kingdom between 1980 and 2010. It is clear that citizens in Wales tend to work in part-time jobs rather than in other countries. Besides, there has been an increase in the number of part-time workers in most countries over a period of 30 years, except in Northern Ireland.\nIn 1980, Wales had the highest percentage of part-time workers at a slightly higher 30%, followed by England at around 25%. By 2010, the proportion of part-time workers in Wales had seen a slight increase to just over 35%, while still retaining the highest percentage compared to other countries. Similarly, people working part-time in England witnessed an upward tendency from around 25% in 1980 to over 30% in 2010.\nOver the period, Scottish did not initially do many part-time jobs, but the number increased dramatically in the last year of the period, almost doubling from a little over 10% in 1980 to nearly 20% in 2010. Northern Ireland’s figure, however, dropped negligibly from roughly 15% in 1980 to just under 15%.",
+  "word_count": 186,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but there are some inaccuracies in the data. The report should be more precise with the data and avoid making assumptions about the reasons for the changes.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ad518b45-1647-4d59-888c-830161a8646e",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that art is an essential subject for children at school while others think it is just a waste of time",
+  "essay_text": "DIscuss both views and give your opinion.\n\nPeople have mixed opinions regarding absense art classes in the syllabus as some of them find it vital part of the study time while others do not. Even though art can be very crucial for certain pupil, we can also adress other aspects which deteriorate its importance.\r\n\r\n  \r\n\r\nArt tends to be a highly demanded subject in a human society as this contributes to development of skills which quantify our dimensional and reflecting abilities. In other words, art being taught in young age is able to accelerate and involve aspects of personality and character defining a true man of art. \r\n\r\n \r\n\r\nOn the other hand, it is quite prevalent and strong argument that art studies is worthless disposal of study time. The thing",
+  "word_count": 128,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Address all parts?* No. The essay is incomplete. It discusses View 1 briefly, starts View 2, and never gives the writer's own opinion (despite saying \"we can also address...\" in the intro, the opinion isn't developed).\n        *   *Position?* The intro hints at a balanced view but it's unclear.\n        *   *Development?* Ideas are underdeveloped and somewhat confusing (\"quantify our dimensional and reflecting abilities\").\n        *   *Score:* Since it's incomplete and under-length (approx 100 words), it cannot score higher than a 5 for TR, likely lower. The prompt asks to discuss *both* and give *opinion*. Only one view is partially discussed, the other is started but not finished, and the opinion is missing.\n        *   *Estimated Score:* 4.0 or 4.5. Let's go with 4.5 because the intro shows some understanding of the task structure, even if execution fails.",
+    "lexical": "*   *Range?* \"absense\" (spelling), \"vital part\", \"deteriorate\" (misused), \"quantify our dimensional\" (awkward/incorrect collocation), \"worthless disposal\".\n        *   *Errors?* \"absense\" (absence), \"adress\" (address), \"pupil\" (plural needed), \"studies is\" (subject-verb agreement).\n        *   *Score:* 5.0. The vocabulary attempts to be sophisticated (\"deteriorate\", \"dimensional\") but is often misused. Spelling errors are present."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A prompt about art in schools and a partial essay response.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocation",
+  "_original_topic": "Some people think that art is an essential subject for children at school while others think it is just a waste of time\n\nDIscuss both views and give your opinion.\n\nPeople have mixed opinions regarding absense art classes in the syllabus as some of them find it vital part of the study time while others do not. Even though art can be very crucial for certain pupil, we can also adress other aspects which deteriorate its importance.\r\n\r\n  \r\n\r\nArt tends to be a highly demanded subject in a human society as this contributes to development of skills which quantify our dimensional and reflecting abilities. In other words, art being taught in young age is able to accelerate and involve aspects of personality and character defining a true man of art. \r\n\r\n \r\n\r\nOn the other hand, it is quite prevalent and strong argument that art studies is worthless disposal of study time. The thing"
+}

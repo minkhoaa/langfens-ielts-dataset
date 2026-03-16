@@ -1,0 +1,21 @@
+{
+  "id": "f3b42f90-b359-4a32-bd28-7afe3a06d1cf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The given diagrams demonstrate the process of generating the electricity with wave power.\nThe construction is located on the cliff or sea wall. This device contains a column, a turbine and a chamber.\nIn the first picture the wave moves through the chamber in the direction of the turbine. The making air rolls the turbine and the rolling turbine generates the energy which is reproducing in the electricity.\nNext, the wave goes the other way, in the sea. The appearing air moves for the way and rolls the turbine the same way because the column doesn’t give a space for the air to go. Also the wave makes a force which pulls the air for the way.\nTo sum up, this very simple construction which is very simple in establishing allows generation of energy permanently while there are waves because it requires only wind, cliff and waves from a sea.",
+  "word_count": 150,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the diagrams, but it misses some key details and comparisons. For example, it doesn't mention the difference in air flow direction between the two systems. The report also lacks a clear comparison of the two systems.",
+    "coherence": "The report is generally coherent, but the flow of ideas is sometimes disjointed. The use of pronouns and conjunctions could be improved to create a smoother and more logical flow.",
+    "lexical": "The report uses a range of vocabulary, but some of the choices are not precise or appropriate. The report could benefit from using more specific and technical vocabulary related to wave energy conversion.",
+    "grammar": "The report contains several grammatical errors that affect the clarity and fluency of the writing. The use of tenses, articles, and prepositions needs improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

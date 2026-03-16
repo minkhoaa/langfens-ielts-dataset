@@ -1,0 +1,21 @@
+{
+  "id": "b9e8e1db-648b-4d9e-a8e0-754643be8f9f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.",
+  "essay_text": "The bar graph presents data about the percentage of households with access to electrical appliances and the time spent doing housework in one country over a period of 99 years, from 1920 to 2019.\nOne of the most noticeable features is that in this country the number of households with access to electrical tools accelerated throughout the period. Additionally, in every year shown in the line chart, refrigerators had the highest percentage, followed by washing machines and then the vacuum cleaner.\nThe percentage of households with access to vacuum cleaners multiplied more dramatically than the other two appliances throughout the period, from approximately 55% in 1920 to 100% in 2019. Consequently, the number of hours per week spent on housework is gradually lower throughout the period, from 50 hours in 1920 to 10 to 20 hours in 2019.\nIn summary, as the accessibility of electrical tools increases, the manual workload decreases over 99 years.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but misses some details and comparisons. For example, it doesn't mention the initial low percentage of households with refrigerators and washing machines in 1920, and it doesn't compare the growth rates of different appliances.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "147036cf-76ba-4a59-b289-f1a5fd711717",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5557 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the proportion of Australian exports to Japan, the US, China, and Indian between 1990 and 2012.\nOverall, there are two opposite trends can be seen in the graph, increasing in China and India and decreasing in the rest. Besides, both in the beginning year and the last year, the figure for India was lowest.\nThe percentage of Australian exports to Japan in 1990 was about 25%, which reached the bottom at about 17% in 2002 before fluctuating around 2% in around 3 years and then increasing gradually to 20% in 2008. In 4 year later, this figure witnessed a steady decrease and reached about 18% in the last year. In contrast, there was a significant rise in the data for China, beginning at about 3% in 1990 and reached a peak at about 28% in 2012.\nStarting at around 11% in 1990, the figure for the US declined moderately to about 8% in 1995, after that this figure climbed gradually to about 11% in 5 years later before decreasing dramatically to about 5% in the last year. Besides, the percentage of Australian exports to India grown steadily from around 2% to approximately 8% in 2009 before declining to about 5% in 2012.",
+  "word_count": 206,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but there are some minor inaccuracies in the data. The report also misses some opportunities to make comparisons between the countries.",
+    "coherence": "The report is generally well-organized, but there are some grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

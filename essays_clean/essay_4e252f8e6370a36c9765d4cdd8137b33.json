@@ -1,0 +1,21 @@
+{
+  "id": "eed2fc69-087a-42d4-9130-8c8b571cf3dd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The diagram illustrate the making of violin by hand in detailed way.\nThe process of violin involes in 9 steps. This is made by using wood,glue,heating tool,and some additional parts.\nFirstly, the thin piece of wood was taken and the shape of the violin was marked on it. Following that,saw was taken and cut into parts as marked and made front part and back part. Afterwards, front part is designed by f-hole using cutting tool then the bass bar is sticked in the middle of the front part by glue.\nOn the other hand, unshaped rib strips was taken and should be shaped by the help of heating tool. Once the step is complete front and back part’s are arranged by ribs with glue. Eventually, the body of violin is ready, following this scroll and neck parts are done. Finally, by the additional parts the violin is assembled by fitting the string, scrows with the aid of varnish. The kit is now ready to use.",
+  "word_count": 165,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the process of making a violin by hand, but there are some inaccuracies and omissions in the description of the steps. The report should have included comparisons where relevant, which is lacking.",
+    "coherence": "The overall message is understandable, but there are some issues with coherence and cohesion. The report lacks clear paragraphing and the sequencing of the steps is not always clear. Additionally, there are some repetitive expressions and inconsistencies in referencing the parts of the violin.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. The report would benefit from more varied and specific vocabulary related to the process of making a violin by hand.",
+    "grammar": "The report demonstrates an attempt to use a mix of simple and complex sentence structures, but there are numerous grammatical errors, including subject-verb agreement, article usage, and word choice. Punctuation is also inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

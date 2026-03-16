@@ -1,0 +1,21 @@
+{
+  "id": "e8371323-5f8f-4edd-964e-28217910e8eb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9956 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the estimated amount of oil produced in 6 countries between 1990 and 2010, measured in millions of barrels per day.\nOverall, oil production capacity experienced corresponding increase over a twenty-year period. The figures for Saudi Arabia were significantly higher than in the other countries, while production in Qatar was the lowest among the six countries.\nIn detail, oil production in Saudi Arabia depicted a significant increase, starting at just over 8 million barrels per day in 1990 then rising steadily, reaching a peak of over 14 million barrels per day in 2010. Conversely, despite a slight increase in 2000, production in Qatar remained relatively stable at less than 1 million barrels per day.\nThe other countries experienced a slight rise in oil production over the period. The estimated figure for Iran in 1990 was slightly higher at over 3 million barrels per day, whereas the other three countries remained around 2 million barrels. Over the next twenty years, the amount of oil produced in Iran peaked at just over 4 million barrels, while the oil production in Iraq, Kuwait, and UAE reached almost 4 million barrels.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, accurately describing the overall trends and key details. There is a minor omission in the description of the production capacity of Iraq, Kuwait, and UAE in 2010.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms, to describe the data. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

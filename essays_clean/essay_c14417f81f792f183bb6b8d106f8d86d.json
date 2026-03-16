@@ -1,0 +1,21 @@
+{
+  "id": "aab96a5e-a1dd-4c11-b792-519a336b09e2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided line graph illustrate the crime rate in UK with respect to the age and pie chart represent the types of crimes happened in last year. The crime rates are indicates in number; tens of thousands while types of crimes taken place presented in percentage.\nOverall, the highest number of crimes committed by youngsters in the age of 20 and it is 80 crimes per thousand. The least number of crimes done by the people in the age of 12 and 60 which is less than 10 per thousand. As per the report, a steep increase in the number of harmful acts showing in between the age 12 and 16. it peaks at the age of 16 with 70 crimes per thousand. Besides, after the age 20th the rate of crimes committed gradually slowed down.\nMost of the hateful acts are under violent crimes and it is 46% from total. Property crimes takes the 2nd place with 23% which is nearly equal to drug crimes that is 22% from total. public order crimes are the less held ones in UK regarding last year. It is 9% from the total crimes.",
+  "word_count": 191,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of both the line graph and pie chart have been adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between different age groups and types of crimes could have been more detailed.",
+    "coherence": "The report is generally coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are repetitive, and the overall organization could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and varied word choices could enhance the lexical resource score.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense consistency, and punctuation. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "89322dbe-e7ad-40ad-98ee-8b5264722cfa",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Every day, millions of tons of food are wasted all over the world. Why do you think this is happening? And how can we solve this problem?",
+  "essay_text": "Wasting of food is a major concern all over the world. Daily, large amount of food is being thrown into bins from all over the world. This essay will discuss the reason why this is happening and provide solution for this issue. \n\nThe major reason behind the increased amount of food waste in the hike in income. Previously, the average income of a family was very less and they can't afford to waste food while today due to the high monthly income of each family, people are wasting food. For example, a report from the Indian Express newspaper shown than, 95 percentage of upper middle class family wasting food in restaurants as they are not caring about money. In short, increased amount of money is the major cause behind wasting of valuable food.",
+  "word_count": 133,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issues:* The essay is incomplete. It addresses \"Why\" but ignores \"How to solve.\" There is no conclusion. The position is implied but not fully developed due to length.\n        *   *Score:* It's hard to give a high score because it's unfinished. It addresses one part of the prompt. The argument is simplistic (money = waste).\n        *   *Band:* 4.5 or 5.0. Let's go with 4.5 because it fails to address the second part of the task significantly. Actually, usually, if it's just under-length but addresses the prompt, it's penalized. Here, it's *incomplete*. The prompt asks for solutions, and there are none. This is a major TR failure. Let's stick to 4.5.",
+    "lexical": "*   *Issues:* \"Wasting of food\" (awkward), \"hike in income\" (okay), \"very less\" (incorrect usage of less), \"95 percentage\" (should be percent), \"caring about money\" (basic).\n        *   *Strengths:* \"Major concern,\" \"valuable food.\"\n        *   *Score:* 5.0. Limited range, noticeable errors (less vs fewer, percentage vs percent)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria.\n    *   **Input Essay:** A short, incomplete essay about food waste.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Replacement, Next Steps).\n    *   **Scoring Rules:** 0.5 increments, <4.5 for un",
+  "_original_topic": "Every day, millions of tons of food are wasted all over the world. Why do you think this is happening? And how can we solve this problem?\n\nWasting of food is a major concern all over the world. Daily, large amount of food is being thrown into bins from all over the world. This essay will discuss the reason why this is happening and provide solution for this issue. \n\nThe major reason behind the increased amount of food waste in the hike in income. Previously, the average income of a family was very less and they can't afford to waste food while today due to the high monthly income of each family, people are wasting food. For example, a report from the Indian Express newspaper shown than, 95 percentage of upper middle class family wasting food in restaurants as they are not caring about money. In short, increased amount of money is the major cause behind wasting of valuable food."
+}

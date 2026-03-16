@@ -1,0 +1,21 @@
+{
+  "id": "d0ce9c6b-5d78-4543-b215-3596fd2e65be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram below demonstrates the process of paper recycling. The cycle comprises of 4 stages starting with making pulp, followed by filtering and cleaning, and lastly making paper.\nAt the initial stage, the used paper is put on the assembling line and afterwards it is transferred into pulp by undergoing the mixture with water and chemicals in order to get unfiltered pulp. Later, during the filtering stage the unfiltered pulp is separated from unwanted waste to ensure purification of the material. This process is accompanied by the cleaning phase, which is conducted using water, soap and air flow. This step is essential to remove ink, which prepares it for the next step, which is producing recycled paper.\nAfter cleaning, the material is placed under the press. This process is aimed at flattening and forming the sheets. The process is equipped with heated rollers, which allow to evaporate the moist. The final stage of the linear process is undertaken that the product is ready for distribution.",
+  "word_count": 165,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the process of how recycled paper is made are well summarized, covering the stages of making pulp, filtering, cleaning, and making paper. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is appropriately managed. Some improvements can be made in linking the stages more effectively.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating flexibility and precision. However, some inaccuracies and repetitions are present.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are some minor errors in sentence structure and verb tense consistency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

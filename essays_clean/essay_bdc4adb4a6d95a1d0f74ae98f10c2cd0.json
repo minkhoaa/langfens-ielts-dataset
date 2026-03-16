@@ -1,0 +1,21 @@
+{
+  "id": "bdcaa397-356f-4360-ad2d-360eb58553d8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The diagram illustrates the process of utilizing geothermal energy to generate electricity.\nOverall, the geothermal power plant involves the injection of cold water into the geothermal zone, its heating by hot rocks, and the conversion of the resulting hot water into electricity through a turbine and generator.\nThe initial step in the process is the injection of cold water 4.5 km deep into the geothermal zone via the injection well. Subsequently, the hot rocks heat the water, which is then brought to the surface through the production well. This hot water, upon reaching the surface, powers a turbine that is linked to a generator responsible for electricity generation. Furthermore, once the hot water passes through the turbine, the resulting steam is condensed back into water in the condenser.\nThe turbine, a crucial component of the geothermal power plant, plays a vital role in converting the energy from the hot water into mechanical energy and, ultimately, into electrical energy through the generator. Additionally, the condenser aids in the cycle by converting the steam from the turbine back into water, enabling the process to be repeated for continuous electricity production.",
+  "word_count": 188,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The response fully addresses the task by summarizing the main features of the geothermal power plant diagram and making relevant comparisons where necessary. The key stages of the process are clearly outlined.",
+    "coherence": "The report is highly coherent and cohesive. Ideas are logically organized, and there is a smooth flow of information from one point to the next. Paragraphing is effectively used to separate different aspects of the process.",
+    "lexical": "The report demonstrates an excellent command of vocabulary. A wide range of precise and accurate terms related to the geothermal power plant process are used effectively. The language is sophisticated and enhances the overall quality of the report.",
+    "grammar": "There is a wide range of grammatical structures used with full flexibility and accuracy. Punctuation and grammar are consistently correct, contributing to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

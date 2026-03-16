@@ -1,0 +1,21 @@
+{
+  "id": "f5cfbde0-9056-4821-ae0c-a8eb8be090d4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9570 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table illustrates the alterations in modes of transportation in England during the years 1985 and 2000.\nOverall, all types of transport experienced an increase in average journey distance over the 15-year period. Significant growth was observed in car, long-distance bus, train, taxi, and other transportation methods, while walking, bicycle, and local bus showed a decline in journey distances.\nCars were the most popular mode of transportation in both years, witnessing a notable increase of over 1500 miles. Similarly, the journey distances covered by long-distance bus and taxi nearly tripled compared to 1985. Furthermore, train and other modes of transport increased by approximately one and a half times, reaching 366 and 585 miles, respectively.\nThe distances traveled by bicycle and long-distance bus were almost equal in 1985, but in 2000, bicycle journeys dropped to 41 miles. Walking saw a slight decrease from 255 to 237 miles, while local bus travel decreased by around two-fold compared to 1985.",
+  "word_count": 158,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes in modes of transport, but it makes some inaccurate statements about the data. For example, it states that all types of transport experienced an increase in average journey distance, which is not true for walking, bicycle, and local bus. The report also mentions that the distances traveled by bicycle and long-distance bus were almost equal in 1985, which is not accurate. Overall, the report demonstrates a good understanding of the data, but it c",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next. The report uses cohesive devices effectively to connect ideas and create a clear and logical flow.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated words and phrases. The vocabulary is used accurately and appropriately, and the report demonstrates a good command of lexical features.",
+    "grammar": "The report is grammatically accurate and uses a wide range of grammatical structures. The sentences are well-constructed and varied, and the report demonstrates a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

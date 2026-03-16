@@ -1,0 +1,21 @@
+{
+  "id": "2fe7180c-2e98-42d0-a42a-3143a53a5736",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8985 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of Australian exports to four countries: Japan, the US, China, and India from 1990 to 2012.\nOverall, there was an increase in the percentage of exports from Australia to China and India, while the opposite trend occurred for the other two countries. Additionally, Japan was the country with the highest proportion of exports from Australia, in contrast to India.\nRegarding China, the percentage started at just 2% but saw significant growth over the period, becoming the leading destination for Australian exports. By 2010, exports to China accounted for one-quarter of Australia’s total exports. This figure reached its peak at 26% in 2012. Similarly, exports to India showed steady growth during the first few years, followed by fluctuations, eventually reaching 5% in 2012.\nIn contrast, exports to Japan steadily declined from a high of around 18% in 1995, remaining stable toward the end of the period. A similar trend was observed for exports to the US, which started at just over 10%, dropped to 7% by the end of the period, despite a slight increase to roughly 13% in 2000.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by clearly summarizing the main trends shown in the line graph. All key features are described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor errors are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

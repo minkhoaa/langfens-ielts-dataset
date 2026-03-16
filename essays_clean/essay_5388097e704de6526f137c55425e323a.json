@@ -1,0 +1,16 @@
+{
+  "id": "44b23ed5-9592-4fb1-b2f1-fb91a08c9846",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1069 from karanzrk/ielts",
+  "essay_text": "The graph illustrates the level of pH values in the mouth varied by eaten time in minutes. The data is observed from different 3 types of sweet foods, including fruit, cane, and honey. The pH level determines inversely to the acid level that can affect dental health. Overall, all the given sweet foods can cause tooth decay at a particular period of time because of the declined pH levels, and then the levels will rise afterward.\nTo begin with, the pH levels of all 3 types are starting from 7 and then drop down below 5, which indicates that tooth decay can occur as the higher acid level during the first 5 minutes. Especially cane sugar, the pH level plummets to 3.5, which is the lowest level among the sweet foods. After that, the pH levels of fruit and cane sugar gradually rise until over 5.5 at 15 minutes later for fruit sugar and at 25 minutes later for cane sugar. For the honey, the level is steady after the first 5 minutes until 10 minutes after, and then the pH value increases significantly to 7 after eating honey for 25 minutes.",
+  "word_count": 192,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

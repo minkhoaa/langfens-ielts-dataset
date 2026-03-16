@@ -1,0 +1,21 @@
+{
+  "id": "2bbc6be3-bc9d-409e-976e-639387756706",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11339 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the average monthly variations in the prices of copper, nickel, and zinc throughout the year 2014.\nOverall, the prices of copper, nickel, and zinc fluctuated throughout 2014, with varying degrees of changes observed for each metal.\nAt the beginning of 2014, copper and zinc started with marginal price changes at 1% and 2% respectively, while nickel began with the highest percentage change at 6%. Subsequently, all three metals experienced gradual declines until June, reaching their lowest points with nickel at -3%, zinc at -1%, and copper at -0.5%. However, they showed a minor recovery in July, with nickel at -1%, zinc at 0.5%, and copper at 1%. These values remained relatively stable until September, followed by a slight decrease in October before returning to levels similar to the start of the year. Notably, nickel witnessed a significant drop to approximately 1-2% in comparison to the other metals.\nIn conclusion, June marked the lowest price changes for copper, nickel, and zinc, with nickel experiencing the most substantial decrease among the three metals throughout the year 2014.",
+  "word_count": 180,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could benefit from a more detailed analysis of the trends and patterns observed in the graph.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and specific language to describe the data.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

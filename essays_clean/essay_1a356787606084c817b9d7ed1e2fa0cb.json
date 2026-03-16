@@ -1,0 +1,21 @@
+{
+  "id": "88f6f5c1-fbf5-4c19-a7b2-cc9f3655b74a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The two diagrams show the comparison number of mobile and landline phone subscriptions from four different countries over a ten year period from 2005 until 2015.\nOverall, there were large differences in the number of people who chose to use mobile phones rather than fixed phones in the countries.\nDuring this surveyed period, UK had the highest subscriptions for mobile phones, starting at over 100 subscriptions per hundred people, rose to around 120 in 2007 and stayed stagnant after this. This country also had the most fixed phone memberships, although this dropped slightly from around 58 to 52 per hundred people. It is also interesting to note that there was a significant increase in Uruguay’s mobile service, starting below 50, continued raised and passed UK in 2009, while on the contrary, the line phone stayed stable at around 30 per hundred.\nLooking at India and Eritrea, the number of subscriptions for line service were quite low for both, well under 10 per hundred. By contrast, India’s mobile memberships increased dramatically over eight times during this period.",
+  "word_count": 176,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but misses some details and comparisons. For example, it doesn't mention the significant increase in mobile phone subscriptions in Eritrea, or the fact that India's fixed phone subscriptions decreased significantly.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with flow and clarity. The use of some phrases could be improved for better cohesion.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains some grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

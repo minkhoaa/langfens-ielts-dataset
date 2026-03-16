@@ -1,0 +1,21 @@
+{
+  "id": "e47a8779-a832-4a37-8693-92e0768cbf79",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7516 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presents data on the average time taken by four companies, namely General Motor, Ford, Toyota, and Honda, to manufacture new cars at their US factories from 1998 to 2005. Overall, there was a noticeable decrease in the production time for these companies during this period.\nIn 1998, General Motor took approximately 32 hours on average to produce a new car, which was the longest duration among all the companies in that year. Over the next seven years, there was a consistent downward trend in this time, reaching around 22 hours. Meanwhile, Ford’s production time exceeded General Motor’s in 1999, increasing from nearly 28 hours to just under 31 hours in 2001. Subsequently, it experienced a significant decrease of nearly 10 hours by the end of the period.\nOn the other hand, Toyota and Honda started with similar figures of 22 hours for their production time. Both companies also witnessed notable fluctuations in the subsequent years. However, by the end of the period, they both managed to reduce their production time to a mere 20 hours.",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview and highlighting the main trends. However, some minor inaccuracies are present, such as the incorrect statement about Ford's production time exceeding General Motor's in 1999.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and a few sentences are a bit wordy.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not entirely precise (e.g., 'notable fluctuations' could be more accurately described). Additionally, there is some repetition of vocabulary, and more sophisticated lexical items could be used to enhance the report.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are a few minor errors, such as the incorrect use of 'exceeded' in the second paragraph."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

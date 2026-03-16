@@ -1,0 +1,21 @@
+{
+  "id": "a7e5f5f0-c9c5-4aea-8fd9-33d40f8cd2ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The illustrations delineate the comprehensive process of chocolate production, comprising ten distinct stages from the cultivation of cacao to the final product.\nOverall, the intricate process encompasses various operations including harvesting, fermentation, drying, and roasting, ultimately culminating in the extraction of liquid chocolate.\nBeginning with the cultivation, cacao trees thrive in tropical regions, specifically South America, Africa, and Indonesia, from which ripe red pods are harvested to extract the white cacao beans. The initial step involves the careful harvesting of these pods, followed by a fermentation period that enhances the flavor profile of the beans. Subsequently, the beans are sun-dried, a critical phase that facilitates moisture reduction, preparing them for transport. Once dried, they are packaged in large sacks for transit to a processing facility, utilizing railway and lorry systems for distribution.\nUpon arrival at the chocolate factory, the drying beans undergo roasting at an optimal temperature of approximately 350 degrees Fahrenheit, which is essential for developing their rich flavor. Following roasting, the beans are subjected to crushing, a process that effectively removes their outer shells, yielding the inner cacao nibs. The final phase involves pressing these nibs, which results in the production of liquid chocolate, ready for further processing into various chocolate products.",
+  "word_count": 204,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All main features of the process are described clearly and concisely. Comparisons are not explicitly required by the task, but the report implicitly compares different stages of the process.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is sophisticated and natural.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and reflects a high level of control over lexical features.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and flexibly, demonstrating a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

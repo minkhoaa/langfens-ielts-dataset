@@ -1,0 +1,21 @@
+{
+  "id": "7100af57-c106-4bf0-81b1-3f546574bed4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5784 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proporrion of books read by male and female visitors at Burnaby Public Library between 2011 and 2014, expressed in thousands of books.\nOverall, there were significant differences in the number of books read by both genders throughout the period. The proportion of female readers expressed a steadily downward pattern. It rose slightly from 5,000 in 2011 to 8,000 in 2012, reaching an anticipated peak of 10,000 books in 2013. In the next year, It dropped significantly to the same figure in 2012.\nIn comparison, the figure for male readers depicted a dramatic upward trend. It started lower than that of women, at 3,000 books. The number, in the range of 2,000 and 4,000, grew slowly between 2011 and 2012, going up quickly to the same proportion of women in 2013. It peaked at 14,000 books in the final year, accounting for the highest frequency of book reading.\nIt can be understood that there was a contrasting trend between men and women over the 3-year period, with women’s interests in books declining in the final year, and men building greater enthusiasms for books over the same period.",
+  "word_count": 191,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the interpretation of the trends. The report also misses some key details about the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the ideas flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of less precise language.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

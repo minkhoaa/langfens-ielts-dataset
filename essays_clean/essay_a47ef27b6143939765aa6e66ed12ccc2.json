@@ -1,0 +1,21 @@
+{
+  "id": "a5d2dc68-f600-465a-aff3-da79e1913c0d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The illustrations compare two road tunnels in two Australian cities, built in two different periods (from 1986-1998 and 2002-2006)\nAs observed, although the two tunnels look somewhat similar, they serve different purposes, with one connecting two banks of a water body and the other working as an underground road. The costs and times vary for the construction of these tunnels.\nLooking at the shapes, the 1986-2002 tunnel is curved and the 2002-2006 is a normal underground road. Furthermore, the former is drilled beneath layers of sand while the latter is drilled through layers of stone and clay. Also, the parametres of these two tunnels show differences as the curved one is 1.5 metres high and 2.2 kilometres long. The other tunnel, otherwise, is 2.5 metres in height and 3.6 kilometres in length.\nTurning to the cutaways of these two tunnels, two entrances are seen in the design of the curved tunnel while the other is a 3-lane tunnel. It took 12 years for the construction of the curved tunnel and the cost was $555 million. In contrast, the building time needed for the second tunnel was 3 times shorter relative to that of the curved tunnel, with a nearly doubled cost ($ 1.1 billion).",
+  "word_count": 204,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the diagrams. However, it could be improved by including more specific details about the tunnels, such as the types of vehicles that use them and the locations of the tunnels in Australia.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some minor issues with the flow of ideas and the use of transitions. The report could be improved by using more cohesive devices to connect the different parts of the report.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where the language could be more precise and sophisticated.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency of the writing. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "6b3c6dfc-dd8b-47ba-a3f1-1e6f2f3373b6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13180 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of visitors to British Museum , Sciene Museum and National History Museum in Londan museums from June to September 2013 .\nOverall , it can be seen that the number of visitors of almost all types of museum decreased . Although British museum was initially most popular but , it was droped .\nIn detail , the British museum started at the point of 600 thousands in June . The British up sharply through the period , exceeding of 700 thousands in July . Consequently , it dropped to 500 thousands in August .\nThe Science museum started at the point of 400 thousands in June . Then it slightly decreaced to 300 thousands in August . But , In September increased to 450 thousands . The Natural History museum started at the point of 550 thousands in June . However , it sharply decline to 300 thousands in August . Then there was a rise of 450 thousands in September .",
+  "word_count": 168,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data, but there are some inaccuracies and omissions. For example, the report states that the number of visitors to almost all museums decreased, which is not entirely accurate. The Science Museum saw an increase in visitors. Additionally, the report does not mention the peak visitor numbers for the Science Museum and Natural History Museum.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. The use of commas and conjunctions is not always accurate, which makes the report difficult to follow at times.",
+    "lexical": "The report uses a good range of vocabulary, but there are some errors in word choice and collocation. For example, the report uses the word 'decreaced' instead of 'decreased' and 'exceeding' instead of 'exceeding'.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and coherence of the message. The use of tenses, articles, and punctuation is inconsistent and inaccurate."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

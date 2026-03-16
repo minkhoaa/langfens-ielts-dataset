@@ -1,0 +1,21 @@
+{
+  "id": "b6d55af1-f21f-4355-ae76-9d7cfb2b0be4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #476 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart represents the amount of minutes of telecommunications in the UK throughout the period of 1995-2002, separated into three groups.\nOverall, the fixed line of national and international telephone calls and the all calls from mobiles share a general upward trend. Conversely, the fixed line of local calls witnessed rises and falls through different periods of time.\nThe sum of mobile calls at the beginning of the period was slightly more than a billion minutes. The number was progressively increasing until 1999, afterwards, it rocketed, reaching the highest point of well above 40 billion. The national and international calls started at almost 40 billion, demonstrating a similar trend, sequentially rising and hitting the peak at just above 60 billion minutes.\nSimilarly to the aforementioned categories, the local telephone line climbed, reaching a plateau at exactly 90 billion by 1999. Subsequently, throughout the next 3 years, the number noticeably declined, touching the lowest point of a little more than 70 billion minutes.",
+  "word_count": 163,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it could be improved by making more specific comparisons between the categories.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but some of the word choices could be more precise.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

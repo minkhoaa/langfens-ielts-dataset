@@ -1,0 +1,21 @@
+{
+  "id": "aa4b1cf4-4e2f-465c-88cf-09f8e5a19ab9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9705 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the distribution among workers in four particular countries across three distinct fields in 1980 and 2010.\nOverall, there was an increase in the percentage of workers in the industrial sector, as reported in Germany, the USA, and Japan; meanwhile, opposite changes were seen in the figures for those in agriculture and services. In addition, the majority of people in all countries except for China chose to work in industry in both years.\nIn 1980, the share of industrial workers in Germany started at exactly 60%, and the figures for the US and Japan were lower, at 52% and 49%, after which they experienced a significant increase to 81% , 70% and 80% in 2010, respectively. By contrast, the percentage of Chinese people in industry remained consistent at 40% in both years.\nThe proportion of agricultural workers in China and Japan were the leading sectors , at 70% and 12% in 1980, followed by the USA (8%) and Germany(6%), with subsequent decreases to around 50% , 8% , 6% and 1% in that order. Similarly, a downward trend can be witnessed in the figures for all countries in terms of service employees, with Germany, the USA, China, and Japan decreasing from 50%, 48%, 49%, and 39% in 1980 to about 41%, 38% , 23% and 29% in 2010, respectively",
+  "word_count": 221,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the data but lacks some key details and comparisons mentioned in the charts. The trends are not consistently compared across all countries and sectors.",
+    "coherence": "The report is mostly coherent and organized logically. However, there are some issues with the flow of information and the use of cohesive devices. The paragraphs could be more effectively structured to enhance coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could improve the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and word form. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

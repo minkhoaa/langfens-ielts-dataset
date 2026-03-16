@@ -1,0 +1,21 @@
+{
+  "id": "bf9426e1-a00d-4d44-9174-b46f1ef4b047",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4492 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage contributions madeby three different sectors(agriculture, industry and service) to India GDP between 1960 to 2000.\nOver the whole time period, the significance of agriculture sector on India GDP decreased drastically, on the other hand, the service sector contribution improved steadily. With regards to the industrial sector, the contribution to GDP remained stable between 1980 to 2000.\nIn 1960, agriculture played a major role in India’s GDP peaking at over 60%, however, it’s contribution to India’s GDP decreased steadily up to it’s lowest 13% in 2000 on ,the other hand, the service sector had a less significant part in GDP’s contribution of 17%, but its share in GDP rose gradually with 25%-45% between 1970 -1980 to 63%in 2000 and became the major part of India’s GDP.\nWith regards to the industrial sector, the pattern is quite different from other two sectors, its contributio slightly increased between 1960 -1980 from 17% -25% and attained a period of stability from 1980-2000.",
+  "word_count": 164,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized, but the flow could be smoother. Some sentences are grammatically incorrect, which affects the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains several grammatical errors, including incorrect punctuation and sentence structure. This affects the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

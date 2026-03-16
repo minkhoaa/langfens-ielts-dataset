@@ -1,0 +1,21 @@
+{
+  "id": "254f436d-054d-49e7-a021-0a104847c998",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8398 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The maps depict the transformation of a college’s location over a 18-year period, from 2006 to 2024, highlighting significant changes in infrastructure, main roads, and public amenities.\nOverall, Lynwich College has seen substantial urban development, with vivid expansions in the north-east of the area. The most significant changes include the construction of new buildings and roads, as well as tree reduction.\nIn 2006, the college was characterized by a relatively simple layout with a single path in the center with a turn, connecting both college buildings first and second to a library in the east. The western side of the college featured a flourished area, while a sports field mostly occupied the eastern part. A car park located on top of the library in the north-east.\nBy 2024, notable changes had been made to the college’s infrastructure. A road in the middle is upgraded to a roundabout with five paths in different directions and a cafeteria in the center of it. This improvement provides access for busses, starting their work at a bus station on the north side, to drive to each corner of the college. The area for car parking has been divided due to the place for bike storage. The library now is moved to the southwest, occupying between two college campuses. On its past place, however, there is a sports center, having free access to the road.",
+  "word_count": 230,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but some details are inaccurate or omitted. The report also mentions a roundabout and bus station, which are not present in the maps.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and logically connected.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a few grammatical errors, particularly in sentence structure and verb tenses."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7d04b379-62f0-46ce-8652-f7d4c46dffa4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of manufacturing ethanol, a type of biofuel.\nOverall, the production of ethanol is a cyclical process that consists of harvesting plants, extracting cellulose, converting it into sugars, adding microbes to create ethanol, and carbon dioxide produced when the ethanol is burned cycling back to plants during photosynthesis.\nThe process begins with plants and trees using sunlight and carbon dioxide as energy sources for growth. Once harvested, they undergo a preprocessing stage, where a crushing machine breaks them down into small pieces to facilitate further processing. These small pieces are then converted into cellulose, which is chemically processed to obtain sugars. From there, microbes are added to the sugars to convert them into ethanol.\nWhen ethanol is burned as fuel in various vehicles, such as cars, trucks, and airplanes, carbon dioxide is released into the atmosphere. However, this carbon dioxide is reabsorbed by plants during photosynthesis, and the process begins again.",
+  "word_count": 155,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the main features of the ethanol production process. All key stages are accurately described and the cyclical nature of the process is clearly highlighted.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the paragraphs are well-structured and appropriately linked.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural, enhancing the clarity and impact of the report.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is grammatically impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

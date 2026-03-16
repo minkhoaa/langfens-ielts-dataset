@@ -1,0 +1,21 @@
+{
+  "id": "bac7005f-3c39-4796-966e-49ce0f096738",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10851 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart displays the distribution of distinct salary group in cities and regional centres of Australia. In general there are four ordinal level of earning groups that is being compared. It is shown that the majority of the people are not considered wealthy or poor as they lie on the middle range of the groups.\nIn the cities, 35% of the citizens lie on the middle class who earn $70,000-$120,000. It then followed by the lower middle category which takes up 30% of the population of the city. As per information in the illustration, it is evident that there are more rich residents in the city in comparison to the underprivileged category of people. The high income class reaches 20% of the total citizens meanwhile the lower group barely hits 15%.\nIt is quite similar in the regional centres that most of the residents is under the lower middle to middle range classification which is more than 50% of the population if it is being summed up. The different point from the cities is that in the regional centres, the poor outnumber the rich by reaching more than 20% of the total residents. Meanwhile the higher income class only cover 15% of them.",
+  "word_count": 204,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the chart, but there are some inaccuracies and omissions in the reporting of specific data. The comparisons between income groups in cities and regional centres are mentioned, but the details are not consistently accurate.",
+    "coherence": "The message is generally understandable, but there are some issues with coherence and cohesion. The organization of ideas is not always clear, and there are some repetitive expressions and awkward phrasing that affect the overall flow of the report.",
+    "lexical": "There is a range of vocabulary used, but the precision and accuracy are inconsistent. Some awkward and imprecise word choices detract from the overall lexical resource. Additionally, there are instances of repetitive language use.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including subject-verb agreement, tense consistency, and word form. Punctuation is generally accurate, but there are some issues with sentence structure and word choice."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

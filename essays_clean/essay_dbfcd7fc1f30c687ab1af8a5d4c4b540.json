@@ -1,0 +1,21 @@
+{
+  "id": "3b089b91-87b7-4d43-b217-96a3177a6096",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1879 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrate how people take part in five different types of social activities in a social center in Melbourne, Australia between 2000 and 2020.\nOverall, the number of Australian participants enjoyed social activities in this center gradually increased or remained stable over the time survey, except for those who attended amateur dramatics. Additionally, table tennis experienced the most remarkable rise in its members, while the figure for film club kept its first place over twenty years.\nThe number of Melbourne residents took part in the film club started at nearly 65 people in 2000, after which it saw a slight drop to merely 60 people in 2010 before going back to its initial value in 2020. The figure for martial arts remain stable after twenty years, starting with around 38 people in 2010, it then experienced some ups and downs before reaching back to 38 people again in 2020.\nAround 27 and 17 people engaged in amateurs dramatics and table tennis in 2000, respectively. While the figure for amateurs dramatics dropped gradually from 2005 (with nearly 30 members) to just nearly 5 members in 2020, that for table tennis saw a contrast, it rose dramatically to more than 50 participants in 2020. Musical performances was not held until 2005, it started with just over 1 member in 2005 and slowly went up to nearly 20 members at the end of the period.",
+  "word_count": 234,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information in the graph, but there are some inaccuracies and omissions. The report could be improved by providing more specific details about the trends in each activity.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. The report could be improved by using more cohesive devices to connect ideas and paragraphs.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inaccurate or inappropriate word choice. The report could be improved by using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

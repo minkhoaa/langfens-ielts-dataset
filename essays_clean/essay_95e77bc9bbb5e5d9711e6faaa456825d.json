@@ -1,0 +1,21 @@
+{
+  "id": "b1e97439-4cd8-44aa-ac77-656ef5e567de",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #432 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The data on production levels of the three specific fuel types in the UK: petroleum, coal, and natural gas from 1981 to 2000 is described on the line chart.\nOverall, natural gas experienced a noticeable surge, while coal and petroleum had a downward tendency and fluctuations respectively.\nIn the 1980s, natural gas was not considered the top popular fuel. On the contrary, only roughly 40 units were used in the production, which nearly halved the coal figures and was almost a third of petroleum’s total mass. Within the next two to three years, petroleum usage was the highest, with approximately 140 energy units, whereas coal was even less preferred than natural gas (about 37 units versus 40 units).\nIn 1986, petroleum data remained stable, meanwhile, coal restored its popularity due to the 20 energy units increase between 1984 and 1986. However, as time passed, both petroleum and coal were less favored than natural gas. It is noteworthy to mention that natural gas was used in production more than coal after 1992, as its data grew substantially and reached its peak at 100 units in 2000. In contrast, coal steadily lost its prevalence, especially in 2000, when less than 40 units were used in manufacturing. By the way, petroleum’s numbers were superior to natural gas (140 units in 2000).",
+  "word_count": 218,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by describing the production levels of petroleum, coal, and natural gas in the UK from 1981 to 2000. However, there are a few minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and paragraphs well-structured. Transition words could be used more effectively to enhance cohesion further.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and more sophisticated vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used accurately. Some minor errors in sentence structure and tense consistency are noted, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

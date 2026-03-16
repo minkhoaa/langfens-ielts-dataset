@@ -1,0 +1,21 @@
+{
+  "id": "3324b9a0-b42f-427c-9209-65e7fbb87c70",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8882 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates fish and other protein consumption in a European country between 1979 and 2004.\nthe x-axis demonstrates the time period, while the Y-axis shows the consumption usage in grams and overall, it is evident that the chicken usage gained more popularity by 2004 and the fish consumption was the same throughout the period.\nStarting with beef, in 1979 beef consumption was well above 200 grams per week, but it suddenly dropped to approximately 180 grams in 1981, but just after, it surged rapidly to almost 250 grams. Although The numbers remained stable until 1989 but it decreased constantly since then, until it reached 100 grams per week by 2004. Meanwhile, chicken had been growing since 1979. With 150 grams consumption per week in 1979, it maintained a steady upward trend and peaked in 2004 with 250 grams per week.\nLamb However, showed an opposite trend compared to Chicken, with a gentle downward trend, Lamb usage was 150 grams in 1979 and decreased to 50 by 2004. On the other hand, Fish remained relatively unchanged between 1979 and 2004 at around 50 grams per person per week.",
+  "word_count": 188,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main trends in fish and meat consumption, but there are some inaccuracies and omissions in the specific details of the data. The overall trends are described, but the focus should have been more on the comparison of fish and meat consumption as shown in the graph.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction and overview of the trends. There is good use of cohesive devices to link ideas. However, there are some issues with paragraphing and a few instances of repetition.",
+    "lexical": "There is a good range of vocabulary used to describe the trends, and the report demonstrates a relatively wide vocabulary. However, there are some inaccuracies in word choice and a few instances of awkward phrasing.",
+    "grammar": "The report displays a mix of simple and complex sentence structures, and there is evidence of a range of grammatical structures. However, there are some errors in subject-verb agreement, tense consistency, and word form."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

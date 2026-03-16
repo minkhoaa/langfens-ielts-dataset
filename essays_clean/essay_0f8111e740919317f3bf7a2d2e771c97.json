@@ -1,0 +1,21 @@
+{
+  "id": "e15b7311-1ae1-4dd0-a362-049cff129b68",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #227 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the daily intake of three spreads (margarine, low fat and reduced spreads, butter) per person between 1981 and 2007 in a nation.\nOverall, the only two spreads in the beginning were butter and margarine, with butter being the most popular in the beginning and dropping dramatically in the end. While margarine being less popular with slight fluctuations. The low fat and reduced spreads were introduced later on in 1996, which then boomed dramatically in the beginning and fell slightly in the end.\nIn the beginning, butter was the most popular spread with 140 grams per person on daily basis in 1981. It kept a steady growth till 1986 and then slumped throughout the years to around 50 grams per person in 2007. Whereas, margarine has always been the least famous between 1981 to 2007 (around 90/person and 40g/person respectively).\nCommencing in 1996, Low fat and reduced spreads marked an enormous and rapid increase, which reached a peak of 80g/person in 2001 on daily basis and then showed a gradual decrease.",
+  "word_count": 173,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the trends of the three spreads' consumption over the years. However, there are some inaccuracies and omissions in the details, such as the specific quantities consumed and the timing of the introduction of low fat and reduced spreads.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information, which could be improved for better clarity and organization.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use varied expressions. However, there are some inaccuracies and repetitions in vocabulary use that could be refined for a more sophisticated presentation.",
+    "grammar": "There is a variety of sentence structures used, but there are some errors in grammar and punctuation that affect the overall clarity and precision of the report. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

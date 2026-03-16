@@ -1,0 +1,21 @@
+{
+  "id": "16763b3c-272c-47c2-86ec-d2fcac16758f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7574 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart given illustrates the proportions of different types of transportation that were used to commute in one European city over a 40-year period, starting from 1960.\nFrom an overall perspective, it is evident that the percentage of automobiles witnessed an upward tendency, whereas a reverse pattern could be observed in the figures for bus, bike, and foot.\nIn 1960, the proportion of Europeans traveling on foot was largest, at around 35%. The data on bike and bus were lower, at 25% and 17%, respectively. Cars, however, accounted for the lowest value, at around 6%.\nIn the following years, the use of cars saw a surge to approximately 35% in 2000, whereas the figures for foot and bike witnessed a considerable decrease to a low of just 9% and 6%, in the given order, over the same period. Regarding the data on buses, it rose significantly to a peak of around 26% before dropping severely to only 16%, at the end of the provided timeline.",
+  "word_count": 165,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the changes in transportation modes over the specified period. However, there are some inaccuracies in the data provided.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. Some improvements can be made in linking ideas more smoothly within and between sentences.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the data. Some more sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with good control. Minor errors are present but do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

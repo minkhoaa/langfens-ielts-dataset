@@ -1,0 +1,21 @@
+{
+  "id": "f5643fe4-556f-4bfd-9c06-2dc168d3883a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9094 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates the proportion of exported rubber ducks in five consecutive years, starting from 2013.\nOverall, the percentages of the UK and EU witnessed an upward trend. Meanwhile, the USA’s rate recorded a significant drop after five years. Furthermore, the EU’s allotment fluctuated erratically in each period.\nThe UK’s proportion rose gradually over the years. Beginning with about 20%, the fraction of the UK reached its peak in 2017 at approximately 40% – a doubling compared to its starting point. In addition, the proportion of the UK grew by about 4% to 6% each year. Especially, there was a dramatic increase of about 10% in the last year.\nIn contrast, the USA’s quota decreased intensely in the last year and hit its lowest point. Moreover, it was also the largest difference between the two periods in the graph – about 11%. In 2013, the rate in the USA was 10%. It escalated by 15% in the next year and leveled off in the next two years. In the interim, the EU’s quota fluctuated wildly. In 2015, the proportion of the EU hit its bottom – approximately 21%. Besides, the growth of its fraction was pretty similar during two periods – between 2013 and 2014, and between 2016 and 2017, by about 3%.",
+  "word_count": 215,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and highlighting the main trends and features of the graph. However, there are some minor inaccuracies and omissions, such as the failure to mention the exact figures and the incorrect use of percentages.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs. However, there are some minor issues with cohesion, such as the use of vague language (e.g., 'erratically', 'dramatic increase') and some awkward sentence structures.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some minor errors and inaccuracies, such as the use of 'allotment' instead of 'amount' and 'quota' instead of 'share'. Additionally, some vocabulary is not used precisely (e.g., 'wildly' instead of 'significantly').",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation, such as subject-verb agreement errors and missing articles. Additionally, some sentences are awkwardly phrased or wordy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

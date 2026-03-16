@@ -1,0 +1,21 @@
+{
+  "id": "2f869c2e-eb3e-4844-a9be-5e9c78916999",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2471 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given map illustrates two sites, S1 and S2, in the city of Brandfield, which are being considered for the development of a new commercial center by architects.\nOverall, the river flowing across the city divides it into two parts, and it can be observed that the city features complex transportation infrastructure, including railways and roads.\nThe first proposed location for the commercial center is to the north of the city center and to the southeast of the housing estate. Additionally, it is notable that a river flows on the east side of this location, dividing the city into two parts.\nThe second proposed location is in the southeast of the city, also to the southeast of the city center. This location is bordered by roads and railways on three sides. Furthermore, it is situated to the south of the industrial estate, which is located on the east side of the city.",
+  "word_count": 152,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the map and compares the two proposed sites, S1 and S2. However, the report could be enhanced by including more specific details and comparisons between the sites.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented logically, and there is a clear progression of ideas. Some improvements could be made by ensuring smoother transitions between sentences and paragraphs.",
+    "lexical": "The vocabulary used is varied and generally accurate. There is an attempt to use a range of vocabulary related to urban planning and geographical features. To improve, more precise and sophisticated vocabulary could be incorporated.",
+    "grammar": "The report demonstrates a good range of grammatical structures, and most sentences are grammatically correct. However, there are some minor errors in sentence structure and word choice that could be refined for greater accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

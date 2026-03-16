@@ -1,0 +1,21 @@
+{
+  "id": "5e811395-0334-4dc5-bb14-91a6b5914f84",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11668 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph displays the Australian products being exported to four countries including Japan, United States, China, and India between 1990 to 2012.\nOverall, it is clearly seen than Japan and US experienced a downward trend during the period, whereas the trend of Australian goods increased in China and India over the same period.\nIn 1990, Japan was the major country importing the merchandise from Australia, with approximately 25%. The percentage of these products decreased steadily, reaching the lowest point of above 15% by 2012. Similarity, American experienced the same trend as Japan, starting at 10% and decreasing to around 5% by 2012.\nAustralian products were not prefered by Chineses and Indian populations in 1990, with only approximately 2.5% of product being exported to both countries. However, there was an enormous rise of 25% in China in 2010 and reaching its peak of just under 30% by 2012. As a consequence, China became the main purchaser of Australia’s product. Meanwhile, the number of product being sold in India remained unchanged for over a decade and increased to 5% by 2012.",
+  "word_count": 180,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main trends in Australian exports to the four countries but lacks specific data comparisons and details for each country over the years. The trends are mentioned, but the report could benefit from more specific data points and comparisons as required by the task.",
+    "coherence": "The report is mostly coherent and follows a logical progression. However, there are some issues with cohesion and linking ideas between paragraphs. Additionally, there are some inaccuracies in data representation that affect the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. Some inaccuracies in word choice and tense consistency impact the overall lexical resource score.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors present, including tense inconsistencies, subject-verb agreement issues, and awkward phrasing. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

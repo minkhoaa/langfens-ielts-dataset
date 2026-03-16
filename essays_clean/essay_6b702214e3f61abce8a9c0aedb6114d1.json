@@ -1,0 +1,21 @@
+{
+  "id": "2dbb3b24-005e-4cb2-aa62-4192fed13cc7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The first pie chart demonstrates an Australian household’s energy usage, while the second pie chart indicates the upshot of the cited use, which is greenhouse gas emissions.\nGenerally, the correlation between energy consumption and the percentage of discharged greenhouse gas is quite parallel among the mentioned factors in the charts. The more power is used, the more greenhouse gas is emitted into the atmosphere. The only difference is recorded in the purpose of heating, in which the proportion of greenhouse gas is not equivalent to the similar figure of used power.\nAs per the first pie chart, the percentages of energy used for heating and water heating already account for nearly three-quarters of the whole consumption. Not much energy is spent for other purposes like cooling (2%), lighting (4%), refrigeration (7%), and other appliances (15%).\nOn the flip side, water heating contributes to nearly one-third of the emitted greenhouse gas amount. A two-fold increase compared to the figures for power utilization is also observed in other factors, like refrigeration (14%), lighting (8%), and other appliances (28%). However, a large amount of energy spent on heating doesn’t emit much greenhouse gas into the atmosphere.",
+  "word_count": 193,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the information presented in the charts. However, there are minor lapses in accurately representing some specific data points.",
+    "coherence": "The report is coherent and cohesive, with ideas logically organized and connected. Paragraphing is well-managed, contributing to the overall clarity of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of language. Some minor improvements can be made to enhance precision and sophistication.",
+    "grammar": "A wide range of grammatical structures is used accurately. There are only minor errors in punctuation and grammar, which do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

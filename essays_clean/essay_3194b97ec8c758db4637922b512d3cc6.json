@@ -1,0 +1,21 @@
+{
+  "id": "e02ccdd1-52d0-41a2-bb90-0c3542112faa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The given diagram depicts information about, how electricity is produced by geothermal energy.\noverall, what stands out from the diagram is that, there are five stages to produce electricity. Another noticeable point is that, they commence with cold water and include various steps and finally finish at the generator turbine.\nlooking more closely, cold water is pumped down through an underground pipe, which is approximately 4.5km in length. Following the next Step, these cold water is introduced into an injection well. For the next Step these water is heated in geothermal zone by hot Rocks.\nmoving on to the next step, hot water is pumped up through a condensen. In the subsequent phase, this heat water is converted by steam and the generator turbine is powered by steam and produces electricity. In the final step this Produce electricity is supplied in the electric tower and then distributed for people’s houses and this process begins again.",
+  "word_count": 155,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the diagram, but lacks clarity and cohesion. The writer could improve by using more precise vocabulary and avoiding repetitive language.",
+    "coherence": "The report jumps abruptly from one stage to another, making it difficult to follow. The writer could improve by using transitional phrases and cohesive devices to connect ideas.",
+    "lexical": "The vocabulary is limited, and some words are used incorrectly (e.g., 'condensen' instead of 'condenser'). The writer could improve by using more precise and varied vocabulary.",
+    "grammar": "There are several grammatical errors throughout the report, including subject-verb agreement errors and incorrect use of verb tenses. The writer could improve by proofreading and editing their work more carefully."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

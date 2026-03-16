@@ -1,0 +1,21 @@
+{
+  "id": "34a9a9af-0b22-478f-9e7a-09524073a350",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The first pie chart illustrates how energy is distributed to six different categories. The second pie chart compares the corresponding emission of greenhouse gases in an average Australian household.\nOverall, it is noticeable that while heating and water heating consumed the most energy, far surpassing other categories, the latter produced the largest percentage of CO2.\nIn terms of energy use, heating, and water heating take up the lead, comprising 42%, and 30% of total energy usage respectively. Meanwhile, other appliances rank third in energy use, at 15%. In contrast, other activities such as refrigeration, lighting, and cooling are reported to consume considerably lower energy, ranging from 2% to 7%.\nRegarding emissions, water heating accounted for 32% of greenhouse gas emissions, which is the largest portion. Following closely, other appliances and heating are responsible for 28% and 15% of CO2 emissions. Refrigeration and lighting generate a high amount of emissions, despite their lower energy consumption, at 14% and 8% respectively. Cooling is reported to release the lowest emissions, accounting for 3%.",
+  "word_count": 170,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview of the charts and highlighting the main features. However, some minor details, such as the exact percentages, could be more accurately presented.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph logically building on the previous one. However, some transitions between sentences could be smoother, and cohesion devices could be used more effectively.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated terms used accurately. However, there are some minor errors in word choice and collocation, and more nuanced vocabulary could be used to enhance the report.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors in verb tense consistency and sentence structure, which detract from the overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

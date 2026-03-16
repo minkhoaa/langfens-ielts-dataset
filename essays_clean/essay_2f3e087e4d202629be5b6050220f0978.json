@@ -1,0 +1,21 @@
+{
+  "id": "0365237b-085d-425d-a72f-a2ce0ea9b327",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram illustrates the industrial process of producing orange juice, which involves several stages from harvesting fresh oranges to distributing the final product to supermarkets.\nInitially, freshly harvested oranges are transported to the factory, where they undergo washing to ensure cleanliness. Following this, the oranges are subjected to juice extraction, a mechanical process that separates the juice from the solid waste. The solid waste, often consisting of pulp, is repurposed as animal feed.\nThe extracted juice is then divided into two paths. One portion is packaged as fresh juice and stored in refrigerated trucks to maintain its freshness during transportation to supermarkets. The other portion undergoes further processing to become concentrated juice. This involves evaporation, where water is removed, resulting in a more condensed product. The concentrated juice is then canned and sent to warehouses for storage before being distributed to retail outlets.\nThroughout the production line, the use of cold chain logistics is crucial in ensuring that the juice retains its quality. The entire process is meticulously designed to maximize efficiency, minimize waste, and produce a variety of juice products that cater to different consumer preferences.",
+  "word_count": 187,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the information presented in the diagram. All key stages of the process are clearly described, and relevant comparisons are made.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and clear transitions are used to connect the different stages of the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including specific terms related to the production of orange juice. The language is precise and appropriate for the task.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is also correct and contributes to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

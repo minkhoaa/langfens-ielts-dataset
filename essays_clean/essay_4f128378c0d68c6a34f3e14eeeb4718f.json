@@ -1,0 +1,21 @@
+{
+  "id": "2d8f9150-0ef3-4ac4-b151-a7945e17ff3d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11329 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average prices of copper, zink, and nickel that change monthly in 2014.\nOverall, nickel witnessed a massive fluctuation, while the other two were a little. Furthermore, all metals remained unchanged from July until September.\nIn January, nickel started with the highest at 6%, before falling significantly to 1% in the next two months, continuously dropping to the lowest at -3% in June and rose slightly to -1% in the next three months, eventually skyrocketing to 1% until the end of the time period.\nZinc and copper began with, 1% and 2% respectively, the former increased to 3% in the next month, before decreasing steadily to -1% in June, whilst the latter gradually declined to below 0% until June. Both of these have a slight increase to above -1% and 1%, subsequently in the next three months, before rising again to 2% for zinc and above 1% for copper.",
+  "word_count": 153,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the graph and making relevant comparisons. Minor inaccuracies in data points do not detract significantly from the overall response.",
+    "coherence": "The report is generally coherent, but the flow could be improved in places. Some sentences lack a smooth transition, and the paragraphing could be more effective to enhance the clarity of the message. A few grammatical errors affect the overall cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated word choices. However, more precise and varied vocabulary could be used to enhance the description of the price fluctuations.",
+    "grammar": "The report uses a range of grammatical structures, but there are a few grammatical errors that affect the accuracy and fluency. Improving grammatical accuracy will enhance the overall quality of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

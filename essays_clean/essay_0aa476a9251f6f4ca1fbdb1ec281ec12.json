@@ -1,0 +1,21 @@
+{
+  "id": "07c3fd53-10f7-4012-87b0-771730d28a50",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10562 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the changes in three different types of burglary, car theft, and robbery in the city center of Manchester from 2003 to 2012.\nOverall, while burglaries decreased significantly, car thefts increased slightly, whereas robbery rates remained relatively stable throughout the decade.\nIn 2003, the number of burglaries was just under 3,500, rising to over 3,500 in 2004. However, it then dropped sharply to just above 1,000 over the next four years. After this decline, the rate of burglaries increased again to around 1,500 in 2009 and remained at this level for the rest of the period.\nIn contrast, car theft figures fluctuated between 2,000 and less than 2,500 from 2003 to 2009, before showing an upward trend toward the end of the period. Notably, in 2007, car thefts replaced robbery as the most significant crime in Manchester, continuing this trend for the next five years. Furthermore, the rate of robbery fluctuated between just under 1,000 and just above 500 throughout the entire period, indicating a relatively stable trend compared to the other two types of crime.",
+  "word_count": 179,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and addresses all parts of the task. Minor inaccuracies in data interpretation do not detract from the overall quality.",
+    "coherence": "The report is coherent and well-organized, with smooth transitions between paragraphs and ideas. The logical flow of information is easy to follow.",
+    "lexical": "The report uses a range of vocabulary accurately and appropriately. While sophisticated, some lexical choices could be more precise.",
+    "grammar": "The grammar is accurate and error-free, demonstrating a wide range of structures with full flexibility and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "de69e76a-77d2-4527-a983-f73212dac470",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the end to end process of production of electrical energy from geothermal energy.\nFirstly, cold water from the surface of the earth is pumped down to a distance of 4-5 km into the injection well. The hot rocks, otherwise called geothermal zone, then absorbs this water from the well and ejects hot water to the production well, from where it is pumped up to condenser. The condenser is placed on the surface of the earth. Following this, the steam which gets generated in the condenser is pushed into the turbine which in turn, gets powered up. The turbine is connected to the generator, as a result of which the generator is turned on by the turbine. Finally, the powered-up generator creates electricity which is then distributed to the sub-stations.\nOverall, the image gives a comprehensive idea about the working of a geothermal power plant to produce electricity.",
+  "word_count": 151,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately summarizes the main features of the process of producing electricity from geothermal energy. The overall process is well described, but there are a few minor inaccuracies in the details, such as the depth of the injection well and the location of the condenser.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is effective use of linking words to connect the different stages of the process. However, there are a few instances of repetition and some minor issues with pronoun reference.",
+    "lexical": "The report demonstrates a good range of vocabulary, and there is an attempt to use some technical terms related to geothermal energy. However, there are some inaccuracies and imprecise word choices, and a more varied and precise vocabulary could be used to describe the process in more detail.",
+    "grammar": "There is evidence of a fairly wide range of grammatical structures, and the majority of sentences are well-constructed. However, there are some errors in subject-verb agreement, tense usage, and word forms. Punctuation and sentence structure are generally accurate, but there are a few instances of awkward phrasing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

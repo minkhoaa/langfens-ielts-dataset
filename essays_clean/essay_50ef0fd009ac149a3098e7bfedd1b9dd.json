@@ -1,0 +1,21 @@
+{
+  "id": "f6f948ae-3804-4811-ac41-134fde17dde9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5528 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two pie charts compare the proportions of energy production from five major sources—oil, natural gas, coal, hydroelectric power, and nuclear power—in the United States in 1980 and 1990.\nOverall, oil remained the dominant energy source in both years, although its contribution diminished in 1990. In contrast, nuclear power consistently accounted for the smallest share of energy production throughout the period. While the proportions of oil and natural gas contracted slightly, coal and nuclear power gained momentum.\nIn 1980, oil contributed 42% of total energy production, overshadowing all other sources. However, this figure declined considerably to 33% in 1990, though oil still remained the primary source. Likewise, natural gas’s share marginally dipped from 26% to 25%.\nConversely, coal’s contribution surged by five percentage points, rising from 22% to 27%. Similarly, nuclear power’s share doubled, climbing from 5% to 10%, while hydroelectric power exhibited no fluctuation, maintaining a steady 5% in both years.",
+  "word_count": 152,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "42f1db65-35ef-4a04-b080-4ae3ea6bfd54",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12554 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph illustrates the production level of the important types of fuel in the United kingdom between 1081 and 2000.\nOverall, we can see the production level of natural gases has rose dramatically whereas, the production level of coal had fallen significantly and manufacturing level of petroleum remains the same.\nThe diagram reveals that in 1981, the manufacturing level of natural gas in UK was below 40 unit. Following year the level had a significant increase in its production level and after 1991 , the production level fo natural gas rose dramatically reaching about 102 units in 2000.\nWe can also see that in 1981, the production level of pertroleum was below 1000 unit which then had a rapid growth reaching 140 units and continued to increase in a constant trend upto 1986. After that it got declined and again starts to rose upward eraching 140 units and continued to move steadily upto 2000. The manufacturing level of coal in first year was about 80 units which then got a rapid decline between 1981 and 1986. After that the trend got significant increase reaching nearly 60 units and moved in a constant manner. After 1991, the level started to decline reaching avout 35 units in 2000.",
+  "word_count": 207,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a summary of the main features of the graph, but there are some inaccuracies and omissions in the data presented. The comparison between the different types of fuel is attempted but could be more detailed and accurate.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure of introduction, body paragraphs, and conclusion. However, there are some issues with sentence structure and linking ideas together smoothly.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors throughout the report. More attention to grammar accuracy is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a68e56af-4aca-47d5-ab9d-70f8ae932076",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph presents information about the linkage between age and number of crimes in last year, and the pie chart illustrates about the percent of crimes, which is divided into four types.\nWe can see that, crimes were committed by young people more than other ages. In addition, the most common crime was the violent crimes.\nYoung people that the age between 12-28 years old commit more crime, In 12 years old it was recorded about 5o thousands, but it dramatically rised to 70 thousands in the age of 16 years old. Then it touched the peak at 80 thousands in 20 years old. After that, it significant decrease to 20 thousands in 28 years old. Additionally, then after the age 28 years old the crime were decreased slightly and in 60 years old it was lower than 10 thousands.\nAs we can see, The most of crimes that were committed is violent crime, that account almost half of all. Following by property violent and drug crime at 23% and 22%, respectively. Lastly, public order crime was the least type of crime that people had commit last year, it was only 9%",
+  "word_count": 193,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of both the line graph and pie chart, but there are some inaccuracies and omissions in the data presented. The overview is clear but lacks specific details from the graphs.",
+    "coherence": "The report is generally coherent and easy to follow. However, there are some issues with paragraphing and the organization of ideas, leading to minor disruptions in the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report's quality.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tenses, subject-verb agreement, and word choice that affect the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

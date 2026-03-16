@@ -1,0 +1,21 @@
+{
+  "id": "d62c26ea-d6f2-4c15-916b-1f88b68288a7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9006 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph depicts the waste generation trends of three companies, namely A, B, and C, from 2000 to 2015.\nOverall, it is evident from the graph that there were fluctuations in waste production levels over the 15-year period. While companies A and B witnessed a decrease in waste output, company C saw a substantial increase in the amount of waste generated.\nIn 2000, company A produced 12 tonnes of waste, whereas companies B and C generated around 9 tonnes and 6 tonnes, respectively. By 2005, the waste generation of companies B and C rose by approximately 2 tonnes each, while company A’s output decreased by about 3 tonnes. Subsequently, from 2005 to 2015, company A reduced its waste production by roughly 6 tonnes, company B decreased waste by around 6 tonnes, and company C demonstrated a marked increment of about 4 tonnes.\nBy the end of the period in 2015, company C was producing 9 tonnes of waste, representing a notable increase compared to the initial production. Meanwhile, companies A and B had reduced their waste outputs significantly to 6 tonnes and 3 tonnes, respectively.",
+  "word_count": 187,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the waste production trends of companies A, B, and C over the 15-year period. However, there are some minor inaccuracies in the data mentioned.",
+    "coherence": "The report is well-structured and coherent, with clear paragraphing and logical progression of ideas. Transition words could be used more effectively to enhance cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in waste production. Some more varied and precise vocabulary could further enhance the lexical resource.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. Some minor errors in sentence structures and verb tense consistency are present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

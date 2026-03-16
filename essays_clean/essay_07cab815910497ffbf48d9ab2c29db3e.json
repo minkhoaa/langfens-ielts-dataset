@@ -1,0 +1,21 @@
+{
+  "id": "467e00a7-446b-4af0-8f44-da4dcb0f481f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The given bar chart provides information about how many pineapples were exported from three different countries between 2009 and 2019. The pie chart illustrates a breakdown of the cost that customers had to pay for each pineapple in 2019.\nOverall, there was a steady increase in the amount of world pineapples exported by countries A and C, while the figure in countries B fell dramatically over the years. In addition, the most attributed factor to the price of pineapple in 2019 was distribution and retail.\nAs can be seen from the bar chart, there was a notable increase in the number of pineapples that were produced between 2009 and 2019 in country A from 1 million metric tonnes to over 10 MT. Following that, country C witnessed a slight inclined from around 0.2 MT to 0.5 MT of pineapples between 2009 and 2019. In country B, there were around 4 MT of pineapples marketed overseas in 2009, while it dropped considerably to under 2 MT ten years later.\nIn 2019, distribution and retail accounted the majority for the pineapple cost, at the 35% for a pineapple, followed by profit of 18% and taxes at 16%. The proportion for international transport and import licenses were a bit lower with 12% and 10%. The least paid categories were export costs and producer, with the figures at 5% and 4%",
+  "word_count": 227,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts, but there are some inaccuracies in the data. The report also misses some key comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of less precise language.",
+    "grammar": "There are a few grammatical errors in the report, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

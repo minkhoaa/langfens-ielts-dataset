@@ -1,0 +1,21 @@
+{
+  "id": "eba426d0-db83-4fa9-9c8f-79d78f9cdaf3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The chart illustrates the process of producing olive oil. Overall, it is noticeable that there are seven main stages of olive oil production, beginning with picking olives from trees and ending with delivering them to the markets.\nTo begin with, crude olives are picked from the trees by gardeners and they are put into a basket. Following this, these olives are rinsed out by using cold water to keep them fresh and ripe, then they are belted by special equipment and go to the next stage. At this stage, this mixture is smashed by a particular machine to extract liquid. Then, this product is divided into the olive paste and the black olive stones.\nConsequently, olives are put into a bag with holes, then these small square bags are pressed by a machine where they are separated from the water, by using a specific tool. Finally, the production of olives is ended, then the product is delivered to shops where they are sold",
+  "word_count": 163,
+  "band_overall": 6.0,
+  "band_task_response": 5.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the process of producing olive oil, but there are some inaccuracies and omissions in the description of the stages. The report should include all seven stages mentioned in the description, and the information should be presented more accurately.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information. Additionally, some sentences are overly long and complex, affecting the overall coherence.",
+    "lexical": "There is a reasonable range of vocabulary used, but there are inaccuracies and imprecise word choices throughout the report. Additionally, there is a lack of variety in sentence structures and some awkward phrasing.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are several grammatical errors and awkward constructions. Punctuation is also inconsistently used, impacting the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

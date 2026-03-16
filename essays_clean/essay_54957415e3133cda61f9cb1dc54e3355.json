@@ -1,0 +1,21 @@
+{
+  "id": "9ae3a972-3a61-47b0-ae99-ff87e7ac013e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12678 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line chart illustrates the changes in three distinct types of crime: burglary, car theft and robbery, in the central area of Manchester city from 2003 to 2012.\nOverall, it is evident that the number of burglary incidents experienced a massive drop, while car theft’s figures saw a steady rise during that period. Additionally, robbery’s numbers remained consistently lower than the other two types of crime over the years.\nLooking at burglary’s numbers, it is obvious that until 2006, it was the most committed type of crime, with its peak at over 3500 cases in 2004. However, this number saw a huge decline from 2004 to 2008, falling to its lowest at over 1000 cases in 2008 and stabilized at nearly 1500 cases over the next 4 years.\nIn contrast, the number of car theft cases was fluctuating between 2000 and 2500 in the first 6 years, overtaking burglaries between 2006 and 2007 because of the previously mentioned drop. In 2008, this figure went through a substantial rise, reaching its apex at just under 3000 in 2012. Additionally, robbery’s cases stayed lower and more stable than the other two, with an average of over 500 cases and a small rise in 2005.",
+  "word_count": 203,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features are selected and comparisons are made effectively. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is sophisticated and natural.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is precise and effective in conveying the information. Minor improvements in word choice could enhance the sophistication of the report.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, a few errors are present. Improving grammatical accuracy would elevate the overall quality of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "297d2c73-3adc-492d-9719-5ff93709cb91",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8743 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph presents information regarding participant numbers for different activities at a social center in Melbourne, Australia between 2000 and 2020.\nOverall, it is clear that participation in film clubs ranked first over the two decades. Interestingly, before 2015, musical performances were the least popular activity, whereas after that, amateur dramatics became the least participated activity.\nThe participation in film club and martial arts had experienced similar changing patterns, and both figures remained unchanged over the period from 2000 to 2020, at nearly slightly below 65 and at around above 35 respectively.\nBy contrast, the numbers in the other three activities had dramatic fluctuations over these years. As regards amateur dramatics and table tennis, the numbers for these two showed the same trends between 2000 and 2005, during which their numbers rose gradually from 25 to 29 and from 15 to 20 respectively. After that, the former dropped dramatically, ending at 5. The latter, however, had an opposite trend, followed by a sharp increase, rocketing to over 50 in 2020. Musical performances had been unknown/neglected until 2005 and then climbed up continuously, ending with 15.",
+  "word_count": 187,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. For example, the report states that the numbers for amateur dramatics and table tennis showed the same trends between 2000 and 2005, but this is not entirely accurate. The report also does not mention the specific numbers for musical performances in 2020.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where the language could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly and appropriately throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

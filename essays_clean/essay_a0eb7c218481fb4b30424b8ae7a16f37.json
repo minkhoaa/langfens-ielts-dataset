@@ -1,0 +1,21 @@
+{
+  "id": "af3d2a71-7288-48cc-ae32-b1472b3aaca5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2992 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given tabular chart illustrate the amount of person from five (British, Germany, Italian, Polish, Spanish) European countries living in another nations in 2011. The data has been measured in numeric form.\nIn an overview, it can be seen that the Polish humans least in term of moving to other country whereas the Germany was highest.\nAt the beginning of the first chart, it can be noticed that the Poland was the least popular country among the five, with three out of four countries having less than 1,000 people. In contrast, British people preferred Spain as their main destination, with a total of 391,000 people.\nDescribing the rest of the data, it can be manifested that the largest number of emigrants belonged to Poland, with 1,168,000 people migrating to another four European countries. In contrast, only 202,170 Spanish people left their country and moved.The total number of people who relocated to another European country was 3,298,000.",
+  "word_count": 156,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some minor inaccuracies and omissions. For example, the report states that 'Polish humans least in term of moving to other country' which is not entirely accurate. Additionally, some data is not mentioned, such as the number of Italians living in other countries.",
+    "coherence": "The report is mostly coherent, but there are some issues with cohesion. The transitions between paragraphs are not always smooth, and some sentences are not well-connected. Additionally, some sentences are wordy and unclear.",
+    "lexical": "The report uses a range of vocabulary, but there are some errors in word choice and usage. For example, 'manifested' is not the most suitable word in the context. Additionally, some phrases are not idiomatic, such as 'the amount of person'.",
+    "grammar": "The report demonstrates a range of grammatical structures, but there are some errors in grammar and punctuation. For example, 'the given tabular chart illustrate' should be 'illustrates', and 'it can be seen that the Polish humans least in term of moving to other country' is not grammatically correct."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

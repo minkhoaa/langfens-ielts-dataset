@@ -1,0 +1,21 @@
+{
+  "id": "4940356c-13a2-48a5-adeb-6153f196d9dd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram depicts the manufacturing process of quick noodles.\nOverall, it is evident that ramen takes eight steps to become eligible for distribution stage afterwards. We can divide these eight steps into three parts: storage phase, production phase, and packaging phase.\nFirst of all, storage phase takes place in storage silos, where flour is transported and stored into. After that, the production stages start, begining with the mixing step, where water and oil are added to the flour and mixed together. Afterwards, the resulted dough is shaped into sheets in the third step; then sliced into strips in the fourth step. Then the fifth stage is done when the noodles strips are turned into discs. They are then submerged into oil to be semi-cooked, before the dehydration step in stage six.\nPackaging phase starts after sixth step, when cups are ready to pack noodles discs. Afterwards, spices and vegetables were added into the cup in the seventh step. Eventually, the eighth and final step is done when the microwaveable noodle cups are sealed and labelled, becoming ready for distribution.",
+  "word_count": 180,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more concise and avoid unnecessary details.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, affecting the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report demonstrates a good range of grammatical structures, but there are some errors that affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

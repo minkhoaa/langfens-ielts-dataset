@@ -1,0 +1,21 @@
+{
+  "id": "b9fd8057-98c3-4a0a-bb4d-55dc9762fd9b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram shows the making process of sugar from sugar cane.\nOverall, it can be said that producing sugar from sugarcane needs some major 7 steps from growing to drying and cooling.\nTo begin with three major steps, first of all, sugar canes need one year to one and half year to grow. Then there are two ways to harvest those sugar cans like either by hand cutting tool or harvesting maching. Before purifing sugar one last major step is need to be done is crushing machine which takes sugar cans as input and produce juice of those cans as an output.\nAfterwards, four purifing steps need to be done to take out sugar from juice. Purifing juice is a process where limestone filter uses for. After that juice becomes syrup by heating into evaporator. Then separating sugar crystals from syrup need to be done by centrifuging. And finally sugar come out from sugar crystals by drying and cooling in a drum.",
+  "word_count": 163,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the process, but there are some inaccuracies and omissions in the details. The report should focus on summarizing the information presented in the diagram and making relevant comparisons, rather than providing additional information not present in the diagram.",
+    "coherence": "The report is generally coherent and the progression of ideas is understandable. However, there are some issues with cohesion and coherence due to the lack of logical sequencing and some unclear pronoun references. Additionally, the paragraphing could be improved for better organization of information.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and imprecise word choices throughout. There is also a lack of variety in vocabulary, and some terms are repeated. More precise and varied vocabulary related to the manufacturing process and sugar production could enhance the lexical resource.",
+    "grammar": "The report attempts a variety of sentence structures, but there are numerous grammatical errors, including subject-verb agreement, article usage, and preposition errors. Punctuation is also inconsistent. More accurate and varied use of grammar and punctuation is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

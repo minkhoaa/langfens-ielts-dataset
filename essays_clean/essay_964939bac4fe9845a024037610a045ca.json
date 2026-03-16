@@ -1,0 +1,21 @@
+{
+  "id": "020306c5-cfe8-4c2a-91fc-651f16d95d05",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11122 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the percentage of reprocessing rate of 4 chosen materials in a 28-year-period.\nOverall, there was an uptrend for glass, aluminum and plastic recycling rate, while paper & cardboard rate fluctuated strongly during the given period. One noteworthy point wass that glass and paper experienced a dramatic drop-down in 1990.\nFirstly, Aluminium cans’ recycle rate was recorded to rocket during 1986 and 2020, rising from approximately 4% to around 44% in 15 years. On the other hand, plastics recycling was not well adopted, facing a slow raise from 3% to 9%.\nDespite experiencing an overall growth, glass and paper recycling rate dropped significantly in 1900. After that event, glass recycling rate was recorded to increase consistently, marking 60% at the end of the period. Meanwhile, paper reprocessing percentage experienced a fluctuating path. Its recycle rate faced a slight growth only in 1986 and 1994, then steadily decreased in over 15 years, from 1994 to 2010.\nIn summary, although all four materials were recycled in 2010 more than in 1982, each of them experienced a different trend.",
+  "word_count": 179,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main trends in the recycling rates of the four materials over the given period. However, there are some inaccuracies and omissions in the data, and the comparisons between the materials could be more detailed.",
+    "coherence": "The report is generally coherent and the progression of ideas is mostly clear. However, there are some issues with paragraphing and the use of cohesive devices, leading to some difficulty in following the report.",
+    "lexical": "There is a good range of vocabulary used, and some attempt at less common vocabulary. However, there are inaccuracies in word choice and some repetition.",
+    "grammar": "There is an attempt to use a range of structures, but there are noticeable errors in sentence structure, verb tenses, and prepositions. Punctuation and grammar need improvement for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

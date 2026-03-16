@@ -1,0 +1,21 @@
+{
+  "id": "318017cd-fb5c-460a-8dec-b18903ae15f4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11073 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the obesity rate among males and females in Australia over a thirty-year period (1980-2010).\nOverall, the proportion of both overweight men and women in Australia increased noticeably over the given period, with the exception of the year 2010. Notably, the percentage of Australian men who were overweight was significantly higher than that of women in each year.\nIn 1980, almost a half of the male population in Australia was obese, while this figure for females was 30%. Over the following two decades, the percentage of overweight males and females increased by 20%: the former rose slightly before increasing dramatically to 70%, there was a moderate growth in the latter, at 50%.\nBy 2010, the proportions of obese both men and women did not continued their upward trend. The figure for men saw a slight decrease to just below 70%, however, the figure for opposite gender remained unchanged at 50%.",
+  "word_count": 153,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the data. Minor inaccuracies in data interpretation do not significantly detract from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The flow of information is logical, with clear paragraphing. Minor improvements in cohesion could enhance the overall clarity.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some lexical choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, the presence of a few grammatical errors prevents a higher score in this criterion."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

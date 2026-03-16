@@ -1,0 +1,21 @@
+{
+  "id": "af960e9c-fd87-4dbd-92a9-75e4e2ff6867",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12016 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of high school students passing their competency exams according to subjects and gender between 2010 and 2011.\nOverall, there were significant differences in subject competencies of male and female students. Among girls, Computer Science was the highest score, with 56.3% rate, while boys achieved 42.1% in the same subject. The figures for Mathematics and Foreign Languages for both genders were similar, ranging between 46.8% and 49.2%. The pass rates for Physics were slightly higher among girls, at 36.7% compared to 34.6% of boys. Likewise, girls scored slightly better in History, at 25.6%, than boys, at 22.9%.\nIn Chemistry lesson, girls had a significantly higher competency, accounting for 30.2% rate compared to boys, at 14.1%. In contrast, boys performed better than girls in Geography, with pass rates of 30.4% and 20.1%, respectively.\nIt can be understood that female students demonstrated significant competencies across most subjects, particularly Computer Science. However, male students exhibited a high competency only in Geography lesson.",
+  "word_count": 164,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the data presented in the bar chart. It effectively highlights the key trends and comparisons between genders in different subjects.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly from one point to the next.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and varied terms to describe the data. The language is clear and precise.",
+    "grammar": "The report contains a few minor grammatical errors, but these do not significantly hinder the overall clarity and understanding of the message."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

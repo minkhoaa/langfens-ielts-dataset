@@ -1,0 +1,21 @@
+{
+  "id": "3e212249-b9ea-4332-af49-3e389c959bff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13190 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides the data on the number of visitors to the British Museum, the Science Museum and the Natural History Museum from June to September 2013.\nOverall, the British Museum was the most visited in all four months. What is more, August was the month with the least number of visitors.\nThe number of attendants of the British Museum started at the point of 600 thousands in June. Then it slightly increased reaching its peak in July with approximately 750 thousands visitors. Consequently, it dropped to 500 thousands in August.\nThe Science Museum and the Natural History Museum started at the point of 650 and 400 thousands, respectively. After a little down in July, the number of visitors to both museums was barely the same with 480 thousands. However, attendance of The Science Museum started to rise reaching almost 500 thousands in September, meanwhile the number of visitors to the Natural History Museum continued to fall to the lowest point of 300 thousand in August.",
+  "word_count": 167,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by providing an overview of the data and describing the trends for each museum. However, there are some inaccuracies in the specific numbers mentioned, and the report could benefit from a more detailed analysis of the data presented in the graph.",
+    "coherence": "The report is generally coherent and easy to follow. However, there are some issues with cohesion, as the transitions between the different museums and months could be smoother. Additionally, the paragraphing could be more effectively managed to enhance the overall structure of the report.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and repetitions. There is an attempt at using a variety of vocabulary, but it lacks precision and sophistication in places.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are some errors in sentence construction, verb tense consistency, and word choice. Punctuation and grammar are generally used correctly, but there is room for improvement in the accuracy and appropriateness of language usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

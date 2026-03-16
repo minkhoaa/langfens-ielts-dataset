@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+
+# Raw / too-large source data (re-downloadable)
+hf_datasets/
+full/
+essays/
+essays_no_source/
+essays_needs_review/
+raw_scraped/
+
+# Intermediate outputs
+outputs/
+logs/
+tests_junk/
+failed_validation/
+validated/
+tests_needs_recrawl/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Editor
+.DS_Store

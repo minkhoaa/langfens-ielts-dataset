@@ -1,0 +1,21 @@
+{
+  "id": "cad1fa4d-096b-4c02-8c17-2a5461d33f55",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4495 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the percentage contributions made by Agriculture, Industry, and Service sectors to India’s GDP between 1960-2000.\nOverall, the significance of the Agriculture sector in contributing to the GDP experienced a significant decrease, while the Service sector demonstrated a steady improvement.\nAdditionally, the Industrial sector exhibited a gradual increase until 1980, after which it became stagnant.\nExamining the data, in 1960, Agriculture held a prominent position in India’s GDP, nevertheless, its contribution steadily declined, reaching its lowest point at approximately 12% in 2000. In contrast, the Service sector, which initially played a less substantial role with a contribution of approximately 17% in 1960, witnessed a gradual increase. Between 1970 and 1990, its share in GDP expanded from 25% to 45%, reaching its peak at almost 63% in 2000, ultimately becoming the predominant component of India’s economy.\nWith regard to the Industrial sector, the pattern is quite different from other two sectors, its contribution slightly increased between 1860-1980 from nearly 16% to 25% and attained a period of stability from 1980-2000.",
+  "word_count": 172,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately describes the trends in each sector. There are some minor inaccuracies in the data, but these do not significantly detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the ideas flow smoothly from one to the next.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

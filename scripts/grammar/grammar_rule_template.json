@@ -1,0 +1,23 @@
+{
+  "id": "REPLACE_WITH_UUID4",
+  "category": "TENSE",
+  "error_type": "REPLACE: e.g. 'Present Perfect vs Simple Past confusion'",
+  "title": "REPLACE: e.g. 'When to Use Present Perfect'",
+  "explanation": "REPLACE: 2-5 paragraph explanation. Markdown supported. 100-500 words.\n\n**Key rule:** ...\n\n**Exception:** ...",
+  "examples": [
+    {
+      "incorrect": "REPLACE: incorrect sentence",
+      "correct": "REPLACE: corrected sentence",
+      "note": "REPLACE: why it's wrong and why the fix is correct (1-2 sentences)"
+    },
+    {
+      "incorrect": "REPLACE: second incorrect sentence",
+      "correct": "REPLACE: corrected",
+      "note": "REPLACE"
+    }
+  ],
+  "ielts_band_impact": "HIGH",
+  "level": "B2",
+  "source": "https://owl.purdue.edu/owl/general_writing/grammar/",
+  "tags": ["tag1", "tag2"]
+}

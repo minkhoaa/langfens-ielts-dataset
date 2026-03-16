@@ -1,0 +1,21 @@
+{
+  "id": "fdeacdc3-3800-4b00-858a-ad62ad997694",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #435 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the manufacturing level of 3 primary kinds of fuel in the UK from 1981 to 2000.\nOverall, while the production of petroleum and natural gas witnessed an upward shift, that of coal took the opposite direction. Among the three, petroleum had the highest production throughout the entire period.\nIn 1981, petroleum emerged as the dominant category, with around 90 energy units produced. This was followed by coal, at 80 energy units, double the figure for natural gas.\nThereafter, the level of petroleum production fluctuated with an upward trend, ending the period with 140 million units and still ranking first. Meanwhile, natural gas production saw a slight increase in the initial decade before surging to 100 energy units, overtaking coal as the second most prevalent fuel. Conversely, the trend for coal was generally downward, as its figure hit a low of approximately 35 energy units in 2000.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the main features of the fuel production in the UK between 1981 and 2000, addressing the upward shift in petroleum and natural gas production and the opposite trend for coal. However, the report could have included specific data from the graph, such as the actual energy units for each fuel at different time points, to fully meet the task requirements.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The use of cohesive devices, such as 'while', 'this was followed by', 'thereafter', and 'conversely', enhances the overall coherence. Additionally, the paragraphing is skillfully managed, contributing to the overall coherence and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including terms like 'witnessed', 'emerged', 'fluctuated', 'surging', and 'prevalent', which adds sophistication to the language used. However, there is room for improvement in the use of more precise and specific vocabulary related to fuel production and trends.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. However, there are a few instances where more complex sentence structures could have been employed to further enhance grammatical range."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

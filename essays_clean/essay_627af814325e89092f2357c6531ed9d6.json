@@ -1,0 +1,21 @@
+{
+  "id": "b8db7487-023c-4352-b370-dab011126399",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4775 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart demonstrates the alternations in the proportions of car ownership in a specific country in Europe during a 40-year period.\nOverall, it is apparent that the number of people owning no car has declined during the period, while people with one or two cars has witnessed opposite trends during the same time frame.\nIn 1971, nearly a half of inhabitants in this country possessed no car, which came out top. While the proportion of households owing one automobile stood the second with approximately 36%, that of having two was the lowest, at just under 20%. No much changed in the pattern seen in the next 10 years, however, households with no car decreased substantially to just over 40%. Similarly, the trends for holding one car experienced the same trend, declined slightly to just around a third. On the contrary, there was a dramatic rise in the percentage of car owners, reaching roughly a third of the population.\nIn 1991, one-car owners went up exponentially to peak at around 50%. The number of having no car went down to 30%. Likewise, only a fifth of people got two cars, which was the lowest rate among the three. The next decade witnessed a recovery of one-automobile ownership when it regained its figure of the previous decade, and that was also the figure of getting no car. Although the quantity of one-car possessor dipped slightly to 43%, its data was the highest.",
+  "word_count": 241,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the changes in car ownership percentages over the specified years. However, there are a few inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and a few instances where the flow of ideas could be improved.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the language is generally precise. Some minor errors and awkward phrasings are present, affecting the overall lexical resource.",
+    "grammar": "A variety of grammatical structures are used, showcasing some complexity. However, there are instances of grammatical errors and awkward sentence constructions that impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

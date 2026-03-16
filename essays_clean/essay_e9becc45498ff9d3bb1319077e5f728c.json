@@ -1,0 +1,21 @@
+{
+  "id": "3e6a5990-3a1b-462e-abfd-c7e9d024660b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6777 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares different households in terms of the number of cars that they owned in the Great Britain between 1971 and 2007.\nOverall, there were significant changes in the car ownership over the period of 36 years. In particular, the percentages of households without a car decreased while the reverse was true in the proportion of two-car British families.\nIn 1971, almost half the number of households did not use cars regularly.Around 45% of households had one car, but only about 7% had two cars.Meanwhile, the figure for families with more than two cars was just under3%.\nFrom the late 1970s to 2007, one-car households accounted for the largest portion of the total car ownership in Britain. Although there was a minor change in the figure for this category, it always remained above 40%. While the percentage of no-car families dropped significantly to 25%, the proportion of two-car families rose to around 26%. A gradual increase was seen in the rate of households using more than two cars, with approximately 5% in 2007.",
+  "word_count": 175,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing different households in terms of car ownership in Great Britain from 1971 to 2007. The key trends are identified and discussed.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some minor lapses in coherence, such as the transition between paragraphs. Additionally, some sentences could be more logically connected for smoother flow.",
+    "lexical": "There is a good range of vocabulary used to describe the data, such as 'proportion,' 'gradual increase,' and 'significant changes.' However, there are instances where more precise vocabulary could have been used. The language is generally accurate and appropriate.",
+    "grammar": "A variety of grammatical structures are used, including complex sentences. There are some errors in article usage ('the' before 'two-car British families') and prepositions ('in terms of the number of cars'). Overall, grammar is mostly accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

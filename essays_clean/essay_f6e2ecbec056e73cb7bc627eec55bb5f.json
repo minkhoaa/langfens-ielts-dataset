@@ -1,0 +1,21 @@
+{
+  "id": "404a9f2b-9d76-4afd-bb8e-95815312c591",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8691 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the yearly change in gross domestic products of three countries from the year 2007 to 2010.\nOverall, the data shows that the percentage of growth in Tunisia was declining while that of Japan was increasing gradually. Unlike those two countries, the rate of growth in Ecuador was inconsistant due to its big fluctuation.\nIn 2007, Tunisia experienced a 6% annual growth, but as the years went by this rate started to decrease, dropping to as low as 3% in 2010. In contrast, the rate of change in Japan was only 2%initially; however it increased steadily over the commming years and reached around 6.5% in 2010, showing similar pater throughout the time line.\nOn the other hand, Ecuador’s growth is irregular, starting at a little over 3% in 2007, and then rising to its peak of almost 5% in 2009 before dropping to almost 1% in 2009. After that, the percentage rose to over 2% in 2010.",
+  "word_count": 160,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "There are a few grammatical errors in the report, but they do not significantly hinder understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

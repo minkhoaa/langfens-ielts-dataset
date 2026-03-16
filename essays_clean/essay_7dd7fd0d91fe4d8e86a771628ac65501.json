@@ -1,0 +1,21 @@
+{
+  "id": "7b1707d1-c1a6-4fc4-8e7d-4ba54f267a88",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13725 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the production levels on three different fuels in the UK ranging from year 1981 to 2000. There are petroleum, natural gas, and coal.\nAt first glance, petroleum goes up and down throughout the year. While production of natural gas is moving upwards every year. On the other hand, the manufacture of coal decreased annually.\nAt the start of the period petrolium was produced the most of all at around 90 tonnes, then increased significantly to 140 tonnes in 1984 remained stable for the next 5 years until it dropped in 1990. Coal started stable at the beginning until 1884 where it drops drastically to 40 tonnes. There was an increased in the following year but then it started to move downward again until the year 2000 only manufactured around 30 tonnes. Whereas natural gas started low at 40 tonnes units but continue to rise every year until it peaked in 2000 at 80 tonnes.\nIn conclusion, petroleum was produced the most in UK followed by coal but in the middle year natural gas surpassed the production of coal",
+  "word_count": 182,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in fuel production, but it misses some key details and makes a few inaccuracies. The report could be improved by providing more specific data points and by focusing on the most significant changes in production levels.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be smoother. Some sentences are grammatically incorrect, which makes it difficult to follow the report's logic.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or inappropriately. The report could be improved by using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

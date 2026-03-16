@@ -1,0 +1,21 @@
+{
+  "id": "f032e67e-5fa3-4cdd-b207-cd68316932fa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9543 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart illustrates the distribution of five distinct type of post-secondary educational courses among genders in Australia in the year 1999.\nOverall, males acquired a greater number of qualifications compared to their female counterparts. Notably, males predominated in skilled vocational and higher educational degrees, whereas females led in undergraduate diplomas and bachelor’s degrees.\nFar more males studied skilled vocational diplomas, accounting for 90%, while only one in ten students was female, which is 10%. Conversely, females dominated in undergraduate diplomas, with 70% achieving this level, which was double the number of males. In terms of bachelor’s degrees, females slightly outnumbered males, with 50% of females holding this qualification versus 45% of males.\nHowever, males were notably more likely to obtain post graduate degrees. 70% of postgraduate diploma holders were males, more than twice as many as females. Moreover, 60% of master’s degree holders were males, while only 40% were females.",
+  "word_count": 152,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the chart, making relevant comparisons between males and females. However, some minor inaccuracies are present, such as the statement 'males acquired a greater number of qualifications compared to their female counterparts', which is not entirely supported by the data.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs. However, some sentences could be more cohesive, and the use of transitional phrases could be more varied.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated word choices. However, there are some minor errors in word choice and collocation, and the language could be more nuanced and subtle.",
+    "grammar": "The report exhibits a good range of sentence structures and grammatical forms, with only minor errors in punctuation and grammar. However, some sentences could be more concise and effective in conveying the intended meaning."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

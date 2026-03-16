@@ -1,0 +1,21 @@
+{
+  "id": "b762db78-e0ea-45de-99e1-11a28b32b885",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9936 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Demonstrated in the given bar graph is the ratio of homeowners and renters in Britain aged 25 to 34 who were housed over a period of 10 years from 2004 to 2014.\nOverall, the proportion of homeowners has decreased significantly whereas there was a dramatic upward trend among renters. However, at almost all times, the share of homeowners was still higher, but in the final 2 years, renting a house was more popular.\nAs is observed, in 2004, individuals who owned a house made up a significantly higher percentage, around 58%, while just 20% of people rented a house. In the next 2 years, there was a slight decrease in owned houses, about 56% whilst the percentage of renters started to increase. In 2007, homeowners increased marginally, but decreased sharply in the following years, falling to 43% in 2011. By the same period, renters rapidly increased up to 41% in 2011. In 2012, this percentage remains the same as 1 year ago.\nAfter 2012, it has changed when the number of people renting a house is higher than the number of people renting a house. In 2013, there are 45% of people rented houses while just 40% individuals owned a house. This ratio of renters still increased up to around 50% whereas homeowners fell to 37%.",
+  "word_count": 216,
+  "band_overall": 6.5,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview and detailed description of the chart. However, there are some minor inaccuracies in the data, such as the percentage of renters in 2004 being 43% instead of 42%.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences and paragraphs. However, some transitions between sentences could be smoother, and paragraphing could be more skillfully managed.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise, such as 'demonstrated' instead of 'shows', and 'rapidly increased' instead of 'increased sharply'. Additionally, some phrases, such as 'at almost all times', are not idiomatic.",
+    "grammar": "The report uses a range of sentence structures, and grammar is generally accurate. However, there are some minor errors, such as 'In the next 2 years, there was a slight decrease in owned houses, about 56% whilst the percentage of renters started to increase.' which is a run-on sentence."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

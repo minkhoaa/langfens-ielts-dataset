@@ -1,0 +1,21 @@
+{
+  "id": "cf5fb1fc-b056-40ae-b4f7-c3408a720755",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture illustrates how plastic bottles are recycled.\nIn general, there are nine stages in the process, commencing with the disposal and collection of waste plastic bottles and ending when the end products are made. The process is then repeated.\nAt the beginning of the recycling process, people get rid of used plastic bottles in rubbish bins. The bottles are then collected by trucks and brought to a recycling centre where they are sorted and unqualified bottles are removed. After that, the selected bottles are compressed into blocks before being crushed into pieces and washed in with water in the fifth stage.\nThe sixth stage of the recycling process involves transforming plastic pieces into pellets through a machine. These pellets are then heated so that raw materials can be formed. The materials are then stored and used for making several products, such as plastic containers, bags and clothes. The process is repeated when bottles are used and thrown away.",
+  "word_count": 159,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the recycling process, covering the main stages from collection to the production of end products. However, there is a minor inaccuracy regarding the number of stages, as the report mentions nine stages instead of the eight stages shown in the diagram. Additionally, the repetition of the process is not a relevant comparison as requested by the task.",
+    "coherence": "The report is generally well-organized with a clear introduction and a logical progression of ideas. There is effective use of cohesive devices to link the stages of the process. However, there are some minor issues with coherence, such as the inaccurate mention of nine stages and the irrelevant repetition of the process at the end.",
+    "lexical": "The vocabulary used is generally precise and accurate, with a good range of words related to the recycling process. However, there is room for improvement in using more varied and sophisticated vocabulary to describe the stages and the recycling products.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, and the majority of sentences are accurate. However, there are some errors in sentence structure and word choice, which slightly affect the overall coherence and accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

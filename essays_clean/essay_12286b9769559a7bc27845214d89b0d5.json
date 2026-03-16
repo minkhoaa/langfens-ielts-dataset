@@ -1,0 +1,21 @@
+{
+  "id": "68c3f444-1fff-4e0e-852d-e408a9b916ed",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4883 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives informations about the consumption of pizza, hamburgers, fish and chips by Australian teenager between 1975 and 2000.\nOverall, there were dramatic increases in the amount of pizza and hamburgers, while that of fish and chips decreased significantly. Despite having the highest consumption of fish and chips, it became was the lowest consumption at the end of the period.\nFirst, the data of pizza was around 5, at which point it was the lowest in 1975. Afterwards, there was a significant rise to over 80 in 1995, after it remained stable at around 85 from 1995 to 2000. Furthermore, hamburgers accounted for approximately 10 in 1975, after which it had a considerable growth at over 80 in 1985, and continued to increase slightly at above 100 in 2000.\nMoreover, there was 100 in fish and chips in 1975, followed by it dropped at about 85 and after that rose minimally at under 100 in 1995. Following that it had a considerable decline at below 40 in 2000.",
+  "word_count": 170,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the changes in fast food consumption by Australian teenagers from 1975 to 2000. However, there are some inaccuracies and omissions in the data presented, such as incorrect values and missing details for certain years.",
+    "coherence": "The report is mostly coherent and organized, with a clear introduction, body, and conclusion. However, there are some issues with cohesion, as the transitions between ideas could be smoother. Additionally, there are some repetitive phrases that could be avoided.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and repetitions present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "There is an attempt to use a variety of grammatical structures, but there are errors in sentence structure and verb tense consistency. More attention to grammatical accuracy is needed to improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

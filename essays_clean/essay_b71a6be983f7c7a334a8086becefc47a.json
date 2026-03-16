@@ -1,0 +1,21 @@
+{
+  "id": "b59fda30-b940-4dc7-94dd-07cf1cc648ac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10886 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart shows how the share of income held by the richest 1% in seven developed countries changed over 40 years from 1975 to 2015.\nOveral, the US had the highest share in 2015, while France had the least.\nTo begin with, in 1975, Japan had the lowest share about 7.5%, followed by Italy. The United States, Canada, and France were in the middle approximately 8%. Over the next 15 years, most nations’ shares stayed around the same, except for the United States which quickly increased to 12.8%.\nIn the last 25 years, most countries’ shares went up. The United States had the highest share in 1995 and kept increasing it to 18% in 2015. The UK’s share changed moderately, reached a peak of 15% in 2010 before ended at the same level as Canada and Germany in 2015 around 13%. Canada and Germany had similar shares to the United Kingdom in 2015, while the other three nations remained lower.",
+  "word_count": 161,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by providing an overview of the changes in income share for the top 1 percent in seven developed countries over a 40-year period. However, there are some inaccuracies and omissions in the specific details of the data, such as the percentages and the order of countries.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some issues with accuracy and precision in the details provided, and the paragraphing could be improved for better organization.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and imprecise word choices. Additionally, the report lacks the precise and sophisticated control of lexical features expected at this level.",
+    "grammar": "The report demonstrates a fairly wide range of grammatical structures, and the majority of the language used is accurate. However, there are some errors in sentence structure and tense consistency that affect the overall clarity and precision of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

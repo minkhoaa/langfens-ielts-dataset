@@ -1,0 +1,21 @@
+{
+  "id": "5d8f35ed-118e-45d5-84fd-bae9c4be3235",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram depicts how the chocolate is manufactured.\nOverall, the production of the chocolate comprises various stages, including harvesting, processing, and manufacturing subsequently.\nThe process commences with harvesting cacao trees that are usually grown in parts of South America, Africa, and Indonesia. After being harvested, the white cocoa beans are extracted from the pods. This is followed by the fermentation process of beans, after which they are spread under the sun to dry out. As they are dried and fermented, they are put in large bags to be transported by either lorry or train to the chocolate factory.\nAt this stage, the production of the chocolate begins. Once beans are in the factory, they are roasted in the special apparate that heats up to striking 350 Celsius. After the beans are roasted enough, the outer shell has been removed before crushing the beans. Finally, the liquid chocolate is produced when the inner part of the beans is pressed.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the process of chocolate production as shown in the illustrations. Minor details such as the mention of specific regions where cacao trees are grown could enhance the response further.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some improvements could be made in transitioning between stages for even smoother coherence.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the chocolate production process. Some more varied and sophisticated vocabulary could be incorporated to elevate the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used with overall accuracy. Some minor errors in article and preposition usage are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

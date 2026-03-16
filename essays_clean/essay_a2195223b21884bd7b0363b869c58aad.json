@@ -1,0 +1,21 @@
+{
+  "id": "0071054c-0aff-44f0-a4e5-4735eb8028de",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "This diagram indicates the process of production of tomato ketchup from tomato.\nOverall, there are 15 steps, which commences with picking tomatoes and putting them in a basket and culminates with the usage of them next to hamburger and fries.\nFirst of all, the tomatoes are cultivated, then they are picked up and put in a basket. Afterwards, they sort out the tomatoes by separating them into 2 categories, namely, good and bad. Then, the good tomatoes get loaded into the truck and they get sent to the factory where the seeds, the sepal and the skin is removed. Following this, the container gets filled with the peeled tomatoes which are ready to get crushed. While crushing them, certain substances, such as sugar, vinegar, and salt, are added into the squashed tomatoes. Subsequently, this mixture of tomatoes, salt, sugar, and vinegar is boiled, then it is left for 2 hours before the packaging process. After the mixture is put into the ketchup bottles, it gets labelled. Later on, they get checked in order to get assured of the quality of the products. Nextly, they are put in boxes and get sent to the supermarkets. In the end, the final product is being enjoyed by people next to burger with a side of fries.",
+  "word_count": 213,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the tomato ketchup production process. All stages are covered, and the information is presented in a logical order. Minor inaccuracies are present but do not detract significantly from the overall understanding.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some minor issues with sentence structure and flow affect the overall coherence. The use of cohesive devices is adequate but could be improved for greater fluency.",
+    "lexical": "The report demonstrates a good range of vocabulary, with accurate and appropriate word choices. There is evidence of sophisticated language use, although some minor lexical inaccuracies are present.",
+    "grammar": "While the report attempts to use a range of grammatical structures, there are several grammatical errors that affect the overall clarity and accuracy. These errors impact the flow and understanding of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

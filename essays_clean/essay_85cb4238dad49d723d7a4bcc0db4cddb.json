@@ -1,0 +1,21 @@
+{
+  "id": "22240f16-41c5-4705-87cc-9b8be2add191",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7563 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart illustrates the variations in the modes of transportation utilized for commuting to and from work in a specific European city during the years 1960, 1980, and 2000.\nOverall, the graph indicates a significant shift in the preferred modes of transportation for work commutes over the three decades.\nIn 1960, the predominant mode of transport was by foot, chosen by nearly 35% of individuals, whereas the usage of cars stood at a mere 5%. Subsequently, the popularity of walking decreased steadily over time, plummeting to just 9% in 2000. Conversely, the least favored means of transportation, cars, experienced a remarkable surge in usage over the same period.\nSpecifically, the percentage of people opting to cycle also witnessed a continuous decline, reaching 8% by 2000 from 35% in 1960. Notably, the rise in the usage of cars was striking, catapulting to approximately 40% by 2000 from its initial meager 5% in 1960. In contrast, the proportion of individuals commuting by bus remained relatively stable across the years.",
+  "word_count": 169,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the bar chart.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends in transportation modes.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures, contributing to its clarity and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2d620a69-3afd-4366-8944-8fd0a9280ea2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages involved in publishing a book.",
+  "essay_text": "The diagram highlights the process by which a book is published. There are nine stages in the diagram, from writing the book to distributing it to bookshops. Overall, the process takes approximately 18-24 months.\nThe first step is that the text is written and then sent to publishing houses for approval. Once the text is approved for publication, it is sent to be studied by editors, so they can correct grammatical, lexical, or spelling mistakes. After the editing stage, a contract with the publishing house is made. Meanwhile, the design of the layout is produced, and then the final decision on the layout is approved.\nHaving the details been discussed, the book is then printed into millions of copies. At this point, the pages are bound rather in a soft or firm cover. The final step is that the books are distributed to bookshops and are ready to be sold.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the diagram, and the writer makes some relevant comparisons. However, there is a minor inaccuracy in the number of stages mentioned (nine instead of eight).",
+    "coherence": "The report is well-organized and easy to follow, with each stage of the process clearly explained. However, some cohesion devices could be used more effectively to link the sentences and paragraphs.",
+    "lexical": "The writer uses a range of vocabulary, but some words and phrases are repeated (e.g., 'publishing house' and 'publishing houses'). There is room for more precise and sophisticated vocabulary.",
+    "grammar": "The writer demonstrates a good range of sentence structures, and grammar and punctuation are mostly accurate. However, there are a few minor errors in verb tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "853cbe29-d054-4295-8f8e-df3df2b1625b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9835 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportions of Gross Domestic Product (GDP) in three different categories in India over a 40-year period, namely from 1960 to 2000, with reporting data in percentage.\nOverall, the figure for services experienced an upward trend, while that in agriculture was recorded to witness a marked decline. Meanwhile, the rates for the total monetary value of all the finished goods in the industry sector went through a period of stability over the last 3 decades.\nIn detail, in the beginning, statistics for the total market cost in agriculture have decreased marginally from 1960 to 1980, with the statistics going down by nearly 17%. Furthermore, figures for both services and industry registered an increase of nearly 10% (reaching 28 and a quarter respectively).\nIn addition, rates for services were followed by a considerable increase, hitting the peak of approximately 62% in 2000, whereas that for services was projected to decline nearly 31% at the end. Finally, the statistics for GDP in industry in India kept stable over the recent 20 years between the years of 1980 and 2000.",
+  "word_count": 181,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the sector contributions to India's GDP from 1960 to 2000, but there are some inaccuracies and omissions in the details. The trends of Agriculture, Industry, and Services sectors are not consistently described, and some data points are misrepresented.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas could be improved for better clarity and flow. Additionally, there are some repetitive statements that affect the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are grammatical errors and awkward constructions throughout the report. More attention to grammar and sentence formation is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

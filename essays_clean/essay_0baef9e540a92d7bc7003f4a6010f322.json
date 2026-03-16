@@ -1,0 +1,21 @@
+{
+  "id": "80d321d1-f719-4a27-9895-ffc55df18849",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "Demonstrated in the given process is the information on how to produce frozen fish pies. Overall, in order to complete this process, several stages are needed which begin with delivering fresh ingredients and end with storing the final products.\nThe process starts when potatoes are delivered by truck to the factory within 30 days. After that, they are automatically cleaned with water before being peeled and sliced into small pieces. Then, these pieces are boiled and stored for the next preparation after being chilled.\nAt the same time, fresh salmon are delivered to be prepared by adding lemon juice and salt within 12 hours or less. Next, seasoned salmon is cooked in a steam oven. At this point, skins and bones are removed by workers and checked by an inspector for the last stage. The final products are finished when prepared peas, sauce, and chips are wrapped with the fish. These are then frozen prior to being stored and dispatched to supermarkets for consumption.",
+  "word_count": 164,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details about the final stages of production.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, which affects the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "There are a number of grammatical errors throughout the report, which affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

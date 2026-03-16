@@ -1,0 +1,21 @@
+{
+  "id": "111d7285-c8a2-4706-80ba-3ba07e0d8ef5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4580 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents the proportions of the population in different age groups within a town who rode bicycles in 2011. Overall, the youngest age group shows the highest proportion of cyclists, while the opposite is true for individuals aged 40 to 59, regardless of gender.\nIn the youngest age group of 0 to 9 years old, bicycles were predominantly ridden by females, who represented 51.4% compared to 50.3% of males. This trend persists in the following age group of 10 to 17 years, where the percentage of female cyclists was 42.2%, significantly higher than the 24.6% of male cyclists. As the age brackets progress, the gap becomes even more pronounced; among individuals aged 18 to 39, only 17.1% of females were reported as cyclists, while a mere 9.7% of males engaged in cycling activities.\nIn the 40 to 59 age group, the percentage for females accounted for 12.3%, outnumbering males by 4.3%. Finally, among those older than 60 years, the percentage of male cyclists was 13.2%, which is lower than that of female cyclists by 5.3%.",
+  "word_count": 176,
+  "band_overall": 7.5,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report does not accurately summarise the information provided in the description. It focuses on cycling instead of the percentage of male and female population by age group. The report also makes comparisons that are not relevant to the task.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are well-organized and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the words are not used accurately or appropriately.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

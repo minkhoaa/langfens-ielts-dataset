@@ -1,0 +1,21 @@
+{
+  "id": "0684cd68-e8c9-4183-8005-d1cabff2ecc6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12740 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates fluctuations in the number of individuals undertaking international travel in the years 1990, 1995, 2000 and 2005, measured in millions. Overall, the figures of international travellers experienced upward trends for all those continent destinations, while Europe had the most favored destination throughout the period.\nRegarding to the three most popular destinations in 1990, 280.2 millions Foreign visitors to Europe outnumbered those to America and Asia and the pacific, with 80.5 and 60.2 millions, respectively. 15 years later, the number of international travellers to Europe witnessed considerable increase and ended with 400.2 million people, which made the continent still head- the list. Similarly happened to the Asia and the pacific foreign visitors, althought there was no significant increased comparing to the Europe, the number still ended with 135.8 million tourist between 1995-2000,and surpassed the 113.2 million visitors to America.\nTurning to other continents, there were 18.2 million visitors to Africa, nearly twice as many as the number of Midlle East visitors in 1990. 15 years later, Africa and Middle East faced a steadily increases, with the addition of 2 million people every 5 years for both continents and ended with 28.7 and 15.8, respectively.",
+  "word_count": 196,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the changes in international travel from 1990 to 2005, but there are some inaccuracies and omissions in the data presented. The report should focus more on the data provided in the table.",
+    "coherence": "The report has some coherence and cohesion issues. There are some abrupt shifts between ideas and the organization of information could be improved. Additionally, there are some inaccuracies in the data presented.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and accurate word choices would enhance the lexical resource.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are several grammatical errors present. Punctuation and sentence construction need improvement for better clarity and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

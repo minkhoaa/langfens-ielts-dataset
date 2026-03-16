@@ -1,0 +1,21 @@
+{
+  "id": "a8059206-a39f-491d-80e7-db5417680757",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1853 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of participants in different social activities at a social center in Melbourne, Australia, from 2000 to 2020. Overall, the participation in the film club and martial arts activities remained stable, while there was an increase in the number of participants in table tennis and musical performances. In contrast, the number of participants in amateur dramatics experienced a significant decline in recent years.\nThe number of participants in the film club was consistently higher than in martial arts, and both activities showed little variation from 2000 to 2020. Specifically, the film club maintained around 60 participants, while martial arts fluctuated slightly around the 30-participant mark.\nTable tennis and musical performances, on the other hand, saw notable increases. In 2010, the number of participants in table tennis and musical performances rose to nearly 60 and 20, respectively. Conversely, the number of participants in amateur dramatics fell sharply, dropping from 30 participants in 2005 to less than 10 in 2020.\nIn conclusion, the film club and martial arts activities remained relatively unchanged in terms of participation, whereas table tennis and musical performances gained popularity over the period. Amateur dramatics, however, saw a significant decrease in participant numbers.",
+  "word_count": 200,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the graph, making relevant comparisons and addressing all aspects of the task.",
+    "coherence": "The report is well-structured and logically organized, with smooth transitions between paragraphs and ideas. The flow of information is effortless to follow.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and comparisons. The lexical choices are accurate and appropriate.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with accuracy and fluency. The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "54352f06-0727-4014-864c-914ac94dafec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2659 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the number of employees and factories producing silk in England and Wales over a span of 50 years, from 1851 to 1901.\nThe total employee count steadily decreased during this period, dropping from 130,750 in 1851 to 38,942 in 1901. In contrast, the number of factories experienced a sharp increase between 1851 and 1861, nearly tripling from 272 to 761. After this significant rise, the number of factories fluctuated between 623 and 761 until 1901.\nAlthough the number of employees declined considerably over these years, the gender distribution did not change dramatically. Females consistently dominated the workforce, representing 60 percent of silk production employees. The female workforce started at 76,786 and decreased to 25,567 after 50 years, while the male count fell from 53,964 to just 13,375. Notably, in every decade, the number of female employees exceeded that of male employees.\nIn conclusion, we can observe a decline in the workforce in the silk production industry during the second half of the 19th century, contrasting with the rise in the number of factories. This trend may indicate a lack of foresight among factory owners regarding the sustainability of their operations.",
+  "word_count": 193,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the data and addresses all parts of the task. Minor inaccuracies in data interpretation do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could elevate the lexical sophistication further.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

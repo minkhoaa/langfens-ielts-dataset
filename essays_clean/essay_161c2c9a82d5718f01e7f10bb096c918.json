@@ -1,0 +1,21 @@
+{
+  "id": "df400d10-3cee-4f8a-b85d-940a116883d2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10425 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares families which are owning cars in Europe between 1971 and 2001.\nOverall, in the first 10 years the number of households did not own automobile made up the highest place in the chart, however between 1991 and 2001 most families owned a car. In 30 years of the period, the percentage of households that had cars fluctuated.\nIn 1971, the families with 2 automobile were slightly lower than families but did not own car about 12%. 10 years later, the percentage of households owned 1 car still slightly less than the proportion of families that did not have car was 11%. Turning to households that owned 2 cars, it saw a dramatically change namely increased from 16% to 28%.\nIn 1991, there was a rocket in percentage of households owned 1 car, it reached 42% which was 11% higher than 10 years ago. It was also significantly higher than the percentage of families did not have car at 12%. Unfortunately, it dropped down in the next 10 years but it was a minimal number and still higher than households that not owned automobile 11%. From 1981 to 1991, the percentage of households that with 2 cars dropped 8%, however it was increased in 2001 and reached the as same rate as 1981.",
+  "word_count": 216,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data and makes some comparisons, but there are several inaccuracies and omissions in the description of the data. The trends and specific percentages are not consistently and accurately presented.",
+    "coherence": "The report has some coherence and cohesion, but there are issues with paragraphing and the organization of ideas. The progression of ideas is not always clear, and there are some awkward expressions that affect the overall flow.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. Some words and phrases are used inappropriately, and there are instances of awkward or unclear language.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are numerous grammatical errors throughout. Punctuation is also inconsistent, and there are issues with subject-verb agreement and word choice."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

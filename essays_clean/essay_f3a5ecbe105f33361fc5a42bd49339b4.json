@@ -1,0 +1,21 @@
+{
+  "id": "e463ac06-d424-4083-b849-9f431184c205",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The figure illustrates the cycle of water in both forests and in the cities.\nOverall, both cycles consist of the same cyclical process which contain 6 stages that starts and ends with raining. In both areas the amount of rainfall is equal, however, there is signifcant differences among the other stages. One of the major differences include the increased polluted runoff in urban areas, and increased transpiration in forested areas.\nOnce the recipitation begins, the water would either run off or infiltrate the permeable topsoil in the forest and it keeps infiltrating to less permeable subsoll on rock. In urban areas, however, the runoff water is polluted. As for the amount of water absorbed in the less permeable subsoll on rock, it is reduced. The water then flows in forested areas whereas in the urban areas the baseflow is again dropped and erosion also increases.\nEvaporation and transpiration will lead to percipitation again. There is a dramatic reduction in transpiration in cities compared to the one occuring in nature. The same can be said about evaporation except that the change isn’t as big as it in comparison with transpiration.",
+  "word_count": 189,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the water cycle in forested and urban areas. However, there is a lack of specific details and comparisons between the two settings. The report could benefit from a more detailed analysis of the differences highlighted in the diagram.",
+    "coherence": "The report is mostly coherent and organized into paragraphs, but there are some instances of unclear pronoun references and awkward phrasing that affect the overall flow of the response. Additionally, the use of transition words could be improved to enhance the cohesion of the report.",
+    "lexical": "There is a reasonable range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied vocabulary to better describe the water cycle processes in forested and urban areas.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and word choice that impact the overall accuracy of the writing. Proofreading for grammatical mistakes is recommended."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

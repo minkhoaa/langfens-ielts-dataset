@@ -1,0 +1,21 @@
+{
+  "id": "3f6dcea7-da6e-481f-9f6c-38b34863ca91",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The flow chart shows how waste paper is recycled. It is clear that there are six distinct stages in this process, from the initial collection of waste paper to the eventual production of usable paper.\nAt the first stage in the paper recycling process, waste paper is collected either from paper banks, where members of the public leave their used paper, or directly from businesses. This paper is then sorted by hand and separated according to its grade, with any paper that is not suitable for recycling being removed. Next, the graded paper is transported to a paper mill.\nStages four and five of the process both involve cleaning. The paper is cleaned and pulped, and foreign objects such as staples are taken out. Following this, all remnants of ink and glue are removed from the paper at the de-inking stage. Finally, the pulp can be processed in a paper making machine, which makes the end product: usable paper.",
+  "word_count": 159,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the process of recycling paper, but there are some omissions in the description of the stages, such as the use of water and chemicals to make pulp, the filtration process, and the addition of clean water and soap to remove ink. The comparison of the stages is not clearly presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. However, there are some issues with the organization of information, as some stages of the process are not fully described, and the comparison of relevant stages is not effectively made.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the recycling process of paper. There is a good attempt to use a variety of words and phrases, although some inaccuracies and repetitions are present.",
+    "grammar": "There is evidence of a wide range of grammatical structures used with flexibility and control. The report generally exhibits accurate and appropriate use of punctuation and grammar, although there are a few minor errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

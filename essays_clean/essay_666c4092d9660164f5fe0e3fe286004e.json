@@ -1,0 +1,21 @@
+{
+  "id": "7a1dcd07-2421-4fd4-b8a9-578371ff5b40",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8683 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart demonstrates the changes in GDP each year for three countries over three consecutive years.\nOverall, the GDP growth of Japan illustrated an upward trend, while that of Tunisia and Ecuador witnessed contrasting movements over the given period.\nAccording to the chart, the GDP growth of Tunisia was highest at about 6.1 percent; it outperformed the other two countries, Ecuador and Japan, with GDP growth of about 3.2 percent and 2 percent in the first year.\nIn the three following years, the GDP growth of Japan improved rapidly by 2.2 percent, then continued its upward trend more significantly to 6.8 percent from 2009 to 2010. Around the same time, there was a steep fall of 2.2 percent in the GDP growth of Tunisia. From 2007 to 2008, the GDP growth of Ecuador rose sharply by 1.8 percent, but later decreased to 1.4 percent in the next year and increased to 2.5 percent in the final year.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the main features of the chart and makes relevant comparisons. Minor inaccuracies in data interpretation do not detract significantly from the overall quality.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. The overall structure is effective.",
+    "lexical": "The report uses a range of appropriate vocabulary to describe the trends and comparisons. While the vocabulary is accurate, there is room for more sophisticated and precise word choices in some instances.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively and appropriately."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

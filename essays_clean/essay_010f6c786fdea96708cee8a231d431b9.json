@@ -1,0 +1,21 @@
+{
+  "id": "77b6dbc5-df4e-44c6-934d-bfd56b8defd5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "There are seventeen steps involved in the process, starting from delivering fresh oranges to the factory and ending with transporting the product to supermarket shelves.\nThe first step involves a truck delivering fresh and ripe oranges to the factory. After that, the oranges undergo a washing process and are then placed onto a special machine for extraction.\nThe next stage includes two different paths. The first path uses the solid waste remaining from the extraction process as animal feed. The second path also has two outcomes: fresh juice is packaged and delivered to supermarkets for sale.\nThe alternative path begins with loading fresh juice onto a refrigerated truck and transporting it to an evaporation facility to remove water. Then, the concentrated juice is canned and stored in a warehouse for some time.\nThe final stage involves delivering the orange cans to a factory where water is added, and the product is packed for delivery to supermarkets for sale.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-organized and covers all the main stages of orange juice production. Minor inaccuracies in the number of steps and some details do not detract from the overall quality.",
+    "coherence": "The report is easy to follow, with clear transitions between stages. The use of cohesive devices is effective in creating a smooth flow of information.",
+    "lexical": "The report uses a range of vocabulary appropriate to the topic. While the vocabulary is accurate, there is room for more sophisticated word choices to enhance the overall impact.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and error-free, demonstrating a wide range of grammatical structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

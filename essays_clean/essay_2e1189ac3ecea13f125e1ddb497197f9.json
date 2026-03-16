@@ -1,0 +1,21 @@
+{
+  "id": "d0b890d2-3f9c-4378-a973-39f723382458",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5530 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate proportions of energy production sources for the USA in two years: 1980 and 1990.\nOverall, the amount of energy generated from oil and natural gas decreased throughout the period, whereas coal and nuclear power experienced an opposite trend. Hydroelectric power remained unchanged as the least popular energy source in both years.\nIn 1980, oil accounted for 42% of the energy production in the USA, and this figure dropped to one third of the total a decade later. Similarly, natural gas comprised 26% of the total in 1980 but the percentage declined to a quarter in 1990.\nOn the other hand, 22% of the country’s energy was coming from coal in the former year before it rose to 27% in 1990. Both nuclear power and hydroelectric power made up 5% of the energy generation in 1980. Nuclear power, however, doubled to 10% in the latter year, while the quantity of energy derived from hydroelectric power stayed stable.",
+  "word_count": 160,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the data presented in the pie charts. All key features are clearly described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is highly effective.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor errors are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

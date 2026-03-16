@@ -1,0 +1,21 @@
+{
+  "id": "584c0827-4872-4175-892d-2fe16037186b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2831 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares information about six famous cities in the world that provide underground transportation. This data is illustrated by three factors: the opening date of the system, the distance, and the number of passengers who travel with the system annually.\nOverall, it was the first time an underground railway was opened in London, and the longest route is located here. In contrast, Kyoto has the fewest kilometers of railways. However, the metropolitan area has more customers in Tokyo than in other areas.\nLooking at the table in detail, there is a noticeable difference among cities. For instance, Tokyo’s system and London’s, whose railway was established before Tokyo, were built in the years 1927 and 1863, respectively. But the underground railway has the most visitors in Tokyo (around 1928 million per year). Furthermore, the Los Angeles metropolitan area was organized in times of subway (2001 and 1981, respectively).\nAs can be seen, Paris’s subway route is 44 kilometers longer than Washington’s route, which is equivalent to 126 kilometers. Similarly, users of underground railways in Paris are higher than in Washington (approximately 1191 million and 144 million, respectively), which were built in the years 1900 and 1976, respectively.",
+  "word_count": 197,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by comparing data on underground railway systems in six major cities. However, there are some inaccuracies and omissions in the report, such as missing data points and incorrect comparisons.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and awkward word choices impact the precision of the language. More sophisticated vocabulary and better word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward constructions present. More attention to grammar and sentence structure would improve the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

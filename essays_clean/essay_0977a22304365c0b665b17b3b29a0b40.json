@@ -1,0 +1,21 @@
+{
+  "id": "d25381a5-e923-42f1-98d9-b3abdf492382",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram presents a detailed illustration of the eight-step process involved in the recycling of plastic bottles.\nOverall, the process begins with the collection of bottles and culminates in the creation of new products, demonstrating a systematic approach to recycling plastic materials.\nThe initial phase of the recycling process commences with individuals depositing plastic bottles into designated collection bins. Subsequently, collection trucks are employed to transport these bottles to a recycling center. Upon arrival, the bottles undergo sorting by personnel, who categorize the materials based on specific criteria to facilitate subsequent processing stages. This sorting is crucial, as it ensures that the materials are effectively prepared for recycling.\nIn the following processing stages, the sorted bottles are subjected to a series of mechanical and chemical treatments. The bottles are first crushed to reduce their size, followed by a washing process to remove contaminants. The cleaned plastic is then transformed into pellets, which are heated to form raw material blocks. These blocks are subsequently compressed into cubes, which can be easily handled and transported. Finally, these cubes are utilized in the production of various end products, including new plastic bottles and textile materials such as clothing.",
+  "word_count": 195,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the provided diagram. All the main features are accurately described and compared where relevant.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical, with skillful use of cohesive devices.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

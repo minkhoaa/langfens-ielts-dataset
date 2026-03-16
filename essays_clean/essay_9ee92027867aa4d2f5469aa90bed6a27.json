@@ -1,0 +1,21 @@
+{
+  "id": "fd534d3c-1667-4881-87f8-db72855d1f66",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #423 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates information about the production levels of the main kinds of fuel in the United Kingdom (UK) from 1981 to 2000.\nOver the whole period of time, the number of natural gas usage rises steadily. On the other hand, the levels of petroleum fluctuated; it reached the lowest point in 1991. Then, it increased significantly, although it slightly declined twice in around 1996 and in 2000. The averrage kinds of coal, in contrast, steeply declined once, and in 1996 onward it remained the same.\nIn 1981, the levels of natural gas started at the very lowest points, which is 40 million tonness of oil compared to other kinds of fuel. The levels of coal started at almost more double than the levels of the natural gas, and the average of petroleum started at the highest point at about 90 million tonness of oil.\nThe number of petroleum that was started at the peak amongst others experienced decrease dramatically at the level of 100 million tonness of oil in 1991, which almost as the same as its started point ten years ago.",
+  "word_count": 183,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a summary of the main features of the graph, highlighting the trends in natural gas, petroleum, and coal production over the period. However, there are some inaccuracies and omissions in the report, such as missing comparisons between the fuels and inaccuracies in the data presented.",
+    "coherence": "The report is somewhat coherent and cohesive, with an attempt at organizing information into paragraphs. However, there are issues with the logical flow of ideas and some abrupt transitions between sentences.",
+    "lexical": "There is an adequate range of vocabulary used, but there are instances of inaccuracies and awkward phrasing. Some repetition of words and lack of precision in vocabulary choice affect the overall lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. Subject-verb agreement, tense consistency, and article usage need improvement for better grammatical accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

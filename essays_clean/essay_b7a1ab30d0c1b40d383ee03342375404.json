@@ -1,0 +1,21 @@
+{
+  "id": "fc6ef20d-ada1-4f8b-b0bc-39edcd125b91",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1934 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates consumption of energy in the USA from the year 1980 with the prediction till 2030 and this details are from а 2008 report.\noveoverall, utilization of petrol and oil were highest and expected that it will remain on the top while hydropower were the lowest. Futhermore, with some fluctuation coal gain the position of second.\nFirstly, petrol and oil were 35 quadrillion units in 1980 with some fluctuation which increased to around yo quadrullion units. It is expected that by the year 2030 it will hit the peak point at 50 quadrillion units. Coal and natural gas were above 15 quadrillion and 20 quadrillion units in the year 1980, respectively, but coal will most likely to surpass natural gas at around 30 quadrillion units in the year 2030.\nSecondly, nuclear and solar / wind were 3 quadrillion units in the year 1980, then with some fuctuations solar/wind decreased while nuclear rose slightly to around 7 quadrillion units in the year 2005. Predie-tively nuclear will remain above solar / wind in the year 2030 also. Lastly, hydropower were around 3 quadrillion units in the year 1980. After that, it decreased to 2 quadrillion units in the year 2008 and remain as the lowest consumption energy in the chart which is likely to be continue till 2030.",
+  "word_count": 218,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, but there are some inaccuracies and omissions in the details. The trends and projections are not consistently and accurately reported.",
+    "coherence": "The report is somewhat difficult to follow due to the lack of clear paragraphing and the presence of repetitive information. Additionally, there are issues with coherence and cohesion, as the ideas are not consistently linked together.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and some awkward phrasing throughout the report. More precise and varied vocabulary could be used to better describe the trends and projections.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are numerous grammatical errors, including subject-verb agreement, tense consistency, and word choice. Punctuation is also inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

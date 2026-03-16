@@ -1,0 +1,21 @@
+{
+  "id": "e0ed5283-22a4-4917-819f-bbe44fe8e169",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10839 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of the population with different average annual income groups in Australian cities and regional areas. The average annual income is grouped into low, lower-middle, middle, and high. Overall, the majority of people earn around $40,000 to $120,000 annually in both cities and regional areas.\nIn cities, the least amount of people are in the low-income bracket at around 13%. In contrast, the highest percentage of people are in the $70,000 to $120,000 annual income range. The proportions of lower-middle and high-level income earners in city areas are 30% and 20%, respectively.\nIn contrast, the majority of people in regional areas earn between $40,000 and $70,000 and make up around 34% of the population, whereas the lowest proportion of the population are in the high-income range at 15%, earning more than $120,000 per year. Moreover, low and middle-level income earners make up around 22% and 26% of the population, respectively.",
+  "word_count": 155,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, highlighting the distribution of income groups in Australian cities and regional areas. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and logical progression of ideas. Some improvements could be made in linking ideas more effectively for smoother transitions.",
+    "lexical": "A wide range of vocabulary is used appropriately to describe the income groups and their distribution. The report demonstrates a good command of lexical resources, with some room for more sophisticated vocabulary.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. There are only minor errors in grammar and punctuation, with overall good control demonstrated."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "36fd5931-dd02-4b06-a796-524d8f8edbf2",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "‘Most high level jobs are done by men. Should the government encourage a certain percentage of these jobs to be reserved for women?”",
+  "essay_text": "There are more men with high level jobs in comparison with women with high level jobs. Many people think that the government should reserve a certain percentage of these jobs for women. In my opinion, I don’t agree with them. \n\n\r\nFirst of all I would like to say that there should be equal rights and opportunities for men and women. Men and woman are equal so women should not get special attention.  \r\n\r\nSecond of all I would like to say that companies can not be sure that the reserved high level jobs will be applicated by suitable women.\r\n\r\nOn the other hand, \r\n\r\nEducation?\r\n\r\nIn conclusion I think that the government should not encourage a certain percentage of high level jobs to be reserved for women. My arguments are that there should be equal rights and opportunities and that it is not sure that those jobs will be applicated by suitable women.",
+  "word_count": 151,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks \"Should the government encourage...?\"\n        *   The writer gives a clear position (\"I don't agree with them\").\n        *   However, the development is extremely limited.\n        *   Argument 1: Equal rights (women shouldn't get special attention). This is a valid point but barely developed.\n        *   Argument 2: Companies can't be sure suitable women will apply. (Vocabulary error: \"applicated\").\n        *   The \"On the other hand, Education?\" section suggests the writer ran out of time or didn't know what to write. It's incomplete.\n        *   The conclusion just repeats the intro and the two points.\n        *   *Major Issue:* Underlength. IELTS Task 2 requires at least 250 words. This is significantly under length (penalty applies). The arguments are superficial.",
+    "lexical": "*   Very basic vocabulary (\"high level jobs\", \"men and woman\", \"equal rights\", \"special attention\").\n        *   Errors: \"applicated\" (incorrect word formation), \"woman\" (singular instead of plural \"women\").\n        *   Range is limited to common words."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay on the topic: \"Most high level jobs are done by men. Should the government encourage a certain percentage of these jobs to be reserved for women?\"\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if clearly below basic level.\n        *   Calculate overall sc",
+  "_original_topic": "‘Most high level jobs are done by men. Should the government encourage a certain percentage of these jobs to be reserved for women?”\n\nThere are more men with high level jobs in comparison with women with high level jobs. Many people think that the government should reserve a certain percentage of these jobs for women. In my opinion, I don’t agree with them. \n\n\r\nFirst of all I would like to say that there should be equal rights and opportunities for men and women. Men and woman are equal so women should not get special attention.  \r\n\r\nSecond of all I would like to say that companies can not be sure that the reserved high level jobs will be applicated by suitable women.\r\n\r\nOn the other hand, \r\n\r\nEducation?\r\n\r\nIn conclusion I think that the government should not encourage a certain percentage of high level jobs to be reserved for women. My arguments are that there should be equal rights and opportunities and that it is not sure that those jobs will be applicated by suitable women."
+}

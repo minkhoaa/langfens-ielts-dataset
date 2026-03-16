@@ -1,0 +1,21 @@
+{
+  "id": "ea7c31b9-4c26-40cd-8979-28ce1ac8e999",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10357 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table below provides an abstract categorization of the poverty rate, median income, and population in three separate US states.\nOverall, it is evident that Utah’s score looks good when compared to California and Florida, except for the average distribution of income per person.\nAccording to the table, of the three states, Utah has the youngest population (those under 18), making up little more than a quarter (28%) of the total population. In Florida and California, respectively, this population share barely amounts to 17 and 16 individuals.\nHowever, Florida has the highest proportion of senior citizens, which is 23%. When 13% of the population in California is over 60, the population is 10% lower than in Florida. In Utah, it is only 8%, though.\nCalifornia is the state with the highest average yearly income ($23,000), followed by Florida ($1000 less). Moreover, Utah ranks significantly lower in this category ($17,000). In addition, just 9% of Utah residents are impoverished, compared to 16% and 12% of those who live in the other two states.",
+  "word_count": 172,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the table, including comparisons between the states. However, there are some inaccuracies in the reporting of specific data, and the information is not consistently summarized.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the logical progression of ideas.",
+    "lexical": "There is a wide range of vocabulary used accurately, and the report demonstrates a good level of lexical resource. The language used is generally precise and appropriate.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. There are only minor errors in punctuation and grammar throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "01985945-d97e-49c3-8e26-5ebb0f05779c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9641 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the quantity of inquiries received by the Tourist Information office in a single city over a period of half-year in 2011. The graph displays three lines, representing inquiries received in person (orange line), inquiries received by letter/email, and inquiries received by telephone. The horizontal axis represents the six month period from January to June 2011, while the vertical axis indicates the number of inquiries, ranging from 0-2000.\nIn January, the number of inquiries received in person was almost above 400, as indicated by the orange line. Afterwards, the trend grew up steadily to reach 800 in March, and this growth continued rapidly to hit its highest point at just under 2000 in June.\nIn January, the figure for the telephone inquiries mounted for just under 1000. Similarly to the in person inquiries , the trend experienced steady growth, with a period of stability between March and April. Later on the trend reached its peak at 1600 inquiries in June.\nIn contrast, the number of inquiries received by letter/email showed a steady decline, after it comprised just a little under 800 inquiries in January, then the trend showed a consistent decline to get as low as less than 400 inquiries in May. Eventually the trend remained stable May and June.\nOverall, the graph shows a steady growth in the number of inquiries received by letter/mail and in person. But on the other hand the case was totally different in regard to the ones received by letter/email which experienced a consistent decrease.",
+  "word_count": 254,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the trends in inquiries received through different methods over a six-month period in 2011. However, there are some inaccuracies in the data presented, such as the numbers mentioned not always aligning with the actual figures in the description.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that slightly affect the overall flow.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of sentence structures. However, there are some inaccuracies in word choice and grammar that hinder the overall lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some complexity. However, there are errors in grammar and punctuation that impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

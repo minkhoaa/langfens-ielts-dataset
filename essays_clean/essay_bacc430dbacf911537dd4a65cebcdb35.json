@@ -1,0 +1,21 @@
+{
+  "id": "b5c9844e-5eb6-40d9-b9d5-057942df85b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7752 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives information about three forest industry products in a european country, manufacturing pulp, timber, and paper, over a twenty-year period between 1980 and 2000.\nOverall, the data shows significant fluctuations in the production levels of timber, pulp, and paper over the two-decade span. Paper production experienced a remarkable surge, while timber and pulp production demonstrated erratic patterns with notable peaks and declines.\nInitially in 1980, paper production stood at just over 2 million tonnes, soaring to around 8 million tonnes by 1995 and approaching 10 million tonnes by 2000. In contrast, timber production started at approximately 4 million tonnes in 1980, dropped to 3 million tonnes by 1985, surged to 6 million tonnes by 1990, decreased to 5 million tonnes by 1995, and stabilized at 5 million tonnes in 2000. Pulp production began at 2 million tonnes in 1980, increased to 4 million tonnes by 1985, dropped to 3 million tonnes in 1990, rose to 6 million tonnes by 1995, and peaked at 8 million tonnes by 2000.",
+  "word_count": 171,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the graph, highlighting key trends and making relevant comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The language is sophisticated and natural.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. Punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

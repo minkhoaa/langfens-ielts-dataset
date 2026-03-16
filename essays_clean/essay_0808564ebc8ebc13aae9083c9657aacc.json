@@ -1,0 +1,21 @@
+{
+  "id": "e49334cd-666e-4bf6-affb-44745b5978e1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8945 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart compares three region in terms of export of the wheat between 1985 and 1990.\nOverall, different region experienced different trend in the period. While the wheat export in the Canada and European community rose with some fluctuations, the export in Australia fell down over the period.\nRegarding Australia’s wheat export, It started at 15 millions of tons in 1985 followed by a small increase to around 17 millions of tons in 1986. Then, It declined steadily until it fell down to just above 10 millions of tons in 1990. On the other hand, In 1985 Canada exported 19 millions tons of wheat. This figure went down to 18 millions of tones in the following year. After that, It witnessed a significant increase in the next two years and reached a peak, at 25 millions of tons in 1988. Then, the figure plunged to just below 15 million in 1989 but then subsequently witnessed a increase to just under 20 millions of tons.\nOn the other hand, wheat export from the European community increased gradually in the six years period. In 1985, they shipped around 17 millions tons of wheat, but this figure fell down to around 14 millions of tons in 1986 before witnessing a slight increase to 15 millions of tons in 1987. The number remained constant until 1988, then it experienced steady growth to around 19 millions tons and just over 20 millions of tons in 1989 and 1990, respectively.",
+  "word_count": 245,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear comparison of wheat exports among Australia, Canada, and the European Community from 1985 to 1990. However, there are some inaccuracies and omissions in the data presented, such as incorrect export figures and missing details. The report meets the word count requirement and describes the trends observed in the graph.",
+    "coherence": "The report is generally coherent and easy to follow. There is an attempt at paragraphing, but some paragraphs are overly long and could be better organized. Transition words could be used more effectively to improve the overall cohesion of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances of inaccuracies and repetition. To improve lexical resource, aim for more precise and varied word choices.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some grammatical errors, such as subject-verb agreement issues and awkward phrasing. Proofreading for grammar and sentence structure would enhance the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d3dd8ffb-3815-4e16-9479-4b58c1176d48",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The image outlines the way in which geothermal power plant is generated.\nOverall, the production of geothermal power plant begins with pumping down the cold water and ends with the generator producing electricity. In total, there are five steps involved which require the helps of machinery.\nIn order to generate geothermal power plant, in the first stage, the cold water is pumped down through the injection well which is buried underground and 4.5 km long. After that, the cold water and pass through geothermal zone, known as hot rocks, which transformed it into the hot water and go into the production well which pump up the hot water into condenser.\nSubsequently, the condenser changes the hot water into the steam and go through the turbine powered by the steam and generator powered by the turbine. In the final process, the electricity is produced and transfer it to the geothermal power plant.",
+  "word_count": 151,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the production process of a geothermal power plant. However, there are some inaccuracies and omissions in the report, such as missing details about the injection well, the condenser, and the cycle of pumping the water back down. More specific details from the diagram could have been included.",
+    "coherence": "The report is somewhat coherent and cohesive, with an attempt at organizing the information into stages. However, there are some issues with paragraphing and the flow of ideas. Transition words could have been used more effectively to improve the overall coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the geothermal power plant production process could have been used to enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, such as subject-verb agreement issues, missing articles, and awkward phrasing. More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

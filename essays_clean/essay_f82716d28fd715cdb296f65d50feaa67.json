@@ -1,0 +1,21 @@
+{
+  "id": "63653ede-6439-4c56-810a-7eb30bb52111",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The given diagram illustrates how to produce drinking water by using a simple water-filter assembly device. Overall, the system consists of two storage drums arranged to filter and then store the water. There are four main stages in the process, starting with pouring in unclean water, followed by filtering and storage, and culminating with opening of the tap for clean water.\nIn the first two stages, after the lid has been removed, unpurified water is poured into an initial, elevated plastic drum. The water then penetrates downwards through three filtering layers. Initially, the water undergoes a sand filtration process to eliminate impurities, subsequent to a further filtration step involving a layer of charcoal, and purification through the utilization of gravel. A pipe system with one end at the bottom of this drum then leads the purified water down to the less elevated storage drum.\nIn the final stages, the filtered water is stored in the lower drum with a closed lid. A tap near the bottom of this drum allows users to utilize the cleaned drinking water.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the main features of the water-filter assembly system, including the stages involved in turning dirty water into clean water. The comparisons are made effectively where relevant. However, there could have been a more concise overview of the process.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas. Some minor improvements could be made in transitioning between the stages for even smoother coherence.",
+    "lexical": "A wide range of vocabulary is used appropriately to describe the water-filter assembly and the process of turning dirty water into clean water. The terminology is precise and contributes to a clear understanding of the system. To enhance lexical resource further, more varied synonyms could be incorporated.",
+    "grammar": "There is a good mix of sentence structures used throughout the report, showcasing grammatical range. The majority of the sentences are grammatically accurate, contributing to clarity. To improve accuracy, attention to minor errors in verb tense consistency and article usage is recommended."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

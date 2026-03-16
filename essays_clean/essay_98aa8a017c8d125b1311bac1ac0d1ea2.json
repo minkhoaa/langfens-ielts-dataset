@@ -1,0 +1,21 @@
+{
+  "id": "905a9e25-2366-444d-907b-d47a59df8b76",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The pictures provide information on the various stages involved in producing frozen fish pie.\nIn general, the primary ingredients for this product are fresh salmon and potatoes. The process consists of several steps, beginning with the delivery of the potatoes and ending with the product being dispatched to stores.\nAt the start of the procedure, transporting the potatoes can take up to one month. Once the potatoes arrive, they are washed before being peeled. Afterward, they are sliced into pieces and boiled in hot water. Once boiled, the potatoes are cooled and stored, ready to be packaged with the other ingredients.\nAs for the fresh salmon, it must be delivered within 12 hours and then seasoned with lemon juice and salt. The salmon is then steamed, and its skin and bones are manually removed. After a secondary inspection, peas and sauce are added to the salmon. Finally, all the ingredients are packaged, frozen, and prepared for delivery to the market.",
+  "word_count": 160,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the key stages and making comparisons where relevant. The report could be improved by including more specific details about the process, such as the types of packaging used or the temperature at which the fish pie is frozen.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate for the task.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are varied and complex, and there are no errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

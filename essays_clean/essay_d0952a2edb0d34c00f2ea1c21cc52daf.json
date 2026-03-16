@@ -1,0 +1,21 @@
+{
+  "id": "884450c6-6135-4840-8419-ccd042f7f701",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the comprehensive process of sugar production from sugarcane, encompassing multiple stages from cultivation to the final product.\nThe process involves seven interconnected stages, transforming raw sugarcane into refined sugar through a series of mechanical and thermal treatments. Thus can be divided into 3 primary stages starting with the growing and harvesting of the sugarcane, followed by extraction and purification of juice and eventually crystallization and cooling of sugar crystals.\nThe initial stages of the process involve sugarcane cultivation, which takes place over a 12-to-18-month period, followed by harvesting, either mechanically or manually. The extracted sugarcane is then crushed to release the juice, which is subsequently purified using limestone filtration, removing impurities and yielding a clarified liquid.\nThe purified juice is then subjected to thermal processing, where it is heated and evaporated, resulting in the formation of a syrup. This syrup is then centrifugally separated, yielding sugar crystals, which are subsequently dried and cooled to produce the refined sugar product, marking the culmination of the sugar production process.",
+  "word_count": 170,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the sugar production process, making relevant comparisons and providing a clear overview of the entire process.",
+    "coherence": "The report is extremely well-organized, with each paragraph logically building on the previous one, and cohesion is skillfully managed through the use of transitional phrases and linking words.",
+    "lexical": "The report showcases a wide range of vocabulary, using precise and sophisticated language to describe the sugar production process, with accurate and natural control of lexical features.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, used with full flexibility and control, and punctuation and grammar are used correctly and appropriately throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

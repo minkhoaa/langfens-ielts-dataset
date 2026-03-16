@@ -1,0 +1,16 @@
+{
+  "id": "d4d0b1e3-7576-4c0d-a861-5a4268e5b559",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1133 from karanzrk/ielts",
+  "essay_text": "The bar chart depicts the numbers of incidents and injuries in different transportation type occured in 2002. The numbers were considered relatively to 100 million passenger miles travelled.\nTo begin with, commuter rail has the lowest rates of incidents and injuries as it weighted below 50 million PMT. Also, the commuter rail shows a fewer number of injuries in comparison to the number of incidents. But if we look at heavy rail data, the ratio weighted a higher number of incidents and injuries, but with a relatively higher incidents rate; in numbers, it reached 50 million PMT. The light rail, on the other hand, had more than 50 million PMT of incidents but with lower than 50 million PMT injuries. Bus statistics showed a higher number of injuries than light rail with more than 50 million PMT, but with as the same as the light rail when it comes to the number of incidents.\nLastly, the demand response was the highest with 250 million PMT of incidents and more than 150 million PMT of injuries.",
+  "word_count": 175,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

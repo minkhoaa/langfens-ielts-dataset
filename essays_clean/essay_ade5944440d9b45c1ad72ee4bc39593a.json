@@ -1,0 +1,21 @@
+{
+  "id": "28a34cf2-e7f0-4be8-b977-c7d06aef6bc5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5652 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph depicts the changes in the number of store closures and openings in a particular country from 2011 to 2018.\nOverall, it is apparent from the graph that there were fluctuations in the quantities of stores closing and opening during the period under consideration, with closures consistently outnumbering openings except for the years 2013 and 2014.\nThe data reveals that the number of closed stores began at approximately 5,400 in 2011, peaked at 8,000 in 2014, and then exhibited a sharp decline to around 4,600 in 2016. However, the closures rose again to about 6,600 by the end of the period. In contrast, new store openings commenced around 5,900 in 2011, declined to around 3,200 in 2015, and fluctuated slightly in the following years, reaching 6,300 in 2018.\nIn specific years, closures surpassed openings significantly, notably in 2014 and 2017, while the years 2013 and 2015 saw openings outnumbering closures. Despite variations in the numbers, the trend overall indicates a higher frequency of closures compared to openings throughout the period.",
+  "word_count": 172,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph. All key features are identified and discussed in detail.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly and effortlessly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The language is natural and appropriate for the academic context.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and with complete control. The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

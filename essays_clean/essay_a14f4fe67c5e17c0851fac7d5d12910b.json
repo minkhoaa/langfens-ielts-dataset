@@ -1,0 +1,21 @@
+{
+  "id": "5c45a070-fcf5-49f5-bc80-267f105b8b67",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The diagram illustrates how tomato ketchup is manufactured.\nOverall, for ketchup to be consumed, there are various stages including harvesting, processing, and distribution.\nThe process begins in the farm where tomatoes are handpicked by farmers and put into baskets. Then, farmers sort tomatoes to bad and good ones. Once tomatoes are sorted, a truck transports them into the factory. In the factory, tomatoes go through the process of cleaning: they are peeled, and the stalk and seeds are removed. After they are cleaned, tomatoes are placed into the container and crushed to get a tomato juice in which sugar, vinegar, and salt are added to create the ketchup flavour. After this, the mixture is boiled. Before pouring out the mixture into the ketchup bottles, the mixture is left for two hours to coold down.\nDuring the next several stages, ketchup reaches the consumers. After being labeled, they should pass the quality control. It is after all these procedures when bottles of ketchup are packed and distributed across supermarkets, where people may enjoy them with hamburgers and fries.",
+  "word_count": 177,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are covered, but some steps are not accurately described, and some important details are missing.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. However, there are some minor issues with paragraphing and linking words.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammar accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

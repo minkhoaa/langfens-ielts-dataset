@@ -1,0 +1,21 @@
+{
+  "id": "9b466897-031b-4478-a4d9-668963235d7d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10845 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the average annual income ranges distribution of population in percentages in cities and regional centers of Australia. Overall, most of the people living in cities belong to the second class while the average income of most people is lower middle in regional centers.\nThe highest percentage 35% of population in cities belongs to the middle class with the range of income from $70000 to $120000 while the percentage of people with the lowest income is around 13%. Moreover, of the residents have lower middle level of annual income, while the rest of the population gain more than $120K each year.\nThe highest figure corresponds to lower middle class by around 33% of the population while lowest percentage of the people have high annual salary which is 15% of population. Furthermore, 27% of the people have salary between $70K and $120K whereas the remaining percentage of population belong to the low level income group.",
+  "word_count": 157,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the chart but lacks specific details and comparisons between cities and regional centres. Some inaccuracies in data representation are present.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure. However, there are some issues with clarity and accuracy in presenting the data.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are noticeable grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence construction is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

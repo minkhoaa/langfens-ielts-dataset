@@ -1,0 +1,21 @@
+{
+  "id": "369ad80a-cf45-4f36-bc0c-e08663d32944",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture describes the process in which sugar is produced from sugar canes.\nOverall, the production of sugar from sugar canes needs a total of seven steps, which commences with farming sugar canes and finishes with sugar ready for sale\nAt the first step, sugar canes are planted and nourished for 12 to 18 months, and stalks are then harvested. The harvesting process is performed either by a specialized machine called reaper or manually by sickle. Following that, a crusher which has huge rollers presses sugar cane juice out of the shredded stalks, and after that, this juice is refined by a limestone filter. The next step is evaporation in which the resulting juice is burned under heat to be thickened into syrup.\nThe sixth step of the sugar-producing process is crystalizing: the crystals are spun in a centrifuge to remove the liquid and produce raw sugar. Finally, the sugar is dried and cooled, then packed and shipped to grocery stores or other consumption sites.",
+  "word_count": 165,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the sugar manufacturing process, but it includes some inaccuracies and omissions. The report mentions seven steps instead of six, and it does not accurately describe the steps in the diagram. Additionally, the comparison of the main features is lacking.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. Paragraphing is well managed, and the message is easy to follow. However, there are some minor issues with cohesion, as the report lacks clear comparisons and includes some inaccuracies.",
+    "lexical": "The report demonstrates a good range of vocabulary, and there is evidence of an attempt to use a variety of words and phrases. However, there are some inaccuracies and a lack of precise vocabulary related to the manufacturing process of sugar from sugar cane.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and there is evidence of an attempt to use complex sentences. However, there are some errors in sentence structure, punctuation, and word choice that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

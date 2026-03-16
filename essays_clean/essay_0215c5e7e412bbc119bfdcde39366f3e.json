@@ -1,0 +1,21 @@
+{
+  "id": "1c69c07e-d745-4d2c-8b80-fe168ed084a0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2299 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provides information about the percentages of divorces in Finland and Sweden between 2011 and 2015.\nOverall, Sweden experienced a downward trend, while Finland showed an upward trend throughout the period. Both countries’ divorce rates had some fluctuations. Although Finland initially had a lower rate, it outraced Sweden at the end of the period.\nSweden’s divorce rate was about 45% in 2011, being higher than Finland’s rate by approximately 8%. Then it rose to almost fifty percent in 2012. However, the figure showed a gradual decrease to about 47% in 2013, and continued to decline steadily to the end of the period, reaching around 45% in 2014 and hitting a low point of about 37% in 2015.\nThe percentage of divorces in Finland was less than 40% in 2011, and it decreased in 2012, when about one third of marriages in Finland ended with a divorce (as opposed to almost half in Sweden). However, the figure experienced a steady growth during the next two years. It rose to approximately 39% in 2013, then increased by around 3% in 2014, and remained steady for the next year, outracing the rate of Sweden.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the data. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth and coherent. Transitions between paragraphs and ideas are well-managed.",
+    "lexical": "The report demonstrates a good range of vocabulary, although some words could be more precise. The language is generally accurate and appropriate for the task.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

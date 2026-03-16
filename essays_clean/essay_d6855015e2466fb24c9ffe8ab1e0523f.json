@@ -1,0 +1,21 @@
+{
+  "id": "13dfbcad-091a-4843-b566-723de44b15b2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the percentage of water used for different purposes in six areas of the world",
+  "essay_text": "The pie charts provide information on the proportion of water consumption for three purposes in six different regions of the world, including industrial, agricultural, and domestic use. Generally, it is apparent that the majority of water usage in South America, Africa, Central Asia, and Southeast Asia is for agricultural activities. However, nearly half of water in North America and Europe is used for manufacturing.\nIn detail, it can be observed that over four-fifths of total water consumption in Central Asia, Southeast Asia, and Africa is consumed in agriculture, while the rest is used in industry and households, accounting for just under 20% of total usage. Similarly, the amount of water used in cultivation in South America is by far the largest proportion compared to other sections, at 71%.\nInterestingly, North America and Europe show similar patterns of water distribution, with around half of water used for industrial purposes, one-third for agricultural fields, and 13-15% for individuals’ household activities.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the pie charts, highlighting the main trends and making comparisons between the regions. However, there are some minor inaccuracies and omissions in the specific data mentioned.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs discussing each region, and a conclusion summarizing the main points. The ideas are logically presented, and there is good use of cohesive devices to connect the information.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The language is precise and conveys the intended meaning effectively. Some more sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "A variety of grammatical structures are used accurately in the report, demonstrating a good command of grammar. Punctuation is generally used correctly, but there are a few instances where it could be improved for clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

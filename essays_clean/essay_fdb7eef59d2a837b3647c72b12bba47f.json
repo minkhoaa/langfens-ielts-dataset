@@ -1,0 +1,21 @@
+{
+  "id": "17fd3ce9-90a2-4b27-aa3f-7fc90f7cf886",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6039 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given tables illustrates the data regarding temperatures in Celsius from dawn to dusk with natural light timings during the last three days of last week of December 2018 in London and Sydney.\nIn the first table the daylight hours of London are given showing the timings of sun when it comes out at around 8:05 to 8:06 am in the morning and goes down at 15:57 to 15:59 pm along with the temperature variation in between. The temperature fluctuating between 4 Celsius to 9 Celsius on Friday, between 3 to 13 Celsius on Saturday and 5 to 10 Celsius recorded on Sunday.\nWhereas in second table shows the temperature and time in the city of Sydney. The temperature rising maximum to 26, 28, 31Celsius and decreasing minimum to 17, 18, 19 Celsius on Friday, Saturday and Sunday respectively, during the last week of December 2018 with Sun rising at 5:45 am on Friday and Saturday and on Sunday at 5:46 am whereas the recorded time for sun setting being at 20:06 pm on Friday and 20:07 pm on Saturday and Sunday.\nIn conclusion Sydney tends to have an early sunrise and late sunset having a lot of daylight hours in comparison to London that have a shorter period for daylight but have got the advantage in terms of low temperature when compared with Sydney having raised temperature throughout the day due to more daylight timings.",
+  "word_count": 236,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the tables have been summarized, including temperatures and daylight hours in London and Sydney during the same weekend in December 2018. Relevant comparisons have been made. However, some minor inaccuracies and omissions are present.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure. However, there are some issues with sentence structures and transitions, affecting the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used to describe the temperatures and daylight hours. However, some inaccuracies and repetitions are present. More sophisticated vocabulary could enhance the report.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in verb tense consistency and prepositions. More complex sentence structures could be used for better clarity."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

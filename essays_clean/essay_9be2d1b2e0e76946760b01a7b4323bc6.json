@@ -1,0 +1,21 @@
+{
+  "id": "dd604591-0d71-47c2-9a9b-71eb5d70b541",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The given picture gives information of a simple water-filter assembly which produces drinkable water.\nLooking from an overall perspective, this system consists of two main compartments: one dedicated to the filtration process and the other used for storing clean water.\nTo begin with, after the lid is lifted, unpurified water is poured into a barrel which contains 3 different layers of materials including sand, charcoal, and gravel. The water then orderly passes through these floors so that the impurities can be thoroughly removed. Once reaching the bottom of the barrel, thanks to the mechanism of the disparity in pressure, the clean water is pumped up through a pipe to the storage drum which is placed in a lower position.\nThe process continues with the filtered water filling up the storage barrel, awaiting utilization in the future. At the bottom of this container, there is a tap which can be opened to extract drinking water.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the water-filter assembly and describes the filtration process and water storage accurately. However, a more detailed description of the filtration materials and the mechanism of pressure disparity could further enhance the response.",
+    "coherence": "The report is generally well-organized with clear paragraphing. The ideas are logically presented, but some transitions could be smoother to improve coherence. Additionally, more varied linking devices could be used to enhance cohesion.",
+    "lexical": "A good range of vocabulary is used to describe the water-filter assembly and the filtration process. Some more technical vocabulary related to water purification could be included for a higher score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. Minor errors are present, but they do not impede understanding. To improve, more complex structures could be incorporated."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

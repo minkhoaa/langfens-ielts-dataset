@@ -1,0 +1,21 @@
+{
+  "id": "6bdd25d9-b566-4e89-813c-8646cdd3a489",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9817 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provides information about the rate of contribution of the three sectors (Agriculture, Industry, and Services) in India for producing gross domestic products over 40 years. Units are given in percentage.\nOverall, India’s gross domestic product largely came from agriculture at the beginning but followed a downward trend in the given period. On the contrary, services rose significantly over the period and outraced agriculture after 30 years. Regarding Industry, it maintained a steady growth in contributing country’s GDP.\nIn 1960, contributions from services were almost 20%, the second highest at that time. Then it climbed steadily and aided the GDP by almost 30% in 1980. It grew significantly in the year 1990 adding more than 15% to the previous rate and went over 60% last year. Industry helped 15% to raise the GDP of the country in the first year. It maintained a constant position of about 25% from the year 1980 to 2000.\nOn the other hand, Agriculture contributed the most, above 60% came from it in the year 1960. However, it showed a noticeable downward trend in the given period. There was a significant drop of almost 20% from the year 1990 to 2000 and ended up becoming the least contributed sector.",
+  "word_count": 206,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the chart. It accurately describes the overall trends and provides specific details about the changes in each sector.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

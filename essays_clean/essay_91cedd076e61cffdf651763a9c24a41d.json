@@ -1,0 +1,21 @@
+{
+  "id": "2cc6d5da-7f71-451e-bb3c-37274760dec4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6558 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided data consists of a pie chart and a table illustrating the details of tourists at a specific holiday resort in Australia.\nThe pie chart delineates the proportion of tourists from different regions – 37% from Asia, 35% from Europe, 18% from the United States, and 10% from other regions. The table provides insights into the average length of stay, preferred accommodation, and main activity for each region.\nTravelers from Asian regions constitute the largest group, accounting for 37% of the total visitors. They typically stay for a week, opt for 5-star hotels, and engage in sightseeing activities. In contrast, European tourists, comprising 35% of the total, have a longer average stay of 16 days, prefer camping or caravans for accommodation, and enjoy activities like swimming and sunbathing.\nAmerican tourists, representing 18% of the total, choose 4-star hotels for their accommodation, stay for 14 days on average, and share a preference for sightseeing with Asian tourists. Tourists from other regions, amounting to 10% of the total, stay for 10 days on average, favor camping or caravans, and engage in surfing as their main activity.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the chart and table, making relevant comparisons between the different regions of tourists.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are effectively used to connect ideas, making the report easy to follow.",
+    "lexical": "There is a wide range of vocabulary used accurately and precisely throughout the report. The language is sophisticated and demonstrates a high level of lexical resource.",
+    "grammar": "The report showcases a variety of grammatical structures used accurately. Punctuation and grammar are consistently correct, contributing to the overall clarity and coherence of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

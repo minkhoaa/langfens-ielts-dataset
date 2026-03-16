@@ -1,0 +1,21 @@
+{
+  "id": "b6c19e36-5957-4a97-a6b5-25700fe8309a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "Given figures explain the production cycle for creating sugar from the sugar cane.\nOverall, the industrial process of extracting sugar from sugar cane has 7 important steps.\nThe physical steps of the industrial process of extracting sugar from sugar cane start with growing the sugar cane, which takes 12 to 18 months. The following step is harvesting the fully grown sugar canes, either using trucks equipped with farming blades or raw human power. After all the sugar canes are collected, the next step is crushing them into juice.\nThe chemical parts start with purifying the juice with the help of the limestone filter. Following the purification, we will now obtain syrup by evaporating the juice in a big metal pot called an evaporator using heat. After evaporating the syrup, the next step is applying the centrifuge step so that we can successfully separate the sugar crystals from the syrup. Lastly, with some cooling time and drying, sugar is ready to use.",
+  "word_count": 161,
+  "band_overall": 7.5,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the manufacturing process for making sugar from sugar cane, but it includes some inaccuracies and misses key details such as the number of steps and specific processes like the use of a conveyor belt, the addition of limestone filter, and the centrifuge process. More specific and accurate information is needed to fully address the task.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor issues with paragraphing and the flow of information could be improved by including more specific details about each step in the manufacturing process.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of terms related to the manufacturing process of sugar from sugar cane. However, there are some inaccuracies and repetitions in vocabulary use that could be improved for a higher score.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control of grammar. However, there are some minor errors in sentence structure and word choice that could be refined for a more polished response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

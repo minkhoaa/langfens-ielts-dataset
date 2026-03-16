@@ -1,0 +1,16 @@
+{
+  "id": "bd629acb-0083-4f6e-8f57-f5226706dd7c",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about the manufacture of frozen fish pies.",
+  "essay_text": "The diagrams illustrate the process of making frozen fish pies, including how potatoes and salmon are prepared and combined before the final product is wrapped, frozen and dispatched.\n\nOverall, there are two parallel preparation stages of the two main ingredients in the manufacturing procedures: one for potatoes, which are prepared as a cooked topping, and the other for fresh salmon, which is prepared as the fish filling. The process consists of a mixture of manual inspection, machine-based tasks, and strict time controls.\n\nIn the first stage, potatoes are delivered to the processing facility, where they can be stored up to a month in advance. After the storage time, potatoes are cleaned and peeled carefully before being sliced into thin pieces and boiled in water. Subsequently, the prepared potatoes are stored after being chilled to be readily added to the pies later. \n\nIn the second stage, fresh salmon is delivered to the processing facility and must be processed within 12 hours with lemon juice and salt. Consequently, it is cooked in a steam oven before removing the skins and bones, then inspected for the quality check. Afterwards, prepared peas and sauce are added to be mixed with processed fish and potatoes before moving to the assembly. \n\nIn the final stage, the mixture of all ingredients, which are potatoes, fish, peas, and sauce is wrapped, frozen, and eventually stored and dispatched to be sold in shops",
+  "word_count": 234,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

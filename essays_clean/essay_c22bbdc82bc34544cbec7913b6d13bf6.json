@@ -1,0 +1,21 @@
+{
+  "id": "1a244f5e-4491-48d7-a668-5b39244b7ab3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6278 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the data of various age bands of the population in Iceland in the period of 1990 to 2020.\nOverall, we find that there are five different ages, 65 and over, 55-64, 25-54, 15-24 and 0-14, where the ages from 25-54 hold a high percentage of people live in Iceland within 1990 to 2020, while ages from 65-over and 55-54 have almost the same percentages, nearly not exactly like ages 0-14 and 15-24 have the same percentages.\nFor more details, the percentage of people ages 25-54 had a constant increase from 30% in 1990 to over 30% in 2000 to 2010 till it reaches the peak of all percentages under 50% in 2020, In contrast with age bands 15-24 and 0-14 that revealed a steady decline in percentage across the same period of year, ages from 15-24 started from over 20% in 1990 to under 20% in 2000 and 2000 before they reached a dramatic fall into lower than 10% in 2020.\nRegarding ages 65 and over and 55-54 the nearly shared the same percentages throughout the period of 1990 and 2020, started from over 10% in 1990 and showed a fluctuated percentage till they both reached the same 10% in 2020.",
+  "word_count": 204,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the age distribution in Iceland from 1990 to 2020, mentioning the five age groups. However, the report lacks specific data points and comparisons between the years, which are essential for a comprehensive summary.",
+    "coherence": "The report is somewhat coherent but lacks a clear structure. The use of transitions could improve the flow between ideas. Additionally, some sentences are overly complex, affecting the overall clarity.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to age groups and percentages could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and word choice. Proofreading for grammatical accuracy is recommended."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

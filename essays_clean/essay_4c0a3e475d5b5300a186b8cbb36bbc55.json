@@ -1,0 +1,21 @@
+{
+  "id": "4d521261-6e55-438c-becd-2530fe8f0fce",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The graphic gives information about the average temperature in New York and also revenue generated from sales of bathing suits. All of the information is from the first half of 2012.\nNot surprisingly we can see that the coldest months were those in winter with the temperature rising steadily throughout spring and into summer. However, the warmer weather does not seem to correlate with an increase in bathing suit sales.\nRevenue from bathing suit sales started fairly strong at the beginning of the period and rose steadily over the first three months from ten to fifteen million dollars. After this sales shot up with revenue doubling in April. Then sales decreased dramatically over May and June.\nOverall, we can see that most people in New York seem to prefer buying a bathing suit in the winter and spring months and, contrary perhaps to expectations, bathing suit sales were relatively poor in the summer.",
+  "word_count": 153,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the visual information are mentioned, but the comparisons between average temperatures and bathing suit sales are not clearly articulated. The report should focus more on summarizing the key points presented in the chart.",
+    "coherence": "The report lacks overall coherence and cohesion. The ideas are not logically organized, and there are abrupt shifts between discussing temperatures and sales. Paragraphing is not effectively managed, leading to a disjointed presentation.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices to convey the information more effectively.",
+    "grammar": "While a mix of simple and complex structures is attempted, there are errors in sentence structure and tense consistency. More attention to grammatical accuracy is needed to improve the overall quality of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e0481f78-20c9-4617-8cfb-dbf2635f794b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The two pie charts illustrate the proportion of five types of energy production of france in 1995 and 2005.\nOverall, in both years, the most significant sources of energy were gas and coal, which together covering over half the production of energy, while nuclear and other kinds of energy sources are being the least amount of energy produced in france. In all types of energy production there wad only minimal change over the period of 10 years.\nEnergy produced by coal in 1995 was 29.80% and this showed only a very slight increase merely 1% to 30.93% in 2005. Likewise, in 1995, the gas produced 29.63% which rose to just 30.31% 10 years later.\nWith regards to the remaining energy sources, there was an approximately 5% difference in production of nuclear power and other sources as 6.40% to 10.10% and 4.90% to 9.10% respectively. Petrol, on the other hand, was the only energy source which decreased in production from 29.27% to 19.55 % in the given 10 years.",
+  "word_count": 168,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by comparing the energy production of France in 1995 and 2005 based on the pie charts. However, there are some inaccuracies and omissions in the data presented, such as incorrect percentages and missing details about the energy sources. More precise details and accurate data representation would enhance the task response.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of ideas. Some sentences are overly long and complex, affecting the overall coherence. Using more varied transition signals and breaking down complex sentences would improve cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. More sophisticated and precise vocabulary could be employed to enhance the lexical resource. Additionally, some grammatical errors and awkward phrasings slightly impact the lexical quality.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are instances of errors in sentence structure, verb tense consistency, and punctuation. Improving the accuracy of grammar and sentence structures would elevate the overall quality of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "9a401a02-814f-4ce9-9fac-43ac5087590a",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The tables give information about the temperatures and hours of daylight in London and Sydney during the same weekend in December 2018. \nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The tables compare temperature ranges and daylight hours in London and Sydney over the same weekend in December 2018.\n\nOverall, the temperature in London was much colder than in Sydney, and daylight hours in Sydney were much longer than in London. Notably, sunrise occurred earlier and sunset later in Sydney, whereas London had shorter days throughout the period. \n\nIn terms of London, the maximum temperatures increased from 9 celsius degrees on Friday to a peak of 13 celsius degrees on Saturday, before falling slightly to 10 degrees on Sunday. In contrast, the minimum temperatures were much lower at 4, 3, and 5 degrees Celsius, respectively. Continuing to the daylight hours, London had a short daylight period when the sunrise happened around 08:05 - 08:06, and the sunset became earlier from 15:51 to 15:59. \t\n\nRegarding Australia, the temperatures increased steadily from 26 degrees on Friday to reach the highest at 31 degrees Celsius on Sunday. Moreover, the minimum temperature ranged between 17 and 19 degrees Celsius, respectively. About the hours of daylight in Sydney, this figure witnessed a longer daytime than that of London, with the sunrise occurring from 05:45 to 05:46, while the sunset came later between 20:06 and 20:07.",
+  "word_count": 200,
+  "band_overall": 4.5,
+  "band_task_response": 4.5,
+  "band_coherence": 5.0,
+  "band_lexical": 4.5,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

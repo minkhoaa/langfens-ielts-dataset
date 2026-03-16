@@ -1,0 +1,21 @@
+{
+  "id": "82bb1425-0f7c-4a07-b9f6-ea1673b92ab7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #795 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates average carbon dioxide emissions per person in the United Kingdom, Sweden, Italy, and Portugal from 1967 to 2007.\nThe trends between Italy and Portugal are similar. For Italy, the average carbon dioxide emissions per person increased from 4.1 tonnes to 7.8 tonnes between 1967 and 2007. In 1987, CO2 emissions per person in Italy took over the CO2 emissions per person in Sweden.\nMoving on to the average carbon dioxide emission per person in Portugal, it increased from 1 tonne to 5 tonnes between 1967 and 2007. Portugal had the smallest number of CO2 emissions per person compared to the other three countries.\nLooking at the graph displays that in the United Kingdom average CO2 emissions per person slightly decreased, with 9 tonnes in 2007. For Sweden, the average carbon dioxide per person rose from 8.8 tonnes to 10.2 tonnes between 1967 and 1977. While from 1977 to 2007 it constantly falls between 10.2 tonnes and 5.2 tonnes.\nOverall, Portugal and Italy residents had increased the average carbon dioxide emissions between 1967 and 2007. However, people living in the United Kingdom and Sweden had declined the CO2 emission from 1967 to 2007.",
+  "word_count": 196,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, but there are some inaccuracies and omissions. The comparison between the countries is not consistently maintained, and there are some errors in reporting the specific data points.",
+    "coherence": "The report is generally coherent and cohesive, with a mix of accurate and inaccurate use of cohesive devices. There are some issues with paragraphing and a few instances of unclear progression of ideas.",
+    "lexical": "There is a range of vocabulary used, but it is not always used accurately or appropriately. Some inaccuracies and repetition of vocabulary are present, and there is a lack of precision in the use of numbers and measurements.",
+    "grammar": "A mix of complex and simple sentence structures is used, but there are some errors in subject-verb agreement, tense usage, and prepositions. Punctuation is generally accurate, but there are some issues with sentence structure and word choice."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

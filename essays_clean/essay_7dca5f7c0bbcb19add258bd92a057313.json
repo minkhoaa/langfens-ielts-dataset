@@ -1,0 +1,21 @@
+{
+  "id": "bdb2b5f5-ef68-48d9-a4b8-fcbaa6d4cdfb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1102 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the percentage of people in the UK who watched television and listened to the radio over a 24-hour period from October to December 1992.\nOverall, television viewing was significantly higher in the evening, while radio listening peaked in the morning. Throughout the day and night, television attracted more viewers compared to radio.\nFor television, viewership remained relatively stable, fluctuating by less than 20% from 1 AM to 2 PM. However, this figure surged dramatically at 4 PM, reaching a peak of nearly 50% by 8 PM. Afterward, television viewership experienced a sharp decline, hitting a low of just a small percentage by 3 AM.\nIn contrast, radio listening followed a distinct pattern. It started with a rapid increase, reaching around 27% of the population from 6 AM to 8 AM. The numbers then dropped sharply to below 2%, with slight fluctuations around 4 PM and 10:30 PM.",
+  "word_count": 151,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the key trends and provides a clear overview of the data.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. The language is precise and sophisticated.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

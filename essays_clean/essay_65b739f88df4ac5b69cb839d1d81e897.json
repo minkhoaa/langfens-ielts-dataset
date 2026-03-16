@@ -1,0 +1,21 @@
+{
+  "id": "fea7f99e-b324-43e1-8d9b-522372eae22d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11042 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate data on the global population and their consumption of various products.\nOverall, Asia has the highest population with 57%, while Africa and other continents have the lowest populations at 10% and 5% respectively. In terms of expenditure, the majority of funds are allocated to other categories at 40%, followed by food at 24% and transport at 18%.\nThe first pie chart shows the breakdown of spending on different items. Food and transport account for 24% and 18% of total expenses, respectively. Housing and clothing both represent 6% and 12%, equaling the expenditure on transport. The remaining funds are allocated for other needs at 40%.\nThe second chart displays the distribution of the world population. Asia has the highest population at 57%, surpassing all other continents. Europe and America each account for 14% of the population, while Africa has 4% fewer inhabitants compared to America and Europe. The remaining global population is scattered across other regions at 5%.",
+  "word_count": 161,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the charts are well summarized, and relevant comparisons are made. However, there are some inaccuracies in the population percentages mentioned.",
+    "coherence": "The report is well-structured with clear paragraphs. Cohesive devices are used effectively to connect ideas. Some minor improvements can be made for smoother transitions.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the data. Some more sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are used correctly. Minor errors in sentence structure and verb agreement can be addressed for higher accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

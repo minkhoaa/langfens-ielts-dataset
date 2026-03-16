@@ -1,0 +1,21 @@
+{
+  "id": "bda021ef-3e9b-47d4-8c9d-539970332c64",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5561 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph depicts the changes in the distribution of Australian exports to 4 countries over a period of 22-year from 1990 to 2012.\nOverall, there was a gradual decline in the proportion of both Japan and the US, while China and India displayed patterns of increasing. Notably, Japan had the highest share in the first year, but China overtook it towards the end of the period.\nIn 1990, Japan recorded the highest percentage, accounting for approximately 14 %, whereas The US ranked second, with mere 11%. After that, Japan and the US displayed a similar tendency, decreasing to below 20% and 7% in 1995, respectively. However, there was a difference between them in the rest of the period. Japan’s percentage saw a modest decline from 1995 to 2002, and then it recovered to 20% in 2004, before again dropping to 18%. Although The figure for the US witnessed the opposite pattern, reaching a peak at 11%. It then underwent a decrease, falling to 6% in 2012.\nConversely, the figure for both China and India exhibited the same trend of growing from 1990 to 2008. The figure for China and India modestly grew, climbing from merely 3% and 2% to 14% and 8% in 2008. However the proportion for India then underwent a decline, dropping to 5%. The US still maintained its pattern, substantially growing to 28% in the end of the period.",
+  "word_count": 233,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some minor issues with the flow of ideas and the use of cohesive devices.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report demonstrates a good command of grammar, but there are some errors that affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "340c56ec-859a-493c-ad76-1881e922af68",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the process of aluminium cans recycling.\nOverall, it can be seen that the circular recycling process involves three main stages, beginning with the gathering of discarded cans and ending with newly recycled products.\nIn the first stage, used cans are gathered in recycling bins in preparation for the recycling procedure. Once the cans are collected, they are then transported to a recycling facility where they undergo cleaning, sorting, shredding, and compressing into small portions. Following that, the resulting products are melted down at a high temperature, which turns them into a molten liquid.\nAfter being heated, the aluminium is solidified and flattened into individual rolls that range in thickness from 2.5 to 6 mm. In the last stage, these rolls are then utilised to produce new aluminium cans, which are finally distributed back for reuse. It is noteworthy that recycled cans account for 74% of the total amount of aluminium cans in the UK.",
+  "word_count": 158,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor details are omitted, but this does not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is excellent, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. There is some potential for more sophisticated word choices in places.",
+    "grammar": "The grammar is virtually flawless. A wide range of grammatical structures is used accurately and flexibly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

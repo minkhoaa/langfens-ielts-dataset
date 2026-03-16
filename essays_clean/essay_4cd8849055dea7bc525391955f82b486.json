@@ -1,0 +1,21 @@
+{
+  "id": "b36ae6c0-d7a8-4986-8b5f-d4160dad8a32",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process diagram illustrates what people who work in the food industry need to do to produce sugar from its canes. Overall, it is clear that they must use different machines because it is qiute difficult process that includes 7 significant steps.\nTo begin with, people must wait from 12 to 18 months while sugar canes are growing. Then, they are ready to be used in the industry. So, the next stage is harvesting them. It is important step, because, later, they must be crushing to get juice. Later, specialists have to purify it using limestone filter that it is necessary for improving the quality of the future product.\nThe fifth stage includes evaporator that helps juice to become syrup. After this, workers need to separate sugar crystals from syrup due to centrifuge. It is almost the end of the production. Finally, they are drying and cooling and the product is ready to be sold.",
+  "word_count": 155,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the process and makes some relevant comparisons. However, there are some omissions and inaccuracies in the content, such as not mentioning all 7 steps and missing some key details.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas generally presented in a logical order. However, there are some issues with paragraphing and some repetition of ideas.",
+    "lexical": "There is a range of vocabulary used, but it lacks precision and accuracy. Some awkward phrasing and inaccuracies affect the overall lexical resource.",
+    "grammar": "While a mix of sentence structures is attempted, there are noticeable grammatical errors and inaccuracies throughout the report. Punctuation is also inconsistent."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d91395ff-26e7-445c-9eb9-268bc574052e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of how to pu’erh tea is made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows the production process of Pu-erh tea, which can be classified into two types: raw tea and ripe tea. The process involves several stages, including rolling, drying, fermentation, and aging, with slight variations for each type.\nOverall, both types of Pu-erh tea go through similar initial steps, such as rolling, frying, and drying. However, raw tea undergoes aging, while ripe tea requires fermentation by mold, leading to differences in their final form.\nThe process starts with fresh tea leaves being rolled and pan-fried to inactivate enzymes. The leaves are then dried under the sun, creating loose raw tea. For raw tea, the loose form is compressed to produce Pu-erh raw tea, which is further aged through storage to become vintage Pu-erh raw tea.\nIn contrast, ripe tea takes an additional step. After drying, the loose raw tea is fermented by mold, resulting in loose ripe tea. This tea is then compressed to form Pu-erh ripe tea, which does not require aging, making it distinct from the raw variety.",
+  "word_count": 170,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the provided visual information are accurately described in a well-organized manner.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is highly effective.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The lexical choices enhance the clarity and precision of the report.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately and flexibly. The writing is grammatically flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

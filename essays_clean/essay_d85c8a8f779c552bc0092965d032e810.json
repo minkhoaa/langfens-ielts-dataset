@@ -1,0 +1,21 @@
+{
+  "id": "d4e37b0b-e46c-4d00-9a39-9eccc3f554a8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1642 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the percentage of movies released and tickets sold for different genres in 1996 and 2006.\nOverall, we can see that in 2006, there was an increase in the number of films released compared to 1996, except for romantic films. Additionally, the total ticket sales for drama movies were approximately similar.\nUpon closer examination, it is evident that in 2006, almost 35% of the films released were dramas, compared to close to 25% in 1996. Furthermore, during the same period, it was observed that for every 100 films made, more than 10 were fantasy and 20 were comedies. However, in 2006, these numbers increased to 25 and 15, respectively. Notably, only 6 were romance movies. From a business perspective, 15% of the total tickets purchased were for drama movies in both 1996 and 2006. However, the combined percentage of comedy, fantasy, and romance films was 27% in 1996 and increased to 34% in 2006.",
+  "word_count": 157,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and makes relevant comparisons. However, it could be improved by including more specific data points and analysis.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

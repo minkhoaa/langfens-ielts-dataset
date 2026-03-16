@@ -1,0 +1,21 @@
+{
+  "id": "3d5303d0-1dc6-4b83-ba43-15ac09194539",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The line graphs illustrate the number of mobile and fixed telephone subscriptions in Eritrea, India, the UK, and Uruguay between 2005 and 2015.\nOverall, mobile phone subscriptions increased in all four countries over the given period, especially in India and Uruguay. In contrast, fixed-line telephone subscriptions remained stable or declined slightly, with the UK consistently having the highest figures.\nIn 2005, the UK led in mobile subscriptions at around 110 per 100 people, followed by Uruguay at 40. India and Eritrea had much lower rates, starting at under 10 per 100. However, by 2015, India had experienced the most dramatic growth, reaching nearly 100 subscriptions per 100 people. Uruguay also saw a significant rise, peaking at around 170 in 2013 before declining slightly. The UK remained stable with about 120, while Eritrea saw minimal growth, ending at just over 10.\nAs for fixed telephone lines, the UK maintained the highest subscription rate throughout the decade, although it gradually declined from 60 to around 50. Uruguay followed, with numbers floating slightly around 30. India and Eritrea had very low rates, both remaining under 10 per 100 people, with only minor changes.",
+  "word_count": 190,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. The main features are well-summarized and comparisons are effectively made. Minor inaccuracies in data points are acceptable given the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is smooth and logical, with skillful use of cohesive devices.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is precise and sophisticated, with only minor areas for improvement in word choice.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While demonstrating a good range of grammatical structures, minor grammatical errors are present. These are not frequent enough to significantly detract from the overall quality, but improvement in accuracy would enhance the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

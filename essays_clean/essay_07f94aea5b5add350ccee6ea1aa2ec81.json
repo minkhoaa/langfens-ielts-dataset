@@ -1,0 +1,21 @@
+{
+  "id": "944e12e6-17c4-4790-bebc-4fb3bc9ccf89",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of making sugar from sugar cane.\nOverall, it is clear that there are 3 main stages in this process, beginning with sugarcane planting, then crushing the sugarcane, and the final stage is drying and cooling.\nAt the first stage in the process, plant sugarcane for 12-18 months, then it has been harvesting by hand and specialist machinery. Next, the sugarcane is put into the press and crushing make juice. After this stage is finished, the sugarcane juice will be purified and introduced into a limestone filter to destruction bad substances and become pure juice. Next, the pure juice is boiled at high temperature in an evaporator to remove water and become syrup. In the subsequent step, the syrup is put in a centrifuge and spun at high speed to separate sugar crystals from it. At the final stage, the crystals are put into a tank for drying and cooling to produce the final product for human consumption.",
+  "word_count": 162,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the manufacturing process of making sugar from sugarcane. However, there are some inaccuracies and omissions in the report, such as not mentioning all 7 steps as described in the description.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some issues with paragraphing and some awkward phrasing that slightly affect the flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in word choice, and some phrases could be more precise and sophisticated.",
+    "grammar": "A variety of grammatical structures are used, but there are some errors in verb tense consistency, prepositions, and article usage. Punctuation and sentence structure are generally accurate, but there is room for improvement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

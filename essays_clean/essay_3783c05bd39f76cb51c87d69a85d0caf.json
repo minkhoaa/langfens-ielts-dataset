@@ -1,0 +1,21 @@
+{
+  "id": "34f8b4c4-3405-47b7-aeaf-4dfbaecfa697",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9916 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart gives information about the proportion of people who went to the cinema from Monday to Sunday in three different years, namely in 2003, 2005 and 2007.\nOverall, what stands out from the graph is that in these three years the highest percentage of people are observed on Saturday and despite minor differences the figures for these years follow similar patterns.\nAs far as the year 2003 is concerned, the lowest percentage is observed on Monday, at 10 percent, and while it fluctuates at around 17 percent from Tuesday to Thursday, it sharply increases to exactly 30 percent on Friday to reach a high of two-fifths on Saturday, before finishing at Saturday’s level at the end of the week\nTurning to 2005, the figures oscillates at around 15 percent between Monday and Thursday, before witnessing a climb to roughly one third on Friday to reach a peak of45 percent on Saturday. Finally, on Sunday the percentage ends at just below 35percent.\nWith respect to 2007, the proportion of people going to the cinema experiences fluctuations of around 15 percent at the beginning of the week, surging to one third,and exactly 45 percent on Friday and Saturday respectively. Then it significantly decreases to marginally below 35 percent.",
+  "word_count": 208,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the graph, providing an overview and detailed comparisons of the data for each year. However, there are some inaccuracies in the specific data mentioned, and the report could have included a summary of the overall trend observed in the graph.",
+    "coherence": "The report is generally well-organized with a clear introduction and separate paragraphs for each year's data. There is good use of cohesive devices to link ideas. However, there are some instances of repetition and the overall progression of ideas could be improved for better coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is an attempt to use a variety of sentence structures. However, there are some inaccuracies in word choice and collocations, and a few repetitive expressions.",
+    "grammar": "There is evidence of a good range of grammatical structures used with a fair degree of accuracy. However, there are some errors in subject-verb agreement and preposition usage that affect the overall precision of the language."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

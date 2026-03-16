@@ -1,0 +1,21 @@
+{
+  "id": "d6e57cba-985e-439c-9406-4da83f637606",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9002 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the waste production levels of three companies (A, B, and C) over a 15-year period from 2000 to 2015.\nOverall, Company A and Company B witnessed decreasing trends in waste production, while Company C experienced a steady increase and emerged as the highest waste producer by the end of the period.\nInitially, Company A started at 3 tonnes in 2000, peaked at 12 tonnes in 2005, but gradually declined to 6 tonnes by 2015. In contrast, Company B began with 9 tonnes in 2000, fluctuated to 6 tonnes in 2005, and then dropped significantly to 3 tonnes in 2015, marking the lowest point among the three companies.\nOn the other hand, Company C’s waste production remained relatively stable, starting at 6 tonnes in 2000, increasing to 9 tonnes by 2010, and maintaining this level until 2015. The steady rise in waste generation by Company C stood in stark contrast to the decreasing trends observed in Companies A and B over the same period.",
+  "word_count": 167,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the waste production levels of the three companies and describes the trends observed over the 15-year period. However, there are some inaccuracies in the specific data mentioned, such as incorrect values for waste production in certain years.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure that includes an introduction, body paragraphs, and a conclusion. However, there are some issues with paragraphing and the flow of ideas, leading to occasional difficulties in following the message.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource of the report.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. Improvements in grammar accuracy, punctuation, and sentence formation are necessary for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

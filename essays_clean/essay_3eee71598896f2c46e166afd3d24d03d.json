@@ -1,0 +1,21 @@
+{
+  "id": "11fbd674-baad-4858-895d-59ba1483ec22",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13149 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the monthly average rainfall in Australia for the previous year, alongside the monthly average data for the past four decades.\nA comparative analysis reveals that while the rainfall totals for last year exhibited a somewhat similar trend to the long-term averages, notable fluctuations distinctively characterize each dataset across the months.\nIn January, the average rainfall recorded for the previous year was approximately 77 mm, slightly surpassing the 40-year average of around 75 mm. However, a decline in precipitation is observed from February to May, where February’s rainfall was roughly 67 mm against a 40-year average of 70 mm, and by May, it reached a low of about 35 mm, contrasted with a 50 mm long-term average. The months of June and July noted the least precipitation, with approximately 30 mm and 25 mm, respectively, which were below the historical averages of 45 mm and 40 mm.\nConversely, an increase in rainfall is evident from October through December. Notably, October recorded a substantial peak, with nearly 80 mm compared to an average of about 55 mm. Likewise, November and December witnessed significant rainfall totals of approximately 60 mm and 65 mm, which exceed their respective averages of 50 mm and just below 60 mm. Collectively, this indicates that while last year’s rainfall aligned with the historical trend, certain months showcased marked discrepancies in rainfall levels.",
+  "word_count": 228,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the main features of the chart and makes relevant comparisons. All aspects of the task are addressed fully and accurately.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is sophisticated and natural.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The lexical choices are precise and enhance the clarity and sophistication of the writing.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor errors are present, but they do not impede understanding or significantly detract from the overall quality of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

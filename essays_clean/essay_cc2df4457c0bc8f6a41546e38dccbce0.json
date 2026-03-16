@@ -1,0 +1,21 @@
+{
+  "id": "593ab769-7587-478c-8887-07c6218e6c10",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided illustration highlights the process by which sugar is produced from sugar cane. Overall, the process comprises seven distinct stages, staring with growing sugar cane, culmination with produced sugar after drying and cooling.\nLooking to the first step, it starts when sugar cane is grown in the ground around from 12 to 18 months. After this period, the producers harvest the sugar cane by human-men or using machines to collect canes. Once the sugar cane has been collected, the sugar canes then crushed into machine to produce the juice. Next, after the juice is purifying, the limestone filter is happening before getting the syrup.\nIn the following stage, after the juice is filtered, it is putting on the heat, which it can evaporator to produce the syrup from juice. Then, the syrup has been centrifuged to get separates sugar crystals. Eventually, the resulted sugar cannot be gotten until it has gone through a drying and cooling the process.",
+  "word_count": 159,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate. The report could be improved by including more specific information about the stages and by making more comparisons between them.",
+    "coherence": "The report is generally coherent, but there are some grammatical errors and awkward phrasing that make it difficult to follow at times. The report could be improved by using more cohesive devices and by structuring the paragraphs more logically.",
+    "lexical": "The report uses a range of vocabulary, but some of the words are not used accurately or appropriately. The report could be improved by using more precise and sophisticated vocabulary.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

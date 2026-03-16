@@ -1,0 +1,21 @@
+{
+  "id": "4df76593-31f0-496d-a262-da442a7aef8c",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinion?",
+  "essay_text": "Give reasons with relevant examples\n\nA lot of people are of the opinion that with time Machines will be developed to take over works done by man. This essay will extensively discuss My believe  regarding robots taking over and backing it up by citing Numerous example.\n\nTo Begin with, there is no doubt about machines being trained to Begin with Job in place of man. However, it will lead to increasing underemployment in such Nation that is being practised. More so, it can be so dispiriting to have robot take up the responsibilities.",
+  "word_count": 93,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Addressing the prompt:* The prompt asks for an opinion. The student says \"This essay will extensively discuss My believe\" but doesn't actually state the opinion clearly (agree/disagree/nuance) in the intro. The body paragraph starts with \"there is no doubt about machines being trained...\" but then immediately pivots to negative consequences (underemployment, dispiriting). It's confusing. Does the student agree or disagree?\n        *   *Development:* The essay is severely under-length. It lacks development, examples, and a conclusion. It barely scratches the surface.\n        *   *Score:* This is a major failure. It's too short and doesn't answer the question properly. Score: **<4.5** (likely 3.0 or 4.0).",
+    "lexical": "*   *Range:* Very basic. \"Machines,\" \"works,\" \"man,\" \"robot,\" \"Nation.\"\n        *   *Errors:* \"My believe\" (belief), \"Numerous example\" (examples), \"Begin with Job\" (strange phrasing), \"such Nation that is being practised\" (unidiomatic).\n        *   *Score:* Limited range, frequent errors that cause confusion. Score: **4.0**."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt (\"Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinion?\") and a short student response.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria, average for overall score.\n    *   **Output Format:** Specific ",
+  "_original_topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. What is your opinion? \n\nGive reasons with relevant examples\n\nA lot of people are of the opinion that with time Machines will be developed to take over works done by man. This essay will extensively discuss My believe  regarding robots taking over and backing it up by citing Numerous example.\n\nTo Begin with, there is no doubt about machines being trained to Begin with Job in place of man. However, it will lead to increasing underemployment in such Nation that is being practised. More so, it can be so dispiriting to have robot take up the responsibilities."
+}

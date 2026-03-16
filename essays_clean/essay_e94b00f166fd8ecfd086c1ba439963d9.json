@@ -1,0 +1,21 @@
+{
+  "id": "8f8b1e5c-063c-4143-aa6d-e62fe27df1f0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11337 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided stats illustrate how percentages of prices changed every month in copper, metal and zinc during 2014.\nOverall, the number of metals declined over the period, except copper which remained stable. At the beginning of the year, nickel prices were high, while zinc prices ride at the end of the year. Additionally, nickel prices fluctuated during 2014.\nFurthermore, nickel prices changed to 6% in January, then fell dramatically to -3% in June , before increasing by 1% at the end of the year. Likewise, a 1% change in the price of zinc at the start of the period, reached a peak at 3% in February, then dropped to -1% in the middle of the year in which the figure initially changed to 2% in December.\nHowever, zinc was the smallest change in price in January it became the highest of these three metals at the end of the year. Moreover, zinc prices remained almost constant between June to October.",
+  "word_count": 160,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it misses some key details and makes a few inaccurate statements. The report should focus more on the comparisons between the metals, as instructed in the task.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of information and the use of transitions. The report could benefit from more cohesive linking between paragraphs and sentences.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains a few grammatical errors that affect the clarity and fluency of the writing. The report could benefit from more careful attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c13c9ae5-b26c-4174-885f-03e0cf066b9c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The presented graph illustrates the process in which electricity is produced by a hydroelectric power station.\nOverall, the process of generating electricity involves four key stages, beginning with intaking water from reservior and ending at distributing the generated power through the national grid.\nAt the starting point, there is a huge high-level reservior located in the back of a dam, collecting water which comes from the river. The gates of the dam are opened during days, flowing the water towards turbines, and closed during nights, pumping water and recollecting in the reservior. During the days, when the flow of water is towards turbines, it flows to a low-level resevior by which the generator located in the power station becomes active and produces electricity. In contrast, at nights the low-level reserviorbecome empty and the reversed flow can generate more power by flowing through the reversible turbines. The generated power goes to national grid via power lines.",
+  "word_count": 155,
+  "band_overall": 5.0,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the process of generating electricity in a hydroelectric power station. However, there are some inaccuracies and omissions in the description of the process, such as the role of the reversible turbines and the direction of water flow during the day and night.",
+    "coherence": "The report is generally coherent and the main stages of the process are presented in a logical order. However, there are some issues with cohesion and coherence, such as unclear comparisons and some repetitive language use.",
+    "lexical": "There is a reasonable range of vocabulary used to describe the process, but there are some inaccuracies and repetitive language use. More precise and varied vocabulary could be employed to better convey the information.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are some grammatical errors and inaccuracies in the use of punctuation and tense consistency."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

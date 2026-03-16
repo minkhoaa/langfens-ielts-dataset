@@ -1,0 +1,16 @@
+{
+  "id": "28367af7-02e3-4cad-8bb7-35f3ebd6d765",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph shows the number of boys and girls playing sport in an English town in 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided graph illustrates the number of boys and girls participating in various sports within an English town in 2012. The data is measured in participant numbers across a range of activities, categorized by gender.\n\nOverall, the most striking feature is the significant variation in participation levels between different sports, as well as the clear gender preference for specific activities. While boys generally showed higher overall participation figures, particularly in team sports, girls dominated certain individual sports.\n\nA closer look at the figures reveals that Football was overwhelmingly the most popular sport, attracting the highest number of participants overall. For boys, participation in Football reached approximately 800, making it their primary activity. Similarly, Rugby was almost exclusively played by boys, with around 450 participants compared to negligible numbers for girls. Other sports favored by boys included Basketball, which recorded roughly 350 male players, significantly higher than the female involvement.\n\nIn contrast, girls showed a strong preference for Swimming, which was their most popular sport, recording around 650 participants. This figure was notably higher than the 400 boys who swam. Tennis and Athletics showed the most balanced participation rates. Tennis attracted approximately 300 girls and 280 boys, while Athletics saw roughly 250 participants from each gender. The lowest participation rate for both groups was recorded in niche sports, such as Gymnastics, which only attracted around 50 individuals in total, mostly girls.\n\nIn summary, the data highlights a traditional divide in sporting interests in the town, with boys gravitating towards high-contact team sports, and girls showing a greater affinity for individual or low-contact activities.",
+  "word_count": 262,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

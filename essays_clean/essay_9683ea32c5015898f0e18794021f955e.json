@@ -1,0 +1,21 @@
+{
+  "id": "7d001ea0-95da-4ae8-9cf0-7e2156f26190",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #203 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the consumption of three types of spreads (margarine, low-fat spreads, and butter) from 1981 to 2007.\nOverall, the consumption of butter and margarine decreased during this period, while the consumption of low-fat and reduced spreads increased.\nButter and margarine started at approximately 140 grams and 90 grams, respectively. In the first five years, butter saw a significant rise to nearly 160 grams before sharply declining to 100 grams in 1991. In contrast, margarine increased steadily, reaching the 100-gram mark in 1991 with only a slight dip in 1986. After that, its consumption plateaued until 1996, before dropping to a low of 40 grams by 2007. Similarly, butter continued its sharp decline, ending at around 45 grams in the final year.\nOn the other hand, the consumption of low-fat and reduced spreads began in 1996 at approximately 10 grams. It then increased sharply to about 80 grams by 2001, before dropping slightly to 70 grams in 2007.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the trends in the graph, but there are some minor inaccuracies in the data. The report also misses some key details about the consumption of low-fat spreads.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

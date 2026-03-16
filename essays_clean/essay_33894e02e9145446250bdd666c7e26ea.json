@@ -1,0 +1,21 @@
+{
+  "id": "5a95ed5a-d0cf-41f2-be04-18536beeda76",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The provided diagram illustrates the process of electricity generation in a hydroelectric power station.\nThe diagram depicts two distinct water flows during the day and at night: the daytime flow is from the high-level reservoir to the low-level reservoir, while the nighttime flow is in the opposite direction. The daytime operation involves the intake opening to allow water from the high-level reservoir to generate electricity through reversible turbines and a generator; the electricity produced is then transmitted to the national grid. Conversely, at night, water is pumped from the low-level reservoir to the high-level reservoir through the reversible turbines with the intake closed.\nDuring the daytime, water from the high-level reservoir flows to the low-level reservoir, where it powers the reversible turbines to operate the generator, facilitating electricity production for the national grid.\nConversely, at night, the process reverses, with water being pumped from the low-level reservoir back to the high-level reservoir through the reversible turbines, showing a contrasting flow pattern to the daytime operation. Additionally, the intake is closed during the nighttime operation.",
+  "word_count": 174,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and detailed summary of the main features of the hydroelectric power station diagram. The key processes of electricity generation during the day and night are effectively compared. The word count meets the minimum requirement, and the information is accurately presented.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are appropriately used to connect sentences and ideas. The information is presented in a coherent manner, making it easy to follow the flow of the description.",
+    "lexical": "A wide range of vocabulary is used effectively to describe the processes in the diagram. Technical terms related to hydroelectric power generation are accurately employed. The language used is precise and contributes to a clear understanding of the information presented.",
+    "grammar": "A variety of grammatical structures is used with accuracy throughout the report. The sentences are well-constructed, and there are no major grammatical errors that impede understanding. Punctuation is correctly applied, enhancing the overall clarity of the response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

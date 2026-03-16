@@ -1,0 +1,21 @@
+{
+  "id": "591da5b8-4223-4d84-bc40-90b625ba9187",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given pictures illustrate the process by which sugar is manufactured.\nOverall, it is apparent that the process, which shows us making sugar, can be outlined in seven consecutive steps, starting with growing sugar cane for between 12 and 18 months and then drying and consolidating the sugar.\nFirst of all, sugar cane is grown over a period of 12 to 18 months. After that, it is harvested by people or special machines, and then it is delivered to the crushing process, where it is converted to juice.\nInitially, after the crushing process, it is carried to a limestone filter, which would purify the juice. The next step is that the juice is delivered to a special machine, which is called an evaporator, and it turns the juice into syrup. The process proceeds with the separation of sugar crystals from the syrup by centrifugation. Finally, after the sugar crystals are dried and cooled, they will be ready for human use.",
+  "word_count": 160,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the sugar production process are identified and summarized well. However, there are some inaccuracies and omissions in the report, such as missing the boiling step and not mentioning the purifying process correctly.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized and connected. Paragraphing is appropriately managed. Some minor issues with cohesion and coherence are present, such as the abrupt transition between steps.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are noticeable. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammar accuracy would improve the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

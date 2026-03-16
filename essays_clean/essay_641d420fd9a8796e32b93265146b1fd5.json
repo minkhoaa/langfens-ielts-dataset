@@ -1,0 +1,21 @@
+{
+  "id": "db91d71b-0e67-4f31-bc88-bd57a00bd789",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The diagram outlines the process of manufacturing bricks for the infrastructural purposes. The entire process involves several stages, starting from the extraction of raw clay materials, then shaping and drying the bricks, followed by firing and cooling, and finally packaging and delivery.\nTo commence with the process, clay is excavated from its ore using a digger. The feed is then sifted with a metal grid to obtain the required fine size while filtering out any large debris. To form a consistent mixture for the further extrusion, the sieved clay is mixed with sand and water before brick-shaping is done using a wire cutter or molding to obtain the desired shape and size.\nThese newly formed bricks are then transferred to a drying oven, where they are left to dry for 24 to 48 hours. After drying, for the firing process in the kiln, the bricks undergo two stages: the first stage involves heating them to a moderate temperature of 200°C to 980°C, while the second involves heating them to a higher temperature of 870°C to 1300°C. Following the firing process, they are cooled in a cooling chamber for 48 to 72 hours. Once cooled, the final step is implemented with the packaging and preparation for delivery to various construction sites.",
+  "word_count": 210,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate description of the brick manufacturing process, covering all the key stages and details.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between stages and a smooth flow of information.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the process.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a variety of sentence structures, contributing to a sophisticated and fluent style."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e50d3cfc-aa2b-4f1f-84c6-e84f6f772bf8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram describes the process by which tomato ketchup is produced. Overall, there are fifteen stages in the diagram, from picking tomatoes and putting them in a basket to eating ketchup with hamburgers and French fries.\nIn the first stage, farmers picked tomatoes and put them in baskets, then good ones were separated from bad ones before they were ready for sending to the factory. Once the stalk, seeds, and skin are removed, tomatoes are collected in a big container. Following this, tomatoes are crushed, and ingredients such as salt, vinegar, and sugar are added to give ketchup some flavor. After the boiling step, the mixture is left to rest for two hours.\nThe next phase is pouring the ketchup into glass bottles, which are then labeled. The product undergoes a subsequent quality control step before being packed into cartoon boxes and delivered to supermarkets. Finally, the ketchup is ready for consumption; it can come with hamburgers and fries.",
+  "word_count": 159,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the process of making tomato ketchup, covering the main stages depicted in the diagram. However, there is a minor discrepancy in the number of stages mentioned in the report compared to the provided information.",
+    "coherence": "The report is generally well-organized and coherent, with a clear progression of ideas. Paragraphing is effectively managed. However, there are a few instances where the use of cohesive devices could be improved for smoother connections between sentences and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the process of making ketchup. There is a good attempt to use a variety of precise and relevant vocabulary. Some terms could be more accurately used, and a higher level of sophistication in lexical choices would further enhance the overall quality of the report.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. There are minor errors in sentence structure and word choice, but they do not impede understanding. Punctuation and grammar are mostly used correctly and appropriately throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

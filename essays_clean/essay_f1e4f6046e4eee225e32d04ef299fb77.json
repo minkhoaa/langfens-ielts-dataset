@@ -1,0 +1,21 @@
+{
+  "id": "282e840a-2c07-4007-9bdf-e7afdb40c6fb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9904 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the proportion of moviegoers in one country of Europe on Monday to Sunday.\nIt is clear that people visited the cinemas the most on Saturday and cinemas welcomed fewer customers during Monday to Thursday. Additionally, there were the same percentage of citizens watching movies in cinemas on Friday in the three different years.\nIn 2003, Saturday had the most visitors, which at 40%, both Friday and Sunday had the same figures of customers (30%). On Monday to Thursday, 20% of the citizens visited the movies on Tuesday, which had 2 times more than Monday (10%).\nSaturday remained the most popular day for cinema visits (45%), and Friday and Sunday were preferred by both 30% and around 34% people as movie day in 2005. By contrast, Tuesday saw a slight drop to 18%, whereas Monday’s attendance increased slightly to 12%. By 2007, Saturday still had the highest attendance at 42 percent, though it was slightly lower than the figure in 2005. While Sunday experienced a small decrease to just under 30%, Tuesday peaked up 2% to 18%, with Wednesday dropping 6%, under 10%. Both Thursday and Monday experienced a slight increase to 12 percent and about 15 percent, respectively.",
+  "word_count": 202,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some minor inaccuracies and omissions are present. The report could be improved by providing more specific data points for each year.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some repetition is present. The report could be improved by using more varied and sophisticated vocabulary.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

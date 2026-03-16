@@ -1,0 +1,21 @@
+{
+  "id": "194f455c-cc39-4a1f-a90c-df1fccaab124",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how electricity is produced with the help of geothermal energy.\nOverall, there are five steps in the process. Starting from pumping down the cold water to the geothermal zone, to producing electricity from the generators and sending it to the electrical towers.\nIn the first step, the cold water is collected in a tank and then pumped down to 4.5 km through the injection well. Next, the water goes through hot rocks in the geothermal zone where it is heated up. Then, the water reaches the production well, following which it is pumped up to the surface of land in a condenser.\nThe last two steps are carried out above the ground. First, steam is produced by the hot water in the condenser. This steam is then passed through a narrow pipe to the turbine, which makes it rotate and generate energy. This energy is passed on to the generator to generate electricity. Finally, the generator sends this to the electricity tower.",
+  "word_count": 165,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the diagram. It effectively describes the process of geothermal energy production and makes relevant comparisons between the steps involved. The report could be improved by including more specific details about the process, such as the temperature of the water at different stages or the efficiency of the system.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices helps to connect the different parts of the report. The report could be improved by using more sophisticated linking words and phrases to create a smoother flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used. The report could be improved by using more specific vocabulary related to geothermal energy and power generation.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. The grammar and punctuation are error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

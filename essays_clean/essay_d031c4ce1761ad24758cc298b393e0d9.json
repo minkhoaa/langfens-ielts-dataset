@@ -1,0 +1,21 @@
+{
+  "id": "400e6289-616d-4403-83bc-a1664894d344",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12000 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph gives information about the percentage of pupils who passed their high school qualification exams in seven different categories for both girls and boys from 2010 to 2011. Overall, it is noticeable that girls pass exams at a higher percentage in six subjects except for geography which the percentage of boys exceeded.\nAccording to the given chart, 56.3 girls passed computer science which was the highest percentage among the seven categories. However, boys passed this item at about 41.1%. The percentage of passed exams for mathematics among boys and girls was almost equal at about 49.2% and 48.4% respectively. Foreign languages have the same percentage for both genres at about 47.4% and 46.8% respectively. Girls passed physics at about 36.7% which was higher than boys at about 34.6%.\nRegardless of chemistry which was twice as high as boys at about 30.2% and 14.1% respectively. Girls passed history at about 25.6% which was higher than 22.9% of boys.\nThe only exception that the boys exceeded was geography at about 30.4% which was 10% higher than the girls.",
+  "word_count": 178,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more concise and avoid repetition.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less clear.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e1844fbe-f946-409a-be8f-8ab4ac86bd18",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The diagram depicts information about the procedure by which milk and related goods are manufactured.\nAfter analyzing, it can be seen clearly that in the first step, grass is grazed by the cows; in the second step, a milk machine is used to take milk from the cows twice a day. In the third step, after the use of the milking machine, the milk is stored in the refrigerator at the proper temperature.\nThe diagram further indicates that in the fourth step, the milk is transported by a truck to a dairy where cheese, cream, and butter are made from the milk; in the next step, the milk is packed; finally, the milk is sent to supermarkets and shops for selling.\nOverall, there are eight steps that are used to make products from milk. All the steps are interlinked with each other; the omission of any step may halt the entire process.",
+  "word_count": 152,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the process of milk production as shown in the diagram. However, there is a minor omission of some steps such as refrigeration storage and milk tanker delivery to the dairy. Additionally, the conclusion could be more concise and focused on summarizing the main steps rather than stating the obvious interlinking of the steps.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is appropriately managed. However, some sentences could be more varied in structure to enhance the overall cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the terminology related to milk production is mostly accurate. However, there is room for improvement in using more precise and varied vocabulary to describe the process in more detail.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. Some minor grammatical errors are present, and there could be more variety in sentence structures to enhance the overall grammatical range."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

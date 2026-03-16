@@ -1,0 +1,71 @@
+{
+  "total_files": 41146,
+  "parse_errors": 0,
+  "band_distribution": {
+    "1.0": 975,
+    "1.5": 4,
+    "2.0": 269,
+    "2.5": 73,
+    "3.0": 202,
+    "3.5": 220,
+    "4.0": 1401,
+    "4.5": 2448,
+    "5.0": 3260,
+    "5.5": 5244,
+    "6.0": 8850,
+    "6.5": 4837,
+    "7.0": 3916,
+    "7.5": 3001,
+    "8.0": 3097,
+    "8.5": 1242,
+    "9.0": 1083
+  },
+  "band_7_plus": 12339,
+  "band_7_5_plus": 8423,
+  "band_8_plus": 5422,
+  "band_8_5_plus": 2325,
+  "band_9": 1083,
+  "quality_tier": {
+    "complete": 11347,
+    "band_only": 15558,
+    "scored": 13217,
+    "essay_only": 1024
+  },
+  "task_type": {
+    "TASK_1": 12029,
+    "TASK_2": 29117
+  },
+  "level": {
+    "C2": 5422,
+    "B2": 19955,
+    "B1": 7109,
+    "C1": 6917,
+    "A1": 1321,
+    "A2": 422
+  },
+  "criteria_complete_count": 12152,
+  "criteria_complete_pct": 29.5,
+  "criteria_feedback_present": 24376,
+  "criteria_feedback_pct": 59.2,
+  "word_count_stats": {
+    "min": 50,
+    "p25": 241,
+    "p50": 280,
+    "p75": 320,
+    "p90": 369,
+    "max": 2769,
+    "avg": 287
+  },
+  "null_fields": {
+    "band_coherence": 26359,
+    "band_grammar": 25374,
+    "band_lexical": 25242,
+    "band_task_response": 23480,
+    "band_overall": 1024
+  },
+  "rag_eligibility": {
+    "note": "RAG target: band >= 7.0 AND quality_tier=scored AND criteria_feedback present",
+    "band_7_plus": 12339,
+    "scored_tier": 13217
+  }
+}

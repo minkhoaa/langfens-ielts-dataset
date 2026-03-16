@@ -1,0 +1,21 @@
+{
+  "id": "766f9afc-2fee-44c9-9c95-56b5519d3a10",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "The increase in the production of consumer goods results in damage to the natural environment. What are the causes of this? What can be done to solve this problem?",
+  "essay_text": "The production of new items and objects have been a well discussed topic recently in our society. Many people explain that the growth of world economy has brought harmful effect in the atmosphere. Nonetheless, others argue that it is necessary the creation of new goods as well as services. In this essay, I am going to analize the issue of new things, and at the end, I will give possible solutions of these problems.\n\nOn one hand, undoubtedly, it is a reality that new goods have helped to increase the air pollution. For example: In the last years, the population has been increasing dramatically. Therefore, we need more products in order to conservate the life quality. As result, we demand more services and items such as clothes, cars, and food thus we produce more pollution along with garbage. Under these circumstances our environment was damaged for the increase of new products. In addition, many animals are dying out for the destruction of their natural ecosystem.",
+  "word_count": 165,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses causes? Yes, partially (population growth, demand for goods).\n        *   Addresses solutions? No. The intro says \"I will give possible solutions,\" but the essay stops before providing them. This is a major failure.\n        *   Position? Unclear.\n        *   Development? Ideas are general and underdeveloped.",
+    "lexical": "*   Range? Limited. \"New items and objects,\" \"well discussed topic,\" \"harmful effect,\" \"conserve the life quality.\"\n        *   Errors? \"Analize\" (spelling), \"conserve\" (wrong word choice, should be maintain/preserve), \"for the increase\" (wrong preposition, should be by/due to)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay responding to the prompt: \"The increase in the production of consumer goods results in damage to the natural environment. What are the causes of this? What can be done to solve this problem?\"\n    *   **Guidelines:** Use 0.5 increments, label <4.5 if necessary, average for overall score, follow spe",
+  "_original_topic": "The increase in the production of consumer goods results in damage to the natural environment. What are the causes of this? What can be done to solve this problem?\n\nThe production of new items and objects have been a well discussed topic recently in our society. Many people explain that the growth of world economy has brought harmful effect in the atmosphere. Nonetheless, others argue that it is necessary the creation of new goods as well as services. In this essay, I am going to analize the issue of new things, and at the end, I will give possible solutions of these problems.\n\nOn one hand, undoubtedly, it is a reality that new goods have helped to increase the air pollution. For example: In the last years, the population has been increasing dramatically. Therefore, we need more products in order to conservate the life quality. As result, we demand more services and items such as clothes, cars, and food thus we produce more pollution along with garbage. Under these circumstances our environment was damaged for the increase of new products. In addition, many animals are dying out for the destruction of their natural ecosystem."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "35dbfe78-64b8-4605-91e0-2d6dd1807465",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12487 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph provides data on alterations in the mortality and the birth rates in New Zealand over the period of 200 years, starting 1901.\nOverall, it is clearly seen that once birth rates peaked, it kept going down slowly while death rates experienced an almost, constant climb throughout the whole studied years.\nFirstly, the number births fluctuated mildly between 20000 and 31000 and end up reaching 30000 during the first 40 years before increasing to the peak (65000) sharply in 1961. Next, having survived a wide oscillation between 65000-49000 during 1961-2022, the figures is expected to decrease to 42000 slowly by the end of the timeframe.\nMeanwhile, there is a variable rise in the quantity of deaths from 9000 to 30000 over the period of initial 120 years before it shows a sharp climb to 59000 and roughly levels off at nearly 60000 in 2061-2081. Lastly the figures of mortality is going to fall to 58000 in the end.",
+  "word_count": 161,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the changes in birth and death rates in New Zealand over 200 years. However, there are some inaccuracies and the comparison between birth and death rates could be more detailed.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some awkward sentence structures that affect the overall flow.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "While a range of grammatical structures is attempted, there are errors in sentence structure, verb tense consistency, and punctuation that impact the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

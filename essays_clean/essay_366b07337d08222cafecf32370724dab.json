@@ -1,0 +1,21 @@
+{
+  "id": "63636a9a-6749-464e-ac23-1dddf9e92f92",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11346 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how the prices of metals namely copper, nickel and zinc changes monthly in the year 2014. Overall, while the three metals has different static, its all has a similar trends which is increasing at the beginning month then hit the rock bottom in the middle of the year, then recovered at the end of the period.\nFirstly, the nickel’s price increased 6% compared with the previous month in January. It then decreased strongly to -3% in the month of June, but then it has a highly rosing in the next month. Similarity, the price of copper started with 2% then has the lowest at mere 0,5% in the middle of the years, then strongly rise up by the after month. Constrast to the zinc pricing, it has its highest by 3% in February then slowly go downward in June at -1%.\nIn the remained months, most of the statics did not have much changes. Then at the end of the years, the price of zinc rose up at 2%, became the highest trends of all three. The copper’s price has a small upward, about 1%. Lastly, the price of nickel remained steady, end at 1%.",
+  "word_count": 199,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the graph, but there are some inaccuracies and omissions in the details. The comparisons between the metals are somewhat limited. More specific data and comparisons could enhance the response.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some awkward phrasing that affect the overall flow. Transition words could be used more effectively to improve coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward word choices throughout the report. More precise and accurate vocabulary related to price changes and trends would strengthen the lexical resource.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are several grammatical errors present, including subject-verb agreement issues, tense inconsistencies, and punctuation errors. More attention to grammar and sentence structure is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

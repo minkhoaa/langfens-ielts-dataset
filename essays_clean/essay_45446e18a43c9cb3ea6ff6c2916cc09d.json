@@ -1,0 +1,21 @@
+{
+  "id": "8ea734f1-99bc-4e46-ba63-51ea8880c58c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram depicts the recycling process of aluminium cans.The process involves several stages to render used cans back into use again.\nby the designated trunk\nInitially, the used cans are collected by the designated trunk and shipped to the place where they will be processed by the specialized machine. Once in the machine, the used cans will be first sanitized and grouped in order to qualify to be shredded and compressed for further processing. After compression, the machine will increase the temperature and cause the compressed cans to absorb thermal energy to melt into a boiling hot liquid.\nSubsequently, this hot liquid is cooled and moulded into a 2.5 to 6 millimeter cuboid This allows it to be placed in a roll. The rolled aluminium material now is able to be used to manufacture new cans. It is noticeable that in the UK, 74% aluminium cans are recycled successfully.\nOverall, the diagram succinctly demonstrates the aluminium cans’ recycling process, which is a loop of aluminum material transitioning between solid and liquid phases, effectively cleaning and reshaping the material, thus keeping the aluminium recycled.",
+  "word_count": 183,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the recycling process, but it could be more concise and focus on the main features and comparisons.",
+    "coherence": "The report is generally well-organized, but there are some grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

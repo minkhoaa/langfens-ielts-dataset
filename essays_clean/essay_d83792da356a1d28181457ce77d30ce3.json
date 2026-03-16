@@ -1,0 +1,21 @@
+{
+  "id": "7368ee03-3427-4e69-804e-2f8678d18e12",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12677 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the changes in three types of crimes—burglary, car theft, and robbery—in Manchester city center over a period of 10 years, from 2003 to 2012.\nOverall, burglary experienced a significant decline, while car theft showed a gradual upward trend. Robbery, however, remained relatively stable throughout the period.\nIn 2003, burglary was the most common crime, with approximately 3,500 incidents reported. It peaked at around 3,750 in 2004 before undergoing a dramatic decline, reaching a low of just under 1,000 in 2008. After this, the number of burglaries fluctuated slightly, ending at around 1,500 incidents in 2012.\nCar theft started at roughly 2,000 cases in 2003 and, despite minor fluctuations, remained stable until 2006. After a slight decline, the number of cases steadily increased from 2006 onwards, finishing at around 2,500 in 2012. Meanwhile, robbery was the least frequent crime, with figures hovering between 500 and 1,000 throughout the decade, showing minimal change over time.",
+  "word_count": 157,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the graph and making relevant comparisons. Minor inaccuracies in data points do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The language is sophisticated and natural, with only minor areas for improvement in word choice.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

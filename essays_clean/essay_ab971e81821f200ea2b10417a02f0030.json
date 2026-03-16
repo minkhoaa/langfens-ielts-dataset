@@ -1,0 +1,21 @@
+{
+  "id": "1587785a-50a8-4bce-95be-9e584e2c6fe7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9686 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar charts illustrate the percentage of workers employed in three sectors—agriculture, industry, and services—in four different countries (Germany, USA, Japan, and China) in the years 1980 and 2010.\nOverall, the agriculture sector saw a significant decline in all countries except China, where it remained relatively high. Meanwhile, employment in the industry sector increased, particularly in Germany, USA, and Japan. The services sector also saw a notable rise in Germany, USA, and Japan, whereas in China, its growth was moderate.\nIn 1980, China had the highest percentage of workers in agriculture, exceeding 60%, while in the other three countries, this sector accounted for less than 10% of employment. Conversely, Germany and the USA had the highest proportion of workers in the industry and services sectors, both close to 60%. Japan had a balanced distribution between industry and services, while China had a relatively lower percentage of workers in these two sectors.\nBy 2010, agriculture had almost disappeared in Germany, USA, and Japan, dropping below 10%. However, in China, it remained above 30%, despite a noticeable decline. Meanwhile, employment in the industry sector grew in Germany, USA, and Japan, surpassing 70% in these countries. The services sector also expanded in Germany and USA, overtaking agriculture completely.\nIn summary, there was a clear shift from agriculture to industry and services in all countries, with China being the exception, where agriculture still had a significant share.",
+  "word_count": 234,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses all parts of the task and provides a comprehensive overview of the data.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. While sophisticated, minor improvements in word choice could elevate the lexical resource to a band 9.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report uses a wide range of grammatical structures with mostly accurate usage. Minor grammatical errors, as noted by the grammar checker, prevent a perfect score."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

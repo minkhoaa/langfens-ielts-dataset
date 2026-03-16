@@ -1,0 +1,21 @@
+{
+  "id": "21cc553f-d682-480e-8c4d-e848e03d8e13",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The diagram visualizes the manufacturing process of milk and other dairy products.\nOverall, there are eight steps in the process, and the process begins by milking the cows. The final step is distribution, and the products are distributed to various shops and supermarkets. Many products are made simultaneously in the diary.\nIn the first place, the cows which has gazed grass are put into the milking machine and milked twice a day. The milk is put into refrigeration storage, and delivered to the dairy using a milk tanker. The milk is delivered daily to reduce the rotting and to keep the quality. The milk taken to the diary undergoes various processes, such as pasteurization, quality checks, and etc.\nAfter the process at the diary, milk stocks are divided into two separate stocks. First stock of pasteurized milk is immediately packaged. Remaining milk is used to make butter, cheese, cream, and yogurt. After the manufacturing process, those finished products are transported to the super markets and shops for the public to buy.",
+  "word_count": 171,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of milk and related products production. However, there are some inaccuracies and omissions in the report, such as not mentioning the refrigeration storage step and inaccurately stating that the milk is delivered daily to the dairy.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some ideas are not logically connected, affecting the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and varied vocabulary could enhance the lexical resource score.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense consistency, and word choice. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

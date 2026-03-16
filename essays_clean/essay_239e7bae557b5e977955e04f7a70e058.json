@@ -1,0 +1,21 @@
+{
+  "id": "5e4ff116-8540-46ec-b922-a4f3351b331d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3946 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the percentage of households in owned accommodation and that in rented accommodation in England and Wales from 1918 to 2011.\nAs an overview, in the first four years of the given period, people preferred to rent accommodation rather than buying, as opposed to the last four years, when owning accommodation was appealed by the majority of people.\nFrom 1918 to 1961, more accommodations were rented by people instead of buying them. The highest percentage of households in rented accommodation was 80% in 1918, followed by 69% in 1953, 68% in 1939, and 59% in 1961. In contrast, only 24%, the lowest percentage of households, bought accommodation in 1918, while almost the same percentages of households, at 32%, purchased accommodation in 1939 and 1953.\nOn the contrary, it can be seen that the percentage of households in owned accommodation increased significantly, with the figures being between 60% and 70% respectively, in the last four years. The trend was totally reversed for households in rented accommodation, halving the previous figures. However, exactly the same percentage, 50%, of households in rented and owned accommodation can be observed in 1971.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and highlighting the main trends in the chart. However, some minor lapses in content are present, such as the lack of specific figures in the overview and some imprecise language.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between paragraphs. However, some minor errors in paragraphing and cohesion are present, such as the abrupt transition between the second and third paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary, but with some limitations. Some phrases, such as 'appealed by the majority of people', are not entirely natural, and there is some repetition of vocabulary.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, some minor errors are present, such as the incorrect use of the phrase 'as opposed to' and some minor subject-verb agreement errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

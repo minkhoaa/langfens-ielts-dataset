@@ -1,0 +1,21 @@
+{
+  "id": "f4925744-557f-4dfc-bb68-cfa904a2982b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6031 from hai2131/IELTS-essays-task-1",
+  "essay_text": "These table charts present data about London’s and Sydney’s temperatures and the hours of daytime during the same period in December 2018.\nOverall, London had much lower temperatures than Sydney throughout all the given periods. The former also had later sunrise and earlier sunset compared to the latter.\nLondon’s temperatures were quite unstable, to specify, the average temperatures on Friday 28th, Saturday 29th, and Sunday 30th were 7.5 degrees, 8 degrees, 7.5 degrees. In stark contrast, Sydney’s saw a steady increase, from initially 21.5 degrees in the 28th, to 23 degrees the following day and peaked at 25 degrees in the 30th. The highest temperature was 31 degrees in Sydney on Sunday 30th and the lowest was 3 degrees in Londay on Saturday 29th.\nThe sunrise and sunset of both cities do not change during the weekend. The hours of daylight in London were relatively low, the number remained at around 7 hours in the three days, from after 8:00 to around 16:00. However, Sydney have significantly more hours of daytime compared to the former, with approximately 9 hours, the Sun rose at about about 5:45 and set at roughly 20:00.",
+  "word_count": 191,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more detailed in its analysis. For example, it could mention the specific temperature ranges for each city and the exact sunrise and sunset times.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its language. For example, instead of saying 'quite unstable,' the report could use a more specific term like 'fluctuating' or 'variable'.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

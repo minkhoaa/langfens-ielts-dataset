@@ -1,0 +1,21 @@
+{
+  "id": "fa35ca68-383a-419a-85fe-eede042d07b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The diagram gives a visual representation of the production of different dairy products.\nFrom an overall perspective, it can be easily seen that it is divided into two phases: the first deals directly with getting milk, while the second involves the manufacturing of different kinds of products and their sales.\nThe process is initiated on fields where cows graze. It is followed by putting animals in special places with installed milking machines: here, cows give milk twice a day. In the next step, the milk is delivered to several reservoirs to be refrigerated and stored. Then, milk tankers transport it to a dairy plant.\nRegarding the final phase, it implies two separate processes. The part of milk might be used to produce cheese, cream, or butter. The remaining portion goes through pasteurization to kill bacteria. After that, the white liquid is packaged. As a result, it can be found on shelves in supermarkets and shops.",
+  "word_count": 155,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the process, demonstrating a good understanding of the information presented in the diagram. There is a minor omission in the report, as it does not mention the daily delivery of milk to the dairy plant, which is a key step in the process.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, with clear transitions between paragraphs and sentences. The use of cohesive devices is effective and contributes to the overall clarity of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and varied terms to describe the process. The language is generally accurate and precise, with some instances of slightly less sophisticated vocabulary choices.",
+    "grammar": "The report is grammatically accurate and demonstrates a good range of grammatical structures. The use of punctuation is correct and contributes to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

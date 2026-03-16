@@ -1,0 +1,21 @@
+{
+  "id": "3cf9f486-fa8f-4080-ba03-21ead10f5990",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10475 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents data on the weekly per capita consumption of various food items, including vegetables, meat, wheat, beans, and cheese, in a European country, comparing the years 1992 and 2012.\nOverall, the data reveals that the consumption of vegetables, wheat, and beans increased over the 20-year period, whereas meat consumption slightly declined, and cheese consumption remained stable.\nComparing the two years, the consumption of vegetables rose from 2140 grams to 2220 grams per person per week, indicating a steady increase in vegetable intake. Similarly, wheat intake saw a notable rise, growing from 837 grams in 1992 to 977 grams in 2012. The consumption of beans also exhibited an upward trend, increasing from 532 grams to 590 grams over the same period.\nConversely, meat consumption decreased slightly, from 1148 grams in 1992 to 1132 grams in 2012, reflecting a modest decline. In contrast, cheese consumption remained constant, with individuals consuming 113 grams in 1992 and 125 grams in both 2002 and 2012, showing no significant change over the 20-year span.",
+  "word_count": 170,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear and comprehensive overview of the data. The writer successfully identifies and describes the trends and changes in food consumption over the 20-year period.",
+    "coherence": "The report is extremely well-organized and easy to follow, with each paragraph logically building on the previous one. Cohesive devices are used effectively to link ideas, and paragraphing is skillfully managed.",
+    "lexical": "The writer demonstrates a wide range of vocabulary, using precise and accurate language to describe the data. The use of synonyms (e.g., 'notable rise' and 'modest decline') adds to the report's sophistication.",
+    "grammar": "The report exhibits a high level of grammatical accuracy, with a wide range of sentence structures used correctly and appropriately. Punctuation is also used correctly throughout the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

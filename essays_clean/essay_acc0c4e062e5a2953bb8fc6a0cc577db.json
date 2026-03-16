@@ -1,0 +1,21 @@
+{
+  "id": "32581a12-b9da-4074-a61c-0967ff070290",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1647 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two bar charts illustrate the proportion of films released and ticket sales over a ten-year period starting from 1996 in a nation.\nOverall, most genres, except for romance, experienced a significant increase in both film releases and ticket sales. The percentage of romance films released remained stable, whereas ticket sales for romance films nearly halved during the given period.\nAs can be seen from the charts, the proportion of drama films released increased from approximately 25% to 35% between 1996 and 2000. Comedy and fantasy films also witnessed considerable increases, rising from 20% to 25% and from 16% to 21%, respectively. Meanwhile, the percentage of romance films remained stable at 5%.\nOn the other hand, ticket purchases for drama movies remained relatively unchanged at just over 15%. The ticket sales for comedy and fantasy movies increased, with comedy rising from 20% to about 22.5% and fantasy from 2.5% to 7%. Conversely, ticket sales for romantic movies showed a downward trend, decreasing from 5% to approximately 2%.",
+  "word_count": 167,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but there are some minor inaccuracies in the data. The report also misses some minor details, such as the fact that the percentage of comedy films released decreased between 1996 and 2006.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

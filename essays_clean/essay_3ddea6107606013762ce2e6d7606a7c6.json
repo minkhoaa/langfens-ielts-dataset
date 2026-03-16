@@ -1,0 +1,21 @@
+{
+  "id": "afb8d4dd-7476-46b8-8603-f312843c875d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The diagram represents the process of making and selling ketchup,\nOverall, the process undergoes three main stages, starting with collecting tomatoes, followed by the process of cooking,and finishing with delivering.\nFirstly, ripe tomatoes are picked and put into baskets in order to be sorted out into good and bad, before being transported to a factory. The delivered tomatoes are then peeled and separated from their seeds, after which they are cleaned and crushed into a pulp and set to boil until the mixture thickens. While being mixed, sugar, vinegar and salt are added to give flavour. After reaching the desired consistency, the mixture is left to cool for two hours in order to pour them into glass bottles. Having been bottled, the ketchup is labeled and passed through quality control, where the bottles that pass are sent to various supermarkets and sold to customers, who enjoy the sauce with hamburgers and fries.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of ketchup production and distribution. Minor details are omitted, but the overall understanding is excellent.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is highly effective.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could enhance the sophistication of the language.",
+    "grammar": "While the grammar is mostly accurate, minor errors are present. Improving grammatical accuracy will further enhance the overall quality of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

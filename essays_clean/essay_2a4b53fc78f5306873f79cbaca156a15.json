@@ -1,0 +1,21 @@
+{
+  "id": "892a39c2-7311-4eb8-ae39-6a79874f06f0",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that studying at university or college is the best route to a successful career, while others believe that it is better to get a jobb straight after shcool. Discuss both views.",
+  "essay_text": "Academic success is the most efficient way to guarantee your future job. Whereas some people believe that the schooling degree does effect the empolyers qualifications, I believe that the university degree strongly related to your future career. In this essay, i will discuss both points ogf view with examples and evidences. \n\nUniversities are affording knowledge that's develop the way of thinking in humans. For example, As scientifical studies have approved, some college materials are more than just being remembered it involve mental improvement and make wider in thinking.\n\nLife expenses are a",
+  "word_count": 92,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Prompt:* Discuss both views (University vs. Work).\n        *   *Essay content:* The intro mentions discussing both views but immediately takes a strong stance (\"I believe that the university degree strongly related...\"). Body paragraph 1 discusses the benefit of university (thinking skills). Body paragraph 2 starts but is cut off. The \"work after school\" view is *not* discussed at all.\n        *   *Length:* It is significantly under length (approx 80 words). It is incomplete.\n        *   *Score:* Because it is incomplete and fails to address the second part of the prompt (getting a job straight after school), the score is very low. It's a Band 3 or 4. Let's lean towards 4.0 because there is *some* relevant content regarding the university side, but the incompleteness is fatal.",
+    "lexical": "*   *Range:* Limited. \"Academic success\", \"efficient way\", \"schooling degree\", \"empolyers qualifications\", \"affording knowledge\", \"scientifical studies\".\n        *   *Errors:* \"jobb\", \"shcool\" (in prompt, but user copied it? No, user wrote the prompt text too, but let's look at the essay text), \"empolyers\", \"ogf\", \"evidences\" (usually uncountable), \"affording\" (wrong context), \"scientifical\" (wrong word form), \"approved\" (wrong word, meant proved), \"make wider in thinking\" (awkward).\n        *   *Score:* 4.5. Basic vocabulary used with some attempt at higher-level words, but frequent errors in word formation and spelling."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A prompt about university vs. work after school, and a partial/incomplete essay response.\n    *   **Scoring:** Strict adherence to official criteria (TR, CC, LR, GRA), 0.5 increments, average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, C",
+  "_original_topic": "Some people believe that studying at university or college is the best route to a successful career, while others believe that it is better to get a jobb straight after shcool. Discuss both views.\n\nAcademic success is the most efficient way to guarantee your future job. Whereas some people believe that the schooling degree does effect the empolyers qualifications, I believe that the university degree strongly related to your future career. In this essay, i will discuss both points ogf view with examples and evidences. \n\nUniversities are affording knowledge that's develop the way of thinking in humans. For example, As scientifical studies have approved, some college materials are more than just being remembered it involve mental improvement and make wider in thinking.\n\nLife expenses are a"
+}

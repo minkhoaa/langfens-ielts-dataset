@@ -1,0 +1,21 @@
+{
+  "id": "dce18083-e3d6-4309-8062-bcbf371ef59b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The below diagram illustrates the manufacturing steps of making sugar from sugarcane.\nThe foremost step is growing sugarcane which takes around 12-18 months to grow. After it has fully grown, the second step is to harvest them, it is done using farming vehicles and also manually by farmers. Third step is crushing of sugarcane, putting them into a machine which in return gives juice of the sugarcanes.\nLater in the fourth step the sugarcane juice is being purified using a limestone filter. The next step would be to evaporate the juice, which turns into a syrup after being evaporated in heat. After that a centrifuge machine is used which seperates the sugar crystals from the syrup which was evaporated before. In the final step, the sugar crystals are left over for drying and cooling process and. The sugar is finally ready for selling and for using in various purposes.\nIn conclusion the the sugar making process takes around seven steps to finally be ready from sugarcane.",
+  "word_count": 166,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the process and makes relevant comparisons. However, there are some inaccuracies and omissions in the information provided, such as the specific time frame for each step and the use of a centrifuge to separate the crystals from the syrup.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall progression and use of linking words. However, there are some issues with paragraphing and repetition of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetition are present. Additionally, there is a need for more precise and varied vocabulary related to the sugar manufacturing process.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are some errors in sentence structure, tense usage, and punctuation. More complex structures could also be used to enhance the overall quality of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

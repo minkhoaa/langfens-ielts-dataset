@@ -1,0 +1,21 @@
+{
+  "id": "687d32b8-39e9-41c1-841f-f50f59e417ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagrams illustrate the effect of full-time jobs average salary on the percentage of graduates in maths and other courses in an Australian University between 2004 and 2012. The line chart shows changes in percentages of the graduates in the maths and other courses, while the table demonstrates differences in the average incomes.\nOverall, although there has been a steady rise in average salary for both math and other graduates over time, the percentage of graduates taking other courses has been declining more than math graduates.\nIn 2004, the percentage of graduates engaged in full-time jobs was around 60%. This number jumped to around 80% in 2006 before dropping to below 60% in 2012. During the same time, percentage of math graduates changed slighly, dropping from around 79% in 2004 to around 76% in 2012.\nThe changes in percentages of graduates engaged in full-time jobs may have been due to changes in the average incomes. In 2004, math graduates pocketed $41,000 similar to other graduates. However, from 2008 to 2012, salaries for math graduates rose to $56,000 whereas wages for other graduates increased to $51,000. So, the gap in average salaries between the graduates of maths and other courses of about $5000, may have led to declining number of graduates in other courses taking full-time job.",
+  "word_count": 216,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by summarizing the main features of the provided data and making relevant comparisons. However, there is room for improvement in terms of accuracy and precision in data representation.",
+    "coherence": "The report demonstrates a clear progression of ideas, but the flow could be smoother. Some sentences lack strong connections, and the overall structure could benefit from more cohesive transitions.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some word choices could be more precise and sophisticated to enhance clarity and impact.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains grammatical errors that affect the overall coherence and accuracy. Improving grammatical accuracy will significantly enhance the clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

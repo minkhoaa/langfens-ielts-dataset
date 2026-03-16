@@ -1,0 +1,21 @@
+{
+  "id": "974c7318-2bca-4237-ad8f-246d87fd0172",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9786 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the total number of people migrated from british to particular destinations from the year 2004 to 2007 with reference to international passenger survey.It is evident from the chart that throughout the period, the most popular place to move to was Australia.\nEmigration to Australia stood at just over 40,000 people in 2004, which was approximately 6,000 higher than for Spain, and twice as high as the other three countries. Apart from a jump to around 52,000 in 2006, it remained around this level throughout the period.\nThe next most popular country for Britons to move to was Spain, though its popularity declined over the time frame to finish at below 30,000 in 2007. Despite this, the figure was still higher than for the remaining three countries. Approximately 20,000 people emigrated to New Zealand each year, while the USA fluctuated between 20-25,000 people over the period.\nAlthough the number of visitors to France spiked to nearly 35,000 in 2005, it was the country that was the least popular to emigrate to at the end of the period, at just under 20,000 people.",
+  "word_count": 185,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the bar chart, highlighting the emigration trends from the UK to selected destinations between 2004 and 2007. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect numbers and missing details for some countries.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs discussing each country, and a conclusion summarizing the trends. There is a logical progression of ideas, but some transitions could be smoother to enhance overall cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the data, with some attempt at less common vocabulary. However, there are instances of repetition and inaccuracies that slightly affect the precision of the language used.",
+    "grammar": "The report demonstrates a variety of sentence structures and tenses, contributing to a relatively wide range of grammatical structures. However, there are some errors in subject-verb agreement and prepositions that impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

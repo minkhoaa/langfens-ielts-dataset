@@ -1,0 +1,21 @@
+{
+  "id": "e42ecd22-100b-4f63-a700-e98b494548fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6463 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables present data regarding global population and its distribution across six key regions in 1950 and 2000, along with projections for 2050.\nOverall, it is evident that the population in Asia, Africa, and Latin America are expected to grow, whereas Europe and North America will experience a decline. A striking feature is that Oceania population is likely to remain stable throughout the period.\nThe world population is projected to soar to 9.0 billion in 2050, a significant increase from 2.5 billion in 1950 and 5.0 billion in 2000. Making up over half of the global population, Asia’s share will increase from 56% to nearly 60% in the predicted future, maintaining the largest regional population. Similarly, the African population share will nearly double by 2050, increasing from 9% to 20%. Although Latin America’s population share grew from 6% in 1950 to 9% in 2000, it is expected to remain stable at 9% in 2050.\nEurope, on the other hand, experienced a sharp drop in population share to 12% in 2000, which is forecasted to be only 7% in 2050. Moreover, North America’s population share, which was 7% in 1950 and 5% in 2000, is projected to continue its decline to 4% by 2050. Additionally, Oceania’s population share is predicted to remain stable at around 1% throughout the entire period.\n(219 words)",
+  "word_count": 221,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the tables, making relevant comparisons between the years and regions. However, some minor details, such as the exact population figures for 1950 and 2000, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the data. The use of cohesive devices and transitional phrases is effective, but could be more varied.",
+    "lexical": "The report demonstrates a good range of vocabulary, with precise and accurate word choices. However, some expressions, such as 'striking feature', are a bit clichéd, and more nuanced language could be used to describe the data.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are a few minor errors, such as the lack of an article before 'Oceania' in one instance."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

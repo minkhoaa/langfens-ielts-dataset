@@ -1,0 +1,16 @@
+{
+  "id": "b3c40b84-597c-4e4d-a5ce-a80fa3926941",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. \n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of producing ethanol, a type of biofuel, from plant material.\n\nOverall, ethanol production is a cyclical process that begins with the growth of plants and ends with the use of ethanol as fuel. Carbon dioxide is both absorbed and released at different stages, making the process relatively environmentally friendly.\n\nAt the first stage, plants and trees grow by using energy from sunlight together with carbon dioxide from the air. Once they are fully grown, they are harvested and then sent for pre-processing. During this stage, some carbon dioxide is released. The plant material is then broken down into cellulose.\n\nNext, the cellulose is processed in an industrial facility, where it is converted into sugars. After that, microbes are added to the sugars, which causes fermentation and results in the production of ethanol.\n\nIn the final stage, ethanol is used as a fuel for different types of transport, such as cars, trucks, and airplanes. When ethanol is burned, carbon dioxide is released back into the atmosphere. This carbon dioxide is then reused by plants during growth, completing the cycle.\n\nIn summary, ethanol is produced through several stages involving plant growth, processing, and fermentation, and carbon dioxide circulates throughout the process.",
+  "word_count": 204,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

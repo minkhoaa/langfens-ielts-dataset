@@ -1,0 +1,21 @@
+{
+  "id": "00b61bcb-9c49-480f-95c4-1ed6cde4e428",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2491 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts give information about how much proportion of water is used for three kinds of purposes in different regions of the world.\nIt is clear that in North America and Europe, people use most of the water for industrial use, while individuals in other regions use most of the water for agriculture.\nAccording to the diagram, we can see 48% of water is used for industry in North America, which is 5% less than the percentage in Europe. Furthermore, in these two areas, people utilize 39% and 32% of water for agriculture, compared with 13% and 15% of water for households.\nIn contrast, residents in South America, Africa, Central Asia, and South East Asia spend a much larger proportion of water on agricultural purposes, with 71%, 84%, 88%, and 81%, respectively. The water used domestically makes up 19% of South America, which is 10% higher than the proportion of Africa and 12% higher than the percentage of Central Asia and South East Asia. For comparison, the proportion of industrial use is 10%, 7%, 5%, and 12% for the former four areas, respectively.",
+  "word_count": 184,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear summary of the main features and makes relevant comparisons between the regions. However, there are some inaccuracies in the data presented, such as incorrect percentages and comparisons.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but some inaccuracies and inconsistencies affect the overall cohesion.",
+    "lexical": "There is a good range of vocabulary used, and some attempt at less common vocabulary. However, there are inaccuracies in the use of vocabulary and some repetition.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in sentence construction and tense usage throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9461e946-a997-4efb-9f9c-c10ac5e798da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The picture illustrates the way in which water passes from ocean to air to land during the natural process known as the water cycle.\nThree main stages are shown on the diagram. Ocean water evaporates, falls as rain, and eventually runs back into the oceans again.\nBeginning at the evaporation stage, we can see that 80% of water vapour in the air comes from the oceans. Heat from the sun causes water to evaporate, and water vapour condenses to form clouds. At the second stage, labelled ‘precipitation’ on the diagram, water falls as rain or snow.\nAt the third stage in the cycle, rainwater may take various paths. Some of it may fall into lakes or return to the oceans via ‘surface runoff’. Otherwise, rainwater may filter through the ground, reaching the impervious layer of the earth. Salt water intrusion is shown to take place just before groundwater passes into the oceans to complete the cycle.",
+  "word_count": 156,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the water cycle and its various components. However, there are a few minor inaccuracies and omissions, such as not mentioning snow on the mountain and cloud formation in detail.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor issues with paragraphing and the flow of information could be improved for better cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the water cycle. However, there is room for improvement in terms of using more precise and sophisticated vocabulary to enhance the description.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are only minor errors in punctuation and grammar, which do not impede overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

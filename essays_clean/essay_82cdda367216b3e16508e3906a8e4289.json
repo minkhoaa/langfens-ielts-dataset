@@ -1,0 +1,21 @@
+{
+  "id": "92914bb4-8dc5-4904-b302-5c573e5aee90",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11367 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graphs illustrate the changing pattern of disposal recycling in the United States between 1960 and 2011, measured in both percentage and millions of tons.\nOverall, both the Total Waste Recovery and the Recycling Percentage showed significant changes over the fifty-one year period. The recycling rate rose slowly by 3.7%, from 6.4% in 1960 to 10.1% in 1985. Over the next twenty six years, the figures grew significantly, peaking at 34.7% in 2011, lower than the proportion of waste recovery.\nIn contrast, the Total Waste Recovery experienced a steady increase, rising moderately from 5.6 million tons in 1960 to 16.7 million tons in 1985, slightly lower than the rates for Total Waste Recovery. A dramatic increase occurred in the Total Waste Recovery from 1990 to 2011, reaching a peak of 86.9 million tons by 2011, the highest rates recorded between categories throughout the period.\nIn summary, there were consistent upward changes in both categories, with Total Waste Recovery increasing steadily between 1960 and 1985, then soaring after 1985, and culminating in 2011. Meanwhile, the Recycling Percentage showed a slow increase from 1960 to 1985, followed by a rapid rise from 1990 onwards, peaking in 2011.",
+  "word_count": 196,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends in the data.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures, contributing to the clarity and fluency of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

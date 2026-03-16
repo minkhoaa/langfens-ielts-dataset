@@ -1,0 +1,21 @@
+{
+  "id": "9aac6d9b-7373-45fc-83fe-03a7a691efd3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #868 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates number of adults taking part in major sports in the years 1997 and 2017 in a particular area, measured in thousands.\nOverall, there is a notable increase adult participation in most sports from 1997 to 2017. Tennis maintained its postion as the most popular sport in both years, while basketball and cricket experienced significant changes in participation level.\nIn 1997, Tennis and swimming had the highest particpation,with 50,000 and 35,000 adults respectively. Similarly basketball had the lowest participation of 5,000 adults. Meanwhile Golf, Swimming, football and rugby relatively the same number about adults participating, about 30,000 to 31,000. However, the number of adults taking part in football and rugby increased in 2017.\nThe most remarkable change from 1997 to 2017 was witnessed in basketball and cricket. Basketball participation doubled in 2017, whereas cricket experienced a significant decrease participation levels in the year 2017. Furthermore, consistent popularity was evident in football, as it maintained the same number of adults participating in 1997 and 2017.",
+  "word_count": 167,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features are well summarized, and relevant comparisons are made. However, there are some inaccuracies in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and linking ideas.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

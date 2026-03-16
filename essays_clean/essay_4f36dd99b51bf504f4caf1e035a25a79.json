@@ -1,0 +1,21 @@
+{
+  "id": "f319bf65-cad9-4759-9ee2-cbc5eca7a625",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1173 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table displays the percentage of students facing academic difficulties in two separate primary schools in the two different years 2005 and 2015.\nOverall It is evident that a greater proportion of students in school A than in school B suffered from academic difficulties in all categories\nLooking at the specifics, it is clear that, for the majority of school A students in 2005, following instructions and paying attention in class were the most difficult tasks (41% on average). However, after a ten-year period, this percentage showed a downward trend, with only 18% of children finding it difficult to deal with. Regarding additional concerns, the proportion of students at this school who struggled with reading comprehension, handwriting, spelling, listening comprehension, and verbalizing ideas varied from 22% to 35%. Similarly, the patterns of these deficits altered significantly; reading comprehension enhanced by 1%, handwriting persisted, and all other skills somewhat declined.\nIn comparison to the former school pupils’ index, the children at school B generally did not experience as many problems. Lesson focus, vocal expression of ideas, and listening comprehension used to be areas of greater difficulty for 13% of children on average; even after ten years, this indicator barely changed. The remaining educational problems, on the other hand, fell into the 6% and 8% range, and this changed from 7% to 12% only in 2015",
+  "word_count": 225,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed in its analysis. For example, it could mention the specific changes in percentages for each category in each school.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of commas and semicolons could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

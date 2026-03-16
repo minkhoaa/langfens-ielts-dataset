@@ -1,0 +1,21 @@
+{
+  "id": "3bf1ac9e-6f9d-427b-acba-a9467b3ce560",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the percentage of time working adults spent on different activities in a particular country in 1958 and 2008. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "This report concerns two pie charts, which compare amount of time spent by adult people on work, sleep and other activities in 1958 and 2008, introduced percentage-wise.\nAlthough the general pattern of the two sets of data is similar, there are some differences. Overall, individuals have spent at work the major part of their day throughout both periods and significantly increased this rate by 2008 from 33% to 42%, while sleeping hours have declined from 32% in 1958 to 25% in 2008. Compared to 1958, amount of time needed to travel to work changed too from 2% to 8%,\nAmong leisure activities, the largest share in 1958 was going out with family or friends, which took up 19%. The two other popular pastime activities were relaxing at home (8%) and other interests or playing sports (6%) following very closely behind.\nIn 2008, adults used their free time mostly for relaxing at home (13%). The popularity of going out with close people has dramatically dropped to 6%, became the less prevailing entertainment.",
+  "word_count": 171,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a summary of the main features and makes relevant comparisons between the two sets of data. However, there are some minor lapses in content, such as not mentioning the percentage of time spent on activities other than work and sleep in 2008, and not including the percentage of time spent on other interests or playing sports in 2008.",
+    "coherence": "The message is generally easy to follow, and there is a clear overall structure with an introduction, body paragraphs, and a conclusion. However, there are some issues with cohesion, such as the abrupt transition between discussing work and leisure activities in the second paragraph.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is evidence of precise vocabulary use. The language used is generally natural and sophisticated, contributing to a clear and coherent presentation of ideas.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally used correctly and appropriately throughout the report, contributing to clarity and coherence."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

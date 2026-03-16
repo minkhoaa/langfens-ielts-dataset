@@ -1,0 +1,21 @@
+{
+  "id": "0d1a64a8-80f5-47e3-8720-a84680073e66",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The given charts depict a comparison between the montlly mean temperatures and the revenue that was generated from the selling of bathing suits in New York City over the first half of 2012.\nOverall, it is evident from the graph that people prefer to buy bathing suits in the winter and spring seasons more than in the months of summer.\nAs can be expected, the lower temperatures in New York City are from the winter months and beginning to gradually increase as the spring arrives with temperatures at 50 degrees before reaching a peak in the summer at around 65 degrees in June.\nRevenue from bathing suit sales started fairly strong at the beginning of the year and rose steadily for the first three months from 10 million to 15 million dollars. After this, sales experienced a dramatic increase with revenue doubling in April. Then sales fell significantly over May and June.",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the charts but lacks specific details such as the actual values of temperatures and sales. The report should focus more on the comparison between temperatures and bathing suit sales rather than general trends.",
+    "coherence": "The report has some coherence and cohesion issues as it jumps between different time periods and lacks a clear progression in discussing the data. Additionally, the paragraphing could be improved to better organize the information.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied vocabulary related to temperatures, sales, and seasons.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement and verb tense consistency that affect the overall accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

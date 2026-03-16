@@ -1,0 +1,21 @@
+{
+  "id": "23a3160f-44bb-4856-8676-e05c6608783d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9909 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart depicts the percentage of individuals attending cinemas in a European country across different days of the week during the years 2003, 2005, and 2007.\nOverall, the data displayed indicates a consistent trend with minor variations in cinema attendance patterns throughout the specified period. Notably, weekends were favored over weekdays for cinema visits by the population.\nIn 2003, Saturday emerged as the preferred day for cinema visits, constituting 40% of the total attendees, followed by Sunday and Friday with 30% each. Conversely, Monday had the lowest patronage at 10%, while Tuesday to Thursday experienced a slight decline from 20% to approximately 12.5%.\nBetween 2005 and 2007, there was a marginal decrease in cinema attendance overall, with Saturdays dropping from around 45% to 42.5% and Sundays from about 34% to 32.5%. Friday’s attendance remained stable across the three years. However, the weekday attendance fluctuated, ranging from roughly 14% on Monday to 9% on Thursday in 2005. By 2007, these figures slightly altered, ranging between 12% and 14%.",
+  "word_count": 169,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the percentage of people going to cinemas on different days in one European country over three years. There are minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information, especially in the comparison between years.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses it accurately. There is a good attempt at using precise and varied vocabulary to describe the data.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are minor errors in sentence structure and grammar, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

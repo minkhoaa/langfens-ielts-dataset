@@ -1,0 +1,21 @@
+{
+  "id": "9f3936ee-f9d9-47da-b307-2b147283ad8b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1174 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the proportion of youngsters with academic difficulties in seven categories in two schools from 2005 to 2015.\nOverall, it can be seen clearly that while school A reduced the incidence of educational problems , school B witnessed the growth of these issues between 2005 and 2015.\nIn school A, the percentage of children faced with reading ability increased modestly from 22 to 23%, but this figure for handwriting still remained the same at 28% in 2015. By contrast, school A saw a remarkable decrease of spelling, listening skills and verbal expression of ideas from 30,35 and 35 to only 25,20 and 21%, respectively. The proportion of the young at school A declined significantly to concentration and following instructions from around 40% to only 18%.\nConversely, there was a tiny increase in the percentage of children getting trouble in reading ability, listening skills and verbal expression during 2005 and 2015. However, this figure for handwriting and concentration in class stabilized at 7% and 15%.School B witnessed a growth in the quantity of children struggling with 5% in spelling and 6% in following construction, doubling to 10 and 12% in that order.",
+  "word_count": 193,
+  "band_overall": 4.5,
+  "band_task_response": 6.5,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and comparisons. For example, it doesn't mention the significant decrease in the percentage of children with concentration problems in School B.",
+    "coherence": "The report is generally well-organized, but the flow is disrupted by grammatical errors and unclear sentence structures. This makes it difficult to follow the main points.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way. The use of synonyms could be more varied.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and coherence of the message. The use of tenses and punctuation needs improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

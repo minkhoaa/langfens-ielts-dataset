@@ -1,0 +1,21 @@
+{
+  "id": "2b686b92-472c-4bdf-a1c0-c9f5c6341278",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9017 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided two pie charts enumerate the comparison between changes in the percentage of energy in six broad categories in a particular country from 1985 and 2003.\nOverall, the most noticeable changes were seen in the oil, coal, nuclear, and natural gas, while the other remaining sections depicted a minimal change over the time frame.\nAt first glance, in 1985 the percentage of oil was 52%, which after fell considerably to 39% in 2003. Moreover, despite the fact that natural gas started at 13%, its proportion rose by 10%, which accounts for 23%. Furthermore, between 1985 and 2003, the proportion of other renewable energy option trebled to 4%.\nIn addition, before going to number of 22% in 2003, coal was at 8% in 1985. Although nuclear reached its peak in 1985, which was 22%, and in 2003 it underwent a percentage of less than one in 10%, while that of hydro stood constant over the given period of time.",
+  "word_count": 159,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes in energy production, but it misses some details and makes a few minor inaccuracies. For example, the report mentions that nuclear energy reached its peak in 1985, but the chart shows that it remained constant at 8%.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are generally well-constructed and error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

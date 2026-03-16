@@ -1,0 +1,21 @@
+{
+  "id": "d15c62d3-0f87-446c-8e0a-69636a44048c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11669 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph represents the number percentage of export by Australia to other countries which are situated in other continents over a period of twenty-two years. The places mentioned are Japan, US, China, and India.\nOverall, the graph shows us the analysis in which the export for China has been exponential and has a drastic increase from 1990 to 1995 compared to other areas. Meanwhile, places such as Japan and United States is shown fluctuated export percentage then to have a decline over the years. But India has seen a growth then shown to have a decline during last two years.\nIn 1990, Japan had the largest exports with over 25 percentage, it can be seen that there is a significant decline in 1995 and in 2012 the percentage is just over 15 %. Even united Sates followed a similar path in which they have started at over 10% and in the end having over 5 percentage.\nThe country with the second most population has seen a dramatic increase over the course of 22 years with the percentages starting from below 5 % to have a significant increase and reaching the all-time high 30%. India in similar fashion has seen the growth where it peaked 2010 and it is shown to drop just above 5 %.",
+  "word_count": 215,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the graph, but there are some inaccuracies and omissions in the data presented. The comparison between the countries is somewhat limited.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some ideas are not logically organized. Transition words could be used more effectively to improve coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While the report demonstrates a mix of simple and complex sentence structures, there are errors in subject-verb agreement, verb tense consistency, and word form. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

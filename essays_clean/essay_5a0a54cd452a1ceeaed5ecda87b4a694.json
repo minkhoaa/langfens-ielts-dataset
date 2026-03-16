@@ -1,0 +1,21 @@
+{
+  "id": "0f93c2a4-cbb5-4adb-805c-63d987857361",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7001 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the trends in international migration to and from the United Kingdom from 1999 to 2008.\nDuring the specified period, both immigration and emigration exhibited upward trajectories, albeit with immigration figures consistently surpassing those of emigration. Notably, net migration reached its zenith in 2004, while it experienced a decline towards the end of the period under review.\nIn 1999, the immigration rate was recorded at just over 400,000 individuals, compared to emigration figures hovering just above 300,000. This resulted in a net migration value of approximately 160,000, which remained relatively stable until 2003. A marked increase in immigration ensued, with the rates climbing to nearly 550,000 by 2004, alongside a modest rise in emigration. Consequently, net migration peaked at slightly above 200,000 in 2004. The subsequent years displayed a consistent level of immigration, culminating in 2007 with net migration soaring to approximately 240,000.\nConversely, emigration trends depicted greater fluctuations. Despite the immigration rates maintaining strength, emigration saw a significant drop in 2007 before surging to around 420,000 by 2008. This juxtaposition resulted in net migration diminishing to below 150,000 by the conclusion of the period. Thus, while the overall trend reflected a significant influx of immigrants, the fluctuations in emigration rates highlight the complex dynamics of migration patterns within the UK during these years.",
+  "word_count": 216,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph. It effectively addresses all aspects of the task, demonstrating a clear understanding of the trends and patterns in international migration to and from the UK.",
+    "coherence": "The report is exceptionally well-organized and cohesive. The information is presented in a logical and clear manner, with smooth transitions between paragraphs and sentences. The use of cohesive devices enhances the flow and readability of the report.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and patterns in the data. The choice of words is appropriate and effective, contributing to the overall clarity and accuracy of the report.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. The use of a variety of grammatical structures is impressive, and the sentences are well-constructed and error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

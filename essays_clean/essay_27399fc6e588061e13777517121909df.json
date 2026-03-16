@@ -1,0 +1,21 @@
+{
+  "id": "0ac5f66c-c5f0-4243-9486-33ad213a201f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The bar chart below shows the numbers of men and women attending various evening courses at an adult education centre in the year 2009. The pie chart gives information about the ages of these course participants. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided bar chart illustrates the numbers of male and female attending various evening courses at an adult education centre in 2009, while the given pie chart presents data about the group of ages of these course participants.\nOverall, women had the large numbers more than men in all of the period except sculpture. Notably, group of 50 or over had the highest percentage of people’s ages and aged under 20 stayed at the bottom.\nMen took up 10 people in drama, which less than women with 20 people. In painting, men had the highest number with 25 people. Meanwhile women accounted for 30 people, more than 5 people with man in painting. In sculpture and language, men made up 10 and 20 people respectively. In addition, women just had 5 people in sculpture, which was the lowest number. But women had the highest number of people with 40 people in language.\nNotably, group of 50 or over accounted for 42%, while group of aged under 20 just included 5%, which was the lowest percentage. Group of 40 to 49 comprised 26%. Conversely this high number, group of 20 to 29 and 30 to 39 accounted for 11% and 16% respectively.",
+  "word_count": 201,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the visual information are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons are made, but there are a few instances where the information could have been presented more accurately.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are overly complex and could be clearer.",
+    "lexical": "There is a good range of vocabulary used, but there are instances of inaccuracies and awkward phrasing. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense, and agreement. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

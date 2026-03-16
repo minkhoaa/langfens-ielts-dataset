@@ -1,0 +1,21 @@
+{
+  "id": "e5c3bd07-222d-4c52-a671-c2d4384982c1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given picture illustrates how olive oil is processed.\nLooking at the diagram,it is readily apparent that the eight-step diagram can be broken down into two main stages,ranging from collecting and treating olives to manufacturing olive oil to the final product,which will be transported to stores.\nInitially,standard-quality olives are collected directly from the trees by recking.This stage often require the involvement of farmers.Then,the pre-harvested olives will be stored in a vat to await for the following steps in 2 to 3 days.After that,they will experience a long process by a designated machinery system,starting by washing under cold water to ensure that olives are cleaned and ready to be subjected to the pressure from a hammer into a volume of liquid which will be used to produce oil while the olive stones will be put in a container.\nTo begin with,hydraulic and filters are utilized to press and filter the pre-treated paste from the olives and then,the finished oil will be poured in a centrifuge,where it is spinned and separated from water before being filled in bottles.\nAt the end of the process,bottled olive oil will be delivered to stores and ready to be on sale.",
+  "word_count": 195,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and comparisons. For example, it doesn't mention the separation of olive stones from the paste, or the use of a centrifuge to separate oil and water.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by awkward phrasing and sentence structure. The use of commas and conjunctions could be improved for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately. The language is not always precise or sophisticated.",
+    "grammar": "The report contains several grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

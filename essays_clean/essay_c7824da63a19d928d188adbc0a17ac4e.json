@@ -1,0 +1,21 @@
+{
+  "id": "67cdb73d-f944-4987-97c5-228ecaf58610",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1111 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the share of the whole UK population (in percentages) that watched TV and listened to the radio at different times of the day from October to December 1992.\nThe greatest number of people (about 47%) watched TV at 8:20 p.m., while the most significant share of people listening to the radio occurred at 8 a.m.\nThe number of radio listeners grew rapidly from about 7% to nearly 25% for about 2 hours: from 6 am to 8:20 am roughly. After this, it experienced a steady decrease and reached its lowest point of about 2% of the entire UK population at nearly 4 a.m\nThe share of people who watched TV at 6 am was almost 0%, however, it began to increase steadily and reached the particular point of about 20% of the population at 4 pm. Then it rose dramatically from 4 pm and reached its peak of almost 50% at 8 pm. After that, the share of TV watchers dropped rapidly till 6 am.",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the peak times for TV and radio audiences. However, there are some inaccuracies in the specific percentages mentioned, and the comparison between TV and radio audiences could be more detailed.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. Some minor issues with coherence arise from inaccuracies in data and a lack of detailed comparisons between TV and radio audiences.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to percentages and trends could enhance the lexical resource.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. However, there are some punctuation errors and awkward phrasings that slightly affect the overall fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

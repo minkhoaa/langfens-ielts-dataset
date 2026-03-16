@@ -1,0 +1,21 @@
+{
+  "id": "890f1fa6-8ba1-4310-a139-c7fd6f641c35",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10354 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table demonstrates data concerning age, individual’s average wages, and the population residing below the poverty threshold across three states (California, Utal, Florida) within the United States. In terms of an overview, The Utal has minimum metrics in all parts except poverty of young people up to 18, compared to other states.\nIt can be seen that, In Utal, the number of poor youth under 18 is 28%. While in the other two states, the metrics are around half of those: 17 and 16 percent. At the same time, the rate of poverty among elderly people is 23% in Florida, meanwhile, in the Utal approximately one-third less. Additionally, in California, it counts 13%, 10% fewer than in Utal.\nConsequently, in general, the amount of the population below the poverty line starting with 9 % in the Utal has increased by a third to 12% in Florida, and afterward has expanded by a third again, to 16% in California.\nFor medium income per individual, it is noticeable that California demonstrates the highest returns, to be exact $23,000, whereas in Florida average income by $1,000 fewer.\nThe wages in Utal, furthermore, are $5,000 less than in Florida.",
+  "word_count": 195,
+  "band_overall": 6.0,
+  "band_task_response": 5.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the table and makes relevant comparisons. However, there are some inaccuracies in the data interpretation, and the comparisons could be more precise.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some awkward phrasing that affect the flow of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of structures. However, there are some inaccuracies and awkward word choices that affect the overall lexical resource.",
+    "grammar": "The report shows an attempt to use a range of grammatical structures, but there are several errors in sentence structure, verb tense, and word form that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

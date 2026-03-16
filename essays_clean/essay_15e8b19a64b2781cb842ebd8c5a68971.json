@@ -1,0 +1,21 @@
+{
+  "id": "a44ce79b-7820-4cc5-9e66-83496d49e765",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram depicts the process of producing ethanol.\nOverall, the manufacturing process is a closed-loop system divided into three main stages, commencing with CO2 and sunlight absorption, production, and consumption of ethanol, and culminating with CO2 release and return back to the environment.\nAt the beginning of the first stage, the energy from sunlight and carbon dioxide is absorbed and stored by plants, this process is called photosynthesis. After that, these trees are harvested. Then the harvested products undergo pre-processing manufacturing and they are broken down and crushed to become strands of cellulose which is the key component of ethanol production.\nAfter these steps, they extract cellulose and create a chemical transformation to convert it into sugar. Microbes are added to turn it into ethanol, then these products are used as a fuel for the vehicles that use combustion energy to run such as planes, cars, trucks.\nAt the final stages, during combustion carbon dioxide is emitted back into the atmosphere. The plants and trees reabsorb them and restart the cycle. This closed loop system ensure the sustainable energy sources for people to use and minimized the carbon emission caused by fuel comsumption.",
+  "word_count": 194,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the ethanol production process, but it could be more detailed in its description of the stages and comparisons.",
+    "coherence": "The report is generally well-organized, but there are some instances where the flow of ideas could be smoother. The grammar errors also affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates a good command of grammar, but there are some errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

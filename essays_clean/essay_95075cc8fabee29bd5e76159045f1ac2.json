@@ -1,0 +1,21 @@
+{
+  "id": "0cbd5439-db0a-425a-bf54-77ad62cf5e7e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9005 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how many tonnes of waste were produced by three companies from 2000 to 2015.\nOverall, there was a downward trend in the amount of waste produced by companies A and B, while company C witnessed an increase throughout the given period.\nIn 2000, waste produced by company A was the highest amount, which stood at 12 metric tonnes, whereas\nCompany B was the second-highest producer of waste, with about 8 tonnes. In contrast, the figure for waste produced by company C was the least amount, which was approximately 5 tonnes. From 2005 to 2010, there was a slight reduction in the amount of waste produced by companies A and B to 9 tonnes and 7 tonnes, respectively, while company C experienced a rise of 2 tonnes in the quantity of waste produced.\n2010 to 2015 saw a sharp decrease in the amount of waste produced by Company B to 3 tonnes. Furthermore, there was a slow decline in the total amount of waste made by Company A. Conversely, company C saw a remarkable surge in the amount of waste generated, which peaked at about 10 tonnes.",
+  "word_count": 190,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the waste production by three companies over a 15-year period, but there are some inaccuracies and omissions in the specific data mentioned.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

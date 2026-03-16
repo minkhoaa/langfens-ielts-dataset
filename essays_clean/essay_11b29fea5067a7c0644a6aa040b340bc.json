@@ -1,0 +1,21 @@
+{
+  "id": "e1f3b817-4b08-4fd4-b9ab-d43929a6df96",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5008 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagrams provided illustrate the floor plans and associated costs of two distinct types of student accommodation at an Australian university: a shared room suitable for two occupants and a private room designed for a single resident.\nIt is evident that the shared room is priced higher than the private room, yet it offers a more spacious layout complemented by additional furniture and facilities.\nThe shared accommodation, which caters to two individuals, is available at a weekly rate of $350. This room encompasses a total area of 24 square meters (6 meters by 4 meters) and is furnished with two beds, each paired with a study desk and a cupboard. The layout is efficiently designed, featuring a bathroom positioned to the left of the entrance, while the kitchenette—with essential appliances such as a sink, stove, and microwave—adjoins the bathroom along the left wall. Additionally, this room includes a small dining area equipped with a table and two chairs, providing a communal space for the residents. A bookshelf is conveniently located next to one of the study desks, further enhancing the functionality of the shared environment.\nIn contrast, the private room, priced at a more economical $200 per week, spans an area of 15 square meters (6 meters by 2.5 meters). Although this room offers a single bed and a study desk, it lacks the additional furniture found in the shared accommodation. Similar to its counterpart, the private room features a bathroom on the left side of the entrance, with the kitchenette directly in front. However, this layout does not include a dining area or cupboards, thereby reducing the available storage and communal space. The single occupant enjoys a higher degree of privacy, albeit within a more compact area compared to the shared room.",
+  "word_count": 293,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the diagrams are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The comparison between the two rooms is clear and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is natural and precise.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "31fd1501-9908-493c-8694-949ca90568f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11647 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the proportion of Australian exports to four countries: Japan, the United States, China, and India between 1990 and 2012.\nOverall, the data reveal a significant downward trend for Japan and the United States, while the opposite was true for China and India. Notably, China overtook Japan in the final years to become the leading destination for Australian exports.\nIn 1990, Japan accounted for the largest share of Australian exports, at 25%. This figure declined steadily to 18% by 1995 and remained relatively stable thereafter, finishing just under 20% in 2012. Similarly, exports to the United States stood at approximately 12% in 1990, before dropping sharply to 7% in 1995. Although there was a temporary recovery to 13% in 2002, the percentage gradually fell to around 5% by the end of the period.\nIn contrast, exports to China rose dramatically, from just 3% initially to nearly 30% in 2012, surpassing Japan around 2009. This sharp increase made China the largest export market for Australia. A similar but less pronounced pattern was observed for India, where the proportion started at 3%, the lowest among the four countries. Over the next decade, it increased gradually to approximately 8% in 2009, before declining slightly to 5% by 2012.",
+  "word_count": 208,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features and makes relevant comparisons, addressing all aspects of the task.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive devices used naturally and effectively. Paragraphing is also well-managed.",
+    "lexical": "The report demonstrates a wide range of vocabulary used accurately and appropriately, showcasing sophisticated control of lexical features.",
+    "grammar": "The report exhibits a wide range of grammatical structures used accurately and flexibly, with correct punctuation throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

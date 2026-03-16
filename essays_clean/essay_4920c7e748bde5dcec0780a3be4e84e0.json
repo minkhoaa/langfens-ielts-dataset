@@ -1,0 +1,21 @@
+{
+  "id": "f2039b2b-8302-474a-948f-c43ab08d2b6b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7678 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph compares the consumption rates of recommended fruit and vegetables per day in the UK, focusing on men, women, and children across three years: 2002, 2006, and 2010.\nOverall, it is apparent that the three examined categories exhibited upward trends, but to varying extents. Women showed more inclination toward plant-based diets, stably maintaining the top position throughout the surveyed period, while the opposite trend was observed for children.\nAmong the three source groups, the intake rates of men and women underwent more prominent changes. As for women, the figures showed a starting point of 25% in 2002, increasing substantially to reach its peak of 32% four years later. Albeit a moderate decline of 8% at the end of the period, women still took the lead in terms of daily fruit consumption. Men, on the other hand, experienced less significant figures, with the highest point at 28% in 2006, but soon decreasing to 24% in 2010.\nSimilarly, children witnessed the highest consumption growth of all. In 2002, there were 11% of children having adequate amounts of green products which then rose to 16% post four years. However, in 2010, only 14% were reported to consume suitable portions of fruits and vegetables, halving the figures for men and women.",
+  "word_count": 209,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by explicitly stating the overall trend in the introduction.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a wide range of vocabulary, but could benefit from more precise and sophisticated language choices.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

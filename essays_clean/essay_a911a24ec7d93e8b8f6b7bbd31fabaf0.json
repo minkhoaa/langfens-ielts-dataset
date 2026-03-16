@@ -1,0 +1,21 @@
+{
+  "id": "5759aaba-989b-47b2-8b52-70333806ea3a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11332 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph demonstrates the mean variation in the prices of metals namely, copper, zinc and nickel on a monthly basis in the year 2014 It depicts how the prices of these metals experience changes throughout the year.\nOverall, it is quite evident that there are no major variations in the price of copper and zinc in the months of 2014 However, nickel has experienced a roller coaster in the price variations.\nIn the months of January and February, the price of nickel dropped heavily by 5%, which then got stabilized upto the month of June, which saw another drop by 4%. Nickel saw gradual increment in the third quater of the year it is also quite evident that the price of Copper saw no major variations as the price saw slight positive variation in mid 2014. Zinc saw a spike in the month of February by increasing upto 2% which gradually came down to stabilization by the month of May. Even though, zinc experienced a drop in the month of June by 2%, it stabilized by the third quater of the year.",
+  "word_count": 182,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it misses some key details and makes a few inaccuracies. The report could be improved by providing more specific data points and avoiding generalizations.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The use of paragraphs is inconsistent and could be improved.",
+    "lexical": "The report uses a range of vocabulary, but some words are used inaccurately or inappropriately. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

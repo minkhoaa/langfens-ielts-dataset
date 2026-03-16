@@ -1,0 +1,21 @@
+{
+  "id": "db65f1c0-11ee-4f4b-a683-2d888359e582",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2830 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the figures for the underground railway systems in six major cities with year opened, kilometers of route and passenger numbers per year in millions.\nOverall, the underground railway in London city was opened firstly and the number of kilometers of route was also the highest when compared with others. In addition, the number of passengers per year in Tokyo city was the highest and the opposite was in Kyoto city.\nThe London railway system was opened in 1863 and has a total of 394 kilometers of route. The Paris railway system was started in 1900 and has 199 kilometers of route but has far larger passengers, which has 1191 millions per year than the London railway, which has 775 millions passengers per year. Moreover, Tokyo railway has the largest passengers(1928 millions) using the system and this railway station was started in 1927.\nWashington DC railway was opened in 1976 and has 126 kilometers ,carrying 144 million passengers per year. The Kyoto underground railway system was opened in 1981 and it has the smallest route of 11 km and the least passengers (45 millions) use this system among the mentioned six cities. Finally, The Los Angeles underground railway system is the latest railway system in terms of the date it was opened and has the second smallest route (28 km) and passengers (50 millions).",
+  "word_count": 226,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data presented in the table, covering the year opened, kilometers of route, and passenger numbers in six cities. However, there are some inaccuracies and omissions in the details provided.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and some repetition of information.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but there are some inaccuracies and awkward phrasings that affect the overall lexical resource score.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense, and agreement that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

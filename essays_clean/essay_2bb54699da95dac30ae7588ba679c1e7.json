@@ -1,0 +1,21 @@
+{
+  "id": "58d6ac13-89c2-4a76-a3de-0a1985bac842",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2675 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the number of workers and factories manufacturing silk in England and Wales from 1851 to 1901. In general, the sum of total staff, including the male and female workers of both England and Wales consistently fell during the period, while the number of workshops increased dramatically in the first ten years before falling slightly in the rest of the period.\nFirst off, there were a total of 53.964 men and 76.786 women employees respectively in 1851, totaling up to 130.750 while there were 272 shops. Over the course of 30 years, the amount of male and female laborers started to decrease relatively steadily for the next 30 years, as females regularly stayed higher than their counterparts. However, there is an exception for men, as there was a slight soar from 1881 to 1891, heading from 25.766 to 28.689 personals, before declining in the next millennium.\nHowever, the same can’t be said for the number of industries. Contrasting the facility personals, the total of manufacturing complexes every millennial fluctuates downwards, instead of plunging stably like the sum of workers. Moreover, there was a rapid rise of factories from the period 1851 to 1861, sharply jumping from 272 to 761 complexes, before fluctuating to 693 workshops.",
+  "word_count": 207,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the table, mentioning the trends in the number of workers and factories over the years. However, there are some inaccuracies and omissions in the data reported, such as incorrect numbers for the employees and factories in certain years.",
+    "coherence": "The report has some coherence and cohesion issues. The overall structure is somewhat confusing, with unclear progression of ideas and inconsistent use of transitions. Additionally, there are some repetitive phrases that affect the flow of the report.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some words are not used accurately or appropriately. The report also lacks precision in describing the data, leading to confusion in some parts.",
+    "grammar": "While a range of grammatical structures is attempted, there are errors in sentence structure, verb tense consistency, and subject-verb agreement. Punctuation is also inconsistently used throughout the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

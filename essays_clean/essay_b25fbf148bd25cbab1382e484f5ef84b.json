@@ -1,0 +1,21 @@
+{
+  "id": "9be2ed8d-378f-4030-acac-0e64a42e1e28",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The following maps show two different construction designs of underground tunnels in two selected cities in Australia.\nIn general, comparing between two different tunnel system, we can easily recognize the main differences in the time and budget spent on construction proccess, location selected to build the tunnels, and the design of the tunnels.\nFirst city has a tunnel that took 12 years for finishing the construction started from 1986 to 1998, while the second city has a fast-built tunnel with only 4 years time spent to build it, started from 2002 and finished in 2006.\nOther noticeable difference between the two city’s tunnels is the budget allocated to the project. First city allocated $555 million, near a half of the other city’s spending, which paid $1,1 billion. In addition, first city tunnel built underground contains sand and located under the bridge, the other one built underground contains stone and clay and placed under the mainroad in downtown. in spite of that, first tunnel was built in curve shape with 1.5 metres wide and 2.2. kilometres long, which can be passed by two cars, while the second tunnel was built in straight contour road with 2.5 metres wide and 3.6 kilometres long, which can accommodate three cars in one way.",
+  "word_count": 209,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the tunnels, but it could be more concise and focused on the key comparisons. Some details are unnecessary, and the report could be more structured.",
+    "coherence": "The report lacks a clear and logical structure. The flow of information is sometimes disjointed, and the use of transitions could be improved.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not precise or appropriate. The language could be more sophisticated and varied.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The use of punctuation and sentence structure needs improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d8730d18-c2fb-4e1a-a622-5920a6248ab3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2829 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table gives information on large cities’ railway systems’ features, including opening year, kilometers of the way, and number of passengers per year.\nOverall, the oldest railroad was opened in London and had the longest mileage, the newest train system was in Los Angeles, but the shortest road length was due to Kyoto.\nNow, turning to the details 1928 million passengers use the railway system of Tokyo, which is 737 people more than in Paris. The third most usable train system based in 1863 in London counts 775 million travelers, it is also the longest route – 394 kilometers which is 35 times more than the shortest train track opened 135 years later in Kyoto. The third most extended railway opened in 1900 in Paris, its length was 199 kilometers, what is 73 more than the Washington train tracks, which opened 76 years later, the difference between the number of users was 1047. Los Angeles rail lines opened in 2001 were the youngest, they covered 28 kilometers and contained 50 million passengers per year.",
+  "word_count": 174,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the table, covering the opening year, kilometers of route, and passenger numbers. However, there are some inaccuracies and omissions in the details provided.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with the flow of information and the accuracy of details.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of structures. However, there are inaccuracies in the use of numbers and some awkward phrasing.",
+    "grammar": "There is a variety of sentence structures used throughout the report, but there are some errors in grammar, punctuation, and sentence construction that affect clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

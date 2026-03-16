@@ -1,0 +1,21 @@
+{
+  "id": "dc187106-a790-4d70-b9e7-a8fe4ddd9f6c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The bar and line graphs illustrate the temperature and swimming suit sales in New York City over a six-month period in 2012. As per the information given, the temperature increases over the last five of six months, while the revenue shows an increase only in the first four months.\nIn January, the temperature was recorded to be low (30 degrees Fahrenheit) and stayed nearly the same for one month. However, this number soared to around 50 degrees in April and continued its increase and reached a peak of around 65 degrees in June. On the other hand, the revenue was 100 dollars in the first month and showed an upward trend and reached a staggering amount of sales, nearly 300 dollars, in April. In May and June, however, the revenue dropped to around 70 and 10 dollars consecutively.\nIn conclusion, the bathing suit sales were high in April relative to other months, and the highest temperature was recorded in June.",
+  "word_count": 160,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the charts, highlighting the trends in both temperature and sales. However, the report could benefit from a more detailed comparison between the two variables to fully address the task requirements.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but some paragraphs could be more effectively linked to enhance cohesion. Additionally, the report lacks a clear conclusion to summarize the main points.",
+    "lexical": "The vocabulary used is adequate for the task, but there is room for improvement in terms of variety and precision. Some inaccuracies and repetitions are present, affecting the overall lexical resource score.",
+    "grammar": "There is a good range of grammatical structures used throughout the report, showcasing a decent level of accuracy. However, there are some errors in sentence structure and word choice that slightly impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

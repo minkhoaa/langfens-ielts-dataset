@@ -1,0 +1,21 @@
+{
+  "id": "449a0a35-dd19-4b88-88e9-540f69999650",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1931 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph delineates information from Annual Energy Outlook 2008 about the amount of energy consumed in the USA since 1980, with projected use until 2030. Quantity is measured in quadrillion units.\nLooking from an overall perspective, fossil fuels have been the primary power source and are anticipated to continue dominating the market in the future. Furthermore, nuclear and renewable energy makes up a tiny yet significant proportion of total power use, and despite forecasted gains, it is expected to continue being a miniscule part.\nInitially, petrol and oil started off at 35 quadrillion units and underwent numerous fluctuations until 2000. Then, there was a gradual increase to roughly 40 quadrillion definite quantities in 2008, and the projection indicates further growth to around 50 quadrillion Btu by 2030, signifying their dominance in the power field.\nBoth natural gas and coal presented a similar pattern – their initial values were based between 15 and 20 quadrillion units of measure, fluctuated slightly, and reached approximately 22 quadrillion units in 2008. However, in the future, the usage of coal is expected to increase rapidly to more than 30 quadrillion definite quantities in 2030, and that of natural gas – to grow to around 25 quadrillion units and later plateaued. Additionally, nuclear, solar/wind and hydropower began at 3 quadrillion units, altered slightly and then levelled off. The one, estimated to be the most utilized among them, is nuclear energy at 7 quadrillion definite quantities in the end, followed by solar and wind at 5 quadrillion units of measure, and hydropower at 3 in 2030.",
+  "word_count": 260,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive overview of the information presented in the line graph, addressing the historical data and the projected energy consumption until 2030. However, there are some inaccuracies in the specific data mentioned, and the report could benefit from a more precise description of the trends shown in the graph.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The use of cohesive devices helps to connect ideas within and between sentences. However, there are a few instances where the coherence could be improved by providing more explicit connections between the historical and projected data.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to energy consumption and trends. There is also evidence of precise and accurate word choice, contributing to a clear and sophisticated presentation of ideas. However, some minor inaccuracies and repetitions are present.",
+    "grammar": "The report exhibits a good command of grammatical structures and a variety of sentence types. The use of punctuation and grammar is generally accurate, contributing to the overall clarity of the report. However, there are a few instances of awkward phrasing and minor errors that could be revised for improved fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

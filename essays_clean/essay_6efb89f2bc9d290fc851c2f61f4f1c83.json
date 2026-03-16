@@ -1,0 +1,21 @@
+{
+  "id": "bff0c652-7e41-40ff-a4bd-43e65d5a6b5b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2807 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates diverse information surrounding the subway routes in different cities, namely opening date, length of each railway, and their annual numbers of travelers using this mode of conveyance.\nOverall, the systems of the top three cities have been more bustling as opposed to the bottom ones, with Tokyo welcoming the most remarkable number of passengers per year. Meanwhile, the opposite is true for Kyoto, the least busy railway system among all.\nConcerning the most hectic railroads, the rail line in London, commencing in 1863, was the first one to be put into use, notably stretching across roughly 400 kilometers and almost double that of Paris. Significantly, it transports around 775 million of individuals yearly, yet still be surpassed by that of the Paris and Tokyo railways, which are utilized by over 1191 and 1927 million commuters respectively. Both opening in the early 20th, the Tokyo subway was initiated 27 years later than the Paris one, also placed in the third position with 155 kilometers regarding the route length.\nIn terms of the other comparatively less dense railways, Washington and Kyoto rail systems were both established in the late 20th century, while Los Angeles’ was the latest, launching in 2001. With a 126kilometer-long rail line, the train infrastructure in Washington DC transverses around 144 million people each year, markedly higher than the numbers of straphangers the other two track transits, responsible to convey 50 and 45 million of individuals. Despite its recentness, the railroad network in Los Angeles only extends across 28 kilometers, making it the second shortest subway line, just longer compared to that of Kyoto (11km).",
+  "word_count": 269,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be more concise and avoid repetition.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and transitions.",
+    "lexical": "The report uses a wide range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

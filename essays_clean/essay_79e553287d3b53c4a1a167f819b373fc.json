@@ -1,0 +1,21 @@
+{
+  "id": "547b489a-6b2d-48cf-affa-a0d2d41e924a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The maps below shows university sports courts in 1990 and now. Summarise the information by selecting and reporting the main features, and make comparisons whereT",
+  "essay_text": "The provided map shows the layout of the university sports courts in 1990 compared with the current condition.\nOverall, the size of the premise remains unchanged. Several facilities were replaced by new services. In 1990, all courts were outdoors. However, there was a significant transformation which was a separation between indoor and outdoor sections.\nAs can be seen, Tennis courts were expanded due to the development. They increased from two-small courts in 1990 to four-small courts at the present. In addition, the park was substituted by a basketball court. For the indoor section, changing rooms located next to the reception were enlarged and moved closer to the fitness centre which was added after tennis courts were constructed outside the building. Also, the car park disappeared because of the relocation of tennis courts. Furthermore, an outdoor pool in 1990 became an indoor pool. The cafe is at the same position which is next to the reception counter.",
+  "word_count": 156,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but misses some details about the size of the tennis courts and the location of the fitness center.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more accurately and effectively.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

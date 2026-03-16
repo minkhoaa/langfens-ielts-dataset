@@ -1,0 +1,21 @@
+{
+  "id": "135f5713-1fe7-47fd-a741-83c0b5d6c3b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The image illustrates the water cycle, which is the rapid movement of water on above and below the Earth’s surface. Overall, it is clear that the cycle includes three major phase which are surface runoff, evaporation, precipitation and saltwater intrusion.\nTo begin with, water from the ocean is evaporated since the sunlight heats up the ocean surface, this step contributes about 80 percent of water vapour in air. The next step starts when water vapour is condensed in the air, therefore forming cloud.\nAs for the second part of the process, cloud becomes heavy by gaining more water vapour and starts creating rain, starting the phase of precipitation. At the same time, rain drops roll down from the top of mountain and end up being at the valley, creating lakes. Then, the earth absorbs water from the lakes and turn into groundwater. The final stage is when groundwater flows into the ocean and the cycle repeats.",
+  "word_count": 156,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the water cycle. However, some minor inaccuracies and omissions are present, such as the incorrect description of the water cycle as 'rapid movement' and the lack of mention of the impervious layer.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph logically connected to the previous one. However, some cohesion devices could be used more effectively to link ideas between sentences.",
+    "lexical": "The report uses a range of vocabulary, but some words and phrases are not entirely accurate or precise, such as 'rapid movement' and 'gaining more water vapour'. Additionally, there is room for more sophisticated vocabulary and idiomatic expressions.",
+    "grammar": "The report demonstrates a good range of sentence structures, but some grammatical errors are present, such as the incorrect use of the verb 'starts' in 'starts creating rain'. Punctuation is generally accurate, but some sentences could be rephrased for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

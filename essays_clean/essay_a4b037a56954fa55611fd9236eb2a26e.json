@@ -1,0 +1,21 @@
+{
+  "id": "257a073b-c87f-408c-9d55-b5b494b5af9a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10919 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart shows the proportion of water used for various aims, such as industrial, agricultural, and domestic, in six areas of the world. The regions that data shows are North America, South America, Europe, Africa, Central Asia, and South East Asia.\nWhen we examine the datas of the six charts, we can see agricultural usage makes up a large fraction of the total with exceptions of North America and Europe. Albeit, industrial usage accounts for between 5% – 12%. It is significantly higher for North America and Europe at approximately fifty percent.\nWhen we compare the maximum and minimum usages for different purposes, the fractions for the domestic use gets maximum 19% in South Africa, which is so low compared to other usages. Minimum percent for domestic use in Central Asia and South East Asia with 7%. There is only 12% difference between maximum and minimum. For the agricultural and industrial use, this difference is much higher. Industrial use makes up largest proportion in Europe with 53%, and the lowest is Central Asia with 5%. The difference is 48%. Lastly, agricultural accounts for 88% in Central Asia and 32 in Europe. This is the highest difference for one usage with 56%.",
+  "word_count": 202,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features are identified and compared, but there are some inaccuracies and omissions in the report. For instance, South America is mistakenly referred to as South Africa, and there are inconsistencies in the percentages mentioned. More precise data and comparisons could enhance the response.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure. However, there are some issues with clarity and accuracy due to inaccuracies in data representation and comparisons. Some paragraphs could be more logically connected for better flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary related to water usage and percentages could improve the lexical resource. Additionally, some sentences could be more concise and clear.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence construction and verb tense consistency. More attention to grammatical accuracy, especially in subject-verb agreement and sentence clarity, would enhance the overall quality of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

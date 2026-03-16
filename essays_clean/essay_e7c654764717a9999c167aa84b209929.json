@@ -1,0 +1,21 @@
+{
+  "id": "9eba4b4b-565f-4943-9a43-d7f31da4c3d1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The diagram illustrates several processes involved in a commercial production of frozen fish pies. Overall, potato, fish, sauce, and peas are the main ingredients which are prepared separately.\nTo begin with, the potatoes, which have been delivered up to a month, are cleaned, peeled, and cut into slices. Next, the slices are boiled, then chilled before being stored until needed.\nOn the other hand, it is noticeable that the production of the salmon is more complicated than the potatoes. To start with, within 12 hours or less of being delivered to the factory, the fresh salmon is cooked by being steamed with a mix of lemon juice and salt. Then, the skins and bones are removed by hands before the inspection process.\nAfter that, it is added peas and sauce to the pies respectively which were prepared before, then the salmon pies are covered by potatoes slices. Finally, after freezing the pies, they are read to being stored or to dispatched.",
+  "word_count": 161,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and comprehensive overview of the fish pie production process, accurately summarizing the main features and making relevant comparisons. However, some minor details, such as the storage duration of potatoes, are not explicitly mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph logically connected to the previous one. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report uses a range of vocabulary, including some precise and technical terms like 'steamed' and 'inspected'. However, the language is not overly complex, and some expressions, such as 'more complicated', could be rephrased for greater precision.",
+    "grammar": "The report demonstrates a good range of sentence structures, including complex sentences with subordinate clauses. However, there are some minor errors in verb tense consistency and article usage, which do not significantly impede communication."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

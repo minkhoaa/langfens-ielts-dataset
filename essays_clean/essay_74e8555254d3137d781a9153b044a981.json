@@ -1,0 +1,21 @@
+{
+  "id": "70a032e5-d3be-4102-9ccd-944be20d00de",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4768 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart depicts the proportion of families possessing cars in an European nation during a period of 30 years.\nOverall, it is readily apparent that there was a decrease in the percentage of all households throughout the time surveyed except for those having no cars. Additionally, households without cars had highest figures from 1971 to 1981, which was then replaced by families having a car during the latter years, while the inverse was true with the statistics for households having two cars during the period shown.\nStarting at 50% in 1971, the percentage of households with no cars decreased to 41% in 1981, after which it experienced a fall to 30% in 1991, before ending the period at roughly 31% in 2001.\n35% of the households in that European country owned a car in 1971, with a subsequent drop to 33%, followed by a rise to 50% in 1991, and a final downward trend to 42% in 2001. Meanwhile, the statistics for families using two cars witnessed opposite changes, starting at 18% in 1971 and ending at 31% in 2001.",
+  "word_count": 182,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, identifying the main features of the chart and making relevant comparisons. However, some minor inaccuracies and omissions are present, such as the incorrect statement that the percentage of households with no cars remained constant between 1991 and 2001.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some sentences are a bit wordy and could be simplified for better clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated terms used accurately. However, there are some minor errors in word choice and collocation.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors in verb tense consistency and sentence fragmentation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

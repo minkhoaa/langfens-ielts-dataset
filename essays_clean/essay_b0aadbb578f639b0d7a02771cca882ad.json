@@ -1,0 +1,21 @@
+{
+  "id": "0b22eb40-8739-4568-9de3-0ef03fdc1910",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1928 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph is an attempt to illustrate energy consumption by fuel in the USA from 1980 to present and provide a prediction until 2030.\nAlthough all energy sources experienced a rising trend, petrol and oil have always been the main source of energy in the USA and renewable energy has been used insignificantly.\nPetrol and oil have always been the main source of energy in the USA, with 35 quadrillion units consumption in 1980, climbing to about 45 quadrillion units in 2024. This trend seems to continue increasing and will peak at 50 quadrillion units in 2030.\nOn the other hand, coal and natural gas were used 15 and 20 quadrillion units respectively in 1980. However both flactuated a lot in the next 35 years, coal surpassed natural gas in 2015 and reached over 25 quadrillion units in 2024. Following this, coal will rise to 30 quadrillion units in 2030, while natural gas will stay at the same amount of year 2015, with 25 quadrillion units.\nAll Sustainable energy sources were consumpted just under 5 quadrillion units in 1980. Nuclear power gradually increased to 7 quadrillion units in 2024 and will rise to 10 quadrillion units in 2030.",
+  "word_count": 200,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the graph and makes relevant comparisons. However, there are some inaccuracies and omissions in the reporting of the data, such as the consumption levels of renewable energy sources and the misinterpretation of the projection starting year.",
+    "coherence": "The report is generally easy to follow, with a clear structure and logical progression of ideas. There are some minor issues with coherence and cohesion, such as repetitive expressions and inconsistent use of verb tenses.",
+    "lexical": "The report demonstrates a good range of vocabulary and mostly accurate word choices. However, there are instances of imprecise language and some awkward phrasing.",
+    "grammar": "The report exhibits a fairly wide range of grammatical structures, but there are noticeable errors in subject-verb agreement, verb tense consistency, and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

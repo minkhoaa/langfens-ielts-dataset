@@ -1,0 +1,21 @@
+{
+  "id": "0b63e229-ff74-4072-882d-2c52563498c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram illustrates the life cycle of the Monarch butterfly, detailing its transformation through four distinct stages.\nOverall, the life cycle encompasses four key phases: the egg stage, the larval stage, the pupal stage, and the adult stage, with each phase characterized by specific durations and events.\nInitially, the cycle commences when an adult butterfly migrates north to locate a mate, subsequently laying its eggs on milkweed plants. This egg stage lasts approximately 14 days, after which the eggs hatch into larvae. During the larval stage, the newly emerged caterpillars consume the milkweed, growing rapidly before attaching themselves to the plant in preparation for metamorphosis. This larval phase is critical as it ensures the caterpillar accumulates enough nutrients for its next transformation.\nFollowing a duration of 10 days in the pupal stage, the larvae undergo a significant physiological change within a protective chrysalis. Upon completion of this transformative period, adult butterflies eclose from the chrysalis ready to engage in reproduction. The adult stage lasts approximately six months and is characterized by mating behaviors and the laying of new eggs, thus perpetuating the cycle. Moreover, during this phase, the adult butterflies also undertake migrations both northwards and southwards, further emphasizing their adaptability and resilience in the environment.",
+  "word_count": 206,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the provided visual information. All the main features of the diagram are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical, with skillful use of cohesive devices.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the description.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is grammatically impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

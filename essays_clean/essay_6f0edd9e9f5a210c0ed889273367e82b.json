@@ -1,0 +1,21 @@
+{
+  "id": "db2a38b3-1c57-4ab1-b3cb-4b5a7a4ffd67",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #410 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart presents a comprehensive overview of the production trends of three primary fuel sources in the United Kingdom over a period of 19 years starting from 1981.\nThe overall pattern exhibits a notable shift in the dominance of fuel sources over the two-decade period, with natural gas experiencing a dramatic surge, coal production undergoing a steady decline, and petroleum fluctuating.\nNotably, natural gas production remained relatively stable at around 40 units before increasing significantly to 100 units in 2000, demonstrating a steady upward trend. By contrast, coal production experienced a substantial drop from 80 units in 1981 to below 40 units in 2000, with brief periods of increase and stabilization.\nPetroleum production, on the other hand, displayed a volatile pattern, peaking at 140 units between 1981 and 1986, followed by a drop to 100 units in 1990. This was followed by a four-year plateau, after which it shot up dramatically to above 140 units in 2000.",
+  "word_count": 157,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph, making relevant comparisons and highlighting the dominant trends.",
+    "coherence": "The report is extremely well-organized, with each paragraph logically building on the previous one, and cohesive devices are used effectively to link ideas.",
+    "lexical": "The vocabulary is precise, sophisticated, and accurately used, with a wide range of words and phrases employed to convey complex ideas.",
+    "grammar": "The report demonstrates a masterful control of grammar, with a wide range of sentence structures used accurately and appropriately throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

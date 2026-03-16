@@ -1,0 +1,21 @@
+{
+  "id": "3d7902f4-6a0b-4b8f-acdc-c4d7ec9a7314",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1742 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart represents the future projections for population of India and China over the span of half a century starting from the year 2000 and ends at 2050.\nIn this chart, we can tell that each and every marker is divided by the time period of approximately around 5 years. While observing the chart, it is estimated that India will surpass China in terms of population around the year 2030, while the former will keep on increasing dramatically where as the later will decline slightly by the year 2050.\nWhile checking the Line of India, in the initial years, the population of it was very less compared to that of China but as the time went on the population kept increasing exponentially from 1 Billion to 1.6 Billion. While it is increasing it can be observed that even though the population was increasing continuously, there are signs of slight decrement of the amount of population being increased every year.\nChecking the line of China, it is displayed at the beginning of this statistics that their initial population around the year 2000 was near 1.250 billion. It can be seen that until the year approximately 2025, the population kept on increasing but there were signs of decrease in the amount of population being increased every year, after reaching its peak, the population started decreasing significantly until 2050, which later depicted the difference between India and China’s population by a lot.",
+  "word_count": 240,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the population projections for India and China from 2000 to 2050, as requested. However, there are some inaccuracies and omissions in the data interpretation, such as the mention of India surpassing China around 2030 and China's population declining by 2050, which are not entirely supported by the graph.",
+    "coherence": "The report has some coherence and cohesion issues. While the overall structure is clear with an introduction, body paragraphs for each country, and a conclusion, there are instances of repetition and lack of smooth transitions between ideas. Additionally, some sentences are overly complex and could be simplified for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some terms could be more precise, and there are instances of wordiness and awkward phrasing that affect the overall lexical resource score. Aim for more concise and accurate expressions.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are some grammatical errors in subject-verb agreement, verb tense consistency, and word form. Punctuation use is generally correct, but there are areas where it could be improved for better clarity and coherence."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

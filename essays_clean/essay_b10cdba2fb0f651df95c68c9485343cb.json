@@ -1,0 +1,21 @@
+{
+  "id": "e3f72083-17ca-4cec-8d49-e2735a5e6664",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The charts provided illustrate the production of electrical power from renewable and non-renewable resources in the United States for the years 2009 and 2019. The figures are measured in billion kilowatt hours.\nOverall, it is evident that electricity generation significantly relied on coal in 2009, but this dependence decreased over the following decade. Conversely, the generation of electrical energy from renewable resources, which was less popular in 2009, saw an increase over the ten-year period.\nAs shown in the first graph, coal was the most popular source of electricity production in 2009, generating 1,756 billion kWh. However, this amount dropped to 966 billion kWh by 2019. During the same ten-year period, the use of natural gas and renewable resources for power generation expanded to 1,552 billion kWh and 720 billion kWh, respectively. There was only a slight change in the usage of nuclear and petroleum resources.\nIn 2009, wind energy generated 94 billion kWh, which increased to 300 billion kWh in 2019. Solar energy production rose from 1 billion kWh in 2009 to 73 billion kWh in 2019. There were minimal changes in the output from geothermal and plant and animal matter resources. Throughout the decade, the production of electrical energy from hydroelectric sources remained stable, consistently at 273 billion kWh.",
+  "word_count": 211,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the data presented in the charts, accurately identifying and describing the main trends and making relevant comparisons. All key features are covered.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is clear and natural, with skillful use of cohesive devices to create a smooth and coherent narrative. Paragraphing is excellent.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately. The lexical choices are precise and enhance the clarity and impact of the writing.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and flexibly, contributing to the overall fluency and sophistication of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

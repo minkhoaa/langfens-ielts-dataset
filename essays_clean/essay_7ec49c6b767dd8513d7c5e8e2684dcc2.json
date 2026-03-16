@@ -1,0 +1,21 @@
+{
+  "id": "f243e5e0-4be9-4e64-a1d5-1496abe22f23",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2665 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the count of human workers and silk plants in England and Wales between 1851 and 1901.\nOverall, while the workforce significantly reduced each decade, the number of factories generally increased. Around this period, female workers, processing silk always outnumber their male counterparts. Despite being expanded, the quantity of factories in 1861 is the leading position.\nBetween 1851 and 1881, the number of male employees dropped rapidly until it reached around 26 thousand individuals. Then, Having slightly increased before male workers halved. In addition, women employees declined each year, remaining just over 25 thousand workers by 1901.\nBecause of the reduction of labor for both genders, the count of silk producers declined by approximately 70% of employees by the late 19th century. In terms of the factories, there were around 500 factories, built in only one decade. After that, the number of factories was slightly fluctuant, ending up at exactly 623 silk plants in 1901.",
+  "word_count": 157,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data. However, some key details are missing or inaccurate.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some sentences could be more concise and logically connected.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "There are a few grammatical errors that affect the clarity and fluency of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

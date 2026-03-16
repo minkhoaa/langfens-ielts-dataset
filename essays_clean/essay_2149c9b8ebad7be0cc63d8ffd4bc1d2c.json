@@ -1,0 +1,21 @@
+{
+  "id": "4e9759bb-80da-4674-b831-25bc001ca857",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11489 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables present data regarding the sales of Fairtrade-certified coffee and bananas in five distinct regions of Europe spanning the years 1999 to 2004.\nIn general, coffee emerges as the top-selling commodity in the United Kingdom, with sales witnessing a consistent upward trajectory across the entire nation over a six-year period. Conversely, bananas experienced the highest sales volumes in Switzerland, with sales growth observed in only three countries.\nAnalysis of the data reveals a positive sales trend for coffee across all regions from 1999 to 2004. Notably, the United Kingdom witnessed a substantial surge in coffee sales from 1.5 units to 20 units, while Switzerland recorded a doubling of sales from 6 to 12 units. On the other hand, Denmark, Belgium, and Sweden experienced modest growth rates, with sales figures increasing from 1.8 to 2, 1 to 1.7, and 0.8 to 1, respectively.\nIn contrast, the sales of bananas exhibited growth only in Switzerland, escalating from 15 units to 47 units, followed by the United Kingdom, where sales rose from 1 to 5.5 units. Belgium saw an increase from 0.6 units in 1999 to 4 units in 2004. However, sales of bananas slightly declined from 1.8 to 1 in Sweden, and experienced a more significant drop from 2 to 0.9 units in Denmark.",
+  "word_count": 213,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the data presented in the tables. However, there are some inaccuracies and omissions in the comparison of sales figures between the two years and countries.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and logical progression of ideas. Some minor issues with cohesion and coherence are present, such as inconsistencies in comparing sales figures.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of language. However, some inaccuracies and repetitions are noted.",
+    "grammar": "A variety of grammatical structures are used effectively in the report. There are some minor errors in sentence structure and verb tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

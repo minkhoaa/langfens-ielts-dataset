@@ -1,0 +1,21 @@
+{
+  "id": "121231b4-0237-4748-b3ba-7228732ae9bc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10735 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graphs illustrate the changing patterns of birth and death rates, indicated in thousands, in New Zealand between 1901 and the projected year 2101. Overall, it is evident from the graphs that there was a similar and contrasting pattern between birth and death rates over the period.\nIn detail, at the beginning of the period, the proportion of birth rates in New Zealand was higher than the death rate, at 20,000, accounting for twice as much as its death rate, at 10,000 in 1901. Over the next sixty years, it climbed significantly to reach a peak of around 65,000. With the exception of a decline, at 50,000 in-between 1981 and 2001, the figure for birth rates fell steadily to constitute just above 40,000 in 2101.\nIn comparison, the death rates in New Zealand increased steadily, from just 10,000 in 1901 to almost 30,000 in 2001, including a slight rise in 1921. From 2001 to the upcoming year 2061, the trend climbed gradually to reach a peak of just under 60,000, remaining the same until 2101.\nIt can be understood that each graph experienced corresponding rises from 1901 to 2041. However, the contrasting pattern in birth and death rates occurred from 2041 to upcoming 2101, during which birth rates went down moderately, and death rates went up significantly.",
+  "word_count": 218,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some minor inaccuracies in the data interpretation, particularly regarding the specific figures mentioned. The report could benefit from a more precise analysis of the data points and trends.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the transitions between them are smooth. The report demonstrates a good understanding of how to present information in a clear and coherent manner.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise and sophisticated language could be used. The report could benefit from a wider variety of vocabulary related to population trends and demographic changes.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency. The sentences are well-constructed and varied, and the grammar is consistently correct."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

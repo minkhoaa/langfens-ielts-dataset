@@ -1,0 +1,21 @@
+{
+  "id": "5ea4c861-1cde-47a2-9cda-f7fc1b32b363",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9035 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart shows six different resources used to produce energy in 1985 and 2003.\nOverall, it is clear that most of the energy comes from primary oil, followed by nuclear power, natural gas, coal, nuclear power, and other renewable energies. Over time, other renewable energies have somewhat declined in use, but still, primarily oil, coal, and natural gas are used to produce the largest proportions of energy. It was done.\nIn 1985, a large amount of oil was used to generate electricity at 52%, but by 2003, that number had dropped to 39%. Nuclear power, the second-largest resource in 1985, showed the sharpest decline in 2003, from 22% to just 8%. In contrast, natural gas rose by 10% and reached 23% in 2003, and coal almost tripled to 22%.\nFurthermore, in terms of cleaner energy sources, there was no change in hydropower, which represented 4% of total usage in both years, while other renewables quadrupled from 1% in 1985 to 4% in 2003.",
+  "word_count": 164,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear comparison of the changes in energy production from different resources in a country between 1985 and 2003. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but there are some issues with paragraphing and cohesion that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

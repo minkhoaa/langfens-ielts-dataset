@@ -1,0 +1,21 @@
+{
+  "id": "ed9af76d-3e06-4e0b-b96c-ea8c8012e16b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "This diagram shows a method which include 7 stages that is use to make bricks in the building industry.\nFirst, they dig the clay from underground and place it on the metal grid that will filter it onto the roller then they mix it with water. After that they have 2 ways to shape it into brick’s shape, one is to place it into a mould or insert those clay into the machine that has wire cutter that later on give it a rectangular shape. Using machine would obviously be a lot quicker than using a traditional way such as using mould. After they are set, they would place it into the drying oven that has three levels to complete a sturdy brick that is safe to use. First level is moderate (200 degrees Celsius – 980 degrees Celsius) and the second level is high (870 degree Celsius – 1300 degree Celsius). The next step when the clay is completed, they have to go into the cooling chamber for about 2days to 3days. The final step is to pack it and it’s ready to be deliver.\nTherefore, this is how the building industry produce their bricks.",
+  "word_count": 196,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed description of the brick production process, covering all the key stages mentioned in the description. However, there are some inaccuracies and omissions in the report, such as not mentioning the mixing of clay with sand, the specific temperatures for firing in kilns, and the use of a delivery truck for transport.",
+    "coherence": "The report is generally well-organized with clear progression from one stage to the next. Paragraphing is used effectively to separate different stages of the process. Some minor issues with cohesion and coherence are present, such as repetitive use of certain words and slightly awkward phrasing.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and awkward word choices are present. Additionally, there are some grammatical errors that affect the overall lexical resource score.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. Punctuation issues and awkward phrasing also impact the overall score for grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

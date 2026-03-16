@@ -1,0 +1,21 @@
+{
+  "id": "1421f875-f6c8-4231-8f6d-d7111bdcfd2f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1709 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided chart illustrates the recycling proportions of four different materials in a particular country over a period of 28 years, from 1982 to 2010.\nOverall, paper and cardboard consistently had the highest recycling rate, fluctuating between 60% and nearly 80%, followed by glass containers with an increase from just above 40% to 70%, aluminum cans with a steady rise from 5% to 55%, and plastics with the lowest rate, fluctuating between 0-10%.\nThe recycling rates of paper and cardboard and glass containers showed significant changes throughout the years. Initially, both materials had relatively high recycling rates which gradually decreased for glass containers and increased for paper and cardboard until they reached their lowest points in 1990. Subsequently, paper and cardboard recycling decreased while glass containers’ recycling increased.\nAluminum cans began to be recycled in 1986 and consistently increased until they peaked in 2002. On the other hand, the recycling of plastics, which commenced in 1990, showed a relatively consistent increase, yet it never exceeded 10%. In summary, while aluminum cans and plastics demonstrated consistent growth over the years, glass containers and paper and cardboard experienced a change in trends after 1990.",
+  "word_count": 192,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response effectively summarizes the main features of the graph and makes relevant comparisons. However, there is a minor lapse in content as the report mentions the years 1986 and 1990 as the start years for aluminum cans and plastics recycling, respectively, while the graph starts from 1982.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is effective use of cohesive devices. However, there are minor lapses in coherence and cohesion, particularly in the use of transition words and the repetition of certain phrases.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is a precise use of terminology related to recycling and the materials involved. The language used is generally natural and sophisticated, contributing to an overall strong lexical resource. However, there are a few instances of repetition of words and phrases.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits a high level of grammatical accuracy, with correct and appropriate use of punctuation and grammar throughout. However, there are a few minor errors in sentence structure and tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

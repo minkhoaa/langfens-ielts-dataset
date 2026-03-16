@@ -1,0 +1,21 @@
+{
+  "id": "877d0e4b-e8c2-4846-8846-c54a9add4575",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of recycling aluminum cans. Overall, the process consists of several steps, beginning with the collection of used cans and ending with the production of new cans, which can be reused.\nFirst, used aluminum cans are discarded into designated recycling bins. These are then collected by specialized trucks and transported to a recycling facility. Upon arrival, the cans undergo a cleaning process to remove any dirt or contaminants. They are then sorted, shredded into small pieces, and compressed into larger blocks for easier processing.\nNext, the compressed aluminum is heated and melted at high temperatures to form a molten substance. This molten aluminum is then rolled into sheets that have a thickness of approximately 2.5mm to 6mm. These sheets are later used to manufacture new cans.\nFinally, the newly produced cans are ready for reuse, with the UK recycling approximately 74% of aluminum cans. The process then repeats, ensuring sustainability and reducing waste.",
+  "word_count": 157,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the recycling process. All main features are accurately described and compared where relevant.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

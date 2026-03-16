@@ -1,0 +1,21 @@
+{
+  "id": "be5405f2-14ba-4ae2-8557-9617adf8634c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates steps regarding how to produce smoked fish, which can be divided into three main stages; sourcing ingredients, preparing the product, and selling the product.\nIn the first stage, schools of fish are caught by a net and then are transported by boat to a port. The whole fish are kept frozen in a box for freshness preservation and are transferred to the product preparation process.\nMoving on to the next stage, the fish are defrosted in fresh water and are sliced open before being soaked in salt water mixed with yellow colouring. After letting the seasonings set for a while, the meat is smoked on a grill until it is ready to be packed in a square box.\nIn the final stage, the already-packed smoked fish are kept in a transferable box at zero degrees Celsius and are brought to a cold store for later distribution. The product is carried by truck to the fish shop and is ultimately sold to customers.",
+  "word_count": 165,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the fish smoking process. The division into three stages (sourcing, preparation, and selling) provides a clear structure. While the description is largely accurate, some details are simplified or omitted. A more detailed comparison between the smoked and salt-cured fish preparation methods would enhance the response.",
+    "coherence": "The report is well-organized and easy to follow. The use of cohesive devices such as 'moving on to the next stage' and 'in the final stage' ensures smooth transitions between paragraphs. The logical flow of information enhances the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, with words like 'preservation,' 'seasonings,' and 'defrosted' used appropriately. While the vocabulary is accurate, there's room to incorporate more precise and sophisticated language to reflect the nuances of the process.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively, contributing to the overall fluency and sophistication of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

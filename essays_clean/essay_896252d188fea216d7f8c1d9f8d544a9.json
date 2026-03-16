@@ -1,0 +1,21 @@
+{
+  "id": "fe10f5ef-0736-4718-9865-195676f15834",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The four pie charts compare the proportion of populations in Yemen and Italy according to three difference age group in 2000, with the prediction of data for the year 2050.\nBoth countries average ages are expected to rise throughout time, with Italy having a significantly older population in both years. Yemen’s share of those aged 15 to 59 is predicted to increase dramatically, whilst Italy’s proportion of those aged 60 and more has grown the most.\nIn 2000, about half of Yemeni population are under 14, compared to just 14% of Italians in the same age group. In Yemen, only 3.6% of the population was above the age of 60, compared to roughly one-quarter of the Italian population. The 15-59-year-old age group was the greatest in Italy, accounting for little more than 60%, while Yemen had 46.3% of its population in this category.\nIn 2050, it is anticipated that the number for the 60+ group in Italy would double to around 48% of the entire population, while the comparable proportion in Yemen will only rise significantly, reaching 5.7%. Meanwhile, the 15-59 age group in Italy is expected to decline from three-fifths to just over two-fifths, compared to a nearly 11% increase to 46.2% in Yemen. Following that, the proportion of Italians aged 14 and under will fall slightly to 11.5%, but it will drop dramatically in Yemen, by nearly a third to 37%.",
+  "word_count": 233,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. There is a minor lapse in content as the report does not mention the overall population growth in both countries, which would have been a good addition.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the comparisons are clear and concise. There are a few minor issues with cohesion, but they do not detract from the overall clarity of the report.",
+    "lexical": "The report uses a wide range of vocabulary, and the language is generally accurate and appropriate. There are a few minor errors in word choice, but they do not significantly impact the overall quality of the report.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be improved. The report uses a variety of grammatical structures, but there are some instances of incorrect punctuation and word order."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

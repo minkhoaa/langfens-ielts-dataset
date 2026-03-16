@@ -1,0 +1,21 @@
+{
+  "id": "dd3c9977-ff6b-4c5f-a74b-3425fa82c6f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10358 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of tourists to Scotland who visited four different destinations in Edinburgh from 1980 to 2010.\nOverall, the percentage of visitors to the Zoo and the Castle showed an upward trend, while the figures for the Aquarium and the Festival declined over the same period. Additionally, the Castle consistently remained the most popular attraction throughout most of the timeframe.\nIn 1980, about 25% of tourists who visited Scotland went to the Castle. This figure rose steadily, reaching a peak of 45% in 1995. Afterward, it declined slightly over the next ten years and settled at 30% in 2010. Additionally, the proportion of Zoo visitors fluctuated between 10% and 15% from 1980 to 2000. Over the next decade, the number of tourists continued to rise, reaching 20% in 2010.\nOn the other hand, the percentage of Aquarium visitors was 20% in 1980. This number increased dramatically over the next five years, reaching 35% and briefly surpassing the Castle. However, by 2010, it had fallen significantly to 10%. Meanwhile, the figures for the Festival steadily decreased from 30% in 1980 (the highest figure that year) to 20% by the end of the period.",
+  "word_count": 196,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but there are some inaccuracies in the data. The report could be improved by focusing on the most significant trends and avoiding unnecessary details.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. The language is accurate and appropriate for the task.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

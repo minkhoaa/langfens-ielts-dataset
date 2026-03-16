@@ -1,0 +1,21 @@
+{
+  "id": "085e2871-109a-48bb-8b9b-820338822da8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10804 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average annual expenditure on three types of communication services—cell phone services, national fixed-line services, and international fixed-line services—over a period of 10 years, from 2001 to 2010.\nOverall, expenditure on cell phone services showed a steady upward trend, while spending on national fixed-line services experienced a gradual decline. In contrast, expenditure on international fixed-line services remained relatively stable throughout the period.\nIn 2001, national fixed-line services had the highest expenditure at around $700, but this figure steadily decreased over the decade, reaching approximately $400 by 2010. On the other hand, spending on cell phone services started at a much lower point, around $200, but witnessed continuous growth. By 2006, it surpassed the national fixed-line services, and by 2010, the expenditure had surged to just under $750, making it the highest among the three services.\nExpenditure on international fixed-line services fluctuated slightly over the period but remained relatively constant. It started at about $300 in 2001, rose marginally to $350 by 2003, and then stabilized around $300 until the end of the period.\nIn summary, the data indicates a clear shift in consumer spending from national fixed-line services to cell phone services, while expenditure on international fixed-line services remained largely unchanged.",
+  "word_count": 205,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the main trends shown in the graph. Minor inaccuracies in data points do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could elevate the report to a higher band.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

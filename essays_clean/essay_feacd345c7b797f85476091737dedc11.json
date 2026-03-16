@@ -1,0 +1,21 @@
+{
+  "id": "499847a9-8bf0-4fdc-bcee-dca88bf8b228",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The provided diagram illustrates how to produce milk.\nThere are seven main steps in the process of producing milk, beginning with feeding the cows and ending with packaging the milk for distribution.\nIn the initial stage, the cows are fed a balanced diet to ensure they produce high-quality milk. They eat a variety of grains, grasses, and hay to provide them with the necessary nutrients for milk production. Additionally, they have access to clean water at all times to stay hydrated and healthy. Following this, the cows are milked by machines in a clean and sanitary environment to prevent contamination twice a day. After milking, the milk is quickly cooled by refrigeration storage to preserve freshness. The fourth step is transportation, where the milk is carefully loaded onto a milk tanker for delivery to the dairy every day. Daily transportation helps to maintain the quality and freshness of the milk.\nOnce the milk reaches the dairy, it undergoes pasteurization to kill any harmful bacteria, ensuring it is safe for consumption. Production is divided into two types depending on texture and taste. The first type is cheese, cream, and butter, and the second type is milk. Both types are finally packaged and distributed to various supermarkets and shops for consumers to purchase.",
+  "word_count": 211,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of milk production with seven main steps instead of eight as shown in the diagram. The overview provided at the beginning and the detailed description of each step are well-developed and relevant.",
+    "coherence": "The report is logically organized with a clear introduction, body paragraphs describing each step cohesively, and a conclusion. Transition words are used effectively to connect ideas. The overall flow of information is easy to follow.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the milk production process. Technical terms such as 'pasteurization' and 'contamination' are appropriately included. The report demonstrates a good command of vocabulary and precise word choice.",
+    "grammar": "The report showcases a variety of grammatical structures with accurate and appropriate use throughout. Complex sentences are used effectively to convey information. Minor grammatical errors do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

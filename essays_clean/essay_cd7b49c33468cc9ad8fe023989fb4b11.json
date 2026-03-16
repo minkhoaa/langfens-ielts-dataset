@@ -1,0 +1,21 @@
+{
+  "id": "79fdd582-5676-4de5-b3bc-fdf58358f318",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram depicts the natural life cycle of a frog. Overall, it is a cyclical process and consists of 3 stages, initiating with the frogspawn and ending with a fully grown amphibian—an adult frog.\nIn the first stage, a large number of fertilized eggs are laid and float on the surface of the pond. This is followed by the emergence of the baby tadpole, which has a small body and long tail. Gradually, the tadpole body grows bigger while the tail becomes longer. At this point in the cycle, hindlegs appear in order to prepare the tadpole for its future life on land. Eventually, the tadpole starts to transform into a young frog that has front legs, a reduced tail, and bigger hindlimbs.\nAt this stage, the young frog keeps living in the pond. Thus, its journey on water ends, and ground life begins. As a result of being on land, its tail disappears, and the young frog finally turns into a fully-grown adult frog. The final stage happens when the mating process starts so as to produce newly fertilized eggs. The frog’s life cycle starts again at the same place where it began.",
+  "word_count": 194,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the frog's life cycle, but it could be more detailed in its description of the different stages. For example, it could mention the development of lungs and the transition to pulmonary breathing.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "96a921ab-f7a2-4308-99c5-84f36aa531a3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the natural life cycle of a frog. Overall, this amphibian has 11 steps of development, from innating fertilized eggs to tadpoles to finally becoming a fully-grown frog.\nIn the beginning of the process, female frogs lay their eggs under water, which include the phase of evolving into embryos, eventually giving rise to tadpoles with a short tail that immediately cling to the water plant. These tadpoles undergo an extraordinary change from external gills for breathing to tails that keep on growing, enhancing their respiratory capabilities. These advancements include the appearance of hindlegs.\nAs the phases continue, the little frog survives by storing food in its tail, and the results can be seen as the front legs start to appear and the tail mostly vanishes. This amphibian undergoes a remarkably transitional color change from dark green to a vibrant hue, as the tail has disappeared completely. It is now fully supported by four limbs and eventually becomes a young frog; in the final step, it emerges as an adult frog. Ready to start the cycle once again.",
+  "word_count": 180,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the frog's life cycle, but it could be more concise and focus on the key stages and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, which could be improved with careful editing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "94dfc186-007f-47db-b8f3-aa73e7fe0448",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that teenagers should be required to do unpaid community work in their free times. This can benefit teenagers and benefit the community as well.\r\n\r\nTo what extend do you agree or disagree.",
+  "essay_text": "In the present world, most teenagers used to help each other, even, if they do not have any payment. Some individuals opine argue that children who have not completed 18 years have to do social work without any pay. I completely agree with this statement. And, in this essay, I will discuss how important these jobs are to teenagers.\r\n\r\nFirstly, in this society, everyone should help each other because it will be able to need some help for  people. In addition, it is important to do teamwork to young society for learning how to work together.",
+  "word_count": 96,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "**\n        *   The writer states they \"completely agree.\"\n        *   The writer says they will discuss \"how important these jobs are to teenagers.\"\n        *   The first body paragraph starts but is very vague and confusing (\"it will be able to need some help for people\").\n        *   The essay is incomplete. It stops after the first body paragraph.\n    *",
+    "lexical": "*   Vocabulary is basic (\"help each other,\" \"payment,\" \"social work\").\n        *   Errors: \"opine argue\" (redundant/typo), \"young society\" (awkward phrasing)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay (approx. 80 words) on the topic of teenagers doing unpaid community work.\n    *   **Guidelines:** Use 0.5 increments, label <4.5 if necessary, calculate overall score by averaging, follow specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, ",
+  "_original_topic": "Some people believe that teenagers should be required to do unpaid community work in their free times. This can benefit teenagers and benefit the community as well.\r\n\r\nTo what extend do you agree or disagree.\n\nIn the present world, most teenagers used to help each other, even, if they do not have any payment. Some individuals opine argue that children who have not completed 18 years have to do social work without any pay. I completely agree with this statement. And, in this essay, I will discuss how important these jobs are to teenagers.\r\n\r\nFirstly, in this society, everyone should help each other because it will be able to need some help for  people. In addition, it is important to do teamwork to young society for learning how to work together."
+}

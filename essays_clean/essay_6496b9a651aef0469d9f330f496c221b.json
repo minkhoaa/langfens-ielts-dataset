@@ -1,0 +1,21 @@
+{
+  "id": "5eace00c-0588-4665-b927-a59da30ccfb8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3928 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of accommodation that is owned and rented by households in England and Wales from 1918 to 2011.\nOverall, it is obvious that the number of households in owned accommodation showed an upward trend throughout the given period while the households in rented accommodation had a downward trend.\nIn detail, households in rented accommodation started the period at the highest rate with almost 77% in 1918. Although this trend decreased considerably by 10% for the next year and remained at this level for 2 years, it dropped significantly, decreasing from 77% in 1953 to just over 30% in 2001. However, it was followed by a recovery to around 35% by 2011.\nIn contrast, the percentage of households in owned accommodation began with just 22% in 1918. There was a stabilized 2-year period just like rented accommodation at 33% before soaring dramatically to reach the peak of slightly under 70% by 2001, which was the bottom line for rented households. This trend then finished the period with a decline of 5% in 2011.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main trends shown in the chart. Minor inaccuracies in the data are present, but these do not detract from the overall quality of the response.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. There is some minor repetition, but this does not significantly impact the overall quality of the response.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While the grammar is mostly accurate, there are a few minor errors present. These errors do not significantly affect the overall clarity or understanding of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

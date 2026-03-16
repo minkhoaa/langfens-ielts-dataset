@@ -1,0 +1,21 @@
+{
+  "id": "6461d90d-364d-4a5e-b63b-1c54cd08cf16",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how rain water is collected and then treated to be used as drinking water in an Australian town. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The diagram illustrates the process in which rainwater is harvested and then treated for the purpose of drinking in an Australian town.\nOverall, the purification of stormwater involves various stages, commencing with the collection of rainwater from individual houses and ending with the distribution of pure water to the respective households.\nTo begin, the precipitation from the sky is collected and allowed to flow into a single drain in every individual house. Then, the water from the drain is directed into a single larger pipe. The pipe is connected to a small chamber called a water filter, which aids in removing the larger and suspended impurities present in the collected water. Subsequently, the filtered water is collected in a larger chamber called a storage tank, where sedimentation takes place for settling colloidal impurities.\nAfter storage, the water is passed to a treatment chamber where disinfection, such as chlorination, is done to kill pathogens by adding chemicals. Finally, the water is deemed potable and is then distributed to the nearby households in the town through a distribution system",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response appropriately addresses the task by summarizing the main features of the diagram, including the collection and treatment of rainwater for drinking in an Australian town. The comparison is made between the different stages of the water treatment process. However, the report could have included more details from the diagram to enhance the response further.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body paragraphs describing each stage of the water treatment process, and a conclusion. The ideas are logically presented, and transitions are used effectively to guide the reader through the process. However, some minor improvements could be made to enhance cohesion further.",
+    "lexical": "The report demonstrates a good range of vocabulary related to water treatment processes, such as 'purification,' 'sedimentation,' 'disinfection,' and 'potable.' Academic vocabulary and suitable adjectives and adverbs are used appropriately to describe the stages of the process. To improve further, more varied and sophisticated vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. Complex sentences are used to convey information about the water treatment process accurately. Punctuation and grammar are mostly correct, with only minor errors present. To enhance accuracy, attention to minor grammatical details is needed."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

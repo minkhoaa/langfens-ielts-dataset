@@ -1,0 +1,21 @@
+{
+  "id": "139e24b8-50f9-40ef-a8a4-e4907b848116",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the steps by which smoked fish is produced.\nLooking from an overall perspective, the process of smoking fish is presented in the diagram, starting with the process of catching. Next is the smoking and seasoning portion. And finally, transportation for sales.\nTo begin with, the net-contained fish are caught and transported to the port for freezing in the ice box in order to maintain the quality and essential nutrients of the fish, which is the first process to produce smoked fish. After that, the frozen fish are thawed in clean water and cut. And then, the fish are put in salt water mixed with yellow coloring. Following this, the fish enter the stage of heating by smoking.\nSubsequent to this step, the smoked fish are packaged in the freeze crate at zero temperature. The crate of frozen fish is passed to cold storage for the process of distribution by truck. At the final step, it is delivered to the fish shop to be sold.",
+  "word_count": 168,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the main stages and making some comparisons. There is a minor omission in the description of the fish being put in fresh water after being cut open, but overall the report is well-structured and informative.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly, with clear transitions between stages.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms like 'essential nutrients' and 'freeze crate'. The language is generally accurate and appropriate for the task.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

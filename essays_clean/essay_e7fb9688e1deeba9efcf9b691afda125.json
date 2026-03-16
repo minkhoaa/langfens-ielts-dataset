@@ -1,0 +1,21 @@
+{
+  "id": "23454684-e1b0-45a3-b6d6-4dafbda3b6d2",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that studying at university or college is the best route to a successful career, while others believe that it is better to get a job straight after school.\nDiscuss both views and give your opinion.",
+  "essay_text": "It is true that teenagers face the dilemma of whether to work or continue their education after finishing school. While there are some benefits to students getting a job straight, I believe that keep going to university or college is the best path to find a satisfying career.\n\nPeople getting a career directly after high school is attractive for several reasons. \n\nFirstly, t\n\nIn addition,\n\nMoreover, \n\nOn the other hand, I truely think that it is more beneficial for continuing their program at university.\n\nThese indicate that\n\nIn conclusion,",
+  "word_count": 89,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The prompt asks to discuss *both* views and give an opinion. The intro sets up the opinion. Body 1 starts the first view but has no content. Body 2 starts the second view but has no content. The conclusion is missing. Therefore, the task is *not* addressed. It's a skeleton. Score: <4.5 (or 3.0/4.0 depending on interpretation of \"attempt\"). Let's go with **3.0** because it's barely a response, just a structure.",
+    "lexical": "Very limited range. \"Dilemma\", \"attractive\", \"beneficial\". Spelling error \"truely\". Score: **4.0** (Basic vocabulary, errors)."
+  },
+  "level": "B2",
+  "quality_tier": "essay_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria.\n    *   **Input:** An essay prompt about university vs. work after school, and a partially written/incomplete essay response.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Replacement, Next Steps",
+  "_original_topic": "Some people believe that studying at university or college is the best route to a successful career, while others believe that it is better to get a job straight after school.\nDiscuss both views and give your opinion.\n\nIt is true that teenagers face the dilemma of whether to work or continue their education after finishing school. While there are some benefits to students getting a job straight, I believe that keep going to university or college is the best path to find a satisfying career.\n\nPeople getting a career directly after high school is attractive for several reasons. \n\nFirstly, t\n\nIn addition,\n\nMoreover, \n\nOn the other hand, I truely think that it is more beneficial for continuing their program at university.\n\nThese indicate that\n\nIn conclusion,"
+}

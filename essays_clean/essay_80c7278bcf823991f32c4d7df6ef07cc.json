@@ -1,0 +1,21 @@
+{
+  "id": "f70bb290-c125-42d9-8234-6c3d8b2a628d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The three pie charts represents the Proportion of yearly expenditure of a specific uk school in 1981,1991 and 2001.\nOverall,it can be seen that the majority of expenditures among the three years belong to teacher’s Salaries,while the least spending recorded by insurance.\nIn 1981,the spendings on teachers wages was 40% ,followed by the growth to 50% in 1991,which has declane to 45% in 2001.\nMoving to the expenditure on insurance and other workers Salaries, initially there was only 2% of expenditure on insurance which rose to 3% by 1981,and reached the peak and recorded 23% by 2001,while the othere workers wages have been falling during the years,started at 28% in 1981,and decreased to 22% by 1991,and nearly became half of that of 1981,in 2001(15%).\nSpendings on resources, furniture and equipment were same 15%, in the 1981,while both showed the opposite trends later,the resources have seen an upward trend reaching 20% before experiencing downfall to 9%,while the furniture and equipment were decreased to 5%,and surged to high of 23% in 2001.",
+  "word_count": 170,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features are adequately covered, but there are some inaccuracies and omissions in the report. For example, the report mentions 'insurance' as the least spending category, but it fails to mention the changes in this category over the years. Additionally, there are some errors in reporting the percentages accurately.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information, which can be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in word choice. To enhance lexical resource, aim for more precise and varied vocabulary.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. While there are some grammatical errors and awkward phrasings, overall, the grammar is mostly accurate. To improve, focus on sentence structure variety and error correction."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

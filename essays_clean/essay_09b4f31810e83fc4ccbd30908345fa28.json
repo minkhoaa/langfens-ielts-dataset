@@ -1,0 +1,21 @@
+{
+  "id": "b5f9ac99-3931-48d4-8bde-6028548a9131",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #840 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the time spent on three different activities—studying, sleeping, and relaxing—by students in the United States, Australia, and Canada. Overall, studying was the most time-consuming activity for students in Australia and Canada, while in the United States, sleeping occupied the largest portion of the day.\nThe amount of time spent sleeping was relatively consistent across the three countries, with only minor variations of around 0.5 to 1 hour. Students in the United States spent the most time sleeping, approximately 8 hours, while Australian students spent the least, at just under 7.5 hours.\nStudying accounted for the highest number of hours overall, particularly in Australia, where students devoted an impressive 13 hours per day to this activity, the most among the three countries. Canadian students followed, spending 8.5 hours studying, while students in the United States spent the least time studying, with just over 6 hours.\nIn terms of relaxing, students in both the United States and Canada spent a similar amount of time, around 7.5 hours. However, Australian students had significantly less time for relaxation, allocating only 4 hours to this activity, making it the least common daily activity in Australia.",
+  "word_count": 194,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor inaccuracies in data reporting do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could elevate the report further.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "6bccfe66-97ba-4b87-99b7-f5e1d6f0a8b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.",
+  "essay_text": "The line graphs illustrate the percentage of households owning three types of electronic appliances and the weekly number of hours spent on household chores from 1920 to 2019.\nOverall, there was a notable rise in the ownership of refrigerators and vacuum cleaners, with both reaching nearly universal usage by 2019. In contrast, the adoption of washing machines showed a more gradual increase. At the same time, the hours devoted to household tasks steadily declined over the given period.\nLooking in more detail, in 1920, refrigerator ownership was almost non-existent, starting at around 0%. In comparison, vacuum cleaners were present in approximately 40% of households, and washing machines in 30%. By 1960, refrigerator ownership had surged to 90%, while vacuum cleaner and washing machine ownership rates reached 70% and 65%, respectively. By 2019, refrigerators and vacuum cleaners were found in nearly 100% of homes, whereas washing machine ownership was slightly lower, at around 75%.\nAs for the time spent on housework, a clear downward trend can be observed. In 1920, households spent approximately 50 hours per week on chores. By 1960, this figure had dropped by 20%, to about 40 hours per week. The decline continued steadily throughout the following decades, reaching 10 hours per week by 2019. This reduction in time spent on housework is directly correlated with the increased use of household appliances.",
+  "word_count": 224,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the main trends shown in the charts. Minor inaccuracies in data points do not detract from the overall understanding and analysis.",
+    "coherence": "The report is well-structured and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. The overall structure is excellent.",
+    "lexical": "The report uses a range of appropriate vocabulary, demonstrating good control of lexical features. While sophisticated, some vocabulary choices could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and varied throughout the report. The wide range of grammatical structures is used with precision and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

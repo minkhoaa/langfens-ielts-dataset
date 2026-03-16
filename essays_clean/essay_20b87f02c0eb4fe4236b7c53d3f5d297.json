@@ -1,0 +1,21 @@
+{
+  "id": "5593c613-acfb-444a-923a-85fbee65445c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4938 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides data on the milk production in Netherlands, Australia, Tanzania, and Guatemala over three decades.\nOverall, the milk production in the Netherlands and Australia was considerably higher than in Tanzania and Guatemala. While the production in the Netherlands remained relatively steady over the three decades, Australia experienced a decrease. On the other hand, Tanzania and Guatemala had significantly lower milk production in 1990, but both countries showed an increase by 2010.\nThe Netherlands had the highest milk production, with over 11 million litres in each of the three decades. In contrast, Australia produced 11 million litres in the 1990s but experienced a decrease to 9 million litres by 2010. In Tanzania, the milk production was significantly low in the 1990s, at 87,000 litres, but it increased to 1.5 million litres by 2010. Similarly, Guatemala’s milk production was only 84,000 litres in 1990, but showed slight improvements, reaching 84,000 litres by 2010.\nDespite the substantial difference in milk production between the Netherlands, Australia, Tanzania, and Guatemala, the production in the Netherlands remained relatively consistent over the three decades. On the other hand, Australia experienced a decline in milk production from 1990 to 2010. In contrast, both Tanzania and Guatemala showed remarkable increases in milk production over the same period, despite starting from significantly lower levels in 1990.",
+  "word_count": 218,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, discussing the milk production instead of water consumption. However, the overview and specific details are relevant to the visual information provided.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas, leading to minimal lapses in coherence and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is precise and accurate. There is a good control of lexical features, contributing to a natural and sophisticated use of language.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally accurate, with only minor errors throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

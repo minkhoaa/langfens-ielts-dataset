@@ -1,0 +1,21 @@
+{
+  "id": "2d18ad03-72f4-4d86-99c0-4b0b04cec3f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11053 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart demonstrates how many international students studied at a British University over a 20-year period, starting from 1995.\nOverall, the quantity of Asian and North American students increased, with that of Asian students registering a substantial growth. The figure for students from Africa and Europe, however, remained more or less the same. It is also worth noting that Asians topped the list with the highest number of students throughout the span, yet the reverse was true for students from Africa.\nLooking at the increases first, standing at 60 initially, the count of Asian students saw a gradual increase, doubling to 120 in 2015. Similarly, the number of North American undergraduates started at 40 and remained stable with a slight dip in 2005 before rising sharply to around 70 in the last year.\nThe figures for students from the remaining continents, however, remained unchanged. The quantity of European undergraduates made up about 50 in 1995, after which this number fluctuated, rising to just under 60 in two years: 2000 and 2010, and declining to approximately 50 again in the final year. The count of African students, in the meantime, stood at 20 for a decade and reached its peak at 30 in 2010 before decreasing by 10 after 5 years.",
+  "word_count": 211,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends in the data. There are some minor inaccuracies in the data, but these do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

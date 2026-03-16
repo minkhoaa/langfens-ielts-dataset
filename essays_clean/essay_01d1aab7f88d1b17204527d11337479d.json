@@ -1,0 +1,21 @@
+{
+  "id": "cb0f161f-9c3d-436c-a0f2-4ac4075a60b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #475 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart depicts the total number of telephone calls, in billions of minutes, made in the United Kingdom between 1995 and 2002, categorized into local fixed-line calls, national and international fixed-line calls, and mobile phone calls.\nThe information reveals a general decline in the volume of local fixed-line calls, a relatively stable level of national and international fixed-line calls, and a significant increase in the use of mobile phones.\nLocal fixed-line calls began at 72 billion minutes in 1995 but decreased steadily over the following seven years, reaching 59 billion minutes in 2002. This decline suggests that individuals and businesses were increasingly using alternative forms of communication like mobile phones or the internet for local calls.\nIn contrast, national and international fixed-line calls remained consistent throughout the period, at approximately 38 billion minutes in 1995 and dropping to 37 billion minutes in 2002. This suggests that these calls were less affected by the rise of mobile phones, likely due to cost or necessity.",
+  "word_count": 164,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the chart. All key trends and figures are clearly identified and explained.",
+    "coherence": "The report is well-structured and logically organized. The paragraphs flow smoothly and effectively guide the reader through the information.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The choice of words is appropriate and effective.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are varied and complex, demonstrating a high level of control over grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

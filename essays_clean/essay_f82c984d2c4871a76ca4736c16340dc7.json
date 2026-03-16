@@ -1,0 +1,21 @@
+{
+  "id": "1ef5ccf2-984f-45ab-ab55-8d85f5bc39c1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams given figure blueprint and the optimum position of a wind turbine.\nAs it is observed in the first picture, a turbine machine producing energy from wind includes two parts which are a tower made from steel and blades made from fiberglass or wood. Moreover, there is a sensor on the top of the tower to measure the speed and the direction when the wind comes. And all of them are connected to the generator to create power energy which can be up to 1.5 megawatts. The last one is a computer put behind the tower, it is able to adjust the blades in both direction and angle.\nLooking at the second picture, that is about the wind turbine’s spots. It can be positioned at three different places. First is the highest place which is on the top of the mountain where it has maximum wind strengths. Second is from under the sea where the landscape not spoiled. And finally, the domestic turbin located on a hill which can produce 100 kilowatts of energy.",
+  "word_count": 175,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the wind turbine design and its location are mentioned, but there are some inaccuracies and omissions. The comparison between the two diagrams is not clearly presented.",
+    "coherence": "The report is somewhat disorganized and lacks coherence. The ideas are not logically connected, and there are abrupt shifts between discussing the two diagrams.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and relevant vocabulary related to wind turbines and their locations could be used.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in sentence construction, verb tense consistency, and word form. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

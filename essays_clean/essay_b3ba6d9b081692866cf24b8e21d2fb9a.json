@@ -1,0 +1,21 @@
+{
+  "id": "c8cb1512-aa0a-476f-bddc-e8470ac6478b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The bar diagram indicate the changes in the exporting of pineapple globally by the top three producing countries between 2009 and 2019, while the pie graph illustrates the price breakdown per pineapple to the consumer(2019).\nOverall, in 2019, the exporting of pineapple by country A ranked the top, while distribution & retail had the largest proportion of the total cost.\nAs is observed from the bar chart, at the beginning of the period, country B had the largest exports compared with other countries, with approximately 5 million metric tonnes, while in country A and country C, the figures are both lower than 2 million metric tonnes. After 2009, the exporting of pineapple in country A was on an upward trend and reached the top point, over 10 million metric tonnes. Meanwhile, pineapple exports by country B declined to 1.7 million metric tonnes. Although exports by country C went up, it always remained the last place among the three countries.\nThe pie diagram gives more detailed information about the breakdown of the cost each pineapple. Surprisingly, about a third of the total cost is on distribution & retail, followed by 18% on profit and 16% on taxes. The percentage of costs on import licence is twice as large as that on producer, with 10% and 5% respectively. The proportion of exports costs was the minimum, with 4%.",
+  "word_count": 226,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of both the bar chart and the pie graph, highlighting the changes in pineapple exports by the top three producing countries and the cost breakdown to the consumer in 2019. However, there are some inaccuracies in the data presented, such as the mention of 10 million metric tonnes for country A's exports in 2019, which is not supported by the description. Additionally, the report could benefit from more specific comparisons between the coun",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. There is a good use of cohesive devices to connect ideas within and between paragraphs. However, there are some instances of repetition and awkward phrasing that slightly affect the overall coherence.",
+    "lexical": "The report demonstrates a satisfactory range of vocabulary related to the task, but there is room for improvement in terms of accuracy and precision. Some inaccuracies and awkward word choices are present, affecting the overall lexical resource. More varied and sophisticated vocabulary could enhance the quality of the report.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report, showcasing some grammatical range. However, there are errors in subject-verb agreement, verb tense consistency, and preposition usage that impact the overall accuracy. Proofreading for grammatical mistakes would be beneficial."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7cd3b758-997a-45f1-b2a1-daa0eb775616",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #797 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graphics depicts the average release per individual of carbon dioxide (CO2) in the United Kingdom, Sweden, Italy and Portugal within four decades (1967-2007). The unit of measurement is in metric tonnes.\nOverall, citizens of the United Kingdom had the highest number of emissions, whereas Portugal had the least. In addition, there seems to be fluctuations among all countries as to the tonnes of gases passed out.\nUnited Kingdom started off with approximately 11 units in 1967 and this was steady in 1977. However, the country experienced a sloppy downward fall from 1987 till about 9 tonnes in 2007. On the other hand, Sweden kicked off with an estimate of 9 tonnes in 1967 and increased the output to about 11 in 1977. The country then experienced a steep decline in 1987 to almost 7 tonnes and fell throughout the remaining years to an estimated 5 tonnes in 2007.\nFurthermore, Portugal rose continuously over the years, starting with about 1 tonne in 1967 and it more than tripled to about 5 tonnes in 2007. A quick look at Italy shows several fluctuations across the years under consideration. The emission started with 4 in the 1967 and increased slightly to about 6.5 in 1977. Moreso, it rose to about 7 in 1997 and remained steady till 2007.",
+  "word_count": 216,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons between the countries. However, there are some inaccuracies in the specific data reported, and the overview could be more concise.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are some instances of repetition and the use of cohesive devices could be more varied.",
+    "lexical": "The vocabulary used is generally appropriate, but there is some imprecision and repetition. There is also a lack of more sophisticated and varied vocabulary to describe the trends in the graph.",
+    "grammar": "There is a good range of grammatical structures used, and the majority of the language is accurate. However, there are some errors in tense consistency and word choice."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

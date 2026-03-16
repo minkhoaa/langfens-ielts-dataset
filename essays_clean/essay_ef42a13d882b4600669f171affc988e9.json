@@ -1,0 +1,21 @@
+{
+  "id": "02ca5c3a-b3e3-4631-a1e9-c788b2bdc4a8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #111 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the urban population percentages in the Philippines, Malaysia, Thailand, and Indonesia from 1970 to 2040, as well as the projected percentages for 2030 and 2040.\nOverall, Malaysia is projected to have the highest urban population percentage by 2040, followed by Indonesia, the Philippines, and Thailand, in that order. The urban population percentages for all four countries have shown an increasing trend from 1970 to 2020, with further increases expected by 2040.\nIn 1970, the urban population percentage was highest in the Philippines at 35%, followed by Malaysia at 30%, Thailand at 15%, and Indonesia at 10%. By 1990, the Philippines had reached 50%, Malaysia 45%, Thailand 30%, and Indonesia 25%. Malaysia experienced a significant surge and overtook the Philippines between 1970 and 1980, but the Philippines reclaimed the lead in 1990. Subsequently, the urban population in the Philippines declined until 2010, while Malaysia continued to increase, becoming the most densely populated country among the four by 2020, a trend expected to persist until 2040.\nIn 2000, both Thailand and Indonesia had the same urban population percentage. However, Indonesia’s percentage surged between 2000 and 2010, surpassing Thailand and drawing level with the Philippines. After 2010, Indonesia further exceeded the Philippines to become the second most densely populated country. Projections suggest that Malaysia will maintain its lead, with Indonesia following, then the Philippines, and Thailand having the lowest urban population percentage among the four countries by 2040.",
+  "word_count": 239,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive overview of the urban population percentages in the four Asian countries from 1970 to 2040, as well as the projected percentages for 2030 and 2040. The main features are accurately selected and compared where relevant. However, there are some minor lapses in content, such as inaccuracies in the specific percentages and the order of countries in the projections.",
+    "coherence": "The message is presented coherently and cohesively, with clear paragraphing and a logical progression of ideas. The report is easy to follow, and cohesion is generally well-managed. However, there are a few instances where the comparison of percentages could be more effectively structured for improved coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. There is evidence of precise vocabulary and natural control of lexical features. However, there is room for even more sophisticated vocabulary use in certain areas.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally accurate and appropriate throughout the report. However, there are a few minor errors and awkward phrasings that slightly affect the overall fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

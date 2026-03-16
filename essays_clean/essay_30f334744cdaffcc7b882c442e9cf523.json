@@ -1,0 +1,21 @@
+{
+  "id": "729e3d31-75ac-47aa-83b5-76091c1cf97f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4752 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates that development in the proportion of car ownership from 1971 to 2001 in one European nation. Overall, the households with no cars have rapidly declined, owning one car and two cars has slightly fluctuated in this trend.\nFirstly, slightly below 50% with no car in 1971, it decreased to just less than 40% in 1981. Likewise, the percentage of having one car fell down to 30% in 1991 and following the same in 2001.\nSecondly, households owning one car in 1971 and 1981 was just higher than 30%, while the percentage was dramatically sloped down in 1991 to slightly under 20%, before returning to more than 40% house owning one car in 2001.\nLastly, percentage of having two cars was below 20% in 1971, then it rose gradually to just around 30% in 1981 just before witnessing a downfall back to over 20%. Nevertheless in 2001, there was a growth in the numbers which reached 30% respectively.",
+  "word_count": 161,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 3.0,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report does not fully address the task. While it attempts to summarise the main features and make comparisons, there are significant inaccuracies in the data presented, affecting the overall understanding of the trends.",
+    "coherence": "The report's structure is understandable, but the flow is disrupted by several inconsistencies and inaccuracies in the data description. This impacts the overall coherence and cohesion.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise enough to accurately reflect the data. More precise language would improve the clarity and accuracy of the description.",
+    "grammar": "The report contains several grammatical errors that affect the clarity and accuracy of the information presented. Improving grammatical accuracy is crucial for conveying the information effectively."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

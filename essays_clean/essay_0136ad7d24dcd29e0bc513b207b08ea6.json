@@ -1,0 +1,21 @@
+{
+  "id": "8bed9f2c-18b3-44eb-9c93-b7699f3948d2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8753 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Given are pie charts comparing the major energy sources in United States in 2 years including 1980 and 1990.\nIn general, it is evident that oil was the most used source of energy in the USA. Additionally, while the figures for oil and natural gas declined, those for coal and nuclear power rose and the percentage of hydroelectric power used remained the same.\nAs can be seen from the charts, although the percentage of oil energy fell considerably from 42% to 33%, it remained the dominant energy source over the period. Natural gas accounted for roughly a quarter of the total energy supply in the United States during the whole period, with only a slight decrease of 1% in the last year.\nThe percentage of hydroelectric use remained steady at 5% over the time given. Coal made up 22% of the total energy in 1980, and this figure increased by 5% over the next ten years. The percentage of nuclear energy doubled to 10% in the end of the period.",
+  "word_count": 170,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately presents the main features and comparisons of the data. Minor details could be more precise.",
+    "coherence": "The report is well-organized, with clear paragraphing and smooth transitions between ideas. The message is easy to follow.",
+    "lexical": "A wide range of vocabulary is used effectively. Minor improvements in word choice could enhance precision and sophistication.",
+    "grammar": "While the grammar is mostly accurate, a few errors are present. Improving grammatical accuracy will enhance the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3d5f528c-0369-47e0-b308-86d5c78884c4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The given picture illustrates a rudimentary system that transforms contaminated water into potable water.\nOverall, it is clear that the water filtration system is showcased how to utilize natural materials and basic equipment to produce drinkable water , which primarily comprise two components: a filter assembly and a storing drum, involving some example steps.\nIn terms of the filter assembly, which is essentially a cylindrical container with a plastic lid and a series of layers, consisting of sand, charcoal and gravel respectively. Firstly, water is poured into the filter assembly that continues to go via three mentioned layers of the system to remove purities.\nAfter that, the filtered water then flows into the storage drum through a plastic barrel, which is positioned adjacent to the drum with the top of the latter higher than the former. These two components are connected by a pipe running from the bottom of the barrel into the side of the drum. The process commences by traveling up the water through the pipe into the drum, where it is stored. When the tap in the drum is opened, potable water is released for use.",
+  "word_count": 189,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the water filtration system, but it could be more detailed in explaining the process and the purpose of each layer.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow that affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used as accurately as they could be.",
+    "grammar": "There are a few grammatical errors in the report, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

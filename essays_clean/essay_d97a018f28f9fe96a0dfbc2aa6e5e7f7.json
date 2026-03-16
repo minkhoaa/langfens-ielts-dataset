@@ -1,0 +1,21 @@
+{
+  "id": "d8423036-ae31-4e81-8fea-e48e3e2e0973",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that studying at university or college is the best route to\nsuccessful career, while others believe that it is better to get a job straight after\nschool.\nDiscuss both views and give your opinion.",
+  "essay_text": "In our modern ,world it is hard to live without studying. To achieve success should we continue studying at university or give up after school.\n\nIn ,schools we learn basic information. At universities and ,colleges we study wider data. After finishing school, everyone chooses an occupation, which likes or that is helpful for his or her future. I think if we study well at school, we may enter the university to continue studying. In most ,countries there are authoritative universities. They are better than other universities and there are various methods, which is interesting for students. There are more opportunities for undergraduate people in any field.",
+  "word_count": 106,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Major issue: Word count is way under 250 (approx 90 words). This usually caps the score at Band 5 or lower.\n        *   Major issue: Did not address the second part of the prompt (getting a job).\n        *   Major issue: Ideas are underdeveloped.\n        *   *Score:* 4.0 (Addresses the task only partially. The format may be inappropriate in places. Underlength).",
+    "lexical": "*   Range is very narrow.\n        *   \"wider data\", \"undergraduate people\" are unnatural.\n        *   *Score:* 4.0 (Uses a limited range of vocabulary, but this is minimally adequate for the task. May make noticeable errors in spelling and/or word formation that may cause some difficulty for the reader)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input Essay:** A short essay (approx. 90 words) discussing university vs. work after school.\n    *   **Scoring Rules:** 0.5 increments, strict adherence to criteria, average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Col",
+  "_original_topic": "Some people believe that studying at university or college is the best route to\nsuccessful career, while others believe that it is better to get a job straight after\nschool.\nDiscuss both views and give your opinion.\n\nIn our modern ,world it is hard to live without studying. To achieve success should we continue studying at university or give up after school.\n\nIn ,schools we learn basic information. At universities and ,colleges we study wider data. After finishing school, everyone chooses an occupation, which likes or that is helpful for his or her future. I think if we study well at school, we may enter the university to continue studying. In most ,countries there are authoritative universities. They are better than other universities and there are various methods, which is interesting for students. There are more opportunities for undergraduate people in any field."
+}

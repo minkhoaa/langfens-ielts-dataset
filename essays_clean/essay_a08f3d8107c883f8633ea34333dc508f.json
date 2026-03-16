@@ -1,0 +1,21 @@
+{
+  "id": "af296e0a-cc37-4884-8206-844f1ce69c89",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think that children should be taught at school to recycle materials and avoid waste. Other people believe that children should be taught this at home. Discuss both opinions and give your own opinion.",
+  "essay_text": "This table illustrates the distribution details of domestic income on four different categories by five EU countries.\nFirstly, Turkey had spent more money on Food & drink than others such as 36% of their income. However, Germany had least expenses to deal with this category. On Housing, UK was the one that expensed 37% of income. The amount spent by France & Germany was more and less similar but Spain spent less amount than all.\nSecondly, Germany preferred to allocate 15% of income to Clothing with highest percentage. While, the Spain & France considered almost equal amount for Clothing category with 7% and 8% respectively that was least than other countries. It was noted that Germany was much interested in Entertainment over other countries by spending 19% of money. The least amount spent on this category by Turkey. \nIn Summary, the focus of Turkey and UK to support people basic needs such as Food & Drink and Housing. Germany was the one that spent much more on Entertainment than others. Spain invested its income less than all other countries in each category.",
+  "word_count": 182,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It describes a table, while the prompt asks for a discussion on education methods. This is a fundamental failure. Score: <4.5 (likely 2 or 3, but the prompt says to label it \"<4.5\" if clearly below acceptable basic level).",
+    "lexical": "The vocabulary is related to data description (distribution, categories, allocate, percentage). It's not sophisticated but understandable. There are some errors (\"expensed\", \"less and less similar\", \"much interested\")."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think that children should be taught at school to recycle materials and avoid waste. Other people believe that children should be taught this at home. Discuss both opinions and give your own opinion.\"\n    *   **Essay Content:** The user has provided a response that is completely *off-topic*. The prompt asks for an opinion essay about teaching recycling at school vs. home. The essay provided is a description of a table reg",
+  "_original_topic": "Some people think that children should be taught at school to recycle materials and avoid waste. Other people believe that children should be taught this at home. Discuss both opinions and give your own opinion.\n\nThis table illustrates the distribution details of domestic income on four different categories by five EU countries.\nFirstly, Turkey had spent more money on Food & drink than others such as 36% of their income. However, Germany had least expenses to deal with this category. On Housing, UK was the one that expensed 37% of income. The amount spent by France & Germany was more and less similar but Spain spent less amount than all.\nSecondly, Germany preferred to allocate 15% of income to Clothing with highest percentage. While, the Spain & France considered almost equal amount for Clothing category with 7% and 8% respectively that was least than other countries. It was noted that Germany was much interested in Entertainment over other countries by spending 19% of money. The least amount spent on this category by Turkey. \nIn Summary, the focus of Turkey and UK to support people basic needs such as Food & Drink and Housing. Germany was the one that spent much more on Entertainment than others. Spain invested its income less than all other countries in each category."
+}

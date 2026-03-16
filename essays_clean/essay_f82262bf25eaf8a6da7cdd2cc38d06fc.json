@@ -1,0 +1,21 @@
+{
+  "id": "66cd7b53-432e-4f3f-953d-6db3af711866",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11929 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given pie chart illustrates the distribution of water used in industrial agriculture and the domestic sector across six different regions of the world.\nOverall, a significant majority of water is allocated to the agricultural sector in Central Asia, Africa, and Southeast Asia, while only a small portion is used by industries in these regions.\nIn terms of industrial water usage, Europe consumes more than half of its water for industrial purposes, followed by North America at 48%. In South America, only 10% of water is utilized industrially, while Africa and Central Asia account for 7% and 5%, respectively. Southeast Asia utilizes 12% of its water for industrial purposes.\nRegarding domestic water usage, South America leads with 19%, followed by North America and Europe with 15% and 13%, respectively. Africa, Central Asia, and Southeast Asia show the lowest domestic water utilization, with 7% for Central Asia and Africa, and 5% for Southeast Asia.\nFor agricultural purposes, Central Asia uses the highest portion of water at 88%, while Africa and South Asia follow with 84% and 81%, respectively. Additionally, South America consumes 71%, which is significantly higher than North America (39%) and Europe (32%).",
+  "word_count": 193,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the percentages. The report also misses some details about the domestic water usage in South America.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are some minor errors in the use of certain words.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar, but there are some minor errors in sentence structure and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

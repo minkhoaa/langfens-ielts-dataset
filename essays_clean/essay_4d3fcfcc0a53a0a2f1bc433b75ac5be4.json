@@ -1,0 +1,21 @@
+{
+  "id": "8e3c6817-86b1-40a0-a6f2-dfc03c6c7a23",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2869 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The map details the upcoming renovations for Southwest airport in the next year.\nLooking from an overall perspective, it is apparent that the number of gates will enlarge significantly and a variety of customer-serving facilities will be added such as ATM, shops, sky train and car hire.\nAlthough the locations of departure and arrival will stay unchanged, there are plans to install additional doors. Currently, there is a single check-in and cafe when entering the airport. The future blueprint involves relocating the check-in from the left to the right side of the departure in order to make room for the bag drop area, repositioning the cafe from the upper right corner to the lower left corner of the departure. The arrival section will equip cafe, ATM and car rental service that requires expanding the size of the building.\nSecurity, passport control and customs will remain unchanged but the future floor plan illustrates that shops will be resided immediately after the security section for departure. Moreover, the most significant change is replacing the walkway with a long sky train track and constructing two branching corridors that will provide access to more than twice as many gates (8 gates at the moment and 18 gates after renovation).",
+  "word_count": 205,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but misses some details about the new facilities and the overall layout.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less clear.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

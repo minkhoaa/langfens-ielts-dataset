@@ -1,0 +1,21 @@
+{
+  "id": "58dcfaa1-fe7b-4549-999e-393dda3417b2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8991 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates how much waste was produced by three companies over a 15-year period between 2000 and 2015.\nIt is clear that there were significant changes in terms of waste production by all three companies. Another interesting point is that both Company A and Company B saw a decline over the 15-year period. However, Company C showed the opposite result.\nLooking at the information in more detail, we can see that in 2000, Company A produced 12 tons of waste, while Company B and Company C produced 8 and 4 tons, respectively. In the next 5 years, both Company B and Company C rose by around 2 tons, but the result for Company A fell by 1 ton.\nFrom 2005 to 2015, both Company A and Company B organizations reduced waste until they reached 8 and 3 tons, respectively. In contrast, the production group of Company C grew sharply in the first decade and rocketed in the second one. By the end of the trend, Company C took the last place with 11 tons, Company A achieved second place, and Company B finished in the best place.",
+  "word_count": 188,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the waste production by three companies over a 15-year period, but it lacks specific details and accurate data comparisons as described in the graph. The trends and changes are mentioned, but some inaccuracies are present.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information, leading to occasional confusion for the reader.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present. More precise and accurate vocabulary related to waste production and trends could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. While there are no major grammatical errors, some sentences could be more concise and clearer. Punctuation is generally accurate, but there are instances of awkward phrasing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

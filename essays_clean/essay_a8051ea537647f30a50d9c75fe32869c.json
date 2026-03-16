@@ -1,0 +1,21 @@
+{
+  "id": "d615cb60-9eec-46ff-8f1e-33b97b8f7175",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagram illustrates the process of geothermal energy in the generation of electricity.\nThe process of harnessing geothermal energy begins with the pumping of cold water down a vertical pipeline, covering a distance of 4.5 kilometres. As the cold water travels through the pipeline, it reaches the injection well, where it enters the geothermal zone characterized by hot rocks. In this zone, the cold water undergoes a remarkable transformation, absorbing heat from the rocks and gradually turning into hot water. After the thermal exchange takes place, the hot water continues its journey and reaches the production well. At this stage, the hot water is pumped back up to the surface, ready to be utilized as a sustainable source of energy for various purposes.\nUpon reaching a container above ground through the pumping process, the hot water undergoes a transformation from a liquid state to steam through a condenser. This conversion is achieved by transferring the heat from the hot water to a cooling medium, such as air or water, causing the water molecules to gain energy and transform into steam. Once the steam is formed, it is directed through a connection point to another container where an integrated turbine and generator are housed. The turbine, driven by the high-pressure steam, initiates a rotational motion which powers the generator. After the electricity is generated, it is transmitted to high-voltage towers for distribution.",
+  "word_count": 231,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could benefit from more explicit comparisons between the different stages.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between stages.",
+    "lexical": "The report uses a wide range of vocabulary, but could benefit from more precise and technical terms.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

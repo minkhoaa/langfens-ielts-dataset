@@ -1,0 +1,21 @@
+{
+  "id": "ccd7118f-43a4-411d-817e-6a7fa6ee52fb",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Many jobs in the home nowadays can be done by machine. Has it brought more advantage than disadvantage.",
+  "essay_text": "Machines had improve our quality of life since Industrial Revolution and this also affect our way of work. Some people believe that the situation which many jobs we used to have in the home are now can be finished by using machines bring more advantage than disadvantage to our life. I personally believe that disadvantage is bigger than advantage.\r\n\r\nTo begin with,",
+  "word_count": 62,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Status:* The essay is incomplete. It stops after \"To begin with,\".\n        *   *Content:* The introduction attempts to paraphrase the topic and states a clear position (\"disadvantage is bigger than advantage\").\n        *   *Issues:* It is extremely short. There are no body paragraphs, no development of ideas, and no conclusion. It fails to address the prompt fully because it doesn't actually answer *why* or provide examples.\n        *   *Score:* Since it's incomplete and underlength, the score will be heavily penalized. Usually, underlength essays get a penalty. However, strictly looking at the *quality* of what is there: The position is clear. But because it's just an intro, I can't give a high score. If this were a real exam, the word count is likely around 60 words. The penalty for underlength is usually a band score reduction. Let's estimate the score based on the *potential* vs *reality*. It's hard to score an incomplete essay fairly, but I must act as an examiner. An examiner would see this as \"Does not address the task\" because it's not an essay.\n        *   *Estimated Score:* <4.5 (or 4.0). It's barely a response. It's a fragment. Let's stick to the prompt instructions: \"If a criterion falls clearly below an acceptable basic level... label that criterion as '<4.5'\". This definitely falls below basic because it's incomplete.",
+    "lexical": "*   *Status:* Uses some topic-related vocab (\"Industrial Revolution\", \"quality of life\", \"machines\").\n        *   *Issues:* \"Machines had improve\" (tense/form error), \"situation which... are now can be finished\" (clunky phrasing), \"disadvantage is bigger than advantage\" (basic).\n        *   *Score:* Limited range. Errors are frequent.\n        *   *Estimated Score:* 5.0. It conveys meaning but with noticeable errors in word choice and formation."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay (only the introduction and the start of the first body paragraph).\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria, calculate overall score by averaging.\n    *   **Output Format:** Specific structure required (Intro, Topic, Overall Score, Detailed Scor",
+  "_original_topic": "Many jobs in the home nowadays can be done by machine. Has it brought more advantage than disadvantage.\n\nMachines had improve our quality of life since Industrial Revolution and this also affect our way of work. Some people believe that the situation which many jobs we used to have in the home are now can be finished by using machines bring more advantage than disadvantage to our life. I personally believe that disadvantage is bigger than advantage.\r\n\r\nTo begin with,"
+}

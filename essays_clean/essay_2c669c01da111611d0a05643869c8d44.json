@@ -1,0 +1,21 @@
+{
+  "id": "f96e08bd-c949-4198-9f55-8f7031079a23",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9571 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table gives a report of average journey length of 8 different transportation means per individual in England in 1985 and 2000. The data is written in miles.\nIn general, there was a significant rise in the trip distance for all types of transportation after 15 years. Moreover, car, long distance bus, train, taxi and other methods of travelling have demonstrated a sharp soar, whereas the downward trend in commute distance was represented by walking, bicycle and local bus.\nIn the years 1985 and 2000 cars remained as the most used way of completing the trip with the remarkable growth of more than 1500. Similarly, the length made by long distance bus and taxi has nearly tripled as against that in 1985. Furthermore, train and other modes of transport have gone up about one and a half times, from 289 to 366 and from 450 to 585 respectively.\nThe distance travelled by bicycle and long distance bus were almost the same in 1985. However, the former one decreased to just 41 after 15 years. Travelling by foot dropped slightly from 255 to 237, while local bus has declined approximately two times compared with that in 1985.",
+  "word_count": 196,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misinterprets some of the information. The report focuses on the average journey length, which is not presented in the table. The table shows the number of trips made by each mode of transport, not the average journey length. The report also makes some inaccurate statements about the data, such as claiming that the distance travelled by bicycle and long distance bus were almost the same in 1985. The report could be improved by focusing on t",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some grammatical errors that affect the flow of the report. The report could be improved by using more precise language and avoiding unnecessary repetition.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language. The report could be improved by using more specific and accurate vocabulary.",
+    "grammar": "The report contains a number of grammatical errors that affect the clarity and accuracy of the message. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

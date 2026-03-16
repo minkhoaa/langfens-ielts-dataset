@@ -1,0 +1,21 @@
+{
+  "id": "94d51472-f6e2-4417-9f62-dea96b77af84",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11160 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the global turnover of four dissimilar categories of game, namely handheld games, console games, online games, and mobile phone games over the period of 6 years.\nOverall, there was an uptrend in the global sales of three out of four flatforms. Additionally, the sales revenue of handheld games is highest.\nIt can be seen that handheld games had an increase of $4 billion from $11 billion while the figure for console games decreased dramatically to $4 billion in 2003. In the first year, there were no data for online games and mobile phone. With the advancement of internet, the online games were born in 2001, and its turnover grew to $2.5 billion in 2003. Similarly, there was a increase of mobile phone, which appeared in 2000, at $3 billion.\nIn 2003, the global sales of handheld games significantly rose to its peak of $4 billion. The same trend was witnessed in the revenue of online game and mobile phone, at $7 billion and $9 billion, respectively. In the other hand, the global sales of console games had a drop to its trough of $2 billion.",
+  "word_count": 189,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the chart and describes the trends observed over the 6-year period. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect figures and missing information for certain years.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of ideas, which affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that impact the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and word choice that affect the grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

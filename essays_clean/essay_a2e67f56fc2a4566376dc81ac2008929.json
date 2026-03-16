@@ -1,0 +1,21 @@
+{
+  "id": "9e58361c-43cf-4e52-a3b2-6f11decbf4fd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows how electricity is produced by geothermal energy. There are five general steps in this process. First, in a big box connected underground, cold water is accumulated in order to be pumped down about 4.5 km.\nAfter that, water is heated passing trough hot rocks called Geothermal zone and it. is pumped up in order to be condensered in a big conteiner. At this point, water is in a gas state and it is put in a turbine which moves it in a circle movement.s. Then, the final step is to use a generator in order to water be powered and energy can be produced. Finally energy is trasladated to a energy tower.\nIn sumary, the geothermal power plant is used to create energy in some steps: heating cold water by a geothermal zone and condensering it in order to put it in a generator turbine which is who produces the energy to be used.",
+  "word_count": 157,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of electricity production in a geothermal power plant. However, there are some inaccuracies and omissions in the report, such as not mentioning the injection well, the condenser, and the complete cycle of the process.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive phrases that affect the overall flow of the response. Additionally, there are some awkward sentence structures that hinder clarity.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward word choices throughout the report. More precise and appropriate vocabulary could enhance the quality of the response.",
+    "grammar": "While a variety of sentence structures are attempted, there are numerous grammatical errors present, such as subject-verb agreement issues, incorrect word forms, and punctuation errors. Improving grammatical accuracy would strengthen the overall quality of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

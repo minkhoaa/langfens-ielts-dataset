@@ -1,0 +1,21 @@
+{
+  "id": "15e80db0-3bf3-49e8-b09e-6a9546501990",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The maps below show the changes in a town after the construction of a hydroelectric power dam.",
+  "essay_text": "The picture illustrates changes that took place in an area after a hydroelectric power dam was constructed from 1980 to 2000.\nOverall, the town underwent a number of dramatic changes, the most important of which are the expansion of river’s center and the development of infrastructure catering for fishing as well as electricity generation. These changes led to the disappearance of rare species’ habitats and agricultural land.\nIn the northwest area, most of the trees that were habitats for rare plants and animals were cut down, which was accompanied by the demolition of ancient structures. Following this, the industrial complex was built with many electricity stations along the river in the southwest area. The cultivated area was removed for river expansion in the middle of the map, while the hydroelectric dam was constructed with two mountains on both sides.\nRegarding the east side, there used to be a village there, but it was then replaced by a hotel. Consequently, it moved to the southeast, next to a power facility and the riverbank.",
+  "word_count": 172,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses some aspects of the task but contains inaccuracies in the timeline (1980 to 2000 instead of 1990 to 2010) and misses key details such as the conversion of the river into a lake and the replacement of the ancient structure with a hydroelectric dam.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with the logical progression of ideas and the accuracy of information presented.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in sentence construction and tense consistency. More attention to grammatical accuracy is needed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

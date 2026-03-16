@@ -1,0 +1,21 @@
+{
+  "id": "9e8dbb4d-7753-49c6-ba33-01637edaa123",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram given illustrates how to make olive oil. In general, this flow chart provides an overview of 8 steps, beginning with picking olives from the farmer, and then crushed into the olive paste before being delivered to the store.\nTo begin with, the olives are harvested in the field with the rakes’ a farmer\nin order to shake them off and store them in a vat. After 2 to 3 days, not only are the collected olives put on the conveyor belt, but they are also cleaned under cool water, getting rid of some remains such as: stems, leaves and soil. Therefore, only olive fruits are taken to the crusher, on which the hammer changes them into the paste and some olive stones are separated to keep in a different container.\nSecondly, the olive paste is passed through a pipe which leads to the mechanical facility. In this process, the hydraulic press takes the oil out and is fully filtered to remove any impurities. Subsequently, this filtered oil is still passed through another pipe to a centrifuge which spins them at a high enough speed to purify water. Afterwards, the oil is packed into the bottles prior to being transported into a truck. Finally, this truck will distribute the olive oil to retail outlets",
+  "word_count": 215,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and comparisons.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow less smooth.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

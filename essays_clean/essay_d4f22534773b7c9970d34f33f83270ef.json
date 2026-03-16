@@ -1,0 +1,21 @@
+{
+  "id": "6dd161ff-da57-4524-9c4e-7f93b0b663ef",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9567 from hai2131/IELTS-essays-task-1",
+  "essay_text": "A glance at the graph provided reveals the variance in transportation modes in the UK from 1985 to 2000.\nLooking from an overall perspective, it is readily apparent that cars have been the most significant mode of transportation; however, taxis and bicycles can be known as the lowest part of moving methods from 1985 to 2000, and the other point that is clear is that the number of passengers increased.\nThe data shows that Ling distance bus fonder has been increased to more than doubled; on the other hand, local bus passenger’s method has been reduced to near half between 1985 and 2000. Car way has not only been the most popular but has also increased from 3199 to 4806. The third place belonged to others that were raised to 585 by 135.\nOn-hand walking mode, which has slightly decreased, has been stable near 250, which is lower than the train way, which was 366 in 2000. The less effective modes that have been under 100 were taxis, bicycles, and long-distance buses.",
+  "word_count": 172,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends, but it misses some key details and comparisons. For example, it doesn't mention the significant increase in train usage.",
+    "coherence": "The report is generally well-organized, but there are some awkward transitions and sentence structures that make the flow less smooth.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choices.",
+    "grammar": "The report contains several grammatical errors, including incorrect verb tenses, articles, and prepositions."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

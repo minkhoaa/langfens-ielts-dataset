@@ -1,0 +1,21 @@
+{
+  "id": "4dbbff10-f198-4819-b7e2-5d5b61ce1d88",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1134 from hai2131/IELTS-essays-task-1",
+  "essay_text": "he bar graphs illustrate the employment percentages of men and women aged 60-64 in four countries—Australia, Belgium, Japan, and the USA—in 1970 and 2000.\nOverall, there was a notable decline in the employment rates for elderly men across all four countries from 1970 to 2000. In contrast, the employment rates for elderly women varied more significantly, with notable increases in some countries and relative stability in others.\nIn 1970, the employment rate for elderly men was significantly high in all countries, with Japan leading at 74%, followed closely by Australia at 72%, Belgium at 71%, and the USA at 70%. By 2000, Australia, Belgium, and the USA experienced substantial reductions in elderly male employment rates, falling by approximately 25%, 23%, and 22% respectively. In contrast, Japan saw a more modest decrease of about 8%, leaving its employment rate for elderly men at 66%.\nRegarding elderly women, the employment rates in 1970 were markedly lower than those for men. In Japan, the figure was 7%, in Belgium it was 10%, in the USA it was 15%, and in Australia, it was 20%. By 2000, Japan and Belgium saw minimal changes in elderly female employment, with rates remaining around 8% and 12% respectively. However, in Australia and the USA, there was a notable increase, with rates rising to 28% and 23% respectively.\nThis detailed comparison highlights a significant shift in employment patterns for elderly men, with most countries showing a sharp decline, while the increase in employment rates for elderly women in Australia and the USA points to changing attitudes towards elderly female workers.",
+  "word_count": 262,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the data, making relevant comparisons between the countries and the genders.",
+    "coherence": "The report is well-structured and easy to follow. The information is presented logically and coherently, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The language is sophisticated and natural.",
+    "grammar": "The report is grammatically accurate and uses a wide range of grammatical structures effectively. The punctuation is also accurate and appropriate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

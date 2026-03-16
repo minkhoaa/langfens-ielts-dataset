@@ -1,0 +1,21 @@
+{
+  "id": "87ef9f7b-9478-41bc-9b55-ef3927d43105",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5701 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents data on population changes in Canada, Germany and UK for people 65 years and older over the period from 1988 to 2030, including both former and expected figures. Units are measured in percentages.\nOverall, Germany and Canada experienced a significant increase in the senior population in the past, while the UK witnessed a minor growth. Nevertheless, the trend of expansion is estimated to continue in future.\nSpecifically, both Germany and Canada saw a rise of approximately 5 percent from 1988 to 2000, as their statistics changed from 16.32 to 20.67 and from 20.45 to 25.32, respectively. At the same time, the UK followed the similar tendency, even though the increase from 14.23 to 14.89 is not particularly notable.\nAdditionally, the table estimates the future changes in these statistics, indicating that all three countries will experience a substantial escalation in population over the age of 65 in 2030. The general percentage increase is expected to fluctuate around 5 percent for all mentioned regions.",
+  "word_count": 165,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately describes the trends. Minor inaccuracies in the data are acceptable.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow logically and the transitions are smooth.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

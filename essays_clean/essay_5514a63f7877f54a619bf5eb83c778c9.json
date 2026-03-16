@@ -1,0 +1,21 @@
+{
+  "id": "1ff5133d-564a-4d6b-8179-0c5c4d72b0f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4922 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the annual milk production in four countries—Netherlands, Tanzania, Guatemala, and Australia—between 1990 and 2010.\nOverall, while milk production increased in three of the four countries, Australia was the only one to experience a decline. The Netherlands consistently recorded the highest production, whereas Tanzania and Guatemala showed significant growth over the period.\nFocusing on details, the Netherlands produced 11,262,000 liters of milk in 1990, and this figure rose steadily to 11,466,000 liters by 2010. Similarly, Tanzania saw a remarkable increase, with production rising from 87,000 liters in 1990 to 155,000 liters in 2010, nearly doubling over the two decades.\nGuatemala exhibited the most substantial relative growth, with output tripling from 26,000 liters in 1990 to 84,000 liters in 2010. In contrast, Australia’s milk production declined from 11,246,000 liters in 1990 to 9,165,000 liters in 2010, marking a reduction of approximately 18%.\nIn summary, while the Netherlands remained the top producer throughout, Tanzania and Guatemala experienced significant upward trends. Meanwhile, Australia was the only country to witness a decline in milk production over the period.",
+  "word_count": 176,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the data presented in the table. All key features are discussed and analyzed effectively.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices create a seamless reading experience.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7fe19a73-c1ca-4666-ac41-5cfc70e3cc2f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1658 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provied bar graphs represent the percentage of total ticket sales and films released in a country with different genres like drama, comedy, fantasy and romance during the years 1996 and 2006.\nLooking from an overall perception, the percentage of drama films released were more in both the years but comedy film tickets were sold the highest. Romantic movies being the least released and watched by people.\nIt can be clearly observed that in 1996 drama oriented films premiered almost 25% and the sale of tickets are just about 15% whereas the percentage of romantic films released and tickets sale were both around 5%. Later, in 2006 the number of drama films rise about 10% and ticket sales remained almost the same but the release of romance films remained constant and the people watched it have decreased slightly.\nAs it can be seen the number of comedy films released and sold in 1996 where 20% and fantasy movies are about 10 and 5 percentage respectively. Meanwhile, in 2006 the premiere of fantasy movies has declined and sales increased marginally but comedy films premiers and sales jump to 25%.",
+  "word_count": 188,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graphs have been identified and compared. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

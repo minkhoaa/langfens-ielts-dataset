@@ -1,0 +1,21 @@
+{
+  "id": "b8855265-e765-44f5-9581-1000fcc7ea62",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #942 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram below shows the production level of the important fuel types in the UK from 1981 to 2000.\nIn general, petroleum and natural gas rose, while coal was decreasing at the production level. Coal and petroleum have some fluctuations for some time.\nProduction of natural gas picked up from 35 to 45 gradually in 10 years, between 1981 and 1991. After that, it showed up rapidly to 65 in just 3 years, and then it slightly recovered until 2000, and its final production was 90. Starting from 90, petroleum rose slightly between 1981 and 1984, and then it stood at 140 for 4 years until 1988. After fluctuating between 1988 and 1996, it finally reached 135 in production.\nThe only decreased kind of fuel was coal. It fluctuated between 1981 and 1986, thereby reaching the level of 60, which is 20 units smaller than its start. After this fluctuation, it gradually reduced and in the year 2000 reached 30, which is very small compared to others.",
+  "word_count": 167,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the graph, but there are some inaccuracies and omissions in the data presented. The comparisons between the different fuel types are somewhat limited.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and the organization of information. Some parts of the report lack clarity and logical progression.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions present. The report would benefit from more precise and varied word choices.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. More attention to sentence structure and accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

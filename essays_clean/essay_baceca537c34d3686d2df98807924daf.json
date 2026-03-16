@@ -1,0 +1,21 @@
+{
+  "id": "aa53e242-eca8-4a06-96ae-84fcee16420a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the lifecycle of a contemporary landfill designed for the disposal of household waste, encompassing three primary stages: construction, utilization, and closure.\nInitially, a substantial excavation is undertaken in the earth above a layer of natural rock. Following the excavation, the pit is lined with a thick clay layer, succeeded by a synthetic material layer, both serving to prevent the infiltration of toxic waste substances into the surrounding soil. Additionally, drainage pipes and a drainage tank are installed to facilitate the removal of toxic waste liquids from the landfill’s base.\nUpon completion of the landfill’s construction, it is prepared to receive household waste. During the landfill’s operational phase, waste liquids descend to the bottom, accumulating in the drainage tank and subsequently being extracted via the drainage pipes to mitigate gas accumulation. When the landfill reaches capacity, it is sealed with a thick layer of clay. Over time, as the waste decomposes, gases are emitted from the landfill.",
+  "word_count": 159,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the landfill's stages and makes relevant comparisons. It could be improved by mentioning the gas collection system in the 'Closure' stage.",
+    "coherence": "The report is well-organized and easy to follow. The use of cohesive devices is effective and contributes to the overall clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary, using precise and appropriate terms to describe the landfill's features and processes. The language is clear and concise.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of structures. The sentences are well-constructed and flow smoothly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1f30d110-cebf-4183-8090-bc62530ef3f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The presented diagram illustrates the procedure of instant noodles production.\nOverall, there It can be observed that there are several stages for producing instant noodles. The step begins with storage silos, and ends with the labelling and sealing of the final products.\nThe process starts with the storage silos which contains flour. The next step is mixing flour with water and oil to form a soft dough. With the help of the roller the dough sheets are formed. As soon as the dough sheets are formed, they are cut into Strips. then they are converted into noodles discs. The noodle discs are cooked in oil and dried it for the final stages.\nIn final stages of manufacturing, the dried noodles are kept into the cups with all the necessary vegetables and species for enhancing the flavour of noodles. The final stages ends with labelling and sealing of the product which is ready to supply into the market for consumption.",
+  "word_count": 159,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the different expiration dates on the labels, which is a significant aspect of the infographic.",
+    "coherence": "The report is generally coherent, but there are some grammatical errors and awkward phrasing that make it difficult to follow at times. The paragraphing could also be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inaccurate or inappropriate word choice. The language is not always precise or sophisticated.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "624d358c-1ab8-4977-ab9e-80df8f4281da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph demonstrates the correlation between the number of crimes, shown in tens of thousands, and the age of the criminals. The line represents the crime rate at each age. In relation, the pie chart shows the percentage of each type of criminal offense committed. All this information is related to the past year in the UK. The crime rate is at its highest point in individuals of twenty years of age. Additionally, the most performed crime is violent crime.\nAnalysing the line graph, it is possible to conclude individuals between the ages of sixteen and twenty-four commit a greater number of crimes. Specifically, the peak is reached at age twenty, meeting the eighty tens of thousands threshold of crimes reported. From around the age of twenty-four, a drastic decline in crimes performed is observed, reaching stable levels as age progresses. Moreover, the youngest individual to commit a crime was twelve years old. From this age onwards, a rapid increase in the number of crimes carried out was determined.\nOut of all these crimes, the most documented was violent crime, making up almost half of all the categories reported (46%). In addition to this, other two crimes had a similar prevalence in the UK last year: drug crime (22%) and property crime (23%). Public order crime was the less common felony, accounting for only 9% of the total criminal offenses reported.\nIn summary, the transgressions committed in the UK for the past year were mainly performed by citizens of a young age, specifically in their twenties. The most observed crimes were of the violent type.",
+  "word_count": 266,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the line graph and pie chart, summarizing the information and making relevant comparisons. However, there are some minor lapses in accurately reporting specific data points from the graphs.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are a few instances where the cohesion could be improved for smoother transitions between sentences and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of words. The language used is generally sophisticated and natural, contributing to a clear and effective communication of ideas.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report also exhibits a high level of accuracy in grammar and punctuation, contributing to the overall clarity of the writing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

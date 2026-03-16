@@ -1,0 +1,21 @@
+{
+  "id": "8ee3ee5c-aac1-4a29-aaa5-2790f0953e4e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The given line graph compares three different categories in terms of the proportion of total music sales by methot in a seven year period, starting from 2011.\nOverall, it is clear that the indexes of all categories, except for streams, decreased significantly. Notably, the figure for streams became the highest at the end of the period.\nLooking at the increasing figure, initially, the indicator of streams had a slow rise to 20% in 2015. In the following years, the index of the former had seen a noticable increase until the end of the period, showing just over 40%.\nLooking at the decreasing indicators, in the frist year, the precentage of music sales by CDs purchased went down to 40%, while the opposite was true for that of downloads which showed just over 40% in 2013.\nThe index of the former was continued decreasing and showing at around 25% in 2018. The indicator of the latter increased to 43% before it had seen a slow decrease until last period showed 30%.",
+  "word_count": 170,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the changes in music sales percentage from 2011 to 2018. However, there are some inaccuracies and omissions in the content, such as not mentioning the specific methods of music sales (streams, downloads, CDs) and missing some key details from the visual information.",
+    "coherence": "The report is generally coherent and cohesive, with ideas presented in a logical order. However, there are some issues with paragraphing and some awkward phrasing that affect the overall coherence and cohesion.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and awkward word choices that affect the overall lexical resource. Additionally, there are some grammatical errors that impact the precision of language use.",
+    "grammar": "The report demonstrates a reasonable range of grammatical structures, but there are several grammatical errors throughout the report that affect accuracy and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

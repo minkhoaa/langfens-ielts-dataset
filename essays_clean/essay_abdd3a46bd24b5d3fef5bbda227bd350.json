@@ -1,0 +1,21 @@
+{
+  "id": "378eca6c-8346-4768-97f9-eb4cef539869",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The given charts reveal information about the amount of the types of electricity produced and how many percentage of sources of renewable energy in France and Germany in 2009.\nOverall, the largest proportion of energy-producing types is conventional thermal, and also the main source of renewable energy is biomass in Germany. Moreover, nuclear energy is the main part of the electricity, so the biggest portion of renewable energy is hydroelectric in France.\nMoving to a detailed analysis,560 billion kWh of energy was produced in Germany and conventional thermal type forms just under the third-fifth. Nuclear energy-producing followed the conventional thermal type and this was much lower than it by 36.6%. Renewable energy ranked last and the share of it is 17.4%. In addition, 39.3% of renewable energy was biomass. Additionally, wind turbines gave 36.9% of the whole renewable energy, also energy which was gained from wind was followed by hydroelectric and 17.7% was responsible for it. At least the main source of renewable energy was solar energy which formed 6.1% and geothermal did not give any energy.\nThe other charts illustrate the electricity generation which was generated in France in 2009. 510 billion kWh of electricity was produced there. Nuclear type of energy formed the main part of all types(76%). 13.7% and 10.3% accounted for renewable and conventional thermal sources respectively. Moreover, 80.5% of renewable energy was responsible for hydroelectric. In addition, wind turbines and biomass gave 10.5% and 8.1% of renewable energy in France and also solar and geothermal sources formed just under 1% and zero in turn.",
+  "word_count": 259,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the electricity generation in Germany and France in 2009, addressing the main features of the charts. However, there are some inaccuracies and omissions in the specific details, and the report could have been more focused on the key data provided.",
+    "coherence": "The report is generally coherent and the progression of ideas is clear. However, there are some issues with paragraphing and the organization of information, leading to some repetition and lack of clear structure in places.",
+    "lexical": "There is evidence of a range of vocabulary and some attempt at less common vocabulary. However, there are inaccuracies in word choice and some awkward phrasing, which affect the overall clarity and precision of expression.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are issues with subject-verb agreement, word forms, and prepositions, leading to some lack of clarity and occasional confusion."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

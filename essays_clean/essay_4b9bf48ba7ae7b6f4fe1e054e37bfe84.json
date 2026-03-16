@@ -1,0 +1,21 @@
+{
+  "id": "89e32ea4-55e4-4d4d-95b2-3e1b18ff64e9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7093 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the three types of spreads (margarine, butter, and low fat and reduced spreads) consumed between 1981 to 2007. Units are measured in grams.\nOverall, the consumption of both butter and margarine has declined over the given period. while for low fat and reduced spreads it rose. At the beginning of the period, butter was the most popular choice and margarine was mostly consumed the in the middle of the period but, by the end, low fat and reduced spreads was widely consumed.\nWith regards to the amount of butter used, it started at just over 140 grams and peaked at 160 grams in year 1986 before steadily declining to approximately 50 grams in 2007. As for margarine, the consumption started at about 90 grams and rose to 100 grams in year 1991 but subsequently became the least popular spread in 2007 with intake of 40 grams.\nLow fat and reduced spreads were introduced in 1996 and demand was around 10 grams. However gained popularity and soar to the top at just above 80 grams and slowly dropped to around 70 grams in 2007.",
+  "word_count": 187,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview and detailed analysis of the consumption trends of the spreads over the given period. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized with a clear structure. There is a logical progression of ideas, but some parts could be more cohesive with smoother transitions.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in consumption. However, some inaccuracies and repetitions are present, affecting the overall lexical resource.",
+    "grammar": "A variety of sentence structures are used throughout the report, showcasing a good range of grammar. Some errors in verb tense agreement and word choice impact the accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d9472d93-6ec0-4a84-b81e-c37471831cc7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided pie charts illustrate the distribution of energy consumption in an average Australian household for various purposes, alongside the corresponding greenhouse gas emissions resulting from this energy utilization.\nOverall, it is evident that heating accounts for the largest proportion of energy usage, in contrast to the lowest percentage of greenhouse gas emissions. Meanwhile, water heating, as the second highest energy consumer, is the biggest contributor to greenhouse gas emissions.\nIn terms of energy consumption, heating accounts for 42% of the energy consumed by an Australian household, making it the most substantial figure in the chart. Water heating follows at 30%. In contrast, other appliances consume only 15% of the total energy, while refrigeration, lighting, and cooling make up 7%, 4%, and 2% respectively.\nFurther analysis reveals that in terms of greenhouse gas emissions, water heating constitutes 32% of the total emissions. Other appliances are responsible for 28% of the total. By comparison, the percentages for heating, refrigeration, and lighting are 15%, 14%, and 8% respectively. Cooling, on the other hand, contributes just 3% to the overall greenhouse gas emissions.",
+  "word_count": 180,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the charts are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3d224608-0749-4a47-9aa3-77ec5ca669ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9490 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates hospital admission s on a weekly basis in five hospitals- Fortsmith, Adlin, Stanton, Bardley, and Oxley in a European Country, over 5-years period from 2004 to 2018.\nOverall, Bardley had the highest number of patients over the time period; on the other hand, Stanton had the least. While Stanton, Bardley, Fortsmith, and Oxley experienced significant increases in number of patient admissions, for Adlin, it reduced and reached the bottom point.\nBardley started with 200 patients in 2004, exceeding 250 by 2012, and then it started decreasing. After a sudden drop to about 240 in 2014, it experienced an upward trend, reaching nearly 270 patients by 2018, which was the maximum at the end of the period. Like Bardley, Stanton and Oxley also followed the rising trend, starting with 75 patients and 125 patients, respectively, and reaching around 250 and 160 by 2018.\nFor Adlin, the number of patients admitted started with the highest number at nearly 250 but with time it fell eventually, reaching to lowest of 120 patients by the end.\nAn average number of patients were always admitted to Fortsmith hospital; however it fluctuated throughout the period and ultimately fixed at 200 by the end, as the initial value.",
+  "word_count": 205,
+  "band_overall": 6.5,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the specific years for the peaks and troughs of the lines, and it misinterprets the data for Bardley and AdLin.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

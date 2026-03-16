@@ -1,0 +1,21 @@
+{
+  "id": "ab9b143f-2c59-4db1-94ad-9263e673b92e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram provides detailed data regarding the carbonated drinks production process.\nOverall, the procedure consists of five stages beginning with water cleaning in the factories and ending up with the packaging and distribution to the market.\nFirst of all, raw water is cleaned using filter followed by water softener chemicals. Then, the cleaned water is pumped into the electric heaters for evaporation by heat, after that it is cooled in the pipe before carbonated by carbon dioxide in a tank. Next, carbonated water is transferred to a mixing tank in order to be mixed with colouring, syrup and flavor to become carbonated drinks.\nIn the next stage, the carbonated drinks filtered carefully by a filter. Following this , the filling of the drinks in two different type of containers which include bottles and cans. Subsequently, the packaging in boxes and finally the products are ready for distribution to the supermarkets.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the process of making carbonated drinks. However, there are some inaccuracies and omissions in the description of the stages, such as the use of water softener and the addition of chemicals in Stage 1, and the heating process in Stage 2. The report also lacks comparisons between the stages.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. However, there are some issues with paragraphing and the use of linking words, which affect the overall flow of the report.",
+    "lexical": "The vocabulary used is generally appropriate, but there is a lack of precision and some inaccuracies in the use of technical terms related to the production process of carbonated drinks. Additionally, there is a need for a wider range of vocabulary to describe the stages and processes more accurately.",
+    "grammar": "There is a mix of simple and complex sentence structures used, but there are some errors in sentence construction, tense usage, and prepositions. Additionally, there are punctuation errors and issues with subject-verb agreement throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

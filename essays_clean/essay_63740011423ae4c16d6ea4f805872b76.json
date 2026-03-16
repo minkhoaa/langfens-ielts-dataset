@@ -1,0 +1,21 @@
+{
+  "id": "3d26da08-c607-4a1d-80b9-53541db7c7d0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The flow diagram illustrates the manufacturing process of bricks for the building business. Overall, the processes are separated into three main phases: raw material segregation, drying, and packaging.\nThe first phase mainly begins with the clay extraction by using excavator, then move the material to the roller that equipped with the metal grid to separate the required material with the residual. The next step in this phase in adding sand and water into the selected clay, then mix them into a mould to be formed as bricks.\nSecondly, bricks will be cut based on the required size per batch. After that, bricks will be brought to the drying oven and later dried for around 24 to 48 hours to meet their standard. Later on, the bricks will be once dried in a higher temperature, from 200 to 980 Celsius degree for the moderate process, and from 870 to 1300 Celsius degree for the high one. The last step of this phase is cooling the bricks in the cooling chamber.\nThe last step is packaging process. After bricks exited the cooling chamber, they will be packed in one bulk. The bulk then moved to the container and then transported to their off-takers.",
+  "word_count": 201,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the brick manufacturing process, covering the main phases of raw material segregation, drying, and packaging. However, some key details from the description are missing, such as the use of a wire cutter in shaping the bricks and the firing process in kilns at specific temperatures. To improve, include more specific details from the description in the summary.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. However, there are some minor issues with coherence, such as the transition between phases not being as smooth as it could be. Work on improving the overall coherence for a higher score.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some technical terms related to brick production are accurately included. However, there is room for improvement in terms of lexical precision and variety. Try to incorporate more specific terminology related to the brick manufacturing process to enhance the lexical resource.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, including complex sentences and varied tenses. The majority of the grammar is used accurately, but there are some instances of awkward phrasing and minor errors in sentence structure. To improve, focus on refining sentence structures and ensuring grammatical accuracy for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

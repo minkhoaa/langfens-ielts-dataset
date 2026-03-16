@@ -1,0 +1,21 @@
+{
+  "id": "0f341c8a-9ebf-4ec1-be43-7bdb4f86a349",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10465 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides an overview of the weekly consumption of five different food categories per person in a European country over a 20-year period, with specific data for 1992, 2002, and 2012.\nOverall, vegetables consistently remained the most popular food choice throughout the period, while cheese consumption was the lowest. Despite this disparity, all food categories exhibited an upward trend in consumption over the two decades.\nIn 1992, meat was the second most consumed food, with an average intake of 1148 grams per person per week. However, despite a slight increase to 1121 grams in 2002, meat consumption ultimately declined to 1132 grams by 2012. This fluctuation contrasts with the steady growth observed in wheat consumption, which rose from 837 grams in 1992 to 977 grams in 2012.\nBean consumption, which was marginally higher than cheese consumption, started at 532 grams per person weekly in 1992 and experienced a moderate increase to 590 grams by 2012. In contrast, cheese consumption remained relatively stable, hovering around 125 grams per person throughout the entire period.\nInterestingly, while vegetable consumption remained dominant, it did not exhibit the same significant growth as wheat. Starting at 2140 grams per person in 1992, it increased modestly to 2190 grams in 2002 and reached 2220 grams in 2012. This suggests that while overall food consumption increased, there were notable variations in the rate of change across different food categories.",
+  "word_count": 232,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the table are accurately described and analyzed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices enhance the clarity and precision of the report.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

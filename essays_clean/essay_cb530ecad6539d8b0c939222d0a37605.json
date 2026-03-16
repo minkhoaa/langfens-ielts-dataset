@@ -1,0 +1,21 @@
+{
+  "id": "0d37c6dc-c979-42e6-b8b0-326d9f99ad5b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10520 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the annual number of visitor to National Gallery, Victoria and Albert Museum and British Museum from 2007 to 2012.\nOverall, in the year 2012 total number of visitor was the most, while the lowest point was in 2009.\nVictoria and Albert Museum was visited by the most visitors in the years 2007 and 2008 respectively with around 14 million guests per year. However, it started to decline suddenly and fell to about 6 million annual visitors in 2010. After that, the number of guests increased slightly and reached 10 million in the year 2012.\nIn contrast, National Gallery had the lowest number of visitors with around 6 million in 2007. Afterwards, the number of visitors growth steadily throughout the period and reached more than 15 million in 2012 with the highest annual visitors.\nSimilar to Victoria and Albert Museum, British Museum had some fluctuation over the years. British Museum started with nearly 12 million in the year 2007 and the quantity of visitors were decreased dramatically to almost 5 million and remained steady for a year. Subsequently, it started increasing sharply and reached the highest annual visitors, about 14 million.",
+  "word_count": 194,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the bar chart, highlighting the trends in visitor numbers for each museum over the years. However, there are some inaccuracies in the data presented, such as stating the lowest point was in 2009 when it was actually in 2010. Additionally, the report could benefit from more specific data comparisons between the museums.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. There is a good use of cohesive devices to connect sentences and ideas. However, there are some minor issues with coherence, such as the lack of clear comparisons between the museums in terms of visitor numbers.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the student attempts to vary their word choice. However, there are some inaccuracies and awkward phrasings that slightly affect the overall lexical resource score.",
+    "grammar": "The student demonstrates a fairly wide range of grammatical structures, including complex sentences. There are some errors in sentence structure and tense consistency that impact the overall grammatical accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

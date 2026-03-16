@@ -1,0 +1,21 @@
+{
+  "id": "acb33ab5-0003-4e62-9fab-0a2bf10cd92b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how sugar is made from sugar cane.\nTo summarise, there are seven distinct phases of the manufacturing process. First, it includes the period of sugar canes’ growth and their harvesting and then, the five-stage machinery processing: crushing, purifying juice, evaporation, centrifuging, drying and cooling sugar.\nAs soon as sugar canes are grown and ready for harvest, which takes 12 until 18 months, either a farmer or a specific equipment collects them on the farm. Then, as a result of crushing sugar canes by a machine, we obtain sweet juice.\nDuring the next steps, the juice is purified through a limestone filter and heated in an evaporator. Through this phase, the juice turns into syrup and is passed to a centrifuge, where sugar crystals are separated from the syrup and sugar is obtained. Lastly, the mass of sugar is dried and cooled and finally, the manufacturing process ends.",
+  "word_count": 150,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and comparisons. For example, it doesn't mention the role of molasses in the process.",
+    "coherence": "The report is generally well-organized, but some sentences are not smoothly connected and the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "There are some grammatical errors that affect the clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

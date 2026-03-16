@@ -1,0 +1,21 @@
+{
+  "id": "9851df23-dd1a-408b-b54d-f5bb43c0ab6c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6831 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the changes in birth rates in China and the USA from 1920 to 2000.\nOverall, the birth rates in the USA remained relatively stable with a slight decline from approximately 17 to 14. In contrast, China experienced more fluctuations with a notable peak in the late 1950s to early 1960s, reaching over 20 before declining to around 10 by 2000.\nThe birth rate in the USA remained relatively consistent from 1920 to 1940, fluctuating between 10% and 13%, before experiencing a significant drop to below 5% in 1945. Subsequently, there was a remarkable increase to 15% in 1950, marking the peak, followed by a gradual decline to nearly 6% in 2000.\nSimilarly, China’s birth rate was around 10% in 1920 and 1930, with a slight increase in 1925. This was followed by a drastic decrease to 5% from 1940 to 1945. However, from 1945 to 1950, there was a sharp rise, reaching 20% in 1950, the highest recorded figure. Subsequently, the birth rate in China followed a trend similar to that of the USA, gradually decreasing to approximately 10% by 2000.",
+  "word_count": 186,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features of the graph and makes relevant comparisons between the birth rates of China and the USA. However, there are some minor inaccuracies in the specific data points mentioned.",
+    "coherence": "The report is well-organized and coherent, with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to guide the reader through the information. There are only minor lapses in coherence and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is precise and accurate. There is a good control of lexical features, contributing to the overall clarity and sophistication of the report.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally accurate throughout the report, with only a few minor errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "15d3dc4f-766c-4599-b3e2-fc969bfaca78",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8742 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph shows information regarding participant number for different activities at a social club in Melbourne, Australia during the twenty years.\nOverall, it is clear that participation in film clubs ranked first over the two decades. Interestingly, before 2015 musical performances were the least participated activity.\nOn the one hand, the participation in film club and martial arts, had experiences similar changing patterns and both figures remained unchanged over the period from 2000 to 2015 at nearly slightly below 65 and at around above 35 respectively.\nBy contrast, the number in the other three activities had dramatic fluctuate over these years. As regards amateur dramatic and table tennis the same trends between 2000 and 2005 during which their nomers rose gradually from 25 to 29 and from 15 to 20 respectively. After that, the former dropped dramatically, ending at 5. The latter, however had an opposite trend followed by a sharp, increase rocketing to over 50 in 2020. Musical performances had been unknown until 2005 and then climbed up continuously ending with 15.",
+  "word_count": 175,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some inaccuracies and omissions in the data. The report could be improved by providing more specific details about the trends and fluctuations in participation numbers.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow and clarity of the writing. The use of transitions could be improved to create a smoother reading experience.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice. The report could be improved by using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

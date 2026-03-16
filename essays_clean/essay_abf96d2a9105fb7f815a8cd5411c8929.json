@@ -1,0 +1,21 @@
+{
+  "id": "b0f01d01-8c03-468c-aef7-cf1aad79c52c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram illustrates not only the construction of the water-filter but also its function in providing a clean water for drinking purposes. Looking from an overall perspective, it is readily apparent that there are various stages of filtering water, commencing with uncleaned water and releasing it by the tap for consumption.\nTo begin with, the water-filter assembly is composed of a plastic barrel and storage drum connected with a long pipe. Initially, contaminated water is released into a plastic barrel with the assistance of a man. In that barrel with a plastic lid and four legs to make it bigger than the storage drum, water is cleaned by 3 main filters: sand at the top, charcoal in the middle, and gravel at the bottom.\nIn the subsequent process of the filteration, water in the gravel area flows into the storage drum, which has a tap at the bottom, making it ready to drink using a cup to serve.",
+  "word_count": 158,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by describing both the construction and function of the water filter. There are minor inaccuracies and omissions, such as not mentioning the connection between the layers of gravel, charcoal, and sand, but they do not significantly impact the overall understanding.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. Paragraphing is mostly well-managed. However, there are some instances where the use of cohesive devices could be improved to enhance the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to water filtration processes. There is an attempt to use varied vocabulary, but some inaccuracies and repetitions are present. More sophisticated and precise vocabulary could be used to enhance lexical resource.",
+    "grammar": "A wide range of grammatical structures is used, showcasing flexibility. However, there are some errors in sentence structures, prepositions, and verb tenses that slightly affect the overall accuracy. Punctuation is generally used correctly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

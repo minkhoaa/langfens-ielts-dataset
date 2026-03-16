@@ -1,0 +1,21 @@
+{
+  "id": "aaf9dd1f-4666-424d-82cf-f1b2691b2617",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1713 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the recycling rates for four materials from 1982-2010. The selected materials are mainly, paper& cardboards, glass containers, aluminium cans and plastics.\nFrom 1982- 1986 only paper , cardboards and glass containers were recycled. The paper& cardboard had a parabolic rate whereas, glass containers had a consistent downfall in recycling rates. In 1994 both categories a opposite trends in rates, i.e , glass containers had a positive correlation with rates and paper& cardboard had a negative correlation with recycling rates.\nFurthermore, during 1986 , aluminium can made debut in recycling industry followed by plastics in 1990. In case of aluminium , the recycling rate was at a stagnant growth. The pivotal phase was in 2002 and later followed the similar growth till 2010. While plastics had a steady plateau with minimal peaks till 2010.\nOverall, the paper & cardboard had highest recycling rate despite of one downfall. The chronology of recycling rate in 2010 are , paper& cardboards, glass containers, aluminium cans and plastics",
+  "word_count": 167,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the recycling rates for the four materials over the given period. However, there are some inaccuracies and omissions in the content, such as the incorrect description of the trends for glass containers and the lack of specific data from the graph.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat unclear, and there are some abrupt shifts between different time periods and materials. Additionally, the use of cohesive devices is limited, affecting the overall flow of the report.",
+    "lexical": "The report demonstrates a moderate range of vocabulary, but there are instances of imprecise word choices and repetitive language. More varied and accurate vocabulary could enhance the lexical resource.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. While there are some grammatical errors and inaccuracies, the overall use of punctuation and grammar is fairly effective."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

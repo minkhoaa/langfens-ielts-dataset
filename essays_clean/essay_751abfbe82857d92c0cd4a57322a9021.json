@@ -1,0 +1,21 @@
+{
+  "id": "30b5bd78-6f84-498c-877d-30669efc9259",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The two pie charts below show the marital status of the populations of Canada and Australia. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The two provided pie charts compare the current position of marriage in Canada and Australia. Subjects are divided into six categories in the former, namely separated but not divorced, married, single (never married), widowed, divorced, and same-sex marriage, whereas there are no data on the status of the same-sex couples in the latter.\nIn general, it can be clearly seen that the vast majority of citizens in both countries highly value the marital status, regardless of the relationships between the spouses.\nAccording to the first pie chart, Canadian citizens who are physically separated but still choose to maintain the married status are by far the dominating group in society, reaching more than half of the total population. Similarly, married couples accounted for 29% of the total demographics. By contrast, all the other four categories registered under one-tenth of all, with people who are never married and widowed ones sharing the same proportions of 7% each. Notably, 3% of the total number are same-sex couples.\nLooking at the second chart, it shows that Australian residents who are married and separated but not divorced reached under 50% each, with the former showing a slightly higher status. In contrast, merely 6% of the couples experienced the death of one or both sides. Moreover, only 5% are single. As rare as 2%, furthermore, opted for divorce.",
+  "word_count": 222,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. For example, the report states that 'Canadian citizens who are physically separated but still choose to maintain the married status are by far the dominating group in society, reaching more than half of the total population.' This is incorrect, as the chart shows that 'Married' is the largest group at 53%. The report also omits to mention that 'Single' is the second largest group in Australia at 46%.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated words and phrases. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dbf7c1df-cad7-44d7-8152-a061a1b87392",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The bar chart illustrate the information regarding electricity generation by US through non-renewable and renewable source of energy in 2009 and 2019.\nOverall, non-renewable source of energy was significantly used for electricity generation than renewable source of energy in billion kilowatt per hour.\nTo begin with, non-renewable source of energy, coal in 2009 was the significantly used for production of energy with 1756 billion kilowatt per hour. While petroleum was least energy with only 57 and 40 billion kilowatt per hour 2009 and 2019 respectively.\nNuclear were used almost equally in both the years, however natural gas was consumed 921 billion kilowatt in 2009 and 1582 billion kilowatt in 2019. It seems that after decades, natural gas was consumed more to produces electricity.\nLooking especially at renewable sources of energy, it seems that hydro plant was used constantly in both years to produces electricity with 273 billion kilowatt per hour. Another significantly increased in 2019 was wind with 300 billion kilowatt per hour which was almost 3 three times higher than after decade. Solar contributed only 1 billion kilowatt per hour in 2009 and increased 73 times compared to 2009 in 2019. Solar energy increased notably regarding to other renewable source of energy.",
+  "word_count": 203,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the visual information are adequately summarized, but there are some inaccuracies and omissions in the report. The comparison between 2009 and 2019 is present, but some key details are missing.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are repetitive, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and varied vocabulary could enhance the lexical resource score.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More attention to grammar and sentence structure is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

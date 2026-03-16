@@ -1,0 +1,21 @@
+{
+  "id": "6baf7b57-2ceb-4f9e-afea-f5d7f40307c5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7524 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph offers valuation insights into the average time taken by four major car manufacturers – General Motors, Ford, Toyota, and Honda, to produce vehicles in their U.S. factories over an eight-year period from 1998 to 2005.\nGeneral Motors and Ford, the American manufacturers, started off with higher production times, 32 and 28 hours per vehicle respectively in 1998. Over the years, both showed a downward trend in the time required to produce a car, with General Motors experiencing a more pronounced reduction. By 2005, General Motors had nearly halved its production time to approximately 22 hours, while Ford’s time decreased to just above 20 hours per vehicle.\nJapanese manufacturers Toyota and Honda began with significantly lower production times. Toyota started at around 21 hours per vehicle in 1998, and by 2005, it reduced its time to just around 20 hours. Honda maintained the lowest production time throughout the period, starting at 22 hours and further improving its efficiency to approximately 20 hours by 2005.\nIn conclusion, while all four manufacturers improved their production efficiency, General Motors showed the most significant improvement, and Honda consistently led the group with the shortest production times.",
+  "word_count": 193,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the average time spent by four car manufacturers to produce vehicles at their US factories over an eight-year period. The key trends and comparisons are well-analyzed. However, there could have been a more direct reference to the specific data points mentioned in the description.",
+    "coherence": "The report is well-structured with clear paragraphs discussing each car manufacturer's production time trends. The ideas are logically organized, and transitions between sentences and paragraphs are smooth. However, some minor improvements could be made to enhance overall coherence and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to production efficiency and time management. There is a good mix of technical terms and general vocabulary used accurately. To enhance lexical resource further, more varied vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly error-free, and punctuation is used correctly. To achieve a higher score, more complex sentence structures could be included."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

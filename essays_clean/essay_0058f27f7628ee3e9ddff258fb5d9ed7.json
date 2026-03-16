@@ -1,0 +1,21 @@
+{
+  "id": "91b3b3f5-13d1-4bfb-9873-808d650f75a3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11334 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average monthly change in the values of three metals throughout the whole year of 2014.\nOverall, it is evident that Nickel had the biggest change in price compared with other two metals. Moreover, all three metals experienced a significant dip in June before maintaining steady for three months.\nInitially, Nickel had the highest percentage(6%) and the price plummeted to 1% in March, then remained stable for two months, before falling further to -3% in June. Zinc started with 1% in January and the proportion increased slowly to 3% and declined gradually to -1% in June. Both metals’ percentage rose after June and remained steady from July to September, then decreased slightly in October. At the end of the period, Nickel and Zinc rose dramatically and reached 1% and 2%, respectively.\nLastly, Copper began with 2% in the first month and the figure fell moderately until May, and remained steady for one month.Furthermore, the figure then faced a growth in July and stayed unchanged until September. Within the four months, there was a slight dip in value of Copper and finally it reached 1.5% in December.",
+  "word_count": 190,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, some details are missing or inaccurate.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is good."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

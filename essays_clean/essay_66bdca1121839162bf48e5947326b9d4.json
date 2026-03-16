@@ -1,0 +1,21 @@
+{
+  "id": "98a8307a-bfc2-466c-ab3f-7e79a55c9fdb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #741 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table shows the amount of forested land (in millions of hectares) in various world regions, including Africa, Asia, Europe, North America, Oceania, and South America over three years.\nOverall, Europe had the most forested land in all three years. While the forest areas in Europe and Asia grew, the other regions showed a decline.\nIn 1990, Europe had the largest area of forest, with 989 million hectares, which was 413 million hectares more than Asia. By 2005, Europe’s forested land had increased to over 1,000 million hectares. Similarly, Asia’s forested area rose from 567 million hectares in 1990 to 584 million hectares in 2005, even though it had a slight drop between 1990 and 2000.\nIn the other regions, North America had about 708 million hectares in 1990, which was much more than Oceania’s 199 million hectares. By 2005, North America’s forested land dropped by 3 million hectares, and Oceania’s decreased by 2 million hectares. Africa also saw a significant decrease, with over 50 million hectares lost between 1990 and 2005.",
+  "word_count": 172,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the data, accurately identifying and comparing the main trends and features.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately, demonstrating excellent control of lexical features.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

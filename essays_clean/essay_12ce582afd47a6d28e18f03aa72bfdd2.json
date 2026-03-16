@@ -1,0 +1,21 @@
+{
+  "id": "15f1fbdf-f83a-4126-a7bc-e595069c0fc5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph shows the percentage of purchasing music in three different ways, from 2011 to 2018.\nOverall, it is clear that in 2011 the biggest amounts of music were sold by CDs, but this method became less popular over 7 years and the streams became the most popular way of purchasing this item.\nLooking more closely, we can see that in 2011 there were sold approximately 55% of music by CDs, showing the biggest proportion. However, between 2012 and 2018 this type of purchase showed a dramatic decrease in use, representing just under 30%. Meanwhile, the number of people who purchased music by downloading started to rise from 2011 to 2014, demonstrating roughly 41%.\nAs for the sales of music by another method, namely streams, its figures increased significantly throughout the 7 years. In 2016 and 2017 it overtook the positions of the other two types of purchasing and became the most used way to buy a piece of music, and one year later it demonstrated the highest percentage of usage, showing 41% of sales.",
+  "word_count": 176,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, but there are some minor lapses in accurately representing the data. The overview provided is clear, but there is a slight deviation from the actual data in the detailed description.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and linked. However, there are some minor issues with paragraphing and a few instances where the progression of ideas could be smoother.",
+    "lexical": "There is a good range of vocabulary used, but some imprecise word choices and a lack of sophistication in expression. Additionally, there are some inaccuracies in the use of vocabulary related to data representation.",
+    "grammar": "A wide range of grammatical structures is used, and the majority of the language is accurate. However, there are a few errors in sentence structure and tense usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

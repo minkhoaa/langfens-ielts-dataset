@@ -1,0 +1,21 @@
+{
+  "id": "3a84e4a8-1032-4f8a-801f-13b981c7c417",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1673 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The supplied chart denotes the frequency of fast food consumption in the USA from 2003 to 2013.\nOverall, the majority of people ate fast food once a week in 2003. However, ten years later, the most common frequency was replaced by people eating fast food one or two times a month. Throughout this period, the percentage of people eating fast food every day was the lowest.\nIn 2003, the percentage of people in USA who ate fast food once a week and those who ate it once or twice a month was nearly equal, approximately 30%. Three years later, the percentage of people eating fast food once a week increased slightly, peaking at approximately 33%, while the percentage of people eating fast food once or twice a month gradually decreased to a quarter. In 2013, the percentages had reversed, the proportion of people eating fast food once a week decreased slightly to around 28%, while those eating fast food once or twice a month increased gradually, hitting its peak of around 33% and matching exactly the peak of the former.\nIn addition, the proportion of people consuming fast food every day and those who never used fast food was similar, at approximately 5% in 2003, and remained stable at just under 5% until 2013. Similarly, the percentage of people who used fast food a few times a year remained at around 15% over the period. Moreover, the percentage of people eating fast food several times a week rose to 20% in 2006 before returning to its starting point of around 16%.",
+  "word_count": 261,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the chart.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5bab391b-7ab8-42db-a995-4c91eec1dae2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The two charts are both line charts depicting the number of mobile and fixed telephone subscriptions, reported per hundred people during a 10-year period, between 2005 and 2015. Each chart portrays data from four countries: Eritrea, India, the UK, and Uruguay.\nIn the first chart, which refers to mobile phone subscriptions, is clearly visible the difference between Eritrea, with below 10 subscriptions per hundred people throughout the time period, and India, which reached above 150 subscriptions per hundred people in 2013. The UK also maintains quite a steady rate around what seems to be 120 mobile phone subscriptions per hundred people. In Uruguay is noticeable a rise in subscription numbers between 2011 and 2015.\nWhen it comes to fixed telephone subscriptions, the numbers tell a different story. While in Eritrea the evolution in the number of this type of subscription looks more or less the same as in the mobile phone case, in the UK a drop is clearly visible starting from 2009. In India, not many people are beneficiaries of fixed line subscriptions, with below 10 subscriptions per hundred people from 2005 to 2015. In Uruguay, we also see a constant number of subscriptions, just above 30 per hundred people.\nIn conclusion, mobile phone subscriptions are much more widely used by the population, while fixed telephone subscriptions have lost their popularity. Of course, in the case of Eritrea, we can put the low numbers on the economic state of the country.",
+  "word_count": 242,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately presents the main features of the data and makes relevant comparisons. Minor inaccuracies in data interpretation do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is smooth and logical, with skillful use of cohesive devices.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural, with only minor instances of less precise word choice.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While demonstrating a good range of grammatical structures, minor grammatical errors are present. These are infrequent and do not significantly impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

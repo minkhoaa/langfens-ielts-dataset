@@ -1,0 +1,21 @@
+{
+  "id": "8a3f4d1b-6ac5-4963-91c8-4e82c46c5319",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Housing shortage in big cities can cause severe social consequences. Some people think only government action can solve this problem. To what extent do you agree or disagree?",
+  "essay_text": "A highly controversial issue today relates to housing scarcity creates socio-economic differences between the dwellers. A copious folks petition that such problems can be resolved by the local administration. I firmly believe that and withstand the view this essay will further elaborate on my views in the upcoming paragraphs.\r\n\r\nto begin with, there is no denying the fact that the difference between countryside and urban areas raises the tensions between dwellers and the general perception government spent most of the budget on the cities areas instead of the countryside however the burning topic of today's age is the shortage of housing societies in big cities not room the dwellers of rural area causes socio and economic tensions",
+  "word_count": 117,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*\n        *   The prompt asks \"To what extent do you agree or disagree?\"\n        *   The essay states \"I firmly believe that and withstand the view\" but doesn't actually say *what* view is being withstood or agreed with clearly. It's confusing.\n        *   The body paragraph is a run-on sentence that barely makes sense. It mentions budget differences between city and country but doesn't address the \"housing shortage\" or \"government action\" effectively.\n        *   The essay is severely under-length. Major penalty applies.\n    *",
+    "lexical": "*\n        *   \"Copious folks\" (incorrect collocation).\n        *   \"Withstand the view\" (incorrect usage of 'withstand').\n        *   \"Burning topic\" (cliché but okay).\n        *   \"Room the dwellers\" ("
+  },
+  "level": "B2",
+  "quality_tier": "essay_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay on the topic: \"Housing shortage in big cities can cause severe social consequences. Some people think only government action can solve this problem. To what extent do you agree or disagree?\"\n    *   **Input Essay:** A very short, under-length, and grammatically flawed text.\n    *   **Output Format",
+  "_original_topic": "Housing shortage in big cities can cause severe social consequences. Some people think only government action can solve this problem. To what extent do you agree or disagree?\n\nA highly controversial issue today relates to housing scarcity creates socio-economic differences between the dwellers. A copious folks petition that such problems can be resolved by the local administration. I firmly believe that and withstand the view this essay will further elaborate on my views in the upcoming paragraphs.\r\n\r\nto begin with, there is no denying the fact that the difference between countryside and urban areas raises the tensions between dwellers and the general perception government spent most of the budget on the cities areas instead of the countryside however the burning topic of today's age is the shortage of housing societies in big cities not room the dwellers of rural area causes socio and economic tensions"
+}

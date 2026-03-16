@@ -1,0 +1,21 @@
+{
+  "id": "76485e66-ada5-440d-bcf6-b169f6e9e642",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graphs present the differences in possession of electrical products in the household and the total amound of time spending on housework per week in a particular country from 1920 to 2019.\nOverall, the number of technical appliances in family witnessed a upward trend over a nearly 100-year period. In contrast, the weekly number of hours people spending on doing chores experienced a significant decrease.\nThe number of families with refrigerators increases the most significantly, reaching from nearly 0 percent in 1920 to 100 percent after 60 years, and remains the same in the next 40 years. Following the same pattern, the percentage of households owning the vacuum cleaner also saw a considerate growth, starting from 30 percent to 100 percent in 2000 and the following years. The rate of washing machine owners grew by 20 percent between 1920 and 1940, before shrinking by approximately 10 percent in 1980. After that, the figure experienced a slight increase from 1980 to 2019.\nIn contrast, the number of hours being spent on doing household chores per week decreased consistently between 1920 and 2019. In 1920, people spent 50 hours weekly to complete housework, but this number drastically dropped by 30 hours in 1960. In the next 79 years, the number steadily decreased, resulting in the modest 10 hours spent on doing chores in 2019.",
+  "word_count": 223,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes relevant comparisons. However, there are some inaccuracies in the description of the data, such as the percentage of households with washing machines decreasing by 10% in 1980, which is not supported by the visual information.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, overview, and detailed comparisons. There is effective use of cohesive devices to link ideas. However, there are a few instances of awkward phrasing and repetition.",
+    "lexical": "There is a good range of vocabulary used to describe the trends and comparisons. However, there are some inaccuracies and imprecise word choices, and a few instances of awkward or repetitive language.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and accurate use of punctuation. However, there are some errors in subject-verb agreement, tense consistency, and word form."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

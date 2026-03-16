@@ -1,0 +1,21 @@
+{
+  "id": "2280fd0f-7e70-4761-ba27-9a31c1107e20",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2207 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates the top ten countries that produced and consumed the largest amounts of electricity in the year 2014. Overall, China and the United States were the leading countries in both electricity output and consumption. In all the countries, except Germany, the electricity generation exceeded consumption.\nChina was the largest electricity producer and consumer among all the countries, with 5,398 billion kWh of power generation and consumption, followed by the United States, with 4,099 billion kWh of energy production and 3,866 billion kWh of consumption.\nRussia was the only country among the other eight nations whose electricity production and consumption exceeded 1,000 billion kWh, with 1,057 billion kWh and 1,038 billion kWh, respectively. On the other hand, the Republic of Korea had the lowest electricity production and consumption, with only 485.1 billion kWh and 449.5 billion kWh, respectively.\nRegarding the remaining countries, including Japan, India, Canada, France, Brazil, and Germany, their electricity outputs ranged from 526 to 937 billion kWh, while their consumption ranged from 455 to 857 billion kWh. It is interesting to note that Germany was the only country that consumed more electricity than it generated, with 582.5 billion kWh of usage and 526.6 billion kWh of production.",
+  "word_count": 203,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive overview of the data presented in the chart. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is clear and effective, with smooth transitions between paragraphs and ideas.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

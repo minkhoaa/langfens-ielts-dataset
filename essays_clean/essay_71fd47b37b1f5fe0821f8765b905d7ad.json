@@ -1,0 +1,21 @@
+{
+  "id": "a6157adb-c755-4647-b116-d980b31dc507",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Many countries are spending a huge amount of money on supporting their competitors to take part in some worldwide sport competition. Others argue that it would be better if these countries can spend the money on children to take part in sports. To what extent do you agree or disagree?",
+  "essay_text": "The tendency of earning tremendously high wages in several countries will give good effects for a country, while it is thought by some people that the government should control the wages and number of people who can earn them. In my opinion, I believe that obtaining vast sums of wages will be good for the development of country through tax that people pay. \n\nOn the one hand, many people think that a country will acquire good impacts if their people earn high wages.",
+  "word_count": 83,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is completely off-topic. It addresses high wages/salaries, not sports funding. It is also incomplete. This is a severe penalty.\n        *   Score: <4.5 (specifically, Band 3 or 4). Band 3 descriptor: \"Does not adequately address any part of the task.\" Band 4 descriptor: \"Attempts to address the task but does not cover all key features.\" Since it's a totally different topic, it's a Band 3. Let's go with **3.0**.",
+    "lexical": "\"tendency of earning,\" \"tremendously high wages,\" \"acquire good impacts.\" Some attempts at complex vocabulary, but usage is slightly awkward (\"give good effects,\" \"development of country\").\n        *   Score: **5.0**. Uses a limited range of vocabulary, but this is minimally adequate for the task (the wrong task)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt about government spending on elite sports vs. children's sports, followed by a short essay text.\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if clearly below basic level.\n        *   Calculate overall score by averaging and rounding.\n        *   ",
+  "_original_topic": "Many countries are spending a huge amount of money on supporting their competitors to take part in some worldwide sport competition. Others argue that it would be better if these countries can spend the money on children to take part in sports. To what extent do you agree or disagree?\n\nThe tendency of earning tremendously high wages in several countries will give good effects for a country, while it is thought by some people that the government should control the wages and number of people who can earn them. In my opinion, I believe that obtaining vast sums of wages will be good for the development of country through tax that people pay. \n\nOn the one hand, many people think that a country will acquire good impacts if their people earn high wages."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7f0adda4-da46-47f0-aa17-83e520b6a4e2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams illustrate a machine for generating electricity from wind and the best location to install the turbine. Overall, the machine utilizes wind as the main resource; however, the location plays an important role in determining the maximum input and output.\nAccording to the diagrams, the process consists of several stages. In the first stage of the process, the wind sensor detects the speed and the direction of the wind. Following this, the computer receives and records the information from the sensors and adjusts the blades to the right direction and angle. As a result, the wind moves the blades which are connected to the generator that produces electricity for around 1.5 megawatts.\nRegarding the location, the wind turbines can be placed either in high locations such as in hilly mountain areas, lower locations, for instance, offshore, or as small installations near residential areas. The position can affect the amount of wind power, where the higher the location, the greater the energy that can be produced.",
+  "word_count": 166,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of the diagrams. While it doesn't explicitly mention all labeled parts, the overall understanding is clear. Minor improvements in addressing all aspects of the diagrams would enhance the response.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs. Minor improvements in paragraph structure would enhance the flow.",
+    "lexical": "The report uses a range of appropriate vocabulary related to wind turbines and energy generation. While the vocabulary is accurate, using more precise and sophisticated terms would improve the lexical range.",
+    "grammar": "The grammar is mostly accurate, with minor errors present. Improving grammatical accuracy and sentence structures would elevate the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

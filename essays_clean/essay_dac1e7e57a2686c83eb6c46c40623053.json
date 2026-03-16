@@ -1,0 +1,21 @@
+{
+  "id": "493cf26c-9890-491d-8aa0-e948e8536dd0",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "In some citites and towns all over the world ,the high volume of traffic is a problem.what are the causes of this and what actions can be taken to solve this problem.",
+  "essay_text": "The pie charts display the online shopping sales for retail departments in Canada from 1980 to 2000. Overall, it can be seen that higher education dominated and received the highest record all years.\r\n\r\nTo be specific, in term of education sector, Health and human resources ratio was flucturated starting with 14% in 1980, 20% in 1990 and 10% in last year. Similarly, transportation also encountered this trend from 16% at start to sharply declining at 6% in 1990 and skyrocketed to 22% in 2000.\r\n\r\nOn the other hand, although higher education took most of sales, K-12 education and other faced slowly decreased from 25% to 18% and 6% to 1% respectively. Inversely, steady increase was found in Environment services from 4% in 1980 to 9% in 2000.",
+  "word_count": 127,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 1.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It describes charts that aren't even mentioned in the prompt. This is a severe penalty. The score will be very low, likely a 1 or 2 (memorized, irrelevant).",
+    "lexical": "The vocabulary is actually quite decent for a Task 1 essay (\"flucturated\", \"skyrocketed\", \"inversely\", \"steady increase\"). There are spelling errors (\"citites\", \"flucturated\"). The range is okay (Band 6ish), but the context is wrong."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"In some citites and towns all over the world ,the high volume of traffic is a problem.what are the causes of this and what actions can be taken to solve this problem.\" (This is a Task 2 prompt).\n    *   **Essay Body:** \"The pie charts display the online shopping sales for retail departments in Canada from 1980 to 2000. Overall, it can be seen that higher education dominated and received the highest record all years...\" (This is a Tas",
+  "_original_topic": "In some citites and towns all over the world ,the high volume of traffic is a problem.what are the causes of this and what actions can be taken to solve this problem.\n\nThe pie charts display the online shopping sales for retail departments in Canada from 1980 to 2000. Overall, it can be seen that higher education dominated and received the highest record all years.\r\n\r\nTo be specific, in term of education sector, Health and human resources ratio was flucturated starting with 14% in 1980, 20% in 1990 and 10% in last year. Similarly, transportation also encountered this trend from 16% at start to sharply declining at 6% in 1990 and skyrocketed to 22% in 2000.\r\n\r\nOn the other hand, although higher education took most of sales, K-12 education and other faced slowly decreased from 25% to 18% and 6% to 1% respectively. Inversely, steady increase was found in Environment services from 4% in 1980 to 9% in 2000."
+}

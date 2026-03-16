@@ -1,0 +1,21 @@
+{
+  "id": "d3ce0647-4169-4a0f-8f92-66bbc90be822",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10471 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table gives information about the weekly food consumption (vegetables, meat, wheat, bean, cheese) per person in a European country in three years 1992, 2002 and 2012.\nAt the first glance from the table, the extent of eating vegetables dominated a person’s diet. Over the years, meat consumption declined, whereas those of other foods experienced an increase.\nAccording to, vegetables 2140 grams were the highest number of eating on a weekly basis in a person’s diet in 1992, which was followed by an oscillate rise to 2220 grams in 2012. When it came to meat with 1148 grams being consumed in the same year. These figures grew continuously to reach a peak of 1211 grams per week before dropping back to 1132 grams.\nWheat, beans and cheese were consumed just around 530 grams and under 1000 grams, respectively. In 1992, beans and wheat had 837 grams and 52 grams which were consumed every week in this country. About 20 years later, the figures for both kinds of resources went up to 977 and 590 grams, respectively. By contrast, cheese consumption was the lowest with only 113 grams in 1992 and 125 grams in 2002 and 2012",
+  "word_count": 197,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some minor inaccuracies. The report could be improved by providing more specific information about the trends in each food category.",
+    "coherence": "The report has some issues with coherence and cohesion. The flow of ideas is not always clear, and there are some grammatical errors that make it difficult to follow the message.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of inappropriate or inaccurate word choice.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

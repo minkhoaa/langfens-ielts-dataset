@@ -1,0 +1,21 @@
+{
+  "id": "580770bc-dd70-46e2-a7dd-2fd3d5b7f122",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12542 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph shows the production rates of three main types of fuel in the UK from 1981 to 2000. Overall, petroleum was the most popular fuel choice during this time.\nIn 1981, natural gas was the least used fuel, producing 40 units. In comparison, coal produced 80 units, and petroleum was the highest at nearly 100 units. By 1986, petroleum production rose significantly to 140 units, while natural gas stayed stable at around 40 units. Coal production dropped to 40 units in 1986 but then stabilized at about 60 units in 1991.\nFrom 1991 onwards, coal production continued to decline, reaching its lowest point of 35 units by 2000. Petroleum had a small decrease in 1991 but then increased again, remaining the top fuel with 140 units by 2000. Natural gas production started to rise gradually from 1992, reaching 100 units by the end of the period, making it the second most produced fuel.\nIn summary, petroleum kept the highest production levels throughout these years, natural gas grew steadily, and coal production fell significantly.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. The information is presented in a clear and logical manner.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms. The language is accurate and appropriate for the task.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

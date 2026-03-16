@@ -1,0 +1,21 @@
+{
+  "id": "777c990e-31de-4923-8054-838e462df230",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how drinking water is made using solar power.",
+  "essay_text": "The given illustration depicts the process of purified water produced using pumps and filters powered by solar energy.\nOverall, there are five main steps involved in the process starting with absorbing the heat from sunlight into solar panels and ending with storing water in a movable container.\nLooking into the details, initially, beams of the sun expose a solar panel connected to a converter, which then turns the sunlight into electricity. Afterwards, the produced electricity is sent through a cable located in an underground well and connected to a water pumping machine to charge it .\nAfter that, the pump channels the water through a pipe to a water tank positioned on a platform. Before the water filter, situated in the water tank, purifies the liquid, turning it into drinkable water. Ultimately, the drinking water is transmitted through a pipe that holds a tap, which allows the water to flow into a movable container.",
+  "word_count": 154,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the provided diagram are accurately described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally.",
+    "grammar": "The grammar is flawless and demonstrates a high level of accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

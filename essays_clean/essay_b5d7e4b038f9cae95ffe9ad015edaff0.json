@@ -1,0 +1,21 @@
+{
+  "id": "ce2bbe75-9582-43a0-9a4d-3bff4da45a1a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how rain water is collected and then treated to be used as drinking water in an Australian town. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The collection and supply of drinking water in an Australian town is illustrated in the given figure. The process is divided into two steps to provide a comprehensive insight of this water delivery system.\nFirstly, rainwater is collected is water storages via drains installed by the houses. The water is however, passed through water filters to seperate the suspended particles. The treated water is now stored in the water storage for further purification. A water storage usually is connected to a series of houses, as shown in a diagram.\nThe water then is sent to the second stage where it is treated. Different chemicals are injected into the water, making it drinkable. The treatment process is generally done in a large tank, as per the diagram, making it affordable and efficeint.\nThe water once treated, is now pumped to the houses through pipes and can be used for drinking or other purposes. This process not only reduce the overall cost of the water supply system, but also make it manageable.\nConcluding, a water system like this can be used in the tropical areas, which will save a fortune as water is not being pumped from a reservoir, miles away. This indeed can be revolutionizing practice for small towns due to its effectiveness, managebility and cost effectiveness.",
+  "word_count": 216,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the water collection and treatment process but lacks specific details and comparisons as requested in the task. The report should focus more on summarizing the main features shown in the diagram.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure of introduction, body paragraphs, and conclusion. However, there are some issues with sentence structure and transitions that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, subject-verb agreement, and preposition usage that impact the overall grammatical accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

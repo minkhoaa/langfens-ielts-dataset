@@ -1,0 +1,21 @@
+{
+  "id": "538e87ef-c4bb-4e1a-bfde-59f575b2d178",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The presented diagram is an illustration of power generation through the geothermal energy. Here, the relevant process is summarized.\nAs indicated in the figure, cold water is pumped down through an injection well with a depth of 4.5 kilometers. The hot rocks beneath the earth, in areas where volcano is probable to happen, are the main leaders of geothermal energy. The transmitted water to the areas involving these rocks leads to the heating of the fluid. Then, this warm water goes up to a condenser through a production well for producing steam. Afterwards, this condensed steam is employed for powering a turbine, which is used to run a generator and produce electricity. In the next step, the produced electricity is transferred to a cable for providing the population with electrical power.\nIn conclusion, the graph is a presentation of how the energy beneath the earth is used to produce electricity for humans.",
+  "word_count": 152,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response appropriately summarizes the main features of the process of geothermal energy production. However, there are some minor inaccuracies and omissions in the report, such as the lack of comparison where relevant and the omission of the condenser's role in the process.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and linked. However, there are some instances of repetition and wordiness that could be improved.",
+    "lexical": "The vocabulary used is generally appropriate, but there is a lack of precision and some awkward phrasing. Additionally, there is a need for a wider range of vocabulary to describe the process more accurately.",
+    "grammar": "There is a variety of sentence structures used, and the majority of the grammar and punctuation is accurate. However, there are some errors in sentence structure and word usage that affect the overall fluency and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

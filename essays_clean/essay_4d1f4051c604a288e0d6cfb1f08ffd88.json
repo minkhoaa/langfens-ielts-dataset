@@ -1,0 +1,21 @@
+{
+  "id": "1c9d93ab-576b-4fcf-a1d5-31a1eb194221",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6307 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart depicts the proportion of British people donating to charity in 1990 and 2010 between different age group.\nOverall, the money giving to charity increases with increase in the age group where the middle age group 36-50 donate highest amount to the social cause, on the contrary, opposite was true for the young age group (18-25).\nRegarding the British people donating to the charity in 1990, the young age group between 18 and 25 provide least amount of money with slightly above 15% which is almost doubled of the money, people of 26-35 age donates. The donation amount of middle age people (36-50) dominates all the age group with just over 40% which is followed by the aged people 51-65 and above 65 (35% and slightly more than 30% respectively)\nOn the other hand, in 2010, youth donate just above 5% and the amount increases as the people get older and reached highest with the 51-65 age group (almost 40%) however, the amount decreases by nearly 5% among elder people (nearly 35%)",
+  "word_count": 174,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart and makes relevant comparisons between the two years. However, there are some inaccuracies in the data representation, such as the percentages mentioned for the age groups in 1990 and 2010.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information in certain parts.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and awkward phrasings affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are errors in sentence structure, verb tense consistency, and word choice that impact the accuracy and range score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

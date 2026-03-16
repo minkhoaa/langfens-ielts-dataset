@@ -1,0 +1,21 @@
+{
+  "id": "be6fa0bd-3293-49d8-a2f5-be7990ccbcac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The two charts illustrate the generation of electricity in the US in 2009 and 2019 by energy source and type of renewable energy source respectively.\nFrom the first chart, there are mainly five energy sources; petroleum, renewable, nuclear, natural gas, and coal. Generation thru petroleum and nuclear energy more or less the same from 2009 and 2019. The use of renewable and natural gas has increased by more than 50% in 2019 when compared from 2009. The dependency on coal however in 2019 has shrunken down by almost half of what it was 2009.\nFrom the second chart, there are mainly five types of renewable energy sources; solar, wind, geothermal, plant or animal matter, and hydroelectric. Except solar and wind, all other types are more or less on the same level when compared from 2009 and 2019. Electricity from solar has risen by a whopping 730% in 2019, whereas from wind, it is up by almost 3 times in 2019 when compared from the levels of 2009.",
+  "word_count": 167,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts, but it could be more detailed in its analysis. For example, it could mention the specific percentage changes in the use of renewable and natural gas, and the specific percentage decrease in the use of coal. It could also provide more specific information about the different types of renewable energy sources.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some minor issues with sentence structure and flow. For example, the sentence \"Generation thru petroleum and nuclear energy more or less the same from 2009 and 2019\" is a bit awkward. The report could also benefit from more cohesive transitions between paragraphs.",
+    "lexical": "The report uses a good range of vocabulary, but it could be more precise and varied. For example, the phrase \"more or less the same\" could be replaced with a more specific term like \"remained relatively stable.\" The report could also benefit from using more sophisticated synonyms for words like \"increased\" and \"decreased.\"",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. For example, the sentence \"The use of renewable and natural gas has increased by more than 50% in 2019 when compared from 2009\" is grammatically incorrect. The report could also benefit from using more complex sentence structures."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

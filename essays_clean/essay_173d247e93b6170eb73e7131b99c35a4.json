@@ -1,0 +1,21 @@
+{
+  "id": "c1975e76-1dd1-4c6f-8497-77c0e58092cd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #348 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph represents the number of overseas visitors to three different places in one particular European country, namely the coast, mountains and lakes from 1987 to 2007.\nFrom an overall perspective, it can be seen that all three destinations’ visits experienced a growth and the number of visitors to the lakes dramatically fluctuated.\nWith regard to the number of the coast, it began at 40 thousand and dipped by around 5 thousands. By 1992, it started to increase in subsequent period by a mere 10 thousands, reaching to about 75 thousands in 2007. In terms of the mountains, at the beginning of the period it was 20 000. After 10 years that followed, it increased to 30 000 and stayed stable until 2002. And it peaked at 35 thousands in 2007.\nWhen it comes to the lakes, it started at the lowest number, accounting for 10 000. After a decade it reached to 40 thousand and peaked at the highest point, with visitor number 75 000. However, the pattern experienced significant shrinking to 50 000.",
+  "word_count": 176,
+  "band_overall": 5.5,
+  "band_task_response": 5.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in reporting specific data, such as the initial numbers for the coast, mountains, and lakes, and the trends over the years.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and use of paragraphing. However, there are some issues with the accurate progression of ideas and the use of cohesive devices, leading to occasional difficulties in following the message.",
+    "lexical": "There is an attempt to use a range of vocabulary, but inaccuracies and imprecise word choices are noticeable. Additionally, there are some issues with word form and collocation, which affect the overall lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are noticeable errors in subject-verb agreement, verb tense consistency, and article usage, which impact the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

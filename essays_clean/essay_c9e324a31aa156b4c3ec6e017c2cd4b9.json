@@ -1,0 +1,21 @@
+{
+  "id": "c97f0e7f-4fe8-44d0-b853-45ae11e57cb2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9822 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates contributions of 3 sectors (agriculture, industry and services) to India’s gross domestic product from 1960 to 2000. Units are measured in persantages.\nOverall, sectors with the highest persentage of contibution were agriculture and services with over 60% in 1960 and 2000 respectively while the sector which contributed the least was agriculture in 2000 with above 10%. It is noticible that the contribution of agricultural sector descreased over time wheras services’ involvement increased.\nThe agriculture sector’s contribution was over 50% in 1970 and started to fall gradually to about 10% every decade. On the other hand, the sector of services rose from 15% in 1960 to over 20% in 1970 and continued the rise with its peak in 2000 (more than 60%).\nAs for industry sector, which showed stable increase from 1960 to 1980 with about 5% of change every 10 years, it remained mostly unchanged with about 20% of contribution in 1990 and 2000.",
+  "word_count": 157,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are some errors in word choice and collocations.",
+    "grammar": "The report contains a number of grammatical errors, particularly in the use of tenses and articles."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

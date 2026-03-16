@@ -1,0 +1,21 @@
+{
+  "id": "e7b5ddf3-fbd9-47f5-bf08-7a40f95db506",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "In the past, people stored knowledge in books. Nowadays people stored knowledge on the Internet. Do you think the advantages outweigh the disadvantages?",
+  "essay_text": "In today's hi-tech world, the internet and technology made  human life much more convenient and relaxed.  Nowadays, in the era of social media, a person is a touch away to acquire knowledge, whereas, in the earliest time, humans used to preserve their valuable knowledge in  books. I will illustrate the pros and cons of this statement and explain my opinion.",
+  "word_count": 60,
+  "band_overall": 5.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "It introduces the topic and states an intention to give an opinion. It doesn't actually give the opinion yet (just says \"I will... explain my opinion\"). It's a standard \"meta\" introduction.",
+    "lexical": "\"Hi-tech world,\" \"convenient and relaxed,\" \"era of social media,\" \"acquire knowledge,\" \"preserve.\" Some good phrases, some slightly awkward (\"a touch away to acquire\")."
+  },
+  "level": "B2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate a specific IELTS Writing Task 2 essay.\n    *   **Input Essay:** A short introduction paragraph (only) discussing the shift from storing knowledge in books to the internet.\n    *   **Scoring:** Strict adherence to official criteria (TR, CC, LR, GRA), 0.5 increments, average calculation.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall",
+  "_original_topic": "In the past, people stored knowledge in books. Nowadays people stored knowledge on the Internet. Do you think the advantages outweigh the disadvantages?\n\nIn today's hi-tech world, the internet and technology made  human life much more convenient and relaxed.  Nowadays, in the era of social media, a person is a touch away to acquire knowledge, whereas, in the earliest time, humans used to preserve their valuable knowledge in  books. I will illustrate the pros and cons of this statement and explain my opinion."
+}

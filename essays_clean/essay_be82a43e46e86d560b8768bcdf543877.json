@@ -1,0 +1,16 @@
+{
+  "id": "27a0e312-6cd9-441e-9ed0-97be5676ef48",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about a public library in a town called Little Chalfont.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant",
+  "essay_text": "The provided charts illustrate various aspects of the public library in Little Chalfont, detailing changes in visitor usage and the allocation of its annual budget over the five-year period from 2020 to 2024.\n\nOverall, the most striking feature is the dramatic shift in how the library's resources are accessed, with a significant increase in digital usage contrasting sharply with a decline in physical book loans. Furthermore, the library budget consistently prioritized operational costs, particularly staffing, over the acquisition of new materials.\n\nFocusing on usage trends, the number of physical book loans saw a steady decrease, falling from 35,000 in 2020 to just 22,000 in 2024. In stark contrast, the number of online database logins surged over the same period. Starting at a modest 5,000 logins in 2020, digital access more than quadrupled, reaching a peak of 25,000 logins by 2024. Interestingly, overall weekly visitor numbers to the physical building remained relatively stable, hovering around 1,200 throughout the five years, suggesting that patrons increasingly use the library space for purposes other than borrowing books.\n\nRegarding the library's expenditure in 2024, staff salaries accounted for the largest proportion, consuming 45% of the total budget. This figure was more than double the amount allocated to new acquisitions, which stood at only 20%. The remaining funds were split between maintenance and utilities (25%) and IT infrastructure (10%). This allocation pattern highlights a consistent focus on maintaining current services and staffing levels, even as the demand for digital resources rapidly increased.",
+  "word_count": 246,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

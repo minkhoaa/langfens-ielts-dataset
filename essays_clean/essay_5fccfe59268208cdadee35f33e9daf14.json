@@ -1,0 +1,21 @@
+{
+  "id": "d7574744-9138-4285-80c8-13a4d27badff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5537 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The dual pie charts depict data pertaining to the five primary energy sources utilized by the United States in the years 1980 and 1990.\nIn 1980, the primary energy source was oil, accounting for 42% of the total energy mix. Hydroelectric power and nuclear power each contributed a modest 5% to the energy supply. A decade later, in 1990, oil maintained its dominant position, comprising approximately 25% of the energy sources. Natural gas also played a significant role, providing around 25% of the energy in both 1980 and 1990.\nWith respect to coal, there was a notable 5% increase in its participation from 1980 to 1990, reaching 27% in the latter year. While hydroelectric and nuclear power remained relatively minor contributors to energy sources, nuclear participation experienced a 5% rise in 1990 compared to 1980. Hydroelectric power, however, maintained a steady 5% share in both years.\nIn both years, oil was the primary energy source, with hydroelectric and nuclear power contributing insignificant amounts.",
+  "word_count": 163,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be more concise and avoid repetition.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs.",
+    "lexical": "The report uses a good range of vocabulary, but could be more varied and sophisticated.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

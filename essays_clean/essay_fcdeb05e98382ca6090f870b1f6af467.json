@@ -1,0 +1,21 @@
+{
+  "id": "16f6c2ff-57b2-4b88-a3bf-b985a1409e3b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph compares alumni of math and other spheres who got full-time jobs having graduated from an Australian University between 2004 and 2012, with the units being measured in percentage, while the table shows how much these graduates earned on average during the period.\nThe overall proportion of math graduates did not see major changes, but it was the reverse for that of other graduates, with the figures reaching a peak in 2006. The average salary both types of graduates made rose successively, with the year 2008 showing the highest gap in salary growth.\nThe share of math graduates who had a full-time job after their graduation of a university in Australia always accounted for above three-quarters and remained almost similar in these years, excepting 2008, a year when the percentage peaked at about 78%. As for the full-time employment rate of other graduates, on the other hand, it was unsteady. For example, their proportion increased markedly from around 60% in 2004 to a peak of roughly 80% two years later. In 2012, after a consecutive decline through the years, it showed the same exact point recorded back in 2004.\nIn 2004 and 2006, math and other graduates were paid an identical salary on average, at $41,000 and $43,000 respectively. In 2008, while the former experienced $7000 growth, the latter had only a $2000 salary increase. The variation in their earnings amounted to $4000 in 2010 and 2012, the respective years when math graduates received $51,000 and $56,000, and other graduates had a salary of $47,000 and $51,000.",
+  "word_count": 259,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be more concise and avoid repetition.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs.",
+    "lexical": "The report uses a wide range of vocabulary, but could be more precise in some instances.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

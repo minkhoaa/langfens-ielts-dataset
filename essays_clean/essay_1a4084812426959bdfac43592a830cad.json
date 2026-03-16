@@ -1,0 +1,21 @@
+{
+  "id": "bd0de760-a101-496d-809f-9d5e04de0a58",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9016 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two pie charts illustrate how the proportion of energy produced from various sources in a country changed between 1985 and 2003.\nOverall, what stands out from the diagram is that oil’s share decreased over time, while coal and renewable energy sources gained more importance between 1985 and 2003.\nIn 1985, oil was the dominant energy source, contributing 52% of the total energy. Natural gas was the second-largest at 22%, followed by coal at 13%. Nuclear power accounted for 8%, while hydroelectric power made up 4%. Other renewable sources played a minor role, providing just 1% of the energy.\nBy 2003, there was a sharp decrease in oil’s share, which dropped to 39%, while natural gas increased slightly to 23%. Coal also saw an increase, rising to 22%. Nuclear energy remained stable at 8%, and hydroelectric power still made up 4%. However, the contribution of other renewable sources grew to 4%, up from just 1% in 1985.",
+  "word_count": 157,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts. It effectively highlights the key changes in energy production over time.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the data. The language is sophisticated and natural.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are varied and complex, demonstrating a high level of control over grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ebd6986c-441d-432b-815d-d282a9db2ab5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process diagram illustrates how ethanol is made. Overall, eight steps are involved in the cyclical process that starts with flora absorbing sunlight and CO2, and ends with vehicles emitting carbon dioxide back into the earth’s atmosphere to start the cycle again.\nThe first four steps involve preparing material for processing. In the first stage, CO2 and sunlight are absorbed by arboreal species. Subsequently, a tractor harvests the foliage, which is then sent to a shredder to be pre-processed. Next, the shredder emits cellulose, which is then sent to a facility to be processed.\nProcessing starts with converting the cellulose into sugar molecules, and then, when microbes are added to it, ethanol is created. This ethanol is then used in the transportation industry for cars, trucks, and planes. These vehicles running on ethanol emit carbon dioxide into the atmosphere, which then starts the cycle again as photosynthetic organisms assimilate it.",
+  "word_count": 150,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the main features and making comparisons where relevant. It accurately describes the cyclical nature of the process and the role of carbon dioxide.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, accurately and appropriately. There is a good level of precision in the language used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "cf64fe59-83d5-419c-9415-4ba986a746bf",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think news has no connection to people's lives, so then it is a waste of time to read the news in the newspaper and watch television news programmes. To what extent do you agree or disagree",
+  "essay_text": "the chart illustrate the percent of percentage of academic staff in different sector of the field by gender in university in 2012 \r\n\r\n.\r\n\r\non average male and female version in the equal number of wastage in different sector in a secondary education\r\n\r\nturning to the detailed female are showing higher train in arts education and medicines by 5778 and 50% respectively by contrast to male was only standby just under half \r\n\r\nhowever mil was higher in other sector as compared to female in 2012 the number of male in engineering sector test a pic in the same period by 8212 female demon by 18 % only .\r\n\r\nhow will another sector male was enlargement in business law and science",
+  "word_count": 119,
+  "band_overall": 3.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 2.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "This is the critical failure point. The prompt asks for an opinion essay (agree/disagree). The response describes a chart. Therefore, the response is completely off-topic. The score must be very low. According to the guidelines: \"If a criterion falls clearly below an acceptable basic level (e.g., off-topic...), label that criterion as '<4.5'\". I will assign a score of 1.0 or 2.0 because it's a completely different task type. Let's go with 2.0 as it's written in English but answers the wrong prompt entirely.",
+    "lexical": "Vocabulary is extremely limited and often incorrect (\"version\" instead of \"percentage\", \"train\" instead of \"trend\" or \"percentage\", \"standby\", \"demon\", \"enlargement\"). Spelling is poor (\"mil\"). Score: 3.0 - 3.5."
+  },
+  "level": "A2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think news has no connection to people's lives, so then it is a waste of time to read the news in the newspaper and watch television news programmes. To what extent do you agree or disagree\" (This is a Task 2 prompt).\n    *   **Essay Content:** The user has provided a response that is completely mismatched. The response is a description of a chart/graph (Task 1 style) about academic staff by gender in different sectors in",
+  "_original_topic": "Some people think news has no connection to people's lives, so then it is a waste of time to read the news in the newspaper and watch television news programmes. To what extent do you agree or disagree\n\nthe chart illustrate the percent of percentage of academic staff in different sector of the field by gender in university in 2012 \r\n\r\n.\r\n\r\non average male and female version in the equal number of wastage in different sector in a secondary education\r\n\r\nturning to the detailed female are showing higher train in arts education and medicines by 5778 and 50% respectively by contrast to male was only standby just under half \r\n\r\nhowever mil was higher in other sector as compared to female in 2012 the number of male in engineering sector test a pic in the same period by 8212 female demon by 18 % only .\r\n\r\nhow will another sector male was enlargement in business law and science"
+}

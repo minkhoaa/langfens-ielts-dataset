@@ -1,0 +1,21 @@
+{
+  "id": "c9e5a30d-074a-4bfa-a025-0d17d7cd3be5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9495 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph demonstrates the hospital accessibility for five medical organisations in a country of Europe over the 16-year period.\nOverall, it is clearly seen that a quantity of weekly admissions for hospitals such as Bardley, Adlin and Stanton experienced steady increase. In comparison, the figures for Fortsmith remained unchanged and for Oxley it decreased.\nRegarding hospitals with uplifting figures, the number of admittance for Adlin began at nearly 125 in 2004, after which it rose rapidly to reach 250 in 2018. At the same time, there was a steadier growth for Bardley from 200 to 250 in 2012 before reaching a peak of approximately 270 at the end. Moreover, having started at 75, the figure for Stanton then uplifted moderately to just over 150 in 2018.\nWith regard to stability, there were minimal fluctuations between 220 and 195 for Fortsmith from 2010 to 2014. In contrast, there was there was significant decrease for Oxley. The number fluctuated from 250 to 230 in 2008 and then fall steadily to almost 100, which is the lowest number for the end of the whole period.",
+  "word_count": 183,
+  "band_overall": 6.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate and the overall trend for AdLin is misrepresented.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, affecting the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report demonstrates a good range of grammatical structures, but there are some errors that affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

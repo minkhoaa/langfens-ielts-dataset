@@ -1,0 +1,21 @@
+{
+  "id": "38d50aea-48d3-42da-9463-e4a97c735efc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11340 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart depicts the differences in the average price of three commodities monthly, which are measured in percentages in 2014.\nAt the beginning of the year, copper and zinc had similar values of change in price at 1% and 2%, respectively. However, the highest percentage among the three was possessed by nickel at 6%. Then, all of them had constantly decreased gradually until June, as their lowest numbers for nickel, zinc, and copper were -3%, -1%, and -0.5%.\nHaving experienced a dip, they managed to get back in July with nickel at -1%, zinc at 0.5%, and copper at 1%. At the same time, their numbers were stagnant at their levels in that month to September before they had a slight decline in October and rose up again to similar points at the beginning of the year; except for nickel, which had drastically dropped to approximately the same value as the other metals that ranged between 1% and 2%.\nTo conclude, copper, nickel, and zinc experienced the lowest point in June, and nickel faced the most drastic downfall of price change among the others.",
+  "word_count": 185,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends in the graph, but it could be more detailed in its analysis of the data. For example, it could mention the specific months when each metal experienced its highest and lowest price changes.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but it could be more precise in its language. For example, instead of saying \"had a slight decline,\" the report could use a more specific term like \"decreased slightly\" or \"experienced a minor dip.\"",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

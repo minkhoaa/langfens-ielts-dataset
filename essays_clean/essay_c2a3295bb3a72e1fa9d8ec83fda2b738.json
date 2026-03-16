@@ -1,0 +1,16 @@
+{
+  "id": "cadc8918-dc3e-4f4a-8b12-b6b5899ebf9c",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The line graph below gives information about the number of visitors to three London museums between June and September 2013.\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "Line graph illustrates the number of visitors to three London museums between June and September 2013. Overall, all Museum saw a downward trend from July to August, contrasting with upward pattern recorded from August to September. Another striking feature is that the British Museum had the highest number of visitors in three London museums, while the remaining museums increased slightly at the end of period.\n\nAs can seen from the line graph, the British Museum topped the list in June with 600 000 visitors, next is the Natural History Museum with 550 000 visitors and the last is the Science Museum with 400 000 visitors. In the next month, the British Museum rose dramatically to about 750 000 visitors, whereas the remaining museums from 550 000 visitors and 400 000 visitors both declined steadily to about 380 000 visitors. \n\nIn August, the British Museum decreased significantly to from 750 000 visitors to 500 000 visitors and the Science Museum saw a dip, reaching its lowest point about 300 000 visitors, respectively. Besides, the Natural History Museum saw no change since July with about 380 000 visitors.\n\nIn the following month, all the figures rose slightly after having a dip in August. The British Museum witnessed a rise to 650 000 visitors,  Science Museum increased to 450 000 visitors and Natural History Museum rose to 450 000 visitors.\nLastly, the British Museum had the highest number of visitors overall with reaching to peak in July with 750 000 visitors, the Natural History Museum showed a steady upward trend after June and the Science Museum declined in August then rose again in September which is much more than in June.",
+  "word_count": 278,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.5,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

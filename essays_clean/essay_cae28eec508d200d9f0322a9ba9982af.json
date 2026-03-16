@@ -1,0 +1,21 @@
+{
+  "id": "0b4e6bb9-6733-4d4b-b2ff-864b1b587a2a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The first bar chart illustrates the rates of marriages and divorces (in millions) from 1970 until 2000, while the second chart depicts the status of American adults (in percentages) in two years, 1970 and 2000.\nOverall, on the first graph, the number of marriages outnumbered that of divorces. Furthermore, in both years, most adults in America were married.\nAccording to the first chart, the number of marriages remained stable for a decade, from 1970 until 1980. Moreover, the number slightly fell by roughly 0.25 after each decade, dropped to around 2.25 million in 1990, and 2 million in 2000. In terms of divorce rates, the number slightly fluctuated throughout the years, with a peak of nearly 1.5 million in 1980 and a low of 1 million in 1970 and 2000.\nOn the second chart, it can be seen in 1970, a vast majority of the adults (70%) were married, however, after some time it dropped to 60%. Then, in both years, only a small minority were widowed and divorced. The number of people who never married slightly increased, from around 15% to 20%.",
+  "word_count": 183,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the visual information are adequately covered, but there are some inaccuracies and omissions in the report. The comparison between marriage and divorce rates is not clearly presented, and the marital status changes are not fully detailed.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure. However, there are some issues with the flow of information and the logical progression of ideas.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates some flexibility in language. However, there are instances of repetition and some inaccuracies in word choice.",
+    "grammar": "A variety of sentence structures are used, and there is evidence of complex sentences. However, there are some errors in grammar and punctuation that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

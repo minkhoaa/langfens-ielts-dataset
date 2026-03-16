@@ -1,0 +1,21 @@
+{
+  "id": "9fa5644c-d71e-487e-80c2-3d085e0a9582",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some believe that people are naturally born leaders while others feel that leadership skills can develop. Discuss both views and give your opinion.",
+  "essay_text": "It is a common belief that leadership is given by nature. Although some others defend that leader can be trained . Even though many traits of successful leaders are common and considered genetic, I believe anyone can learn to lead.\r\n\r\nMany famous leaders share similar qualities, such as a strong tone of voice, charisma, and high self-esteem. This creates the belief that by combining all these ingredients, everyone can easily influence crowds. For example, many political leaders, create an image of a strong, capable man only with their speeches. However, there are lots of self-improvement books in the market about leadership. The improved technology and recent research projects around human psychology provided more information than ever. For example, people think that emotional intelligence is much more important than cognitive intelligence in the workspace.",
+  "word_count": 133,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Prompt:* Discuss both views (born leaders vs. trained leaders) and give your opinion.\n        *   *Execution:* The writer mentions the \"born\" view briefly (traits like voice, charisma). They mention the \"trained\" view briefly (self-improvement books, technology/research). They give an opinion (\"I believe anyone can learn to lead\").\n        *   *Issues:* The development is severely underdeveloped. The arguments are superficial. The word count penalty will hit this hard. The \"born\" argument is barely discussed before pivoting to the \"trained\" argument. The example of political leaders is a bit confusing in the context of the \"born\" argument (it implies they create an image, which suggests skill, not just nature).",
+    "lexical": "*   *Vocabulary:* \"common belief,\" \"genetic,\" \"charisma,\" \"self-esteem,\" \"emotional intelligence,\" \"cognitive intelligence.\"\n        *   *Issues:* Some good attempts (\"cognitive intelligence\"), but the range is limited due to the length. \"Strong tone of voice\" is a bit basic."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay (approx. 120 words) on the topic: \"Some believe that people are naturally born leaders while others feel that leadership skills can develop. Discuss both views and give your opinion.\"\n    *   **Scoring:** Use 0.5 increments. Calculate overall score by averaging four criteria (TR, CC, LR, GRA).\n    *",
+  "_original_topic": "Some believe that people are naturally born leaders while others feel that leadership skills can develop. Discuss both views and give your opinion.\n\nIt is a common belief that leadership is given by nature. Although some others defend that leader can be trained . Even though many traits of successful leaders are common and considered genetic, I believe anyone can learn to lead.\r\n\r\nMany famous leaders share similar qualities, such as a strong tone of voice, charisma, and high self-esteem. This creates the belief that by combining all these ingredients, everyone can easily influence crowds. For example, many political leaders, create an image of a strong, capable man only with their speeches. However, there are lots of self-improvement books in the market about leadership. The improved technology and recent research projects around human psychology provided more information than ever. For example, people think that emotional intelligence is much more important than cognitive intelligence in the workspace."
+}

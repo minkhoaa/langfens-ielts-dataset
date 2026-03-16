@@ -1,0 +1,21 @@
+{
+  "id": "c9f5a2eb-a483-437d-8e5d-9621713861db",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "generated description.\nThe image shows a 15-step process diagram of making ketchup, with each step represented by a numbered illustration. Step 1 involves picking tomatoes and placing them in a basket, while step 2 involves sorting the good and bad tomatoes. Step 3 shows the tomatoes being sent to a factory via a truck, and step 4 involves removing the stalk and skin of the tomatoes. Step 5 shows the tomatoes being placed in a container, and step 6 involves crushing the tomatoes, also in a container. Step 7 adds sugar, vinegar, and salt to the mix in a container, while step 8 involves boiling the mixture. Step 9 shows the mixture being left for two hours, and step 10 involves pouring the ketchup into a bottle. Step 11 involves labeling the bottles, and step 12 is quality control. Step 13 shows the ketchup bottles being packaged, while step 14 shows the bottles on sale at a supermarket. The final step, 15, shows the ketchup being used with a hamburger\nand fries.",
+  "word_count": 172,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the 15-step process of making ketchup, covering most of the main features. However, the last part of step 15, where the ketchup is used with a hamburger and fries, is missing.",
+    "coherence": "The report is well-organized and easy to follow, with a clear structure and logical progression of ideas. The use of cohesive devices is effective, maintaining coherence throughout.",
+    "lexical": "The vocabulary used is precise and appropriate for describing the ketchup-making process. There is a wide range of vocabulary used accurately, enhancing the overall description.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy with a variety of sentence structures used effectively. Punctuation and grammar are consistently correct, contributing to the clarity of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

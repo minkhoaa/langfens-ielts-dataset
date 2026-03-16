@@ -1,0 +1,21 @@
+{
+  "id": "0f64605f-177e-43cb-aef5-adba9d1a6c64",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1936 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The diagram below shows a report from 2008 that informs the USA energy consumption since 1980 with forecast until 2030. In general overview, petrol and oil sources significantly increase, while coal and natural gas both gradually rise, and in the bottom number the nuclear, solar/wind, and hydropower sources are steadily unchanged.\nThe amount usage of petrol and oil fluctuated by 35 quadrillion units from 1980 and went up to 40 quadrillion units in 2005, it was estimated to rise higher by add more ten as per 2030. For coal and natural gas as the source of fuel energy, the usage quantities were sightly increase from 15 quadrillion to 23 in 2005. It is projected to add up more for coal and steady as for natural gas.\nNuclear, solar/wind, and hydropower consumption in the same period were always about or above 5 quadrillion from 1980 to 2005. Nuclear and Solar/Wind energy sources is forecasted to increase between 5 to 10 quadrillion in 2030. Meanwhile, the hydropower is projected to fall more under 5 quadrillion during this period.",
+  "word_count": 176,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, including the trends for different energy sources from 1980 to 2030. However, there are some inaccuracies in the specific data reported, and the comparisons could be more precise. The word count is also below the minimum requirement.",
+    "coherence": "The report is generally coherent and the progression of ideas is understandable. However, there are some issues with paragraphing and the use of cohesive devices, which affect the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and some awkward word choices. The report would benefit from more precise and varied vocabulary related to energy consumption and trends.",
+    "grammar": "The report demonstrates an attempt to use a mix of sentence structures, but there are numerous grammatical errors and inaccuracies in verb tenses, prepositions, and word forms. Punctuation is also inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

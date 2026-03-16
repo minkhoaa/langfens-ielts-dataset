@@ -1,0 +1,21 @@
+{
+  "id": "d6e1f48a-2f8e-48d1-9bc1-5cb66cd00462",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The graph provides an overview of the changes in music consumption methods between 2011 and 2018, comparing three distinct categories: streaming, downloads, and CD purchases.\nOverall, both digital downloads and physical sales of CDs experienced a consistent decline throughout the period. While CD sales began their downward trajectory in 2011, the decline in downloads became evident only after 2014. In contrast, streaming witnessed a remarkable surge in popularity, especially from 2013 onwards.\nIn 2011, CDs accounted for the majority of music purchases, comprising 55% of total sales, whereas streaming was relatively insignificant, representing only 5%. Downloads, at that time, captured 35% of the market. As physical sales gradually decreased, digital downloads increased, surpassing CD sales by mid-2013. Streaming also saw a modest rise during this time, doubling its share to 10%, before accelerating substantially in subsequent years.\nBy 2014, downloads reached their peak, accounting for approximately 43% of sales. However, this upward trend was short-lived, as downloads fell steadily to 30% by 2018, only slightly ahead of physical sales, which had dropped to 25%. Streaming, on the other hand, outstripped both downloads and CDs, commanding just over 40% of the market by the end of the period.",
+  "word_count": 197,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used with precision and accuracy.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

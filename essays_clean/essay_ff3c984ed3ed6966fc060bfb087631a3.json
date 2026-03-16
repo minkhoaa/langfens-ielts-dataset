@@ -1,0 +1,21 @@
+{
+  "id": "7df27c18-c96f-4e5a-aaaa-6e43222b20b1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10659 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph presented elucidates the daily internet usage percentages among various adult age groups in the UK from 2003 to 2006.\nA general trend is discernible, indicating a decline in internet engagement across all age segments during the specified timeframe, with the 16-24 age cohort consistently demonstrating the highest usage rates.\nIn the 16-24 age category, internet usage commenced at a robust 110% in 2003, peaking at 115% in 2004, and then experiencing a decrease to 105% in 2005, culminating in 100% by 2006. The 25-44 age group exhibited a steadier trend, starting at 80% in 2003 and increasing to 85% in 2004, but subsequently declined to 80% in 2005 and 75% in 2006. This illustrates a significant engagement level in the younger demographics while suggesting a more gradual decline among older, yet still comparatively active, users.\nConversely, older age brackets displayed a noticeable downturn in their internet usage. The 45-54 group started with 70% in 2003, which dipped to 65% in 2004 and further descended to 60% in 2005, finishing at 50% in 2006. Meanwhile, the 55-64 group began with a mere 40%, saw a brief rise to 45% in 2004, before plummeting to 40% in 2005, and concluding at 27% in 2006. Lastly, the 65 and older demographic exhibited the lowest engagement levels, initiating at 20% in 2003, increasing slightly to 25% in 2004, but ultimately declining to 20% in 2005 and 17% in 2006, confirming a pervasive diminishing trend across all older age groups",
+  "word_count": 248,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the graph are accurately described and analyzed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

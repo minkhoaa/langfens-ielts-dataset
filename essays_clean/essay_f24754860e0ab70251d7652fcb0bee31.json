@@ -1,0 +1,21 @@
+{
+  "id": "ec3a1985-af94-422d-b810-3dbb467ba1ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1128 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the proportion of people watching TV and listening to the radio during a typical day in the UK in 1992.\nIn general, there are noticeable fluctuations in the use of both mediums, but it is clear that radio has a larger audience in the morning, while TV’s viewership in the afternoon and evening time is significantly higher.\nTurning to the specifics, nighttime and early morning in October-December period of 1992 were the least popular span to the use of TV and Radio, with ratings being under 7% for a few hours. However, from 6 in the morning until around 12:30, radio was used by a much higher percentage of people, with a peak of 25% at approximately 8 o’clock.\nLater in the day, after 13:00, there was a shift in preferences as TV’s audience was markedly larger on a consistent basis, reaching nearly 45% at around 20:00. In the meantime, radio’s audience saw an overall downward trend, decreasing from 15% at 13:00 to under 5% at 23:00.",
+  "word_count": 171,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the description of the data. The overall trends are identified, but there are some discrepancies in the specific details provided.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and progression of ideas. However, there are some issues with accuracy and precision in the details provided, and the paragraphing could be more effectively managed.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a relatively wide vocabulary. However, there are some inaccuracies and imprecisions in the use of vocabulary, and a few awkward expressions are present.",
+    "grammar": "A wide range of grammatical structures is attempted, and there is evidence of control and flexibility. However, there are some errors in sentence structure, verb tense, and preposition usage throughout the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

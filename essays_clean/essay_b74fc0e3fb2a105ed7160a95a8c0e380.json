@@ -1,0 +1,21 @@
+{
+  "id": "78b6c5f5-3bdf-43c5-ab23-c0f20aa0d6d7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram provides information on how sugar is produced by sugar cane.\nLooking from overall perspective, it is clearly evident that it is a linear process consisting of four main stages: farming, crushing, purifying and drying.\nThe first step is to grow sugar cane and it takes 12 to 18 months for it to mature. After it has fully grown, it is harvested either manually or mechanically. The manual method involves farmers removing the leaves first and then chopping the canes, while mechanized method uses machine to cut the canes directly.\nThe harvested canes then crushed in a mill to extract the juice, which later on is purified using a limestone filter. Next, the purified juice is boiled in an evaporator to remove water, which concentrates into a syrup. The syrup is then poured into a centrifuge where it spun at high speed to separate sugar crystals. Ultimately, the crystals are dried and cooled, and final product we get is called sugar.",
+  "word_count": 162,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main stages involved in the manufacturing process of sugar from sugar cane. However, there are some inaccuracies and omissions in the report, such as not mentioning the evaporation process and the centrifuge step, which are key components in the diagram.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. However, there are some minor issues with paragraphing and the flow of information, such as the abrupt transition between the stages of the process.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a mix of simple and complex structures. However, there is room for improvement in terms of using more precise and accurate vocabulary related to the manufacturing process of sugar from sugar cane.",
+    "grammar": "There is a variety of sentence structures used in the report, showcasing a decent level of grammatical range. However, there are some errors in sentence construction and punctuation that slightly affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

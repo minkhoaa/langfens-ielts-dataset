@@ -1,0 +1,21 @@
+{
+  "id": "be838642-061f-4665-bd6f-1e5672691978",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2071 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart below illustrates the proportions of the population of urban residents in four countries over 50 years, with the forecast for 2030 and 2040.\nOverall, all four countries experienced an upward trend in urban population from 1970 to 2020, along with a forecast of significant percentage growth in the future.\nAt the beginning of the period, the proportion of urban residents in Malaysia was around 30%, and the same was true for the Philippines as well. By the end of the half century, that is, by 2020, the percentage of Malaysia had significantly increased to 75%, whereas in the Philippines, a dramatic change was observed; in the year 1990, the percentage had been the highest, at around 50%, but by the year 2020, the rate had fallen to 45%.\nIn Indonesia, while around 15% lived in cities in 1970, in 2020, the numbers stood at 50%. In Thailand, the proportions were around 20% of the urban residents, which had risen to around 30% by 2020, but was the least among the proportions of all three other countries.\nOverall, in the next 20 years, growth is expected to slow in countries where cities are home to 9 out of 10 individuals, rising by no more than 10%. Thailand, however, has risen by 15% in the next two decades.",
+  "word_count": 218,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the graph but lacks specific details and comparisons between the countries. The trends and predictions are mentioned, but some inaccuracies and omissions are present.",
+    "coherence": "The report is mostly coherent and organized with clear paragraphing. However, there are some issues with cohesion as the comparisons between the countries are not consistently made, and the information is not always logically connected.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices to enhance the description of the data.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy and sentence fluency is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d3440e27-25a2-431b-b808-cb1501bc0df2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12555 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph represents the production of fuel in the United Kingdom from 1981 to 2000. As we look at the graph, the blue line represents petroleum, the orange dotted line shows natural gas, and the gray line represents coal.\nIt is evident that petroleum has been the most used fuel from both natural gas and coal until 2000. From the year 1981 to 1986, the consumption of approximately 90 to 140 energy units. From 1986, the usage decreased to 100 energy units, and then again, it raised to steadily 140 energy units until 2000.\nIn the early years, coal was at a good rate of around 80 energy units but it decreased from 1986 until 2000 to less than 40 energy units.\nAs far as natural gas is concerned, its usage from 1981 to 1990 was the lowest among others with approximately 40 energy units. Since 1990, consumption has increased steadily to more than 100 energy units until 2000.\nOverall, petroleum was the most used fuel among the other two fuels i.e., coal and natural gas. the usage of coal decreased with time while the demand for natural gas increased.",
+  "word_count": 191,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good summary of the main features of the graph, highlighting the trends in production levels of petroleum, coal, and natural gas over the years. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and some repetition of ideas.",
+    "lexical": "There is a sufficient range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More attention to grammatical accuracy is needed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

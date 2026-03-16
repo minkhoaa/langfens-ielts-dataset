@@ -1,0 +1,21 @@
+{
+  "id": "bb740ad4-7104-4c6b-86b9-b32887279e1b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #470 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the trends in telephone call durations across three distinct categories in the UK from 1995 to 2002, measured in billions of minutes.\nOverall, it is evident that the total number of mobile calls experienced a substantial rise, while local-fixed line calls witnessed a significant decline, and national and international-fixed line calls remained relatively stable throughout the observed period.\nIn terms of local-fixed line calls, there was a marked decrease from 72 billion minutes in 1995 to 59 billion minutes by 2002. This downward trend indicates a shift in communication preferences among consumers, with fewer individuals relying on local fixed-line services over the years.\nConversely, mobile calls showed an impressive escalation during the same period, soaring from a mere 2 billion minutes in 1995 to an outstanding 45 billion minutes in 2002. This colossal increase underscores the growing popularity and accessibility of mobile telecommunications, contrasting sharply with the static nature of national and international-fixed line calls, which fluctuated minimally from 38 billion to 37 billion minutes.",
+  "word_count": 169,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the main features and comparisons in the chart. All key aspects are covered accurately and effectively.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The language is natural and fluent.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor errors are present but do not detract significantly from the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b611ede1-1b8e-4001-ba0d-2c7a4161b6b0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9579 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides data on changes in transportation modes in England between the years 1985 and 2000, measured in miles per person per year.\nOverall, the table illustrates a significant shift in transportation preferences over the fifteen-year period. Car travel notably increased, while public bus use declined. Conversely, long-distance bus, train, taxi, and ‘Other’ travel modes experienced an upward trend.\nThe data reveals that car travel was the most popular mode of transportation in both years, with a substantial rise from an average of 3199 miles per person in 1985 to 4806 miles in 2000. In contrast, local bus usage decreased by almost half from 429 miles in 1985 to 274 miles in 2000. Conversely, long-distance bus travel increased significantly from 54 miles to 124 miles during the same period.\nMoreover, train usage saw a moderate increase from 289 miles in 1985 to 366 miles in 2000. Interestingly, while walking and ‘Other’ modes of transport also demonstrated growth, cycling and taxi usage remained relatively stable with slight declines by 2000. In conclusion, the data underscores a clear preference for car travel over other modes during the period under consideration.",
+  "word_count": 189,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the changes in transportation modes between 1985 and 2000. The key features of the table are covered, but there could be more specific data mentioned.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made to enhance coherence further.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the changes in transportation modes. The report demonstrates a precise choice of words and shows flexibility in language use. Some more varied vocabulary could be included to enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. The sentences are mostly error-free, showcasing control over grammar and punctuation. Some complex structures could be incorporated to elevate the grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9da39e1f-7ded-492c-b732-04a5a54c17f3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #419 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The supplied graph illustrates the production levels of the main types of fuel in the United Kingdom from 1981 to 2000.\nLooking from an overall perspective, it is readily apparent that there are a total of 3 main lines representing three types of fuel with comparison to energy units: coal, natural gas, and petroleum. The petroleum line has the highest rate in energy units, whereas the coal trend is the lowest one.\nAs presented in the illustration, initially, the coal line started with 80 energy units, but shortly, in 1983, within a period of 5 years, its line rapidly decreased. Soon, the coal line rose up a little, to the point of 60. Then, its line had a slowly decreasing trend. While the petroleum line graph had an explosion in 1981 and reached a maximum in 1983 with 140 energy units, and until 1986, it kept this rate. After that moment, the line began to slowly decrease but stopped in the year 1990. Then, it started to grow up again until 2000, reaching 140 energy units. In contrast to all the graphs, natural gas was the most predictable. It started with 40 energy units and began to grow slowly, without any stops and pauses, and this line ended with a number of 100 in the energy units rate.",
+  "word_count": 218,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed summary of the main features of the graph, highlighting the trends of coal, natural gas, and petroleum production levels over the period. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some improvements can be made to enhance coherence and cohesion further.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and there is room for improvement in the precision of word choice.",
+    "grammar": "A variety of sentence structures are attempted, but there are instances of grammatical errors and awkward phrasing. More attention to grammatical accuracy and sentence complexity is needed for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0cd82478-f67d-4431-992e-55d695956d1f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages required to produce coffee products from coffee beans",
+  "essay_text": "The diagram depicts the different stages of producing coffee products from coffee beans. Overall, the process of making coffee products include consecutive 8 stages which starts from harvesting coffee beans, and ends with purchasing of the coffee products. Additionally, the process requires both human labor, and the use of certain machines.\nFirst of all, coffee beans are harvested by farm workers once in a year. Then these beans are sent to processing in order to test them whether they can be considerable to next process or not. Next, checked coffee beans are dried for about 24-72 hours before they will be halled with some special machines support.\nThe coffee beans which will be hulled are roasted approximately 10-20 minutes in order to make the product ready for packing with paper or plastic bags. Then these packed coffee products are transported in trucks to various markets so as to be purchased by cutomers.",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, covering all the stages mentioned in the diagram. However, there are some minor inaccuracies and omissions in the content, such as the omission of the 'Delivery' stage and the lack of detail about the 'Purchase of coffee products' stage.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. However, there are some issues with paragraphing and the flow of information, which affects the overall coherence and cohesion.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, there is a lack of more sophisticated and precise vocabulary that could enhance the overall lexical resource.",
+    "grammar": "There is evidence of a range of grammatical structures, but there are also noticeable errors in sentence structure, verb tense consistency, and word form. More accurate and varied use of grammar is needed to improve the overall score in this criterion."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

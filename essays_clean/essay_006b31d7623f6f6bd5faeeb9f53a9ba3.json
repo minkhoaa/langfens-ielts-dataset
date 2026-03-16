@@ -1,0 +1,21 @@
+{
+  "id": "85e0ac69-a625-4e35-80b6-ddfed24dc30d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #213 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the rate of consumption of three spreads, which are margarine, low-fat and reduced spreads, and butter, from 1981 to 2007.\nIt is clearly mentioned that margarine and butter are used earlier than low-fat and reduced spreads.\nThe staple spread from the early 1980s till the early 1990s was butter. The consumption of margarine followed a fluctuating trend over the years, from 1981 to 1986. The consumption decreased but then rose till 1991 and remained stagnant till 1996 after which it started declining. The use of low-fat and reduced spread began from 1996 and rose sharply from the first year till 2001 after which its preference decreased.\nWith regards to quantity, butter peaked at about 160 grams after which it followed a downward trend. The quantity of Margarine was within 80-100 grams for 20 years till 2001 after which it fell to 40 grams in 2007. The number of low-fat spreads crossed 80 grams in 2001 after which its consumption quantity fell.",
+  "word_count": 164,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main trends in the consumption of spreads from 1981 to 2007. However, there are some inaccuracies and omissions in the details, such as the specific quantities consumed and the timing of the shifts in consumption patterns.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and clarity in the information presented, affecting the overall coherence.",
+    "lexical": "The vocabulary used is generally appropriate, but there is room for improvement in terms of accuracy and precision. Some inaccuracies and repetitions are present, impacting the lexical resource score.",
+    "grammar": "There is a range of sentence structures used, but there are some errors in grammar and punctuation throughout the report. More attention to accuracy and complexity would enhance the grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8d18f7c4-9cea-49f7-b4a4-34952ae105fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The presented maps illustrates the information about the differences of the underground tunnel systems for cars between two Australian cities.\nIn general, it can be clearly seen that the two underground tunnels have a different shape along with the difference in the length. The underground tunnels are built in the different period of time, in which that one is constructed earlier that the other one, as similar to the cost, one is cost more expensive than the other.\nTo begin with, in the first map (upper maps), the underground tunnel is surrounded by a sand, while the lower tunnel is covered by stone and clay. Furthermore, the lower tunnel in the second map has a higher length and wide than the upper tunnel in the first map (2,2 km and 1,5 km respectively).\nThe given maps also shows that the upper tunnel had been built earlier in between 1986 until 1998, while the lower tunnel was built in between 2002 until 2006. In addition, the upper tunnel cost lower than the upper tunnel ($1,1 billion and $555 million).",
+  "word_count": 178,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the tunnels, but it could be more concise and focused on the key comparisons. Some details are not directly relevant to the task.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by grammatical errors and awkward phrasing. The use of parentheses is not always appropriate.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not precise or natural. There are some repetitions and inconsistencies in the use of terminology.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8632b08c-c566-4f34-a583-ce98c778b104",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #931 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph elucidates the level of production of the fuels in the United Kingdom between the period of 1981 to 2000. Overall, it can be seen that all three kinds of fuels had a different trend during the period reported. Natural gas had an increasing trend, while coal had a decreasing trend, and petroleum had an irregular movement.\nIn detail, The UK produced natural gas from 1981 to 1990 for just approximately 40 million tonnes of oil. But then, it is reported that starting in 1991, the production soared dramatically to double in just 5 years, in 1996 for 80 million tonnes and continue to rise until 100 tonnes in 2000. On the other hand, in 1981 – 1983, coal production was 80 million tonnes, and then plunged to half, below 40 million tonnes in 1984. Even though in 1985 the production was stepping up, however, the production began to drop again slowly to nearly 30 million in 2000. Finally, petroleum was the one with a fluctuating trend. Nonetheless, it produced 90 million tonnes in 1981, which was the highest compared to other fuels, and ended up with 140 million tonnes in 2000 which is also the highest among other fuels production.\nTo wrap up, the UK’s main fuels production levels are mainly petroleum with an unprecedented trend, followed by natural gas which has an increasing trend, and coal was the lowest production level which also has a decreasing trend.",
+  "word_count": 241,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the different trends of petroleum, coal, and natural gas production over the period. However, there are some inaccuracies in the specific production levels mentioned.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas and the use of linking words helps in connecting different parts of the report. However, there are some instances of repetition and wordiness that could be improved.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score. Some sentences could be more concise and precise.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence structure and verb tense consistency. Punctuation is generally used correctly, but there are instances of run-on sentences that could be revised for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

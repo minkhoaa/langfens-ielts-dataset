@@ -1,0 +1,21 @@
+{
+  "id": "654a1671-a4d7-43be-8bd1-dfc58816cb41",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The provided illustration highlights the process by which electricity is produced through a geothermal energy. Overall, what stands out from the diagram is that the process consists of five steps, starting from pumping down cold water into the geothermal zone and culminating in producing electricity from the generator which powered by turbine.\nIn the first step, cold water is injected through the injection well and travels to a depth of 4.5 km into the geothermal zone with hot rocks. Then, the water heats up and transforms into hot water, which is subsequently pumped up through the production well. After that, it enters the production well and then pumped up into condenser.\nThe last step, once the hot water has been pumped up in the condenser, the steams is produced. In the following stage, steam passes into the turbine, which is powered through it. Finally, the generator, which is powered by turbine, produces electricity where it is then transferred into lines.",
+  "word_count": 160,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the process of geothermal energy production. However, there are some minor inaccuracies and omissions in the description of the process.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of ideas and the use of connectors. The grammar errors also affect the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice.",
+    "grammar": "The report demonstrates a good range of grammatical structures, but there are several errors in grammar and punctuation that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

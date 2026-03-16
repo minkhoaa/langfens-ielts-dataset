@@ -1,0 +1,21 @@
+{
+  "id": "f6e262cd-9863-42d1-978d-f7aef08dad7c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1166 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides data on the prevalence of seven educational problems faced by children in two primary schools, School A and School B, in the years 2005 and 2015. A clear contrast emerges between the two schools, with School A demonstrating a notable decrease in the percentage of students experiencing these problems, while School B shows an overall increase.\nIn 2005, School A exhibited significantly higher percentages of students facing educational challenges compared to School B. Listening skills, verbal expression of ideas, and concentration in lessons were the most common problems in both schools, with figures ranging from 35% to 40% in School A and 11% to 15% in School B. School A, however, had a significantly higher percentage of children struggling with following instructions (42%) compared to School B (6%).\nBy 2015, a significant shift in the trend was observed. School A witnessed a substantial decrease in the percentage of students experiencing problems in the areas of listening, verbal expression, concentration, and following instructions, with figures ranging from 18% to 21%. Conversely, School B experienced an increase in these areas, with percentages ranging from 12% to 15%. The remaining problem areas, including reading ability, handwriting, and spelling, remained relatively stable in both schools, with percentages ranging from 23% to 28% in School A and 7% to 10% in School B.",
+  "word_count": 221,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the data presented in the table. It effectively highlights the key trends and comparisons between the two schools.",
+    "coherence": "The report is well-structured and logically organized. The paragraphs flow smoothly and the ideas are connected effectively.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

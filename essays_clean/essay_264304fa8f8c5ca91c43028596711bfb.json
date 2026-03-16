@@ -1,0 +1,21 @@
+{
+  "id": "07e4526c-8bd6-43b6-8924-ccbac073e9d5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2230 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given display illustrates the data about ten countries that produced and consumed the largest rate of electricity in 2014. It is readily apparent that China and the United States led in both electricity use and output. Generation of the power exceeded in all the countries except Germany.\nIt is obvious that China experienced the pick point in generation and consumption of electrical power with 5398 and 5322 respectively. Similarly, the United States was the second largest consumer with 4099 and generator with 3866 billion kWh.\nOf the remaining eight countries, Russia was the only one that produced (1057 billion) and consumed (19 billion less) more than 1000 billion. In comparison, the corresponding figures for Korea were the smallest, which were 485.1 billion kWh., and 449.5 billion kWh. accordingly.\nIn Japan, Canada, France and Brazil, consumption ranged roughly from 455 to 857 and generation while their production rate arrayed from 526 to 936. It is also noteworthy to say that Germany was the only country that used more power than it generated at 582.5 and 526 billion kWh. respectively.",
+  "word_count": 179,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the bar chart, highlighting the top countries for electricity production and consumption. However, there are some inaccuracies in the reporting of specific data, such as Germany's consumption and production figures.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing, and the use of cohesive devices could be improved for smoother transitions between ideas.",
+    "lexical": "There is a good range of vocabulary used to describe the data, and the report demonstrates a relatively high level of precision in word choice. However, there are some instances of awkward or inaccurate phrasing that affect the overall lexical resource score.",
+    "grammar": "The report exhibits a wide range of grammatical structures, but there are some errors in sentence structure, tense usage, and subject-verb agreement. Additionally, there are punctuation errors that impact the overall grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

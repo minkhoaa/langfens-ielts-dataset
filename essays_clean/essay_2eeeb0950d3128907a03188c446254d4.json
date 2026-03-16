@@ -1,0 +1,21 @@
+{
+  "id": "d4ee2112-f5ed-486f-814f-f46b368b0d8e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram illustrates the process of making recycled paper. The process consists of four main stages: making pulp, filtering, cleaning, and making paper. Overall, the recycling process involves a series of mechanical and chemical treatments aimed at transforming used paper into a clean and usable product.\nIn the first stage, the used paper is transported on a conveyor belt into a pulping machine, where it is mixed with water and chemicals to create a mixture of unfiltered pulp.\nThe second stage involves filtering this pulp mixture. The mixture passes through a filtration system that removes larger particles, resulting in filtered pulp.\nNext, the filtered pulp undergoes a cleaning process. It is then mixed with water and soap, and air is introduced to help remove ink and other contaminants. The result is a cleaned pulp.\nFinally, the cleaned pulp is passed through heated rollers, forming sheets of recycled paper. This paper is then rolled onto a new conveyor belt, ready to be used.",
+  "word_count": 162,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the provided diagram. All the main features of the process are accurately described and compared where relevant.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information makes the process very clear.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

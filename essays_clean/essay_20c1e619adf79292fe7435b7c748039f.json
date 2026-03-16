@@ -1,0 +1,21 @@
+{
+  "id": "e04774c8-b4cf-44b3-9af4-3cd9d4b0cc43",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #939 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This line graph represents numerical trends of the amount of major fuels produced, consisting of petroleum, coal, and natural gas in a European country from 1981 to 2000.\nOverall, it is noticeable that there were fluctuations in both petroleum and coal. While petroleum reached its peak of nearly 145 energy units, coal summited at approximately 80 units. However, natural gas production unit increased continuously. Interestingly, by the year 2000, the UK generated petroleum at the highest rate, followed by natural gas, and coal.\nFocusing on the production rate of petroleum, the data shows that around 90 units were generated in 1981. From 1984 to 1987, the amount of petroleum manufactured by the UK remained stable at 140 units. Subsequently, the number has significantly dropped by 40 units. Since 1989 onwards, the figure continuously increased.\nTurning to the information of coal production unit, it reached its initial peak at 80 units. Unfortunately, there was a rapid drop by half in1984. Afterwards, it moderately increased to 60 units by the year 1986. However, the number consistently declined throughout the year from 1986 to 2000.",
+  "word_count": 182,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between the different fuels are not consistently made.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences could be better connected for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings. More attention to grammar and sentence construction is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

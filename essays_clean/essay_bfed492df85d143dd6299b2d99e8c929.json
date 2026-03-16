@@ -1,0 +1,21 @@
+{
+  "id": "108f9674-7394-4307-8afc-8376e6338907",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2821 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table illustrates date opened, kilometres of route and annual passenger numbers on average in millions of subway systems in six big towns.\nOverall, it is clear that the number of passengers significantly fluctuated over regarded cities, while there was a gradual decline in the kilometres of route from London to Los Angeles.\nRegarding how long the undergrounds went, London’s railway system, which was opened in 1863, witnessed the highest point with nearly 394 kilometres. In contrast, over 100 years later, Kyoto was recorded to have the shortest distance travelled at 11 kilometres. Additionally, Paris and Tokyo took turn to remain at the second-highest and third-highest rank.\nConcerning the figures for people travelling by underground, Tokyo’s passengers hit its peak at 1928 million. Followed by London and Paris with respectively 775 and 1191 million. The lowest number of passengers was observed in Kyoto first opened in the 80s, which was also seen in the kilometres of route.",
+  "word_count": 158,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details about the passenger numbers.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "The report contains several grammatical errors, which affect the overall clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

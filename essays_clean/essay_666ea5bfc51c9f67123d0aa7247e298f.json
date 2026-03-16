@@ -1,0 +1,21 @@
+{
+  "id": "f2c39430-e912-49a0-bb66-47ac099af834",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The given diagrams illustrates series of steps required in making a handmade violin. Overall, there are a total of nine stages involved in making a violin, commencing with cutting a thin piece of wood with a saw and ending at completing the fabrication process.\nPrimarily, a thin piece of wood is cut in the shape exactly similar to how both the faces of violin would look like with the help of a saw. Moving on, a f-shaped hole is traced and is cut with the help of cutting tool in the front part of the violin symmetric to one another. The next stage includes the fabrication of back part with ribs on its edging boundaries with the help of glue. The ribs are given its desired shape with the help of tool where initially the unshaped strips are forced pressed on a heating tool which allows it to chang its shape accordingly.\nSubsequently, when the front and back part are glued together, other additional part of the violin are assembled together. These part may include the neck along with the scroll and strings running along neck. Finally the completed violin is then varnished for aesthetic purposes and is ready to be used or sell.",
+  "word_count": 204,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies in the number of steps involved in making a violin. The report mentions nine stages instead of the six steps shown in the diagram.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. However, there are some minor issues with paragraphing and the flow of information in a few places.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and awkward phrasings affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are some grammatical errors and punctuation issues that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "742192c4-a54a-4bac-a531-d137a1b52c8e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagram illustrates stages of generation the electricity in a way called Geothermal power plant.It uses steam wich is made from hot water by condenser to powerd turbine in order to sends it to generato to generate electricity.\nOverall,it is clear that how the electricity is generated in 6 steps.production starts with pumping cold water and turns it into steam by heating and sends it toword to the turbin in order to maks the generation work.\nFirstly,cold water has pumped 4.5km down and go through the geothermal zone and has been heated.Secondly the water is inverted to hot water and has been pumped up toword to condenser.\nThirdly steam been produced by Condenser and sent to the Turbine so it makes the turbine rotate by its power.Then as much as turbine has been rotated generator will get power from it and it produces electricity and finally will shift them through power tower",
+  "word_count": 152,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the stages of generating electricity using geothermal energy. However, there are some inaccuracies and omissions in the content, such as missing details about the injection well and the production well.",
+    "coherence": "The report lacks coherence and cohesion as the ideas are not presented in a logical sequence. The use of transition words and paragraphing could be improved to enhance the overall structure of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are several inaccuracies and repetitions. The report would benefit from more precise and varied word choices to convey the information more effectively.",
+    "grammar": "While a variety of sentence structures are attempted, there are frequent grammatical errors throughout the report. Punctuation and sentence construction need improvement for better clarity and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

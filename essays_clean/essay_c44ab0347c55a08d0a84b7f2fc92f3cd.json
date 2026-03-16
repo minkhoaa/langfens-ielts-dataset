@@ -1,0 +1,21 @@
+{
+  "id": "75b2073b-d45e-4ffb-a339-f35be9d304a1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2075 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided illustration of the line graph does delineate some information about the percentage of the number of residents living in cities in four distinct Asian countries, such as the Philippines, Malaysia, Thailaind, and Indonesia over the period of 50 years, from 1970 to 2020, with projections for 2030 and 2040.\nA glance at the graph reveals that all the figures increased in population except for the Philippines, which fluctuated throughout the time.\nIt is conspicuous that Malaysia have witnessed a dramatic increase of approximately 45 percent, from 1970 to 2020, and this tendency will have been preserved by the end of 2040, reaching nearly 80 percent. Moreover, the number of city dwellers in Thailand and Indonesia intersected in 2000, after which Thailand have reached a platue, while Indonesia have grown significantly by about 20 percent, and both of the figures will have been rising almost by the same value by 2040. Furthermore, the Philippines saw some ups and downs, climbing and then plunging to 50 and 40 percent respectively; however, the predictions show that the figure will notice an upward trend by around 1.5 times.",
+  "word_count": 186,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the graph, mentioning the trends in the urban population of the four Asian countries over the specified period. However, there are some inaccuracies and omissions in the report, such as not comparing the countries as required by the task and misinterpreting some data points.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with clarity and accuracy, such as inaccuracies in data interpretation and some awkward phrasing that affects the overall flow.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some words are misused or awkwardly placed, impacting the overall lexical resource. More precise and accurate word choices could enhance the quality of the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are errors in grammar and punctuation that hinder clarity and accuracy. Proofreading for such mistakes would improve the grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

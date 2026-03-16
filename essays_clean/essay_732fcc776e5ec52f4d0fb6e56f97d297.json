@@ -1,0 +1,21 @@
+{
+  "id": "06c5759b-2506-4c69-ad77-6256ec62a4f4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The diagram illustrates information about the steps involved in making tomato ketchup. Overall, there are fifteen stages in this linear process, beginning with picking tomatoes and ending with serving ketchup alongside hamburgers and fries.\nTo begin with, tomatoes are picked and placed in baskets. After that, they are sorted into good and bad tomatoes. Having been sorted, these tomatoes are transported to factories by truck. Following this, skins, stalks, and seeds are removed, leaving only the pulp, which is transferred into containers. The next step is that, tomatoes are crushed using machinery.\nAfter being crushed, seasonings like sugar, vinegar, and salt are added to the tomato puree. Subsequently, this mixture is boiled, after which left to simmer approximately two hours. Following this, the tomato ketchup is poured into specific bottles and then labelled “ketchup”. In the next stage, product quality is checked and the bottles are packaged. Having been packaged, they are delivered to supermarkets by truck. In the final stage, tomato ketchup is served with hamburger and fries.",
+  "word_count": 169,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately and completely addresses all parts of the task.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally.",
+    "grammar": "While the grammar is largely accurate and demonstrates a wide range of structures, a few minor errors were present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

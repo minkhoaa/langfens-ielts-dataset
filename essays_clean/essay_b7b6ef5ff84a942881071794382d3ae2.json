@@ -1,0 +1,21 @@
+{
+  "id": "50ee4f2d-b812-425a-b888-71b3e54c6b54",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4512 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportions of different sectors in India’s GDP between 1960 and 2000.\nOverall, there was an increase in the percentage of services contributing to India’s GDP, while a constant decline was seen in the figure for Agriculture. It is also clear that the industry sector consistently had the lowest figures during the period, even though a slight increase from 1980 onwards.\nThe contributions that Agriculture made to India’s GDP started at 63%, after which it experienced a considerable decrease to 45% in 1980. Opposite changes can be seen in the figures for Industry and Services, which rose from 16% and 17% to 20% and 23% in the first 20 years.\nFrom 1980 to 2000, the proportion of Agriculture contributing dropped significantly, reaching 13%. Meanwhile, the figure for Services increased sharply to 63% in 2000 and took the leading position in three sectors. The Industry sector remained a steady contributor to India’s GDP throughout the period.",
+  "word_count": 159,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the sector contributions to India's GDP from 1960 to 2000. The overview provided is clear and covers the main trends observed in the chart. However, there are a few inaccuracies and omissions in the specific data mentioned.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized and connected. Paragraphing is generally well-managed. However, there are some instances where the flow could be improved for better clarity and coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. Some terms are accurately used to describe the data, but there is room for improvement in terms of more precise and varied vocabulary choices.",
+    "grammar": "A wide range of grammatical structures is used with overall accuracy. The report demonstrates control over grammar and punctuation, contributing to clarity and coherence. Some minor errors are present but do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ef069dbc-900d-4df1-96e4-4384f400eaec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9435 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table shows data about cinema viewing across four movie types in four countries.\nOverall, there are significant variations in cinema viewing figures in four countries, indicating unique movie tastes among these nations. Additionally, action is embraced as the most popular movie genre in all countries. Moreover, India’s movie theater attendance for all film types is consistently predominant, except for horror.\nIn terms of India and Ireland, the former emerges as a leader in action category, with 8 million, surpassing the latter’s more modest 7.6 million. Similarly, India again leads in romance genre, with 7.5 million, outnumbering Ireland’s romance viewing by a notable 2.3 million, which standing at 3.8 million. Simultaneously, India also topples the list in comedy with 6.5 million, 1 million higher than Ireland’s. Nonetheless, India’s horror viewing is just 2.5 million, which is less than half of Ireland’s, reflecting the limited prevalence of this movie genre in India.\nTurning to the remaining countries, New Zealand and Japan share relatively uniform figures, with 7.2 million and 7.1 million in action and with 3.9 million and 4 million in comedy correspondingly. Strikingly, the former and the latter come in at an identical viewing figure for romance, at 4.5 million. This analysis represents similarities in movie genre options between the two countries. However, despite these analogies, the influence of horror film in New Zealand is more pervasive than in Japan with a considerable 4.7 million, nearly doubling Japan’s mere 2.2 million.",
+  "word_count": 241,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. There is a minor lapse in content as the report does not mention the overall total for each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is some evidence of sophisticated control of lexical features.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, there are a few minor grammatical errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

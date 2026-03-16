@@ -1,0 +1,21 @@
+{
+  "id": "8074e269-06b2-46af-ac7d-cb73b7bfb90f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the different stages of recycling bottles that are made from plastic. Overall, it takes nine steps in succession for a bottle to be ready to be used again.\nFirst, people should separate plastic bottles by depositing them in a recycling bin. Then, a truck transports them to the recycling center. In this place, at the first step, based on the fact that whether bottles can go successfully through the process or not, they are sorted into two groups by worker. They are subsequently pushed together to make the shape of a cube.\nPrior to the phase of washing, they are crushed into small pieces by being pushed through two circular machines, which rotate in reverse directions. There is a plastic-pellet producer that produces wet pellets from the washed plastic. As soon as they are heated to be dried, they are packaged to be sent and be utilized in the production of various day-to-day things, such as shirts, pencils, and plastic containers.\nOn the whole, machines play a significant role in the procedure of recycling plastic bottles, as more than half of the steps are done by them.",
+  "word_count": 190,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the recycling process, but there are some inaccuracies and omissions in the description of the steps. The report should have focused on the main features and made relevant comparisons, which are not clearly presented.",
+    "coherence": "The message is mostly coherent and cohesive, but there are some issues with the organization of ideas and the use of cohesive devices. The report lacks clear paragraphing and some information is presented in a confusing manner.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or appropriate. The report lacks precision and control of lexical features, and there are instances of awkward or unclear phrasing.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are noticeable errors in grammar, punctuation, and sentence construction. The use of tenses and word forms is inconsistent, affecting the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

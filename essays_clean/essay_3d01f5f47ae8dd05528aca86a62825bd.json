@@ -1,0 +1,21 @@
+{
+  "id": "16cce0e9-94f0-43f8-8ebf-e78e3b210c41",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "This diagram depicts the steps to building bricks for the building industry. Overall, there are seven steps to manufacture the bricks, starting from digging for clay and ending with the delivery process.\nTo begin with, The digger is used to get the clay. Then, the clay is placed on a metal grid to break it into small pieces on a roller. Following this, sand and water are added to the clay. This mixture is turned into bricks by either using a wire cutter or placing them in a mould to create the bricks. Next, these bricks are dried up in an oven for 24- 48 hrs.\nFollowing this stage, the bricks go through a heating and cooling process. They are heated in two different stages, moderate and high, with a range between 200°C to 980°C. The bricks are then cooled for 2- 3 days. Then, the bricks are packaged and delivered.",
+  "word_count": 151,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the brick manufacturing process, covering the key steps from clay extraction to delivery. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but some improvements can be made in the transition between different stages of the process.",
+    "lexical": "There is a good range of vocabulary used to describe the manufacturing process. However, some inaccuracies and repetitions are present, and more varied vocabulary could enhance the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. Some grammatical errors and awkward phrasings are noticeable, affecting the overall fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

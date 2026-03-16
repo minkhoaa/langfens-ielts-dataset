@@ -1,0 +1,21 @@
+{
+  "id": "a1d21bbd-b3dd-4bf6-ad44-ec2945aaa0d0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture illustrates the design and mechanism of a modern landfill designed for household use. Overall, the landfill consists of several layers, two drainage systems, and a closed self-degradation process of household waste which occurs underground.\nRegarding the construction, a trapezoid artificial pit is excavated deep into the ground, above a natural rock layer. Subsequently, a thin layer of clay is applied to cover the pit, followed by a layer made from a synthetic substance containing a drainage tank and a system of pipes above.\nAs for operation, once the household waste has been disposed into the hole, it is then sealed with another layer of clay on the surface. Over time, the trash naturally decomposes into a mud-like form. Meanwhile, the leachate, a by-product of this process, percolates down to the drainage tank and is stored there, from where it transforms into gas and is exuded into the environment through the pipe system.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the landfill design and its mechanism. However, there is a minor deviation from the description as the 'Closure' stage is not adequately covered in the report.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is effective use of cohesive devices. However, the overview could be more concise, and the transition to the 'Closure' stage is lacking.",
+    "lexical": "The range of vocabulary is quite wide, and there is an attempt to use a variety of terms related to landfill construction and waste degradation. Some terms are used accurately, but there are instances of wordiness and a few inaccuracies.",
+    "grammar": "The report demonstrates a good range of grammatical structures and tenses. Complex sentences are used effectively, and there is a generally accurate and appropriate use of punctuation and grammar. However, there are a few minor errors in sentence structure and word choice."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

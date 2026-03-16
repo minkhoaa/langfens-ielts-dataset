@@ -1,0 +1,21 @@
+{
+  "id": "a87d5511-1391-489a-8802-bbdd5fce15f4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6048 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides data about the the temperatures and hours of daylight in two different cities over a weekend in December 2018. Overall, the difference in maximum and minimum temperatures fluctuated in London over the three days, it stayed consistent in Sydney. Meanwhile, the amount of daylight hours in Sydney were considerably higher then that in London.\nFirstly, it can be seen that the highest and lowest temperatures in London fluctuated over the 3 days with Saturday 29th December recording the highest and lowest temperature over the three days(13 degree Celsius and 3 degree Celsius respectively). In Sydney however the maximum and minimum temperature was recorded on Sunday, 30th December with the max reaching 31 degree Celsius and minimum reaching 19 degree Celsius.\nFurthermore, the average hours of daylight in Sydney was just under double the average hours of sunlight in London with Sydney averaging 14 hours of daylight and London averaging 8 hours of daylight. The sunrise in all 3 days in London was just after 08:00 AM and the sunset was right before 04:00 PM. Meanwhile, in Sydney, sunrise occurred before 06:00 AM throughout the weekend while sunset was after 08:00 PM.",
+  "word_count": 194,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the tables have been appropriately summarized, including the temperatures and hours of daylight in London and Sydney during the same weekend in December 2018. Relevant comparisons have been made. However, there are a few minor inaccuracies and omissions.",
+    "coherence": "The report is generally coherent and cohesive. The information is presented in a logical sequence with clear paragraphing. Some minor issues with transitions and repetition could be improved.",
+    "lexical": "There is a good range of vocabulary used to describe the temperatures and hours of daylight. Some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used with mostly accurate grammar and punctuation. Some errors in subject-verb agreement and word choice are noticeable. More complex structures could be incorporated for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

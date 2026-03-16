@@ -1,0 +1,21 @@
+{
+  "id": "750fdd1f-0fec-48be-a221-8031ff29f00c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13108 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts compare household spending in the UK and New Zealand across five categories—food and drink, utility bills, transport, leisure, and other—in 1980 and 2008.\nWhile the largest spending category in 1980 differed between the two countries, with leisure dominating in the UK and food and drink in New Zealand, both nations experienced significant shifts by 2008, as utility bills became a major expense in both. Notably, food and drink declined substantially, while “other” consistently remained the smallest category throughout the period.\nIn 1980, leisure was the largest expenditure in the UK, accounting for 27% of household spending, followed closely by utility bills at 26%. Meanwhile, food and drink represented 23%. In contrast, transport and “other” were the smallest categories, at 15% and 9%, respectively. In New Zealand, food and drink accounted for the highest proportion at 29%, followed by utility bills at 27%. Leisure and transport were fairly similar, making up 18% and 17%, respectively, whereas “other” was the least significant, at just 9%.\nOver the 28 years, noticeable trends emerged. In the UK, leisure expenditure rose dramatically to 34%, which made it the largest category in 2008, while utility bills also increased slightly to 28%. However, spending on food and drink declined sharply to 13%, reflecting changing priorities. In New Zealand, utility bills replaced food and drink as the largest category, rising to 31%, while food and drink fell to 25%. Although leisure and transport experienced marginal decreases, spending on “other” rose modestly in both nations.\nOverall, despite differences in individual categories, both countries exhibited trends of increased utility bills and reduced food and drink spending, highlighting evolving consumer habits.",
+  "word_count": 273,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

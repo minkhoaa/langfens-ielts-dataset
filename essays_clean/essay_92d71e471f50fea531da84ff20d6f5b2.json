@@ -1,0 +1,21 @@
+{
+  "id": "07596ce9-f560-43e7-9703-3281b99ba7f5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The graph compares the generation of electricity between two countries in term of three important categories during 2009.\nOverall, it can be seen that the amount of electricity generated in German slightly higher rather than France about 560 billion kWh and 510 billion kWh respectively.\nAs the graph shows, the highest proportion of electricity was for thermal in France, at 59.6%. Meanwhile, that accounted for merely 10.3% in German. The biggest percentage of generated electricity in France was for nuclear, at 76%. While that was for German about 23%. The rate of generation of electricity from renewables for both countries was relatively similar 13.7% for France and 17.4% for German.\nIn detail, renewables include four important categories, namely hydroelectric, wind, biomass and solar. The greatest amount for France was Hydroelectric approximately 80.5%. As, it account for 17.7% for German. Regarding wind and biomass, both of them had relatively percentage for German about 39.3% and 39.65 respectively. The amount of solar for either of countries can be ignored.",
+  "word_count": 167,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the electricity generation in Germany and France in 2009, but it lacks specific details from the pie charts. The comparison of the three important categories is mentioned, but the report does not fully address the details provided in the visual information.",
+    "coherence": "The overall structure is clear, but there are some issues with coherence and cohesion. The report lacks consistent paragraphing and some ideas are not logically connected. Additionally, there are several grammatical errors that affect the overall coherence.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and repetitions. The use of vocabulary is not always precise, and there are some awkward expressions that affect the overall lexical resource.",
+    "grammar": "There is an attempt to use a variety of sentence structures, but there are numerous grammatical errors throughout the report. These errors impact the overall accuracy and fluency of the language used."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

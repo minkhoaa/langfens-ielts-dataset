@@ -1,0 +1,21 @@
+{
+  "id": "7cb35a0d-1241-4690-9a82-af3d5b9330aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "This diagram communicates how the bottles made from plastic are recycled.\nIn the first step, a community shares a single dustbin where they accumulate all the plastic bottles of the locality. Then a special truck is responsible for collecting all the plastic bottles from the pre-defined area. Then all the plastic bottles reach the recycling centre where the plastics are sorted based on the quality of plastic.\nThe fourth step involves compression of the plastics bottles into blocks by the application of force by pistons. The next includes the utilisation of grinding machineries to crush the plastics into small pieces where it gets eventually washed to filter out any impurities.\nThe next stage is the production of plastic pellets which are later heated at high temperature to form the raw material. This raw material is packed into packets and stored in a place where they’ll be put to use for making various kinds of end products. This concludes the process of recycling of plastic bottles right from scratch to the end products.",
+  "word_count": 172,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the recycling process, but there are some inaccuracies and omissions. The main features are covered, but the comparison of the steps is not clearly presented. The report should include a more detailed and accurate description of each step in the process.",
+    "coherence": "The report is generally coherent and the message is understandable. However, there are some issues with cohesion and paragraphing. The sequencing of the steps is not always clear, and the report lacks a clear overall structure.",
+    "lexical": "There is a reasonable range of vocabulary used, but some inaccuracies and repetition are present. The report would benefit from a wider range of more precise vocabulary related to the recycling process.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are some grammatical errors and inaccuracies, particularly in the use of verb tenses and word choice. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "26a77d77-392b-4e03-81d4-8c4ffe6824e7",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about world spending and population. Summarise the information by selecting and reporting main features and make comparisons where relevant. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The two pie charts compare how people around the world spend their money and how the global population is distributed across different regions.\nOverall, the largest proportion of world spending goes towards food, while the highest population concentration is in Asia. There is a noticeable disparity between population size and spending in different regions, particularly in Europe and the Americas.\nIn terms of spending, food accounts for the largest share at 24%, followed by transport at 18% and housing at 12%. Spending on clothing is relatively minor, making up just 6%. The remaining 40% is categorized as “other”, indicating a broad range of miscellaneous expenses that collectively form a significant portion.\nRegarding global population, Asia dominates with 57% of the world’s total, far surpassing all other regions. Both Europe and the Americas make up 14% each, while Africa accounts for 10%. The smallest segment is “Other” regions, representing only 5% of the population.\nNotably, although Asia has over half of the world’s population, this is not reflected in the world’s spending patterns. In contrast, areas such as Europe and the Americas, which each have only 14% of the population, likely contribute disproportionately to global expenditure. This suggests an imbalance in wealth distribution and consumption behavior across regions.",
+  "word_count": 207,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

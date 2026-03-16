@@ -1,0 +1,21 @@
+{
+  "id": "0694b961-eea2-4621-81b2-a67f5b387c7a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8992 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrate how many waste was produced by 3 companies over a 15 year period between 2000 to 2015.\nIt is clear that there were significant changes in term of wasting by all 3 companies. Another interesting point is that both of company A and company B saw decline over the 15 years period. However company C showed opposite result.\nLooking at the information more detail, we can see that in 2000, A company produced 12 ton of waste, while company B and C produced 8 and 4 ton respectively. In next 5 years both of company B and C rose by around 2 ton but result of company A fell by 1 ton\nFrom 2005 to 2015 before A and B organizations reduce waste until 8 and 3 tons respectively. By contrast C production group grows sharply in first decade and rocketed in second one. By the end of trend Company C takes last place with 11 tons, Company A achieve last without C and Company B finished with best place",
+  "word_count": 173,
+  "band_overall": 4.5,
+  "band_task_response": 4.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but contains some inaccuracies and lacks specific data mentioned in the description, such as the actual waste production values for each company over the years.",
+    "coherence": "The report is coherent and generally easy to follow. However, there are some issues with cohesion and accuracy in presenting the data from the graph.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a variety of sentence structures, but there are grammatical errors and awkward phrasings that affect the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

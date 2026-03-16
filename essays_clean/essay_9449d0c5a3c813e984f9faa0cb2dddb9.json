@@ -1,0 +1,21 @@
+{
+  "id": "b1fb1b31-2e82-420f-aca7-75f822c22665",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The brick manufacturing process is a systematic procedure comprising seven distinct stages that transform raw materials into finished products for the construction industry.\nThis comprehensive process begins with the extraction of clay and culminates in the delivery of packaged bricks, involving a series of critical steps that ensure quality and efficiency.\nInitially, the process commences with the extraction of clay from beneath soil surfaces utilizing a digger. The extracted clay lumps are subsequently placed on a metal grid, where they are mechanically reduced into smaller particles. This clay is then combined with sand and water on the grid, ensuring a homogenous mixture through the use of a roller. The resulting mixture can either be shaped into bricks using a wire cutter or formed in dedicated molds, establishing the foundational shape of the bricks. Following this shaping phase, the newly formed bricks are transferred to a drying oven where they undergo desiccation for a duration ranging from 24 to 48 hours.\nUpon completion of the drying process, the bricks are subjected to a two-phase firing method in a kiln. Initially, the bricks are exposed to moderate temperatures, between 200°C and 980°C, for approximately 48 to 72 hours. Subsequently, they are fired at elevated temperatures, reaching between 870°C and 1300°C, enhancing their strength and durability. After the firing is completed, a cooling phase occurs within a cooling chamber, lasting an additional 48 to 72 hours to ensure gradual temperature reduction. Ultimately, the finished bricks are meticulously packaged and prepared for delivery, often to construction sites or storage facilities, marking the conclusion of the manufacturing cycle.",
+  "word_count": 263,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate description of the brick manufacturing process, covering all seven steps in detail.",
+    "coherence": "The report is well-structured and flows smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the process.",
+    "grammar": "The report is grammatically accurate and uses a variety of complex sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

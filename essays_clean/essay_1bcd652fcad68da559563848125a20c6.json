@@ -1,0 +1,21 @@
+{
+  "id": "05dce7a0-2837-4b13-9a26-fde7bd36dead",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people say that governments should focus on reducing environmental pollution and housing problems to help people prevent illness and disease. To what extent do you agree or disagree?",
+  "essay_text": "It is commonly thought that it is preferable to eat at home because of personal hyiene. When food is being prepared in people’s house, cleanliness and etiquttes are taken as priority.  Since the intention of cooking at home is not a profitable venture, people take their time to prepare meals. This is because they can cook to their satisfaction as well as maintaining a clean surrounding.  A good example is Fade, the head chef of Crispy ligjt, who becaue who mm",
+  "word_count": 81,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 2.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The essay is completely off-topic. The prompt asks about government focus on pollution and housing. The essay discusses eating at home.\n        *   There is no position stated regarding the prompt.\n        *   No ideas are developed related to the prompt.\n        *   *Score:* This is a severe failure. It falls below Band 4.5. I will assign a **2.0** (or maybe 3.0 if being generous, but it's fundamentally irrelevant). Let's stick to the guideline: \"If a criterion falls clearly below an acceptable basic level... label that criterion as '<4.5'\". I will give it a **2.0** because it is completely irrelevant to the task.",
+    "lexical": "*   \"hyiene\" (spelling), \"etiquttes\" (spelling), \"ligjt\" (spelling), \"becaue\" (spelling), \"mm\" (typo).\n        *   \"profitable venture\" is okay, but the context is weird.\n        *   Range is limited.\n        *   *Score:* **3.5** (Very limited range, frequent errors)."
+  },
+  "level": "B2",
+  "quality_tier": "essay_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt (\"Some people say that governments should focus on reducing environmental pollution and housing problems...\") and a short, incomplete, and off-topic essay text (\"It is commonly thought that it is preferable to eat at home...\").\n    *   **Scoring Guidelines:** 0.5 increments, strict adherenc",
+  "_original_topic": "Some people say that governments should focus on reducing environmental pollution and housing problems to help people prevent illness and disease. To what extent do you agree or disagree?\n\nIt is commonly thought that it is preferable to eat at home because of personal hyiene. When food is being prepared in people’s house, cleanliness and etiquttes are taken as priority.  Since the intention of cooking at home is not a profitable venture, people take their time to prepare meals. This is because they can cook to their satisfaction as well as maintaining a clean surrounding.  A good example is Fade, the head chef of Crispy ligjt, who becaue who mm"
+}

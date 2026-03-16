@@ -1,0 +1,21 @@
+{
+  "id": "679e5f68-edc1-4945-8a3c-400522058dad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the honey bee. Write a report for a university, lecturer describing the information shown below. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The given diagram illustrates the sequential phases of the honey bee’s life cycle.\nOverall, it is prominent that the honey bee’s life cycle has 6 stages and is a natural and cyclical process.\nLooking at the details, first and foremost, the adult female honey bees lay one or two eggs each every three days. In the second stage, these eggs undergo the hatching process after around 10 days, resulting in emergence of nymphs. These larvae then experience the molting phase over a total duration of 21 days, with each phase characterized by significant growth. Specifically, these three phases take 5 days, 7 days, and 9 days, respectively.\nAfter completing the molting phase, the young adult bees require additional four days to become fully developed mature honey bees. Eventually, this life cycle reinitiates as the mature females resume the life cycle by laying new eggs, thereby ensuring the continuation of species.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of the honeybee life cycle. Minor inaccuracies in the duration of some stages do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could elevate the report further.",
+    "grammar": "While the grammar is mostly accurate, minor errors are present. Improving grammatical accuracy would enhance the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

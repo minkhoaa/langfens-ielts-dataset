@@ -1,0 +1,21 @@
+{
+  "id": "d1543fa2-4be1-4bc0-8db2-74f7f8b599b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagrams illustrate the process of generating electricity from wave power using a structure built along a cliff or sea wall. The process involves the movement of waves and the corresponding displacement of air to drive a turbine, producing electricity.\nIn the first diagram, as a wave enters the chamber, the air inside is compressed and forced upwards through a column. This high-pressure air turns a turbine, generating electricity. The air is then released through the top of the column. The continuous motion of the waves ensures a consistent supply of compressed air, maintaining power generation.\nIn the second diagram, as the wave retreats, a vacuum effect is created, drawing air back down through the column. This movement causes the turbine to spin in the same direction, despite the reversal of airflow. The specialized turbine design enables it to operate efficiently during both the wave’s rise and fall.\nA notable advantage of this system is its ability to generate electricity from the natural motion of waves without relying on fossil fuels. The use of bidirectional airflow ensures constant turbine rotation, maximizing energy output. Additionally, its placement along coastal areas allows the structure to harness the power of ocean waves effectively. This renewable energy solution contributes to reducing carbon emissions and promoting sustainable energy generation.",
+  "word_count": 214,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the diagrams, accurately describing the main features and making relevant comparisons. All aspects of the task are addressed thoroughly and completely.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. The use of cohesive devices is seamless and sophisticated.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately. The language is precise and natural, enhancing the overall clarity and impact of the report.",
+    "grammar": "The grammar is impeccable throughout the report. A wide range of grammatical structures is used accurately and flexibly, contributing to the overall fluency and sophistication of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

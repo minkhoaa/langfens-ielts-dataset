@@ -1,0 +1,21 @@
+{
+  "id": "b6fdcfa7-8ca9-4679-998b-047cc31a70a7",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that children that commit crimes should be punished. Others think the parents should be punished instead.\r\n\r\nDiscuss both views and give your own opinion.",
+  "essay_text": "Nowadays children way of behaving in our community or with their school friends are quite irritating in some aspects. In our society most of the individuals claim that juvenile unethical behavior must be executed or penalised, while critics state that parents should be held responsible for their child evil things.This essay will discuss the both sides of perspectives detailly with plausible justification.",
+  "word_count": 62,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is incomplete. It does not discuss both views, nor does it give an opinion. It is an introduction only. It is under length. Score: **<4.5** (Specifically, a 3.0 or 4.0 range because it barely addresses the prompt and is too short). Let's go with **3.5** because it attempts a thesis statement, but fails the task requirements.",
+    "lexical": "\"Irritating\", \"evil things\", \"detailly\", \"executed\" (wrong context). The range is limited and there are errors in word choice. Score: **5.0** (Uses a mix of simple and slightly more complex words, but with noticeable errors in collocation and choice)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria.\n    *   **Input:** A short essay (actually just an introduction) on the topic: \"Some people believe that children that commit crimes should be punished. Others think the parents should be punished instead. Discuss both views and give your own opinion.\"\n    *   **Output Format:** Specific Markdown ",
+  "_original_topic": "Some people believe that children that commit crimes should be punished. Others think the parents should be punished instead.\r\n\r\nDiscuss both views and give your own opinion.\n\nNowadays children way of behaving in our community or with their school friends are quite irritating in some aspects. In our society most of the individuals claim that juvenile unethical behavior must be executed or penalised, while critics state that parents should be held responsible for their child evil things.This essay will discuss the both sides of perspectives detailly with plausible justification."
+}

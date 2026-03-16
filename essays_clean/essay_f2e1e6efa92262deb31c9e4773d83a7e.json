@@ -1,0 +1,16 @@
+{
+  "id": "049b0c54-6b26-4cee-81b7-3dee4ba76943",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #473 from karanzrk/ielts",
+  "essay_text": "The diagram illustrates the production of electricity for domestic use by solar panels. Overall, electricity is provided after it has been processed using 5 equipments ( solar panels, inverter electrical panel, utility meter and utility grid).\nFirst of all, solar panels on the roof of a normal house receive and absorb energy from the sun and turn it into DC current. The second stage is that, the DC current is converted into AC current by using inverter, which controls the electricity and production. After that, once the solar electricity has been distributed to our homes, it is then flowed back to the grid through a utility meter.\nAt the final stage of the process, a utility grid, which looks like a small electrical tower, provides electricity when an user uses extra amount than the amount produced by the solar panles. By these stages, electricity is produced and ready for domestic use.",
+  "word_count": 151,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

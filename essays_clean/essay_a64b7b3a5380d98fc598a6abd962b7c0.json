@@ -1,0 +1,21 @@
+{
+  "id": "afe6e98e-2b3c-467b-866b-73f9e5ee9416",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10732 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates fluctuations in birth and death rates in New Zealand over a period spanning from 1901 to 2101.\nA glance at the graph reveals that both birth and death rates experienced significant growth during the first half of the century before stabilizing in subsequent decades. It is also clear that birth rates exceeded death rates throughout most of the 20th century, but this trend is projected to reverse in the latter part of the 21st century.\nIn 1901, the birth index in New Zealand stood at around 20,000. This figure then exhibited substantial growth, culminating in a peak of approximately 65,000 in the 1960s. Subsequently, it underwent a period of oscillation before stabilizing at around 50,000 births annually in the early 21st century. Meanwhile, mortality rates followed a more gradual upward trajectory, commencing at about 10,000 in 1901 and steadily increasing to reach around 35,000 by the early 21st century.\nLooking ahead, fertility rates are predicted to decline modestly, stabilizing at approximately 45,000 by 2101. Conversely, fatality rates are expected to rise considerably, culminating in a figure of around 60,000 by mid-century before leveling off.",
+  "word_count": 188,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but there are some minor inaccuracies in the data. The report also could have been more specific about the trends in the latter part of the 21st century.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where the language could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

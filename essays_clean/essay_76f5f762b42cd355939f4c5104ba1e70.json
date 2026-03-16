@@ -1,0 +1,21 @@
+{
+  "id": "f345cf6e-92ff-4ae3-a2e0-10c19135c480",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9565 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides data regarding the average distances traveled per person per year in England through various modes of transportation between 1985 and 2000.\nOverall, the data shows an increase in the average distance traveled across almost all modes of transportation. Car travel notably rose significantly, while walking and bicycle usage witnessed a decline over the same period.\nNotably, car travel had a substantial increase from 3199 miles in 1985 to 4806 miles in 2000, making it the most favoured mode of transportation. Additionally, long-distance bus, train, taxi, and other modes also experienced an increase in the average miles traveled. For instance, taxi usage soared from 13 miles in 1985 to 42 miles in 2000, marking a significant three-fold rise.\nConversely, the average distances traveled by walking and bicycle saw a decrease, where walking dropped from 255 miles in 1985 to 237 miles in 2000. Bicycle usage also declined from 51 miles to 41 miles during the same period. These trends indicate a shift towards more mechanized modes of transportation and a decrease in reliance on non-motorized forms of travel.",
+  "word_count": 180,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the data are accurately described and discussed.",
+    "coherence": "The report is very well-organized and easy to follow. The ideas are logically connected and flow smoothly.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

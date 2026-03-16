@@ -1,0 +1,21 @@
+{
+  "id": "79513474-9b29-46d2-b99c-45adbed0d458",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9946 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustartes estimated oil production capacity for six Gulf countries, including Iran, Iraq, Kuwait, Qatar, Saudi Arabia and UAE from 1990 and 2010, measured in millions of barrels per day. Overall, it is clear that the oil production capacity increased across these contries. However, there was a substantial growth in Saudi Arabia during the given period.\nIn 1990, Saudi Arabia produced over 8 millions of barrels per day, which was the highest figure. In contrast, Qatar just manufactured over 0,1 millions of barrels per day. The oil production capacity in Iran, Iraq, Kuwait and UAE was estimated less than 3 millions per day.\nLook at the paragraph more closely, one can see that there was a noticeable increase to over 14 millions of barrels per day in the oil production capacity. By contrast, before rising to over 0,2 millions per day in 2010, the figure for Quatar experienced a volatility from 1990 to 2005. The remaining nations recorded rises throughout the period. Iran increased slightly to above 4 millions per day in the production of oil capacity in the final year. Similarly, there were marginable increases Iraq, Kuwait and UAE, ending roughly 4 millions of barrels per day in 2005.",
+  "word_count": 202,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing an overview and highlighting key trends. However, there are some omissions in data, particularly for the years 2000 and 2005 for most countries.",
+    "coherence": "The report is generally easy to follow, but there are some inconsistencies and grammatical errors that affect the overall flow and clarity. Paragraphing is also not optimally managed.",
+    "lexical": "The vocabulary used is adequate for the task, but lacks precision and variety. There are some instances of misused or inappropriate words.",
+    "grammar": "There are noticeable grammatical errors throughout the report, affecting clarity and overall impression. A wider range of grammatical structures could improve the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

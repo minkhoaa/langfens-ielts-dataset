@@ -1,0 +1,21 @@
+{
+  "id": "3023ff42-d440-4fc2-8757-7f5189ec29fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The diagram illustrates the process of brick manufacturing for the building industry. The process involves several stages, starting from the extraction of clay and ending with the delivery of finished bricks.\nInitially, clay is extracted from the ground using a digger. The clay is then placed on a metal grid to break it into smaller pieces, which are subsequently mixed with sand and water. This mixture is then molded into brick shapes either by using a wire cutter or a mold.\nThe shaped bricks are then dried in an oven for 24 to 48 hours. Following this, they undergo a two-stage firing process in a kiln. The first stage involves moderate heating at temperatures between 200°C and 980°C, while the second stage requires high temperatures ranging from 870°C to 1300°C. After firing, the bricks are cooled in a chamber for 48 to 72 hours.\nFinally, the bricks are packaged and delivered to their destinations. This comprehensive process ensures that the bricks are durable and suitable for construction purposes.",
+  "word_count": 168,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the information presented in the diagram. All key stages of the process are described, and relevant comparisons are made.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and clear transitions are used to connect the different stages of the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary, which is used accurately and appropriately. The language is precise and sophisticated, and there is no evidence of repetition or redundancy.",
+    "grammar": "The report is grammatically accurate and uses a wide range of structures. The sentences are well-constructed and varied, and there are no errors in punctuation or grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

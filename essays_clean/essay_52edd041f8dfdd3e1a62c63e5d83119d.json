@@ -1,0 +1,21 @@
+{
+  "id": "aa6fc1fe-da79-4ef9-bd65-83f13f083029",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9799 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph breaks down the money spent on books in four countries between 1995 and 2005.\nGermany was the dominant country during the period in terms of the quantity of funding for books.\nLooking at the graph in detail, in 1995, roughly 55 and 30 million were spent on books in France and Austria, respectively. These figures witnessed significant increases in the next few years, except for the statistics between 1999 and 2001 in Austria, which remained unchanged. Consequently, their funding for purchasing books was almost equal at the end of the period, with a margin of about 2 million, constituting 75 and 72 million, respectively.\nGermany and Italy faced several fluctuations in the past few years. Starting with 80 million dollars buying this item, its numbers rose gradually by 1999; the next four years, it experienced a decline of about 5 million dollars; after 2003, it went up noticeably to approximately 95 million dollars in buying books. The figure for Italy was 50 million in 1995, soaring moderately until the end of the period, except for the years between 1997 and 1999. And Italy invested over 60 million in buying books in 2005.",
+  "word_count": 195,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the information presented in the graph, covering the money spent on books in Germany, France, Italy, and Austria between 1995 and 2005. However, there are some inaccuracies and omissions in the data interpretation, such as incorrect figures and missing details for some years.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. However, there are some minor issues with cohesion, such as the abrupt transitions between countries and years.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of sentence structures. However, there are instances of inaccuracies and repetition that slightly affect the lexical resource score.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control. However, there are some errors in sentence construction and tense consistency that impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

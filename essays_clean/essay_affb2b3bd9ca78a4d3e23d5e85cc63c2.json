@@ -1,0 +1,21 @@
+{
+  "id": "46120568-1c6f-4bf7-a89c-86e854f52e56",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The two graphs show the number of mobile and landline phone contracts in four different countries over a ten year period, from 2005 to 2015. Overall, there are large differences in the number of people who chose these phone services in the countries.\nDuring this period in the UK there was more subscriptions to mobile phones than people, starting at over 100 subscriptions per hundred people, rising to 120 in 2007 and remaining stable after this. The country also had the most fixed phone services, however this dropped slightly from approximitely 58 to 52 lines per hundred people. It is also interesting to note that the number of mobile subscriptions in Uruguay increased dramatically, surpassing the UK in 2009 before finishing the period at 150 while fixed lines stayed level with around 30 per hundred.\nLooking at India and Eritrea, the number of subscriptions to fixed lines were both quite low, although India gradually decreased, whereas Eritrea rose slightly. By contrast, the number of mobile subscriptions in India went up from 5 per hundred to around 80, while the figure of Eritrea did not change.",
+  "word_count": 185,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features and makes relevant comparisons. There are some minor inaccuracies in the data, but these do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is some repetition of words, but this does not significantly impact the overall quality of the report.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are a few minor errors, but these do not significantly affect the overall clarity of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

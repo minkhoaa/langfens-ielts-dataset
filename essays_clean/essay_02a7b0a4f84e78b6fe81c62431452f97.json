@@ -1,0 +1,21 @@
+{
+  "id": "26843bbe-2ae7-4c76-8c04-83c2f3093084",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1862 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph has shown the changes in number of members in 5 activities at a Melbourne social centre in Australia from 2000 to 2020. In general, the film club has always been the highest in number of participants, with approximately 5 members, while other activities experienced various features.\nStarting with more members than table tennis and musical performances, amateur dramatics’s members fell sharply in numbers after 2005, and became the lowest since 2015 with fewer than 10 members. Table tennis experienced a drastic rise in members since 2010 and had become the second in rank. Martial arts fluctuated slightly during the time, but remained stable in the third with nearly 40 members. Although having no members for the first 5 years, musical performances gained attention and steadily increased in size and ended up with almost 20 members in 2020.\nIn conclusion, the film club had its popularity remaining for 20 years, while amateur dramatics lost its interest from members through time.",
+  "word_count": 162,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph. However, it could be improved by providing more specific details about the changes in participant numbers for each activity.",
+    "coherence": "The report is well-organized and easy to follow. However, some sentences could be improved for clarity and flow.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more precisely.",
+    "grammar": "The report contains a few grammatical errors, which could be improved with careful editing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

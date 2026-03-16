@@ -1,0 +1,21 @@
+{
+  "id": "e5c9334b-0906-4e6e-b6ac-c6daabe0bb47",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4769 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates how the proportion of households owing cars in an European country changed from 1971 to 2001. Overall, minority of families had two cars throughout the period shown apart from the year 2001. Moreover, the increasing trend of having one car and two cars might entail the downward trend of owning no car in this country.\nIn 1971, nearly 50% of households did not get car ownership after which this rate witnessed a steady decrease in the next 20 years. Specifically, it slipped to above 40% in 1981 before declining to 30% in 1991. Then, it finished the period at the uniform rate compared to the year 1991.\nConcerning the figures in terms of families owning one car, about 37% of them had one single car in 1971. From this point, this rate peaked at 50%. However, the percentage of households with one car decimated to approximately 42% in 2001.\nIn terms of the final domain, the proportion of families that had two cars in 1971 is about 18%. It subsequently experienced a fluctuation throughout the period shown. Clearly, in 1981, it was above 30% before its decrease to roughly 20% in 1991. Nevertheless, it again reached 30% in the final year of the mentioned interval.",
+  "word_count": 208,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and specific details about the changes in car ownership. However, some minor inaccuracies and omissions are present, such as the incorrect percentage of households with two cars in 1971.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and a few sentences are wordy or awkwardly phrased.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise or natural, such as 'decimated' instead of 'decreased'. Additionally, there is some repetition of vocabulary, and more sophisticated lexical items could be used to enhance the report.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors, such as subject-verb agreement issues and incorrect use of verb tenses."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

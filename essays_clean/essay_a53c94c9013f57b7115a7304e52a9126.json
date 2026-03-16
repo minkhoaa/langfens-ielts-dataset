@@ -1,0 +1,21 @@
+{
+  "id": "c926d86a-eeaf-45db-8735-2bf30b1e670f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The given illustration provides a clear description of how to mass-produce orange juice for commercial purposes.\nOverall, there are totally eight steps that are carried out in farms and factories, commencing with collecting fresh oranges and culminating with merchandising at supermarkets.\nTo start with, the fresh oranges that are gathered on the farms are transported to the factory. Next, the oranges are washed in a machine to remove impurities such as leaves, and branches… After that, the oranges are put into the extraction machine in two parts including orange juice and orange peels, and then the orange peels which are solid waste are the animals feed. Afterwards, a part of the fresh orange juice is packed in cartons and delivered to the supermarket while the rest of the orange juice is transferred to the evaporation plants by refrigerated truck. The next step is concentrating juice by eliminating the water molecules and canning them at the waterhouse. Following that, the cans are sent to the factory to be mixed with water to enhance flavor. Finally, the juice has been gone through the packing process and is conveyed to the supermarket and shop.",
+  "word_count": 191,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details, such as the specific purpose of the evaporation plant and the role of the warehouse.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect, which affects the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "95777d8f-b742-4b34-a9fb-c90d3ef4d251",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "Tye provided diagram illustrates the stages of the carbonated drink-making process.\nOverall, the process of making soft drinks takes five stages, which start from water cleaning and end on the packaging stage.\nAt the beginning, raw water is cleaned by passing through a filter before water softener and chemicals are added. The clean water is then pumped into a heater and is eventually sent through a cooling pipe to the pivotal stage where carbon dioxide is introduced to create the carbonated effect. In the third stage, the mixing tank will provide colouring, syrup and flavour and mix with the carbonated water in the tank. Afterward, the readymade water will pass the filter again and filling to the can and bottles. Finally, the finished drinks are packed and boxed up ready sent to supermarkets for retail.\nIn conclusion, the summary explains a comprehensive soft drink production process of surrounding water treatment, mixing, filtration and packaging.",
+  "word_count": 154,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more detailed in its comparisons of the different stages.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its language choices.",
+    "grammar": "There are a few grammatical errors that affect the clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

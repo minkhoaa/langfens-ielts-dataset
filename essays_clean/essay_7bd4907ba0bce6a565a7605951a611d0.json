@@ -1,0 +1,21 @@
+{
+  "id": "f6fc6685-17a3-4098-bc5f-c3ef5418f7b3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The bar chart, illustrates the power used by United States of America, by utilising the renewable and non-renewable sources of energy, for ge years 2009 and 2019. With an 10 year gap in between.\nThe Electricity generation is measured in terms of billion kilowatt- hours. Electricity usage, in the year 2009 to 2019 for non-renewable sources such as nuclear, natural gas and renewables show an raise in energy usage for the year 2019 by 799 to 809, 921 to 1582 and 437 to 720 respectively. Whereas for petroleum and coal there is a massive decline in usage compared to the year 2009 by 57 to 40 and 1756 to 966.\nConsidering the usage of renewable sources of energy for the year 2009 to 2019 such as solar and wind has a rapid rise from 1 to 73 and 94 to 300. Whereas geothermal and plant/animal matter increased by 15 to 16 and 54 to 58. The hydroelectric energy has a stable value thorough the years by 273 billion kilowatt-hours.",
+  "word_count": 169,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the visual information are identified and compared to some extent. However, there are some inaccuracies and omissions in the report, such as not mentioning the data for solar energy in 2019 and not comparing all the renewable energy sources effectively.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are repetitive, and the overall structure could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. The report would benefit from more precise and varied word choices to enhance the overall lexical resource.",
+    "grammar": "While a variety of grammatical structures are attempted, there are errors in sentence structure, verb tense consistency, and preposition usage. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

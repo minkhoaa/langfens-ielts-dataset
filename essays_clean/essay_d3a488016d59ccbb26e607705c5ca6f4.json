@@ -1,0 +1,21 @@
+{
+  "id": "7a78ce2d-4949-46b7-a581-898199a6136b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The illustration presents what is the procedure of producing electricity in a geothermal power plant by using geothermal energy. Overall, the process is described in five steps and it is divided into underground and overground processes.\nIn the first step, cold water is used to produce electricity. This cold water is stored on the beneath of earth, and then, is pumped down to a considerable extent of 4.5 kilometres. After this, the water is directed to the injection well. From this, the water goes through geothermal zone, which is hot rocks. Once the water crosses through this area, the water that has been heated up arrives to the production well.\nAfter these three steps underground are over, the hot water is pumped back to the earth’s surface and it is stored in a condenser. After the water has melted and turned into steam, it travels through a narrow tube. The last step is divided into two, a turbine and a generator. The steam makes the turbine start working, and by this, the generator is powered. Consequently, the generator produces electricity and it is sent to transmissions tower.",
+  "word_count": 187,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear summary of the main features of the geothermal energy production process. However, there are some inaccuracies and omissions in the report, such as not mentioning the cold water being sent down the injection well, missing details about the condenser, and inaccurately stating that the water is stored in the condenser.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical progression of ideas. However, there are some issues with paragraphing and the flow of information, such as the abrupt transition between the underground and overground processes.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More attention to grammatical accuracy is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

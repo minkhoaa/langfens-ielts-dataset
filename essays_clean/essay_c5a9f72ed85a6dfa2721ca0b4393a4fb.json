@@ -1,0 +1,21 @@
+{
+  "id": "187b2ca7-ff70-4825-bf48-0c4449f05eaf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The given diagram illustrates the process of how tomato ketchup is produced.\nOverall, this is a man-made and linear process consisting of 15 steps, beginning with collecting tomatoes, followed by processing all the ingredients needed for cooking step, and ending with packaging before ultimately being served with fries.\nThe initial phases involve the picking and sorting of tomatoes by farmers before the tomatoes are transported to the factory. After removing the stalk, seeds, and skin, the tomatoes will be placed in a large container and be crushed. Following that, essential ingredients such as salt, vinegar, and sugar will be added to impart flavor for the boiling process. The mixture is then left to rest for two hours.\nAt the next stage, the ketchup is poured into a glass bottle, labeled, and goes through a quality control measure. Then, it is packed into carton boxes and delivered to the supermarket. Finally, the ketchup is ready for consumption and can be served with burgers and fries.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and comprehensive overview of the ketchup-making process, covering all the main stages. However, there is a minor inaccuracy in the number of steps mentioned (15 instead of 14).",
+    "coherence": "The report is well-organized and easy to follow, with each stage of the process logically leading to the next. The use of transitional phrases and cohesive devices is effective, but could be more varied.",
+    "lexical": "The report uses a range of vocabulary accurately and appropriately, including some more formal and technical terms (e.g., 'impart flavor'). However, there is some repetition of simpler vocabulary, and more nuanced language could be used to describe the process.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical forms, with accurate use of verb tenses and subject-verb agreement. However, there are a few minor errors in punctuation and some sentences could be more concise."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3b78559d-84c2-410c-971b-63379566047f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the production of olive oil.\nLooking from an overall perspective, this is a largely mechanical process comprising eight main steps, starting with harvesting the olives from the trees and ending with the transportation to retail outlets.\nAt the beginning of the process, farmers collect the olives by using a rake to shake them off the trees before being kept in a vat. After two to three days of being stored, these fruits are placed on a conveyor belt, where they are washed under cool water to remove dirt. Once cleaned, the olives are sent to a crushing machine in order to be ground into paste by the hammers, while the olive stones are separated and put into a distinguishable container.\nThe process continues with the olive paste passing through a pipe to a special machine that utilizes hydraulic pressers to extract the oil, which is subsequently filtered to withdraw the impurities. When the filtering stage is complete, the resulting oil passes through another pipe to enter a centrifuge, where it is spun at a sufficiently high speed to get rid of the unnecessary water. Eventually, the completed oil is poured into bottles prior to being loaded on trucks to be delivered to the stores.",
+  "word_count": 208,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the process, highlighting all the key stages and making relevant comparisons where appropriate.",
+    "coherence": "The report is well-structured and flows smoothly, with clear transitions between paragraphs and sentences. The information is presented in a logical order, making it easy to follow.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the process. The choice of words is accurate and appropriate, enhancing the clarity and fluency of the report.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and with flexibility. The sentences are varied and complex, demonstrating a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

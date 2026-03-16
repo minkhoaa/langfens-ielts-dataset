@@ -1,0 +1,21 @@
+{
+  "id": "2b4c45e2-8df6-41ce-b293-1a0ea1396323",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10391 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line chart compares and contrasts data about the number of enquiries transmitted to the Tourist Information Office in a specific city over the first half of 2011 via three types of media.\nAt first glance, it is evident that making enquiries in person and by telephone became the top-tier choices while letter and email enquiries became less popular over time.\nThe data indicates that the number of in-person enquiries witnessed the largest variation. In January, the figure was just above 400 and skyrocketed, surpassing other communication methods. This rising trend continued, peaking at around 1,900 in-person enquiries in June. Telephone enquiries started at about 900, being the highest figure in January. They slightly dipped in February, then recovered and rose consistently, reaching approximately 1,600 in June.\nOn the other hand, letter/email enquiries started at nearly 800, remained stable until March, then declined significantly to about 400 by June.",
+  "word_count": 150,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. There is a minor omission in the report, as it does not mention the telephone enquiries peaking in January.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is some repetition of words like 'enquiries' and 'communication methods' which could be improved.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a5c732e3-ab53-4e77-b1f0-5c15c1312dc0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10782 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart depicts the percentage shares of the Brazilian economy for five distinct industries in 2009, 2019, and 2029.\nThe year 2009 was a good year for finance, tourism, oil, coal, and gas industries because they achieved numbers of 31%, 26% and 26% respectively. Meanwhile, the lowest point of that year was their food processing industry reaching the count of 11%.\n10 years later in 2019, finance is still at the top with a rough number of 42%. The oil, coal, and gas industries are behind them with a number of 31%. Both tourism and food processing have the same number of 21% while manufacturing has a moderate number of 16%.\nA forecast was made for the next decade which is in 2029. Finance was said to hit its peak, reaching the number of 42%. Oil, coal, and gas trail behind them at 26%. Meanwhile, manufacturing has its lowest amount despite its huge numbers in both 2009 and 2019.",
+  "word_count": 160,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data but misses some key details and comparisons. It also includes some inaccuracies.",
+    "coherence": "The report is generally well-organized, but the flow could be improved with clearer transitions and a more logical structure.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not precise or appropriate.",
+    "grammar": "The report contains several grammatical errors, including incorrect use of tenses and articles."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

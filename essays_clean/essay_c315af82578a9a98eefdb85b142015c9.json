@@ -1,0 +1,21 @@
+{
+  "id": "0fcac691-e054-4cdc-9a87-d188bb941199",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11998 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of students who successfully passed their high school competency examinations across seven subjects, differentiated by gender, during the academic year of 2010-2011.\nIn general, the data reveals that female students exhibited a greater tendency towards success in most subjects compared to their male counterparts, with the notable exception of Geography.\nAccording to the graph, focusing on the individual subjects, in Physics, female students attained a passing rate of 36.7%, exceeding, the 34.6% observed for male students. Chemistry saw a stark contrast, where female students achieved 30.2% and male students recorded significantly lower results at only 14.1%. Both genders demonstrated comparable levels of achievement in History, with passing rates of approximately 25.6% for girls and 22.9% for boys. Conversely, in Geography, male students displayed a higher pass rate of 30.4% compared to 20.1% for female students, indicating a distinct preference among boys for this subject.\nIn terms of foreign languages and mathematics, the performance levels of both genders were relatively similar, with girls achieving pass rates of 47.4% in Foreign languages and 49.2% in Mathematics, compared to boys’ respective rates of 46.8% and 48.4%. The rate of Computer Science emerged as the subject with the highest passing percentage for female students at 56.3% while male students exhibited a passing rate of only 42.1%.",
+  "word_count": 218,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features and makes relevant comparisons, fulfilling the task requirements.",
+    "coherence": "The report is well-structured and easy to follow, with cohesive devices used naturally.",
+    "lexical": "The vocabulary used is wide-ranging, accurate, and sophisticated, demonstrating excellent control of lexical features.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While the report demonstrates a good command of grammar, the presence of minor errors prevents it from achieving a band 9 in this area."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

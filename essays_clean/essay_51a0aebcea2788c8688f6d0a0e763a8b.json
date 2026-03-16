@@ -1,0 +1,21 @@
+{
+  "id": "04c0bf6c-646e-4415-abec-8207887804be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The two bar charts compare the total electricity generation from renewable and non-renewable energy sources in 2009 and 2019.\nOverall, the data shows a significant increase in electricity generated from renewable sources such as solar, wind, geothermal, and biomass, except hydroelectric power. In contrast, there has been a decline in the use of petroleum and coal, while the use of natural gas and nuclear energy has increased.\nIt is evident that, in 2019, renewables and nuclear saw a notable increase of above 700 billion kilowatt-hours, and natural gas increased significantly to over 1500 billion kilowatt-hours. Whereas, coal dramatically declined to 966 from 1756 billion kilowatt-hours in 2009, and petroleum also decreased to almost 40 from 57 billion kilowatt-hours in 2009.\nMoreover, the renewable energy sources solar and wind increased dramatically to 73 and 300 billion kilowatt-hours in 2019. While, geothermal, plant/animal matter, and hydroelectric remained almost the same in proportion over the years 2009 and 2019.",
+  "word_count": 156,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the main features and comparisons. All key information is accurately reported.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

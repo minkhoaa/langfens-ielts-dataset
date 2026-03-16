@@ -1,0 +1,21 @@
+{
+  "id": "62bfe3b1-b865-4a38-9e2e-cfcadca877ff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The charts give information about pineapple exports for the for the period 10 years from 2009 to 2019 and a breakdown of the cost in 2019 by the top three pineapple-producing countries.\nOverall, it is evident that there are different amounts of exports from each country. All countries have significantly changed in the past 10 years. The breakdown of costs also changes.\nIn 2019, Country B reached a high of 4.5 million metric tons; after that, Country A and Country C hit a low of 0.2 million metric tons. In 2019, Country A significantly increased by over 10 million metric tons. Otherwise, country B rapidly goes down more than double time, from over 4 million tons to under 2 million tons. Country C rose double time and up to 1 million tons.\nBreakdown of the cost shows distribution and retail get the highest percentages, about 35%; after that, profit gets second position, equal to half the percentages distribution and retail. Export costs bottomed out at 4%.",
+  "word_count": 166,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the charts but lacks some key details and comparisons. The overview could be more concise and focused on significant changes and trends.",
+    "coherence": "The report is somewhat coherent but lacks consistency in presenting information. There are some issues with paragraphing and the logical flow of ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors and awkward constructions present. More attention to grammar and sentence formation is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

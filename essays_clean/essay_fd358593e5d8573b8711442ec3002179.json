@@ -1,0 +1,21 @@
+{
+  "id": "2703da44-89ff-4672-87f2-95fc019192c1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The provided diagrams depict the design of a wind turbine alongside its potential locations for optimal electricity generation.\nIn summary, the illustrations highlight two distinct setups for the wind turbine, each corresponding to various terrains that influence energy production efficiency.\nThe wind turbine, characterized by a rotor diameter ranging between 40 to 90 meters and a hub height of 50 to 80 meters, is situated on a flat landscape as represented in the first diagram. Essential components of the turbine include a generator capable of producing between 1.5 to 5 megawatts of electricity, alongside a small building designated to house the electrical systems. The design features a combination of fiberglass or wooden blades affixed to the rotor and interconnected to the generator. A wind sensor is incorporated to relay data concerning both wind velocity and direction, thereby optimizing energy capture from the wind.\nThe second diagram illustrates an alternative placement on a hilly terrain, which presents varying elevations from 20 to 80 meters, enhancing the wind turbine’s potential for energy generation. Notable geographical features include a coastline and existing structures such as a house and a tree. This strategic positioning aims to harness maximum wind strength owing to the elevation advantages of the hilltop. Furthermore, an additional option is presented for a ‘domestic turbine’ that generates a modest output of 100 kilowatts, catering to localized energy needs while minimizing ecological disruption.",
+  "word_count": 231,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor inaccuracies in the description of the diagrams do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately. Minor improvements in word choice could elevate the report further.",
+    "grammar": "The grammar and punctuation are impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

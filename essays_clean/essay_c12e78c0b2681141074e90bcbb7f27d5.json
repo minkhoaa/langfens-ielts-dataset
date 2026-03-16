@@ -1,0 +1,21 @@
+{
+  "id": "333916d4-4bc7-4cc3-9a65-57c66ff13e7a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4874 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the changes in the consumption of pizza, fish and chips, and hamburgers by teenagers in Australia over a period of 25 years between 1975 and 2000.\nOverall, while the amount of pizza and hamburgers rose dramatically, the figures for fish and chips experienced a noticeable decline. In addition, fish and chips was the least commonly eaten after the rise of pizza and hamburgers.\nIn 1975, the amount of fish and chips that was consumed was the highest, at about 100%. The figures for pizza and hamburgers were lower, at around 5%. Moreover, the consumption of fish and chips was five times the consumption of hamburgers and pizza combined.\nThe period between 1980 and 2000 witnessed a significant drop in the consumption of fish and chips to approximately 40%, whereas this figure for pizza and hamburgers increased enormously to close to 82% and 100% respectively. The proportion of hamburgers doubled the consumption of fish and chips and was higher than pizza by about 20%.",
+  "word_count": 167,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the data presented, such as percentages that do not align with the actual values on the graph.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and the use of inaccurate data may confuse the reader.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and imprecise language choices affect the overall lexical resource score.",
+    "grammar": "A variety of sentence structures are used, and the majority of the grammar is accurate. However, there are some errors in sentence construction and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

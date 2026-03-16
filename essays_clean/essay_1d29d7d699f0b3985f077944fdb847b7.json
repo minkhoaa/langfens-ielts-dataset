@@ -1,0 +1,21 @@
+{
+  "id": "b37ce24d-52e0-4230-a967-9279dd4f2ebd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11350 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides data regarding the waste recovery rates in the US of America, begins with 1960 ends in 2011.\nOverall, it is evident from the graph that, in the beginning of the period total waste and recycling saw similar trends.However in the end of the period recovery experienced a moderate increase.\nIn 1960, recycling stood at 6.4% while total waste was 5,6 million tons.Untill 1975 both of them increased slightly.In 1980 waste recovery soared by 8,9 millions and recycling made 9,6% compared to 1960.In 1985, recycling made up 10.1% which was lower than that of recovery by 6.7 millions at the same time.In the following 5 years, recycling and total waste saw upward trends. Total waste soared by 16,5 to 33.2. Recycling boomed from 10.1% to 16%. Wasting resources reached to 55.8 tons, a figure that recycling climbed to 25,7% by 1995.\nThe amount of recycling reached to 28,5.Unlike, the recovery recorded an increase to 69.5 tons by 2000. In comparison, the tons of waste in U.S which was boomed from 69.5 while recycling was accounting for 28,5%.In the next five years, wasting had dramatic increase to 69,5 to 79,8 million tons.Furthermore, recycling was 31,4%. In the end of the course total waste had increased enormously and accounted for 86,9. In 2011, recycling had a gradual increase and it was 34,7% in total",
+  "word_count": 224,
+  "band_overall": 5.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by summarizing the main trends shown in the graph. However, there is room for improvement in terms of the precision and completeness of the data description.",
+    "coherence": "The report demonstrates some coherence, but the flow of information could be improved. The numerous grammatical errors affect the overall clarity and cohesion.",
+    "lexical": "The report uses a range of vocabulary related to the topic, but more precise and sophisticated language could be used to enhance the description of the data.",
+    "grammar": "The report contains numerous grammatical errors that significantly impact the clarity and overall quality. Improved grammatical accuracy is needed to achieve a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

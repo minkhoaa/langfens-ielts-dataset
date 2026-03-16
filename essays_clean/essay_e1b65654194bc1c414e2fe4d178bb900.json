@@ -1,0 +1,21 @@
+{
+  "id": "1c8ce9b1-c1f1-4a37-9020-025eb368c9c4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram highlights the process by which tomato ketchup is made.\nThere are fifteen steps in the process from picking tomatoes and puting in basket to eating with hammburger and fries.\nThe first step is that the tomatoes are picked and put in a basket and then tomatoes are sorted into good and bad causes the tomatoes send to factory. Once the tomatoes have been removed from stalk, seeds and skin. They are put in a contener to crush. Ar this point workers add sugar, vineger and salt. Then they are boiled having been left in the contener for two hours. Next the ketchup put into glasses or plastic which special dishes and put the lebelting. Then they will be checked by quality control. Meanwhile, they are packed into boxes and then they are loaded onto lorries, which take the boxes of ketchup to supermarkets. The final step is that you eat a nice ketchup with gamburger and fries",
+  "word_count": 159,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and includes some inaccuracies.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow.",
+    "lexical": "The report uses a range of vocabulary, but there are some errors in word choice and collocations.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

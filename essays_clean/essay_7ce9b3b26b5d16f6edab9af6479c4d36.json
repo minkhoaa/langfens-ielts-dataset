@@ -1,0 +1,21 @@
+{
+  "id": "44fde233-8ce9-4f5a-8c7e-70b01822fce2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8989 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares three companies (A, B, and C) in terms of their waste production in tons between 2000 and 2015.\nOverall, companies B and A demonstrated a downward trajectory, albeit at a different pace, regarding the amount of waste they released, while the opposite was true for company C. Of particular note is company C, which outstripped the remaining two by wasting the highest volume.\nFocusing on more similar trends, companies A and B declined throughout the timeframe. In the first five years, the former manufactured the greatest share of waste, and the latter was close second, with the respective figures of 12 and 8 tons. Even though A ranked first, initially, the waste fell markedly to virtually 8 tons in 2015. Conversely, despite a 2-ton rise in 2005 in company B, the ensuing ten years were a period of decline to 3 tons.\nTurning to the statistics of company C, it exhibited an upward trend, however. Staying at the virtually 4-ton mark in 2000. The level of waste from this company increased consistently until it breached the 6-ton threshold in the following five years. This pattern hit an all-time peak of well over 9 tons at the end of the course studied prior to overtaking A and B in 2010.",
+  "word_count": 213,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the graph, making relevant comparisons between the three companies. However, there are some minor inaccuracies and omissions, such as the incorrect statement that Company C's waste production stayed at 'virtually 4 tons' in 2000, when in fact it was 6 tons.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs. However, some sentences are a bit wordy and could be simplified for better clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated expressions such as 'downward trajectory' and 'all-time peak'. However, there are some minor errors in word choice, such as using 'manufactured' instead of 'produced' to describe waste production.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as the use of 'albeit' without a clear contrasting clause, and some sentences that could be simplified for better clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

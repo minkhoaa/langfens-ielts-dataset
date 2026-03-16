@@ -1,0 +1,21 @@
+{
+  "id": "119d49d0-eba7-4c53-910a-c7b3b925996f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5544 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts compare the proportion of major ways (Oil, Natural Gas, Col, Hydroelectric power, and nuclear power) of energy production for the USA in 1980 and 1990.\nOverall, the highest share of energy production came from oil and natural gas, which made more than half of the total energy yield. However, Coal remained at third place in both years, while hydroelectric and nuclear sources remained the lowest.\nEnergy produced through Gas remained most suitable in both years but seen a decline from 42% to 33% within a decade. Whereas production through natural gas did not fluctuate much and decreased by 1% only.\nFamiliarity of energy production increased with Coal in ten years and incremented by additional 5% from 22% in 1980.\nLastly, no change in the proportion of hydroelectric power was observed, and it remained stagnant at 5% in both years. While energy generated through nuclear power doubled in a ten-year period from 5% in 1980 to 10% in 1990.",
+  "word_count": 161,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in energy production. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choice.",
+    "grammar": "The report contains several grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

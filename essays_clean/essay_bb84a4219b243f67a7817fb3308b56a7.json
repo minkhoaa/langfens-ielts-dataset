@@ -1,0 +1,21 @@
+{
+  "id": "45ef9d6c-9bf7-4745-888e-1878b1c45409",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4538 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph compares the percentage of the UK population over 4 years old that watched television or listened to radio during different times of the day from October to December in 1992.\nIt is evident from the graph that television viewership had a significant peak in the evening, with over 40% of the population tuning in around 9 PM. This is in stark contrast to radio listenership, which showed its highest point in the morning at about 8 AM, engaging close to 30% of the population. Throughout the rest of the day, television maintained a higher audience percentage than radio, except for the early morning period from 6 AM to 8 AM.\nNotably, television audiences were minimal during the early hours, from midnight to 5:30 AM, accounting for less than 10% of the population, while radio’s lowest point was at 4 PM, with slightly more viewers than TV at 6 AM. The trends indicate that radio was the preferred medium in the morning, likely due to its convenience for commuters and workers, while television dominated the evening hours, potentially reflecting common leisure activities after work.\nIn conclusion, the data clearly illustrate the differing times of day when radio and television were most popular. Radio saw its greatest use in the early hours, likely for news and morning shows, while television was the preferred choice in the evening, coinciding with prime time programming.",
+  "word_count": 234,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons between radio and television audiences. However, there is some minor deviation from the specific time periods mentioned in the description, and the focus on the 4 years old and older population is not necessary.",
+    "coherence": "The report is well-organized and coherent, with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas, making the report easy to follow.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is precise and accurate. There is a good variety of lexical resources, and the expressions are used appropriately to convey the intended meaning.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are grammatically correct, and punctuation is used appropriately. There are only minor errors that do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

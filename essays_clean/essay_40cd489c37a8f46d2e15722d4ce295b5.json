@@ -1,0 +1,21 @@
+{
+  "id": "7980540c-cc74-4106-b250-a5530c224e59",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4946 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the breakdown of annual milk production in 1990, 2000, and 2010. It shows data from four countries of Netherlands, Australia, Tanzania, and Guatemala. The data in the table represent the amount in litres unit.\nTaking a general overview, the Netherlands produced the highest amount of milk among these four countries for all three consecutive years with an amount of more than eleven million litres. Australia produced the second highest amount of milk, followed by Tanzania, and Guatemala.\nIt can be seen that even though Australia is the second highest, their production quantities have decreased over the years from eleven million litres to nine million litres. In comparison to Australia, Tanzania and Guatemala gradually increased for three consecutive years although the discrepancy amount of production between these two countries with Australia was huge.\nTo conclude, it is worth pointing out that Tanzania and Guatemala were barely able to reach two hundred thousand litres while Australia and Netherlands produced the highest with amount of more than nine million litres.",
+  "word_count": 170,
+  "band_overall": 5.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the table, but it focuses on milk production instead of water consumption as described in the visual information. The comparisons are not entirely accurate, and the report does not meet the 150-word requirement.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing and a logical progression of ideas. However, there are some issues with the comparisons made, and the report does not fully address the task.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary and attempts to use a variety of structures. However, there are inaccuracies and imprecise use of vocabulary, and some expressions are awkward or unclear.",
+    "grammar": "There is evidence of a range of grammatical structures, but there are also noticeable errors in sentence structure, verb tense, and agreement. Punctuation and grammar are generally used correctly, but there are some issues with accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

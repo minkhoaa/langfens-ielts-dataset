@@ -1,0 +1,21 @@
+{
+  "id": "3b1d88a7-dafb-46c0-9e30-69a84aab09d4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3348 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The presented bar chart illustrates the proprotion of citizens in England and Wales either owning or renting their houses over a period from 1918 to 2011.\nOverall, what stands out from the graph is that the percentages for those rented a house declined gradually over the period in question, whereas the figures for owners witnessed an opposite scenario.\nLooking at the details, house owners contributed to above a fifth in 1918, which was accompanied by a nearly 77% of households who preferred renting. Over the next five decades, there was a downward trend in rented accommodation, except for some fluctuations, until the figures reached exactly the half in 1971, together with the exact same percentage for home owners. In other words, 1971 is the year when the gap was closed and the proportion of owned houses surpassed the rented counterparts.\nIf we consider the last five decades, from 1971 to 2011, the percentages of owners overtook those for rented accommodation for all the remaining years, which exhibited the same trends before 1971. Expect for 2011, rented houses and owned ones stood at one-third and two-thirds respectively, unlike the previous trend.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main trends in household accommodation ownership and renting percentages over the period specified. However, there are some inaccuracies in the specific data mentioned, such as stating that in 1971, both owned and rented accommodation were exactly half, which is not accurate according to the description provided.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. There is good use of cohesive devices to connect ideas. However, there are some minor issues with coherence, such as the use of 'expect for' instead of 'except for'.",
+    "lexical": "The vocabulary used is varied and mostly accurate. There is a good range of vocabulary to describe the trends in household accommodation. Some minor improvements can be made to enhance the precision of the language used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. There are only a few minor errors in grammar and punctuation throughout the response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

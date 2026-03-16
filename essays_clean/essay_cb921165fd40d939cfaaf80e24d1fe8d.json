@@ -1,0 +1,21 @@
+{
+  "id": "9e4afa0f-2fd3-47d1-b9b6-859333e02e83",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar charts illustrate the number of marriages and divorces in the USA from 1970 to 2000, as well as the percentage distribution of American adults’ marital statuses—never married, married, widowed, or divorced—in the years 1970 and 2000.\nOverall, the number of marriages in the USA experienced a gradual decline over this period, while the divorce rate remained relatively stable. Simultaneously, there were notable shifts in the marital statuses of American adults, with a significant decrease in the percentage of married individuals and a corresponding rise in the proportions of those who were never married or divorced.\nIn 1970, the number of marriages peaked at 2.5 million, marking the highest figure recorded during the four decades. However, this number steadily declined, reaching 2 million by 2000. In contrast, the divorce rate remained constant at 1 million in both 1970 and 2000, despite a slight increase during the 1980s.\nThe percentage of married adults also reflected a downward trend, with 70% of Americans being married in 1970, compared to just over 50% in 2000. Conversely, the proportion of never-married adults nearly doubled, increasing from around 10% in 1970 to nearly 20% in 2000. The percentage of divorced individuals also saw an increase, while the percentage of widowed adults remained relatively low, consistently under 10% across both years.\nWidowhood, while maintaining a low percentage, was slightly less prevalent than the never-married status in both years. This indicates a shift in social patterns, with more Americans either remaining single or experiencing divorce by 2000.",
+  "word_count": 251,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts. It effectively addresses all aspects of the task, demonstrating a clear understanding of the information.",
+    "coherence": "The report is well-structured and logically organized. The paragraphs flow smoothly, with clear transitions between ideas. The information is presented in a coherent and cohesive manner.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The language is appropriate for the academic context and effectively conveys the meaning.",
+    "grammar": "The report exhibits a high level of grammatical accuracy. The sentences are grammatically correct and varied, demonstrating a strong command of English grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

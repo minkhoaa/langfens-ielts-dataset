@@ -1,0 +1,21 @@
+{
+  "id": "f6112c5a-0fcb-4707-88e4-af2fd95f89f5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7138 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph demonstrates the proportion of people who own a computer and their level of education across five different categories over an 8-year period from 2002 to 2010.\nIt can be observed that both graphs show an upward trend. The percentage of computer ownership increased significantly across all levels of education from below a high school degree to a master’s degree over the 8-year period.\nIn the first graph, the percentage gradually rose consistently over the 8-year period, starting at around 55% in 2002, reaching 60% in 2004, 65% in 2006, maintaining at 65% in 2008, and eventually rising to 70% in 2010.\nThe second graph illustrates a dramatic increase in all five levels of education over the 8-year period. The percentage of individuals with no high school diploma rose from 12.5% to an estimated 37.5%. High school graduates saw an increase from around 30% to 70%. College graduates increased from 52% to 85%. The percentage of undergraduate degree holders rose from 70% to 90%, while the percentage of individuals with a master’s degree rose from 75% to an estimated 95%.",
+  "word_count": 181,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graphs, but there are some inaccuracies in the data. The report could be improved by providing more specific details about the trends and comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and is virtually error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

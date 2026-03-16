@@ -1,0 +1,21 @@
+{
+  "id": "e9ce3bc7-ffcf-4655-b0ad-60fdf96bc0d6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the process involved inn produc-ing sugar from sugarcane.\nThe process usually starts with growing the sugarcanes for almost a year and half. The fully grown sugarcanes are now harvested either manually, which involves human to cut down sugarcanes or by using machines, which collects the sugar cane, chops into fixed size and load it in a truck.\nAfter the sugarcanes are taken from the fields, it is placed in a rotating crusher which produces a fine juice out of the chopped sugarcane pieces, which later is purified using the limestone filter. Purified juice are then heated in an evaporator from the bottom leaving the upper part open to exert gas. Next, the sugar crystals are seperated from the surup applying some centrifugal force by rolling the jars. Lastly, the sugar are now dried and cooled in a favourable environment before they are ready for distribution.\nOverall, the manufacturing process involved in producing sugar from sugarcane can be carried out in three major steps: growing, harvesting and producing, among which, growing turned out to be the most time consuming process. However, it goes without saying that the process involved after harvesting seems more tedious and needs expertise.",
+  "word_count": 200,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the sugar making process from sugar canes, covering the steps mentioned in the description. However, there are some inaccuracies and omissions in the report, such as missing details about the purification process and inaccuracies in the description of the evaporator and centrifuge steps.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical flow of information. However, there are some issues with paragraphing and some awkward phrasing that affect the overall coherence and cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward word choices that impact the lexical resource score. Additionally, some technical terms related to the sugar making process could have been used more accurately.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, especially in terms of subject-verb agreement, prepositions, and word forms, which affect the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

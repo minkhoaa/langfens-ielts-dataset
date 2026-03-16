@@ -1,0 +1,16 @@
+{
+  "id": "a2227909-4128-4da3-b24f-d504fec6120a",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "**IELTS Writing Task 1:** The graph gives information about the percentage of the population of four different Asian countries living in cities between 1970 and 2020 with additional predictions for 2030 and 2040.\n\nSummarize the information by selecting and reporting the main features and making comparisons where relevant.",
+  "essay_text": "The given line graph delineates the proportion of the total people living in four different cities, namely the Philippines, Malaysia, Thailand, and Indonesia, between 1970 and 2040\n\nOverall, it is clear that all the provided cities witnessed an upward trend, despite some fluctuations observed in the Philippines and Thailand. Notably, Indonesia exceeded Thailand and Malaysia to become the second most populous country among all categories. \n\nIn terms of Malaysia and Indonesia, the figure for Malaysia went up slightly from 30% in 1970 to approxiamtely 45% in 1990, marking the changing position with the Philippines. At this point, Malaysia experienced a significant increase to roughly 75% in 2020, and will continue to rise until 20 years later, at nearly 90%. The figure for Indonesia almost mirrored the Malaysian pattern, albeit at a lower level. Starting at the lowest percentage of population, Indonesia surged continuously from approximately 12% to 50% in 2020, where this figure surpassed Thailand and the Philippines to reach the second position. From this point, this city is considered to rise at 60% in the end of the period.\n\nA similar pattern could be seen in the Philippines and Thailand. With just over 30% in 1970, the figure for the Philippines observed some fluctuations from 31% to 40% between 1980 and 2010, then increased slightly by 2 percentage points and will go up modestly to nearly 51% in 2040. Meanwhile, Thailand plummeted from closely 19% to 29% between 1970 and 1990, before plateauing around 30% in the next 40 years, after which this figure tends to climb up at approximately 45% at the end.",
+  "word_count": 265,
+  "band_overall": 5.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "57e99d8c-4e21-4510-9814-1760bba9c784",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2210 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the electricity production and consumption figures for the top ten countries in 2014.\nIn general, the data reveals a notable disparity in electricity production and consumption across these nations, with almost all countries demonstrating higher production levels compared to their consumption, except for Germany, which shows the opposite trend.\nIn detail, China leads both production and consumption with impressive figures of 5,398 billion kWh and 5,322 billion kWh, respectively. The United States ranks second, contributing 4,099 billion kWh to production while consuming 3,866 billion kWh. Russia occupies the third position with production reaching 1,057 billion kWh against a consumption figure of 1,038 billion kWh. Japan and India, positioned fourth and fifth, reflect similar patterns with production levels of 974 billion kWh and 871 billion kWh and consumptions of 948 billion kWh and 698.8 billion kWh, respectively.\nFurther down the list, Canada produces 618.9 billion kWh and consumes 499.9 billion kWh, while France and Brazil report their production as 561.2 billion kWh and 530.7 billion kWh, with consumption at 462.9 billion kWh and 455.8 billion kWh correspondingly. Germany, ranking ninth, stands out due to its higher consumption of 582.5 billion kWh compared to its production of 526.6 billion kWh. Finally, South Korea concludes the chart with production and consumption figures of 485.1 billion kWh and 449.5 billion kWh, respectively.",
+  "word_count": 222,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the bar chart, effectively highlighting the key trends and comparisons.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences. The information flows smoothly and effortlessly.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The language is natural and appropriate for the task.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and flexibly. The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

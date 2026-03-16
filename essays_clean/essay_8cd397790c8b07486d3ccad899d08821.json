@@ -1,0 +1,21 @@
+{
+  "id": "42986e81-30df-48f8-a0f6-cfbef549aca2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #330 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph depicts the changes in the number of international tourists visiting three distinct areas in a European country during the 20-year period from 1987 to 2007.\nOverall, it is evident that there was a remarkable increase in the number of overseas visitors to the coast and lakes, while the mountain areas experienced fluctuating figures without any significant growth.\nThe coast and lakes experienced substantial growth in visitor numbers, with the coast rising from around 20 thousand in 1987 to over 70 thousand by 2007, and the lakes witnessing a surge from approximately 10 thousand to around 80 thousand during the same period. However, the mountains only saw a slight increase of about 10 thousand visitors by 1997 but then experienced a fluctuating decline, reaching just under 20 thousand visitors by 2007.\nIn the last decade, the number of visitors to the lakes dramatically rose to over 70 thousand in 2002, before experiencing a sharp decline to around 50 thousand by 2007. Conversely, the coast consistently saw an increase, exceeding 70 thousand visitors by the end of the period. Similarly, the number of overseas visitors to the mountains slightly increased to around 30 thousand by 2007.",
+  "word_count": 198,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the graph and makes relevant comparisons between the three areas. However, there are some minor inaccuracies in the description of the mountain area's figures, and the report could have included the specific years for the fluctuations in the number of visitors to the mountains.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to link the information. However, there are a few instances where the use of cohesive devices could be improved for smoother transitions.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is precise and accurate. There is evidence of sophisticated control of lexical features. However, there is room for even more varied and nuanced vocabulary to further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. However, there are a few instances where more complex structures could be incorporated to elevate the grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

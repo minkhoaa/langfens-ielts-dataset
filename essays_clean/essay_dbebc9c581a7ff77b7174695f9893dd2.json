@@ -1,0 +1,21 @@
+{
+  "id": "5f0c6ed6-1e17-4442-9a7f-9909a5458fbe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #944 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph compares the production output of three different main types of fossil fuel in the UK from 1981 to 2000.\nOverall, it is apparent that petroleum maintained the leading position in production level throughout the surveyed period. Moreover, while there was an upward trend in the production of petroleum and natural gas, the opposite was true for coal.\nIn 1981, roughly 90 tonnes of petroleum was produced in the UK. Over the next 3 years, the petroleum production grew sharply by nearly half, then remained unaltered at 140 tonnes until 1987 before dropping back to the initial level in 1988. After that, the output of petroleum generated in the UK rebounded to its peak of 130 tonnes in 1995, followed by a gradual increase to over 140 tonnes in 2000.\nRegarding other fuels, the UK generated nearly 80 tonnes of coal in 1981, double the output of natural gas. Despite considerable fluctuations in the initial six years, coal production fell gradually to only 40 tonnes in 2000. By contrast, natural gas production saw a consistent growth, surpassing that of coal at the level of nearly 48 tonnes in 1992 and subsequently rising to 100 tonnes over nearly two decades.",
+  "word_count": 202,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main trends in the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. However, there are some inaccuracies in the specific data mentioned.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. Some improvements can be made in linking sentences more effectively for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in the graph. However, there are instances where more precise and varied vocabulary could enhance the report further.",
+    "grammar": "The report demonstrates a good range of grammatical structures and accurate language use. Some minor errors in sentence structure and word choice are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

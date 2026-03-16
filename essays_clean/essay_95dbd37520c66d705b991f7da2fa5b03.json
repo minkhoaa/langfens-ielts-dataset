@@ -1,0 +1,21 @@
+{
+  "id": "977096df-4f24-4946-93c9-cb3fb4b90ae4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11351 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates waste recycling rates in the US between 1960 and 2011.\nOverall, both total waste recovery and percent recycling followed a similar upward trend, although total waste recovery grew a slightly steeper pace compared to percent recycling.\nTotal waste recovery started at only 5.6 million tons in 1960. Over the next 15 years, it experienced a slightly increase, reaching 9.3 million tons by 1975. From 1975 onwards, it saw a gradual growth to 16.7 million tons until 1985. However, after this point, there was a substantial increase, peaking at 86.9 million tons in 2011, marking an about 15-fold rise compared to the initial figure.\nPrecent recycling began just 6.4% in 1960. It witnessed a slight growth to 10.1% by 1985. After this year, there had been a significant rise for the next decade and then, this trend increased gradually, reaching 34.7% in 2011, marking an approximately fivefold increase compared to 1960",
+  "word_count": 153,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by presenting a clear overview of the data and highlighting key trends. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. However, a few grammatical errors and slightly awkward phrasing affect the overall flow and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The language is mostly precise and sophisticated.",
+    "grammar": "While the report uses a variety of grammatical structures, a few errors affect the overall accuracy and fluency. Minor improvements in grammar would enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

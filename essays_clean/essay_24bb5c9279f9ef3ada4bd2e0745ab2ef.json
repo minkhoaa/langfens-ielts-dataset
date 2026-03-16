@@ -1,0 +1,21 @@
+{
+  "id": "392853bc-6934-4162-8a90-e20aeecf0873",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph illustrates the proportion of total music sales by three different means, including streams, downloads, and CDs purchased over a seven-year period, commencing in 2011.\nOverall, it is evident that all categories, with the exception of streams, experienced a substantial decline. In addition, the percentage of music sales through streams emerged as the highest by the end of the period.\nIn 2011, CDs purchased had the highest percentage among the three methods, at about 55%, in comparison with 35% of downloads and 5% of streams. The next two years witnessed a downward trend in the proportion of CDs at 40%, while the figure for streams underwent a sharp growth at approximately 10%. Meanwhile, downloads increased steadily at 41%, overtaking CDs in 2013.\nIn 2014, downloads reached the highest peak of over two-fifths, followed by a gradual decline to a third in 2018. During the same period, the figure for streams continued its upward trend to surpass 40% in 2018, after exceeding CDs and downloads in 2016 and 2017 respectively. Nevertheless, the percentage of CDs experienced a steady fall to around a quarter of the total music sales at the end of the period.",
+  "word_count": 195,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by accurately describing the information presented in the line graph about music sales by different methods from 2011 to 2018.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are effectively used to connect ideas, making the report easy to follow.",
+    "lexical": "The vocabulary used is varied and precise, demonstrating a wide range of vocabulary. The language is sophisticated and natural, enhancing the overall quality of the report.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are no errors in punctuation or grammar, contributing to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

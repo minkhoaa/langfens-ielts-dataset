@@ -1,0 +1,21 @@
+{
+  "id": "8966d7b4-c500-45da-b360-f7d33f4839b7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how a frog grows during its lifespan.\nOverall, the whole process comprises eight stages, commencing with the reproduction of frog’s eggs and ending with the appearance of mature frogs.\nIn the initial stages, an adult frog lays several eggs, with the black core of the eggs being the embryo. These eggs are subsequently hatched into tadpoles, clinging to water plants. For breathing purposes, these tadpoles evolved the external gills, accompanied by the continuous growth of tails.\nIn the fifth stage, the previous developmental form witnessed the appearance of hind legs, and the tail now acted as a food-container, which is the main nutrition source for them. Following this is the appearance of a couple of front legs while their tail becomes shorter. Their tails then vanished gradually, and they are now termed young frogs. Finally, these frogs grow into mature frogs, mating with other frogs to start the life chain again.",
+  "word_count": 154,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the frog's life cycle, accurately describing the main stages and making some comparisons. There is a minor omission in not mentioning the transition to pulmonary breathing.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between stages. The use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and varied terms to describe the different stages of the frog's life cycle. There is some evidence of sophisticated language use.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

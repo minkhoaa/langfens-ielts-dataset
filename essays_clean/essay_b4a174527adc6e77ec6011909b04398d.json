@@ -1,0 +1,21 @@
+{
+  "id": "0fefdbd4-ff55-47fd-a7bb-d6b7f66c43f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4519 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the fluctuations in the proportion of TV viewers and radio listeners in the UK over a single day during the months of October to December 1992. The data, expressed as percentages, highlights that radio audiences were more prominent during the early morning hours, while television attracted a significantly larger audience in the evening.\nRadio listenership began at a minimal level of around 6% at 6 a.m. and surged sharply over the next two hours, peaking at nearly 30% by 8 a.m. Following this, the numbers gradually declined, falling to just over 10% around midday. A minor rebound occurred at approximately 4 p.m., where the figure reached 14%, but listenership steadily diminished thereafter, dropping to its lowest level of 1-2% between 2 and 4 a.m.\nIn contrast, the percentage of TV viewers showed a consistent upward trend throughout the day, beginning at a lower point but climbing to around 20% by 4 p.m. It then experienced a sharp rise, peaking at nearly 50% at 8 p.m., a level that remained relatively constant until 10 p.m. Afterward, the viewership declined dramatically, falling to approximately 2% by midnight.",
+  "word_count": 189,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. It effectively summarizes the main features of the graph and makes relevant comparisons between radio and television audiences.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. Cohesion is skillfully managed throughout.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The report demonstrates a high level of lexical precision and control.",
+    "grammar": "The report is grammatically flawless. A wide range of grammatical structures is used accurately and flexibly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

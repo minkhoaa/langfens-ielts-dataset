@@ -1,0 +1,16 @@
+{
+  "id": "8db2b8c8-1cbe-486d-879d-93bf4b596ab8",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #571 from karanzrk/ielts",
+  "essay_text": "The line graph illustrates the trend of global food price index and average oil price from 2000 to 2011.\nOverall, it can be seen that the food and oil price continuously rose with fluctuations over the period despite the fact that there was a sharp decrease between the year 2008 and 2009.\nLooking at the detail, at the beginning the food price index and the oil price started at about 90 points and a little less than $30 per barrel respectively. These figures then gradually increased until during 2007 to the middle of 2008 the record jumped from around 140 points to above 220 points for the food index and soared approximately three times for the oil price.\nFor the rest of the year 2008, the level of the food index and oil price substantially dropped to 140 points and about $40 per barrel respectively. Since 2009, the value of the food index was always more than that of the oil price. However, the tendency of both indicators significantly grew with a noticeable dip in 2010, and eventually reached at 240 points for the food index and almost $100 per barrel for the oil price.",
+  "word_count": 195,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

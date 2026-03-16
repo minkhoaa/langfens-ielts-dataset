@@ -1,0 +1,21 @@
+{
+  "id": "341e57ff-d787-4d25-9f86-211062ee602d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of how to pu’erh tea is made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The illustration gives information about how to make pu-erh raw tea and ripe tea.\nAt first glance, there are four main stages in the process, beginning with roasting the tea leaves and ending with storing in the case of the raw tea, compression for the ripe tea.\nTo begin with, the tea leaves are fried in a pan with a moderate temperature in order to deactivate specific enzymes. Before drying under the sun, the fried leaves are rolled together. In the subsequent step, the dried tea leaves are treated in two different ways.\nFor the ripe tea, the loose raw tea is fermented by mold and then compressed to the form of pu-erh ripe tea product. In terms of the raw tea, the dried leaves are first compressed into pu-erh raw tea. Next, it is aged by storage and then the final vintage pu-erh raw tea product is available for serving customers.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the key stages and making comparisons between the two types of tea. There is a minor omission in the description of the initial stages, where the report mentions 'roasting' instead of 'pan-frying'.",
+    "coherence": "The report is well-structured and easy to follow. The information is presented logically, with clear transitions between stages and comparisons. The use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate terms related to the tea-making process. There is some repetition of the word 'tea' which could be avoided.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. There are no noticeable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

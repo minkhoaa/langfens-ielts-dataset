@@ -1,0 +1,21 @@
+{
+  "id": "64e8f345-5d6c-4551-9710-4f8f9658bbc2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram shows the life of the monarch butterfly, from egg to adult.\nOverall, the butterfly experiences big changes in the four stages of its life. The process is cyclical and has four main stages.\nThe first stage, begins when eggs are laid by an adult monarch butterfly on a milkweed plant. After two weeks, the larva hatch and develop into a caterpillar. As the caterpillar grows, it eats the milkweed plant. When the caterpillar is big it attaches itself to the plant and creates a chrysalis which it uses to cover its body. The caterpillar stays here for ten days and transforms into the adult butterfly.\nThis pupal stage ends when the butterfly leaves the chrysalis. It is now adult and is able to fly, so it migrates south for a six month period. When it returns back north, it searches for a partner to reproduce. The two butterflies mate, and find another milkweed plant where they lay eggs. All of the process begins again.",
+  "word_count": 166,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the life cycle of the Monarch butterfly. However, there are some minor inaccuracies and omissions in the report, such as not mentioning the larval and pupal stages explicitly as labeled in the diagram. The comparisons between the stages could be more detailed.",
+    "coherence": "The report is generally well-organized with a clear introduction, body, and conclusion. The ideas are presented logically, but there are some coherence and cohesion issues, such as the transition between the stages could be smoother. Additionally, the use of linking words and cohesive devices could be improved for better flow.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic. However, there is room for improvement in terms of using more precise and varied vocabulary. Some repetition of words and phrases could be avoided by exploring synonyms and alternative expressions.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a good range of grammar. However, there are some errors in sentence construction and tense consistency that affect the overall accuracy. Proofreading for grammatical mistakes is recommended."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

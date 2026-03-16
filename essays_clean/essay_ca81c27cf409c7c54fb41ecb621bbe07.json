@@ -1,0 +1,21 @@
+{
+  "id": "bedf510b-b7a7-47a4-b365-7320a11902b6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1926 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates how five different sources of energy in Australia were used from 1980 to 2020 and an estimation of 2030.\nOverall, there is an increase in the amount of energy production from all five resources examined, with the most dramatic rise being seen in the figures for oil. In addition, the amount of oil consumed to create energy has by far the highest figures over the period.\nThe amount of natural gas used to produce energy started at 20 billion units in 1980, after which it saw mild fluctuations and is expected to end the period at about 25 billion units in 2030. Similar changes, but to greater extents, can be seen in the figures for oil and coal, which is predicted to grow from 35 billion to about 50 billion units and from 16 billion to roughly 32 billion units by 2030, respectively.\nApproximately 5 billion units of energy production were based on nuclear in 1980, with a subsequent hover around this level over the 30-year period and a final anticipation of a rise to nearly 10 billion units in 2030. Similarly, the figure for solar is also predicted to jump to above 5 billion units after levelling off at 5 billion units in the first 30 years.",
+  "word_count": 212,
+  "band_overall": 5.5,
+  "band_task_response": 4.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the information presented in the graph but lacks specific details and comparisons as required by the task. The report focuses on the trends of energy production from different sources but does not make relevant comparisons between the data points.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas presented in a logical order. However, there are some issues with the organization of information, as some data points are inaccurately reported or omitted. Additionally, the report could benefit from clearer paragraph structure to enhance overall coherence.",
+    "lexical": "The report demonstrates a satisfactory level of vocabulary use, with some attempt at less common words and phrases. However, there are instances of inaccuracies and repetition in vocabulary choice. More varied and precise vocabulary could enhance the overall quality of the report.",
+    "grammar": "There is a range of sentence structures used throughout the report, showcasing some flexibility in grammar. However, there are errors in subject-verb agreement, verb tense consistency, and word form. More attention to grammatical accuracy would improve the clarity and precision of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

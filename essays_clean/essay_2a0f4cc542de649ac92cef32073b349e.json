@@ -1,0 +1,21 @@
+{
+  "id": "133f7642-46f6-4839-9381-12c8dfd3e0fd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The provided illustration depicts the stages involved in the production of pasteurized milk and other dairy products that are eventually supplied to supermarkets.\nThe process begins with cows being milked twice daily, followed by refrigerated storage of the milk. Subsequently, the milk is transported to the dairy. Inside the dairy, quality tests are conducted, and the milk is pasteurized. Various dairy products such as cheese, cream, and butter are also manufactured before distribution to supermarkets.\nInitially, cows graze on grasses and are mechanically milked twice a day. The collected milk is then stored in refrigerated containers to maintain its freshness. Once stored, the milk is then transported via milk tankers to the dairy on a daily basis.\nUpon arrival at the dairy, rigorous quality tests are conducted to ensure the standard of the milk. Subsequently, the milk undergoes the process of pasteurization where it is heated to a temperature that eliminates harmful bacteria, making it safe for consumption. Furthermore, within the dairy, various milk-based products like cheese, cream, and butter are manufactured and subsequently distributed to the nearest supermarkets for public purchase.",
+  "word_count": 182,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and comprehensive overview of the milk production process, covering all the key stages. There is a slight repetition of information, but overall, the report demonstrates a good understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the flow of information is smooth. There is a slight repetition of information, but overall, the report is cohesive and well-written.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is accurate and appropriate for the task. There is a slight tendency to use some words repeatedly, but overall, the report demonstrates a good command of vocabulary.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures. The punctuation is correct and helps to enhance the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

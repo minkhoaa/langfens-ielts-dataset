@@ -1,0 +1,21 @@
+{
+  "id": "27e65fed-2f32-4c90-b7e1-f1447104eb19",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4937 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table gives information about the comparison of Netherlands, Australia, Tanzania, Guatemala milk production in the years 1990, 2000, and 2010. Overall, Netherlands, Tanzania, and Guatemala demonstrated an increase of milk production from 1990 to 2010, while Australia showed the opposite.\nAccording to the data, the milk produced by Netherland was quite fluctuated. It significantly grew from 11,262,000 in 1990 to 11,466,000 in 2010 but slightly went down to 11,155,000 in 2000. In contrast, Tanzania’s milk production steadily increased. It produced only 87,000 liters of milk in 1990, but sharply rose to 1,42,000 in 2000, and escalated to 1,55,000 in 2010. Like Tanzania, Guatemala’s milk production dramatically increased from 26,000 liters in 1990 to 55,000 in 2000 and to 84,000 in 2010.\nOn the other hand, the production of milk in Australia was continuously declined, which is 11,246,000 in 1990, then 11,105,000 in 2000, and 9,165,000 in the year 2010. Although the amount of milk maked by Australia decreased over the period, Australia still override Tanzania and Guatemala",
+  "word_count": 168,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the milk production in four countries over three different years, as requested. However, there are some inaccuracies in the data presented, and the comparisons between the countries are not consistently made.",
+    "coherence": "The report is generally coherent and easy to follow. There is a clear overall structure with an introduction, body paragraphs for each country, and a conclusion. However, there are some issues with paragraphing and the use of cohesive devices.",
+    "lexical": "The report demonstrates a good range of vocabulary, and there is an attempt to use a variety of words and phrases. However, there are some inaccuracies and awkward phrasing that affect the overall precision and sophistication of the language used.",
+    "grammar": "There is evidence of a range of grammatical structures used, and the majority of the sentences are accurate. However, there are some errors in verb tenses, word forms, and punctuation that affect the overall clarity and precision of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

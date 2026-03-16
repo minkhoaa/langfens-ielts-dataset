@@ -1,0 +1,21 @@
+{
+  "id": "4dc97b71-a0f6-49cc-8c9b-30e060425c7c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The image illustrates the stage-wise manufacturing procedure of carbonated water. This production includes five strides: water cleaning, heating evaporation, and carbonation, mixing, filtering and filling, and packaging.\nThe procedure of sparkling water production begins with the first stage “water cleaning”. In this step, raw water is sent for filtration in the filter, and then this liquid flows to the attached watersoftener machine. Softened solution is then mixed with chemicals and pumped for the second stage.\nIn the second stage, the water from the previous stage is heated using electric heaters and then cooled with a cooling pipe before being combined with carbon dioxide in a large container. This completes the carbonation step. After completion of this phase, sparkling water is proceeded to the mixing step.\nIn the third phase, the mixing tank is used to add color, syrup, and floured compounds to carbonated beverages. After that, the end product is filtered in the fourth phase later this drink is filled into bottles and cans.\nFinally, the fifth level is “Packaging”. Bottles and cans are packed into brown boxes and transported to supermarkets via trucks.",
+  "word_count": 184,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the process of making carbonated drinks, covering the main stages as requested. Some minor details could be added for a more comprehensive summary.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect the stages of the process.",
+    "lexical": "A good range of vocabulary is used to describe the manufacturing process. Some minor inaccuracies and repetitions are present, but overall, the vocabulary is varied and appropriate.",
+    "grammar": "There is a wide range of grammatical structures used accurately throughout the report. Some minor errors in sentence structure and word choice are noted, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "33bd458f-4035-4edc-803d-3fc2a7cf7751",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The diagram illustrates the process involved in the production of bricks for the building industry.\nFrom an overall perspective, the process consists of seven distinct stages that can be categorized into five main phases: preparation, shaping, drying, firing, and packaging. This complex process requires significant amount of time and the use of specialized equipment.\nIn the initial stages, large quantities of clay are excavated using a digger. The clay is then placed on a metal grid to break it into smaller pieces with the help of a roller. Following this, sand and water are added to the clay mixture to aid in the formation of bricks. The mixture is then either molded or cut using a wire cutter to shape it into uniform bricks.\nSubsequently, the shaped bricks are dried in an oven for a period ranging from 24 to 48 hours. Once dried, the bricks enter the firing process, where they are heated in a kiln. The firing consists of two stages: pre-heating at moderate temperatures between 200 to 900 degrees Celsius, and then heating at high temperatures from 900 to 1300 degrees Celsius.\nAfter being fired, the bricks are cooled for 48 to 72 hours in a cooling chamber. This gradual cooling is essential to ensure the bricks attain the desired hardness and durability. Finally, the finished bricks are packaged and transported to various building industries.",
+  "word_count": 228,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the information presented in the diagram. It effectively identifies the main features of the process and makes relevant comparisons between the different stages.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices ensures smooth transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the process. The language is sophisticated and natural.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is correct and contributes to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

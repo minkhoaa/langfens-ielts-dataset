@@ -1,0 +1,21 @@
+{
+  "id": "75d514e9-2d1b-469f-8a03-d18844bfd703",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The picture illustrates 9 steps process of making a violin by human.it is man-made process.\nIt can be seen from the graph, It contains a different raw materials like, saw, cutting tool, glue, rib strips, varnish. The hole process include from piece of wood to complete violin through different stages.\nFirstly,with of help of saw man cuts the wood into a shape of violin and makes back part and front part.In front part, man use the cutting tool for making f-hole into wood.Next step,both side of part shape complete and bass bar include between them.After that,unshaped rib strips are convert into shaped rib through heating tool.The man joins both parts by glue.Then,scroll and neck fitting on body of violin.In last stage,assemble the violin into scroll and also fit other additional parts with include varnish wood.After the hole process completed violin for market places and other people who like a violin.",
+  "word_count": 150,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of making a violin by hand, but there are some inaccuracies and omissions in the report. The report mentions 9 steps instead of the 6 steps shown in the diagram. Additionally, some details are unclear or incorrect.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and organization. Some ideas are presented in a confusing manner, affecting the overall flow of the report.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and repetitions present. The report lacks precision in describing the process of making a violin.",
+    "grammar": "While a range of grammatical structures is attempted, there are several errors in sentence structure, verb tense, and agreement. Punctuation and word choice also need improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

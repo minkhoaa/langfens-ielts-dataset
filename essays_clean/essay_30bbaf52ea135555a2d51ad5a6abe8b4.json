@@ -1,0 +1,21 @@
+{
+  "id": "3f6b7e3d-b613-4927-9e44-ec7e12800d54",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The picture shows the process through which tomato ketchup is produced. Overall, the process comprises 15 steps, which can be divided into three distinct stages: collecting and cleaning fresh tomatoes, preparing tomato ketchup itself, as well as labeling and distributing the end product. It’s also clear that the process is rather simple and doesn’t require any heavy machines.\nThe first step is picking fresh tomatoes and putting them in the baskets. The collected tomatoes are sorted into good ones and bad ones before sending them to the factory. After having been delivered, their skin, stalk, and seads are then removed. In the following, tomatoes are placed in a container to crush. Once crushed, ingredients such as sugar, vinegar, and salt are added to the pulp. The next step continues with boiling the pulp to prepare ketchup . When the ketchup has been boiled, it is then left for 2 hours to cool off.\nHaving been cooled, the ketchup is then poured and labeled. Next, the ketchup goes through a quality control process, which inspects the quality of the product. The ketchup is packaged before distributing. In the end, the final product is delivered to the supermarket. At which point , it is ready for consumption with hamburgers and fries.",
+  "word_count": 209,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, accurately describing most of the steps. There are a few minor omissions, but overall, the report demonstrates a strong understanding of the visual information.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved, particularly in the second paragraph.",
+    "lexical": "The report uses a good range of vocabulary, demonstrating a good command of English. There are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates a good grasp of grammar, but there are a few minor errors that affect the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

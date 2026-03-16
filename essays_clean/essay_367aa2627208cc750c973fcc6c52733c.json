@@ -1,0 +1,21 @@
+{
+  "id": "c6502777-2a88-4dcb-9e5e-69d80f940388",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7703 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the consumption of hamburgers, fish and chips, and pizza in Britain between 1970 and 1990.\nOverall, the intake of fish and chips and hamburgers increased over the specified period, while pizza consumption declined, ultimately becoming the lowest among the three by the final year.\nIn 1970, the data shows that hamburgers and fish and chips had the lowest consumption rates among the British public, at around 40 grams and 80 grams respectively. Fish and chips gradually increased until 1980, with the number almost doubling. After that, there was a significant surge, reaching nearly 500 grams, making it the highest consumed food by 1990. Hamburger consumption also increased, reaching just below 300 grams in 1990.\nIn contrast, pizza consumption was the highest in 1970, but it began a steady decline, dropping to just above 200 grams by 1980. Following that, pizza consumption remained relatively stable for a decade, eventually becoming the least consumed fast food in Britain.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data interpretation, particularly regarding the consumption of fish and chips and pizza in 1970.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly, with clear transitions between ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and varied terms to describe the trends in fast food consumption.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

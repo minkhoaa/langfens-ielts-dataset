@@ -1,0 +1,16 @@
+{
+  "id": "3d4b6cb2-727b-4f0d-9431-ddd70678aa23",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below gives information about the percentage of the population in 4 Asian countries living in cities from 1970 to 2020, with predictions for 2030 and 2040. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the percentage of the population living in cities in four Asian countries—the Philippines, Malaysia, Thailand, and Indonesia—between 1970 and 2020, with projections extending to 2040.\n\nOverall, the proportion of city dwellers in all four nations increased significantly over the period shown and is predicted to continue rising. Malaysia has consistently had the highest rate of urbanization since 1980, while Thailand has remained the least urbanized country for most of the timeline.\n\nStarting in 1970, the Philippines and Malaysia had relatively similar urbanization rates, at around 30%. However, while Malaysia's figures rose steadily, overtaking the Philippines in 1980 and reaching roughly 75% by 2020, the Philippines experienced a fluctuation. Its urban population grew to nearly 50% in 1990, then dipped before recovering to approximately 45% in 2010. By 2040, Malaysia is projected to reach over 80%, whereas the Philippines is expected to grow to about 55%.\n\nIndonesia and Thailand began with lower figures in 1970, at approximately 15% and 18% respectively. Indonesia saw rapid growth, surpassing Thailand in the 1990s and reaching just over 50% by 2020. It is predicted to continue this strong upward trend, exceeding 60% by 2040. Thailand, while growing more slowly, is also expected to rise, moving from around 30% in 2020 to just under 50% by the end of the forecast period.",
+  "word_count": 220,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

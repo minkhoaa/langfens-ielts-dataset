@@ -1,0 +1,21 @@
+{
+  "id": "6a43fd16-00e2-4e5a-9225-0d10ff4e41c2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The given diagram depicts the process of generation of electricity in hydroelectric power station.\nOverall, the generation of electricity takes places during day time by flowing of water from the river to the power station through the ‘High-level reservoir’. Also, water used for the process is collected back in the ‘High-level reservoir’ at night.\nThe process begins with the collection of river water in the ‘High-level reservoir. During day time, the water from the ‘High-level reservoir’ flows to the power station. This water is used for production of electricity by operating ‘generator’ using ‘reversible turbines’. The generated electricity passes through the power lines and finally to the national grid. Whereas, the water used up for the process flows to the ‘Low-level reservoir’ located near the power station.\nOn the other hand, water intake from river by the ‘High-level reservoir’ is closed at night. However, the reversible turbines located in the power station pump water into the ‘High-level reservoir’ from the ‘Low-level reservoir’ at during night which will be stored there for the next day process.",
+  "word_count": 175,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, describing the process of electricity generation in a hydroelectric power station. However, there are some inaccuracies and omissions in the description of the process, such as the regulation of water flow and the role of the dam.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some minor issues with paragraphing and a few instances of repetition.",
+    "lexical": "The vocabulary used is generally appropriate, but there is a lack of flexibility and precision in some expressions. Additionally, there is some repetition of vocabulary and a need for more varied and sophisticated language.",
+    "grammar": "There is a range of sentence structures used, but with some inaccuracies in grammar and punctuation. More complex structures could be employed for greater grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

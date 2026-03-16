@@ -1,0 +1,21 @@
+{
+  "id": "b4ad881f-eec1-4560-a7fe-b2c262de415d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process charts depict the process by which various plastic bottles are recycled to generate new plastic materials that can be used for developing brand-new products such as bags and water bottles.\nIn the first step, non-biodegradable products are gathered by an individual in the waste containers. Now, these numerous products are picked up by a dump truck that carries all the products to the recycling center where sorting is done by any individual in different classes according to their types. Compression of these products was done by a hydraulic machine converted into blocks. In the next step, blocks were crushed by a rotating machine into small particles that were further rinsed with water to remove other waste products and to acquire micro raw plastic pallets that can be used for creating new products. In the following process, pallets are heated up and subsequently lead to form reusable products such as plastic bags, T-shirts, pens, and lunch boxes.\nOverall, it can be seen that the whole process of recycling starts with the collection of plastic materials and ends up with a new 100% recycled product.",
+  "word_count": 185,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the recycling process, including the collection, sorting, processing, and manufacturing stages. However, there are some inaccuracies and omissions in the report, such as the mention of a dump truck instead of a collection truck, and the lack of specific details about steps 5 to 8 of the process. To improve, ensure that all key steps are accurately described and that comparisons are made where relevant.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some instances of unclear reference, repetition, and awkward phrasing that slightly affect the flow of the report. To enhance coherence and cohesion, pay attention to pronoun clarity and sentence structure variety.",
+    "lexical": "The report demonstrates a good range of vocabulary, including terms related to recycling and manufacturing processes. However, there are some inaccuracies and imprecise word choices, as well as a few instances of awkward or non-native phrasing. To improve, aim for more precise and natural use of vocabulary and expressions.",
+    "grammar": "The report exhibits a varied range of grammatical structures, including complex sentences and appropriate use of punctuation. However, there are several grammatical errors, such as subject-verb agreement issues, tense inconsistencies, and word form inaccuracies. To enhance grammatical accuracy, focus on consistent verb tense usage and noun-verb agreement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

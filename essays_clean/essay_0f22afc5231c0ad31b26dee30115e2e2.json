@@ -1,0 +1,21 @@
+{
+  "id": "de38158c-6c00-4d83-82c3-91983dd9aeb8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given line graph below show the subscriptions to mobile and fixed phone lines in four of the different countries between the year 2005 and 2015.\nOverall, there is a big changes in the number of mobile phone subscriptions for a hundred people and a huge difference in terms of countries.\nDuring this period, the mobile phone subscriptions in the UK is among the highest at 100 where it reaches around 120 and it is constant throughout the decade. The number of fixed telephone subscriptions in the UK started at around 58 in 2005 where it continue to decrease at around 53 in 2008. However, in 2009, there was an increase in the number of subscriber, where it reaches to its peak at 60. Eventually, the number continue to decrease to its lowest point at 50 in 2015.\nOn the other hand, the mobile phone subscribers in Ukraine was just below 50 where it increases dramatically reaching its peak of 180 in 2013. It also beat the number of mobile phone subscriber in the UK in 2009. However, there was a sharp decrease to 150 and remains constant from 2014 to 2015 onwards. The number of fixed telephone subscriptions in Ukraine was normal and has less fluctuation while falling between 30 and 40 hundred people subscribers. In Eritrea, the number of mobile phone and fixed telephone subscriber were the lowest compared to any of the countries given. Both type of subscriptions didn’t even surpassed 10 hundred people. In Ukraine, mobile phone subscribers dramatically climb up from less than 50 to 80 hundred people in 2015. However, as for fixed telephone subscribers, the number was less than 10 per hundred people.",
+  "word_count": 280,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the line graphs but lacks some key details and comparisons. The report should focus more on the data trends and variances between the countries over the specified period.",
+    "coherence": "The report has some coherence and cohesion issues. There are frequent instances of unclear progression and repetition. The organization of ideas could be improved for better clarity and flow.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource. Additionally, there are issues with word form and collocations.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. Subject-verb agreement, verb tense consistency, and article usage need improvement for better accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

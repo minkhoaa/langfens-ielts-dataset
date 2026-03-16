@@ -1,0 +1,21 @@
+{
+  "id": "c51aa8a9-76ec-4fce-949b-3784d2f13318",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The picture clearly highlights the step-by-step process of producing orange juice, from sending oranges to the factory to packaging the final products.\nInitially, the first step is that the fresh oranges are sent to the factory, where they are washed. After being washed, the fresh oranges are extracted. Once the orange skins have been removed, the waste is sold as animal feed. Subsequently, the fresh juice is ready for packaging, and then the fresh juices are delivered to supermarkets, where they are sold to customers.\nFor the purpose of making concentrated juice, after being packaged, the fresh juice is sent to a refrigerated truck for further processing. When the water has been removed from the juice through evaporation, it produces concentrated juice. Following this, the fresh juice is concentrated and then canned. After being canned, the fresh juice is sent to a warehouse, where it is delivered to a water factory. Finally, the fresh juice is packaged and then delivered to supermarkets, where it is purchased by consumers.",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all the stages of orange juice production as shown in the picture. Minor inaccuracies and omissions do not detract from the overall understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is maintained throughout, with clear transitions between stages. Minor improvements in paragraphing and cohesion would enhance the overall clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic. While the language is generally accurate and appropriate, more precise and sophisticated word choices could elevate the lexical resource score.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report displays a range of grammatical structures, but there are a few grammatical errors that affect the overall accuracy. Improving grammatical accuracy would significantly enhance the overall quality of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

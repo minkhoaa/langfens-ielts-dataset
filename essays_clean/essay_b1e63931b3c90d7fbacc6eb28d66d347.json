@@ -1,0 +1,21 @@
+{
+  "id": "5c904fe9-794f-40d4-b53f-b106aaaa9bc8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #223 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of three kind of spreads, margarine, low fat and reduced spreads and butter which were consumed over the 26 years from 1981 to 2007.\nOverall, the butter was dominated over the period of 10 years, while margarine decreased over the period, following that low fat and reduced spreads became the most widely spread in the final years. Of particular a note, low fat and reduced spreads is started in 1996 year.\nIn initial year, butter had 140 grams, after 5 years that figure is peaked at around 160 grams and then 1986 butter fell dramatically to about 50 grams in the last year. As for margarine, the consumption of margarine approximately 90 grams of margarine fluctuated slightly and dropped to 80 grams in 1986 and by 1991, margarine rose to 100 grams, also margarine was steady (1991-1996) and plummted to 40 grams in final years.\nRegarding low fat and reduced spreads is only begun at about 10 grams and this figure, which reached a high of just over 80 grams after 5 years later, fell slightly in the final years to approximately 70 grams.",
+  "word_count": 190,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the consumption trends of the spreads but lacks some specific details mentioned in the description, such as the starting amounts of each spread in 1981 and their peak values. Additionally, there are inaccuracies in the years mentioned for the start of low fat and reduced spreads.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat confusing, and there are abrupt transitions between the different spreads. Additionally, there are some inaccuracies and inconsistencies in the data presented.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. Some sentences lack clarity and precision, affecting the overall lexical resource.",
+    "grammar": "While there is an attempt to use a range of grammatical structures, there are several grammatical errors present, such as tense inconsistencies, subject-verb agreement issues, and awkward phrasing. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9962c952-8f09-4e60-9e3d-cc82b4f78060",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10818 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average year-long expenditure on three different services over a ten-year period.\nOverall, both cell phone and international fixed-line services’ annual expenditure witnessed a growth over the period shown, but the expenditure on cell phone services was significantly higher. National fixed-line services experienced a slight rise.\nIn 2001, the average annual expenditure on national fixed-line services was about $700. The expenditure on cell phone and international fixed-line services was lower, at about $200 and $270 respectively. In 2006, the annual expenditure on cell phone services rose dramatically to around $500 while the year-long expenditure on national fixed-line services saw a considerable fall and reached about $500. International fixed-line services grew slightly to $300.\nBy 2010, the annual expenditure on cell phones hit its peak and reached around $730. Expenditure on National fixed-line services decreased to around $400 while International fixed-line services reached just over $300 at the end of the period.",
+  "word_count": 155,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the data presented in the line graph, addressing the average annual expenditure on cell phone, national, and international fixed-line services over the specified ten-year period. The key trends and a comparison of the expenditure on the three services are well-analyzed. However, there are a few minor inaccuracies in the data mentioned, such as the initial expenditure on national fixed-line services in 2001 and the expenditure on international fixed-line se",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. The overall progression of ideas is easy to follow, and there is good usage of cohesive devices to connect sentences and ideas. Some minor improvements could be made in transitioning between paragraphs for even smoother coherence.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The student demonstrates a good command of vocabulary related to describing trends and expenditure. Some more varied and sophisticated vocabulary could further enhance the lexical resource score.",
+    "grammar": "The student exhibits a good range of grammatical structures with mostly accurate and varied sentence constructions. Minor errors in subject-verb agreement and preposition usage are present but do not impede overall understanding. Attention to detail in grammar would further improve the score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

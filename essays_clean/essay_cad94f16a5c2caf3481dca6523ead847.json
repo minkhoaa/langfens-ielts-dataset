@@ -1,0 +1,21 @@
+{
+  "id": "904d2d4d-fc28-466b-b530-1a84f3775c4c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram illustrates the steps involved in producing recycled paper. Overall, there are four main stages, beginning with the transformation of the used paper into pulp. The next stages include filtering and cleaning the pulp, followed by recycled paper production.\nOnce collected, used paper undergoes several processes to clean it. First, in-feed bunkers filled with used paper are placed on a conveyor belt, and upon reaching the end of the belt the material is upset into a pulper with water and chemical agents. The paper is further broken down into pieces to be sent into a sieve where foreign particles are separated. Following that, the filtered pulp is moved into a de-inking basin filled with water soap. The air pump creates bubbles so that the ink is caused to rise to the surface, from where the ink is removed through another pipe. Following this, the pulp is further purified with water and chemicals.\nAfter the final cleaning stage with water and chemicals the cleaned pulp is prepared for paper production. It is spread on a conveyor belt and passed through heated rollers, which extract the extra water from the pulp. By the end of the process, rolls of recycled paper are ready for use.",
+  "word_count": 204,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the process, demonstrating good understanding of the information presented in the diagram. The report also makes relevant comparisons between the different stages of the process.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective in linking the different stages of the process.",
+    "lexical": "The report uses a wide range of vocabulary related to the topic of paper recycling. The language is precise and appropriate for the task.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy. The sentences are well-constructed and varied, and there are no errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

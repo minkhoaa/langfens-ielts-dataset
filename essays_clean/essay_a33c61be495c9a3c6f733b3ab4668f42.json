@@ -1,0 +1,21 @@
+{
+  "id": "f1f3b0d5-12f7-4708-9ba8-310a1ed4c463",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6958 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given maps illustrate changes made to the town center between 1990 and the present day.\nOverall, many changes have occurred, including the addition of new buildings and modifications to existing structures. Despite numerous buildings and blocks having been altered, the Park, the Town Hall, the Childcare center, and the Library have remained unchanged. Furthermore, some places and structures were expanded, contracted, or removed throughout these periods.\nIn 1990, there used to be a line of houses in the town center; however, these houses have been replaced by new apartment blocks. Opposite them, the Park, the Town Hall, and the Library have remained in the same position since 1990. Moreover, Smith Street has become a pedestrian-only street. On Oldfield Street and Green Street, two additional pedestrian crossings have been added for citizens.\nIn 1990, there were two banks in the town center, one in the top right corner and one next to the Town Hall. However, the bank located next to the Town Hall has been replaced by a Cafe. Initially, the Cafe was situated in a row of shops, such as a Butcher’s, Grocer’s, Newsagent’s, and Baker’s, but over time, all of these shops have been removed to make way for a Shopping Mall. To the right of the Shopping Mall is the Childcare center, which has remained stable during these changes.",
+  "word_count": 223,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but it misses some key details. For example, it doesn't mention the addition of the apartment block and the cafe, and it doesn't accurately describe the changes to the shops on Newtown Street.",
+    "coherence": "The report is well-organized and easy to follow. However, there are a few instances where the flow could be improved. For example, the paragraph about the changes on Newtown Street could be more concise.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used. For example, the word 'stable' could be replaced with a more specific word like 'unchanged' or 'maintained'.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

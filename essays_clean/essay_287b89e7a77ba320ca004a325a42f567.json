@@ -1,0 +1,21 @@
+{
+  "id": "a6337829-3489-45c7-8372-d6d4d092c2eb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #421 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph illustrates the production output of several kinds of energy resources in the United Kingdom between 1981 and 2000. Overall, there were fluctuations in petroleum refinement and coal mining, but there was mainly an upward trend for natural gas production.\nFor the 20-year span between 1981 and 2000, petroleum has been the highest produced fuel compared to natural gas and coal. It started at 90 energy units refined in 1981, but it reached its peak in 1999 at around 145 energy units. Although the petroleum production went down in 1991, it then started to trend upward.\nCoal was the only fossil fuel that experienced a downward trend, starting at 80 energy units mined in 1981 and decreasing to below 40 energy units mined in 2000. On the other hand, natural gas production remained mainly flat from 1981 to 1991 at around 40 energy units before skyrocketing to 100 energy units in the following decade.",
+  "word_count": 156,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and concise summary of the main features of the graph, highlighting the trends in petroleum, coal, and natural gas production over the period. The comparisons between the different fuel types are well-presented. However, there could have been a more detailed comparison of the trends and specific data points.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs discussing each fuel type, and a conclusion. The ideas are logically presented, and there is a good use of cohesive devices to connect sentences and paragraphs. However, some minor improvements could be made to enhance the overall coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to energy production and trends. There is a good use of precise vocabulary throughout the report. However, to achieve a higher score, more sophisticated and varied vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used effectively in the report. The sentences are mostly error-free, and there is a good mix of simple and complex structures. Some minor errors in punctuation and tense consistency could be addressed for further improvement."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

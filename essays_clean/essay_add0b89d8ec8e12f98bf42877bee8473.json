@@ -1,0 +1,21 @@
+{
+  "id": "5b2ed079-8db4-40be-a019-da93f1543769",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9484 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of weekly hospital admissions in five hospitals—Fortsmith, Adlin, Stanton, Bardley, and Oxley—across a European country over the period from 2004 to 2018.\nOverall, Fortsmith and Bardley consistently had the highest number of admissions, with Bardley experiencing notable fluctuations. Oxley had the lowest number of admissions throughout the period, while the other three hospitals, Adlin, Stanton, and Oxley, showed more stable trends.\nBetween 2004 and 2008, Fortsmith saw a steady rise in admissions, reaching around 250 per week before stabilizing, while Bardley experienced more volatility, peaking at around 270 in 2010 and fluctuating until 2018, when it reached approximately 250. Adlin remained relatively constant with minor variations, hovering just below 200 admissions per week.\nStanton displayed a slight increase in weekly admissions throughout the period, reaching around 150 in 2018. In contrast, Oxley had the lowest figures, declining from approximately 150 in 2004 to around 50 in 2018, marking a significant decrease over the years.\nIn conclusion, while Fortsmith and Bardley had the highest and fluctuating admissions, Oxley experienced a sharp decline, and Adlin and Stanton remained relatively stable.",
+  "word_count": 184,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends in the graph. There are some minor inaccuracies in the data, but the overall understanding of the information is strong.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

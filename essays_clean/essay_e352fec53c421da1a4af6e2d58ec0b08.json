@@ -1,0 +1,21 @@
+{
+  "id": "2f6f8d22-0fa5-412f-ad08-c6f3a6dc1aa4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The two pie charts illustrate how an average Australian household uses energy and the resulting greenhouse gas emissions from that energy consumption.\nOverall, the energy consumption pie chart presents a predictable trend. It indicates that 42% of energy is used for heating, while only 2% is allocated for cooling. In contrast, the greenhouse gas emissions pie chart reveals an intriguing trend: 32% of emissions come from water heating, with only 3% emitted from cooling.\nIn the energy usage pie chart, it is evident that most energy is dedicated to heating (42%), followed by water heating, which accounts for nearly 30% of the total energy usage. Other appliances collectively use about 15%. Cooling, lighting, and refrigeration make up a minimal portion of energy usage at 2%, 4%, and 7%, respectively.\nThe greenhouse gas emissions pie chart similarly highlights that the majority of emissions stem from water heating (32%), followed closely by other appliances, which contribute 28%. Heating and refrigeration have nearly identical contributions, at 15% and 14%, respectively, which is substantial when considered in total. Lastly, cooling and lighting represent a small fraction of the emissions at 3% and 8%, respectively.",
+  "word_count": 190,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

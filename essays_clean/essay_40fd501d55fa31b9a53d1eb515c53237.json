@@ -1,0 +1,21 @@
+{
+  "id": "f6b1dec9-f5c1-4da7-a29f-27eb0df5a269",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #438 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates the variations in the production levels of coal, natural gas, and petroleum in the UK from 1981 to 2000, measured in energy units.\nOverall, the production of coal experienced a consistent decrease, while natural gas production showed a significant increase over the period. In contrast, petroleum production exhibited fluctuations but generally maintained a relatively stable level.\nTo begin, coal production started at approximately 120 units in 1981 and gradually declined to just under 40 units by 2000. This represents a substantial decrease over the two decades. Conversely, natural gas production began at less than 40 units in 1981 and soared to over 100 units by the end of the period, indicating a dramatic rise. The remarkable contrast between the trajectories of coal and natural gas production is evident, with coal showing a continuous decrease and natural gas displaying a remarkable increase.\nTurning to petroleum, its production fluctuated between 60 and 100 units throughout the period. Despite the variations, petroleum production remained within a relatively stable range. It peaked at around 100 units twice, in 1985 and 1998, while reaching its lowest point just below 60 units in 1991. Despite these fluctuations, the overall production level of petroleum remained relatively constant when compared to the substantial changes in coal and natural gas production.",
+  "word_count": 217,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a thorough and accurate summary of the main features of the graph, addressing the production levels of coal, natural gas, and petroleum in the UK from 1981 to 2000. The comparisons are made effectively, and the key trends are clearly outlined.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical progression of ideas. The information is presented in a cohesive manner, making it easy to follow. Transition signals are used effectively to guide the reader through the comparisons and main features.",
+    "lexical": "The vocabulary used is varied and precise, demonstrating a wide range of lexical resources. The report effectively conveys the information using sophisticated and natural language, with accurate and appropriate word choice throughout.",
+    "grammar": "A wide range of grammatical structures is used with full flexibility and control. The report exhibits a high level of grammatical accuracy, with correct and appropriate use of punctuation and sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

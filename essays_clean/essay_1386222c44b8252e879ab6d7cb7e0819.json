@@ -1,0 +1,21 @@
+{
+  "id": "64dd167c-13e9-40ff-93fb-1454f8cdff71",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6677 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of GDP allocated by the government to health, education, and road & railway sectors between 2000 and 2025 in a specific country.\nIn general, over the period, the percentage of GDP spent on the health sector experienced an upward trend, while the opposite was true for others. Notably, health expenditure was greater than that of education and road & railways.\nIn 2000, the government allocated approximately 4% of GDP to healthcare, which steadily increased over the years, reaching around 7% in 2025.\nAs for the remaining trends, education spending initially accounted for 5% and then rose to 7% by 2010. However, this proportion dropped by 3 percentage points by the end of the period. About 4.2% of GDP was allocated to road and railways at the beginning of the period, and this figure experienced significant fluctuations. In 2005, the figure for GDP allocation to transportation infrastructure decreased to roughly 3.5% and then rose to approximately 4.9% after a decade. Nevertheless, this proportion declined to around 3.9% in 2025.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, there are some inaccuracies in the data interpretation, particularly regarding the specific figures for education and road & railway spending.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "919b04cf-d32a-4bc8-bc1f-bda1ae5d53e3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10515 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the yearly number of visitors in three different museums from 2007 to 2012.\nOverall, the peak of visitors’ number was in 2012, while the lowest point was in 2009 and 2010. Victoria and Albert Museum was the most popular from 2007 to 2009. During 2007-2008 its annual number of visitors remained constant at about 14 million people per year. However, the figure started to decline rapidly in 2009, and reached its lowest point of about 8 million in 2010, becoming the least popular museum for the rest of the period. After that, the number of Victoria and Albert Museum’s visitors gradually rose up to 10 million visitors within 2 years\nBritish Museum was the second most popular in 2007, being outraced by Victoria and Albert Museum. Nevertheless, its number of visitors experienced a sharp fall in 2008 and remained unchanged the following year. Then, the figure started to increase. It reached its peak of approximately 14 million visitors in 2012, regaining its position of 2007.\nNational Gallery Museum showed the most notable development with a steady growth throughout the period. Being the least popular museum in the beginning, it experienced a growth of more than 10 million visitors over 6-year period, and became the most visited museum in 2012.",
+  "word_count": 213,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, identifying the main features and making relevant comparisons. However, some minor inaccuracies and omissions are present, such as the incorrect statement about the peak of visitors' number being in 2012, and the lack of mention of the consistent visitor numbers of the British Museum.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and a few sentences could be rephrased for better clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary, but some word choices are not entirely accurate or precise. For example, 'outraced' is not the most suitable verb in the context. Additionally, some phrases, such as 'experienced a growth of more than 10 million visitors', could be rephrased for better clarity and sophistication.",
+    "grammar": "The report exhibits a good range of sentence structures and grammatical accuracy, with only minor errors, such as the incorrect use of the verb tense in 'the figure started to decline rapidly in 2009, and reached its lowest point of about 8 million in 2010'. Overall, the grammar is well-controlled, but could benefit from more varied and sophisticated sentence structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

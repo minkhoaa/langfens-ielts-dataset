@@ -1,0 +1,21 @@
+{
+  "id": "45a7056c-46cb-4484-a5b4-ddd82cb4d0d3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram details the process of making smoked fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram details the steps by which smoked fish is produced. From an overall perspective, it is clear that there are 12 stages, beginning with fishing, followed by three main steps including freezing, salting and smoking, ultimately ending with distribution for retail.\nTo begin, the catched fish are transported by boat to a port in order to freeze it. After that, the thaw process begins and frozen fish is place in a fresh water in order to defrost. Following this, the fish is caught and opened to ensure that salt water and yellow color are entered in the fish meat. Next, the fish undergo the smoke machine to prepare it for packaging and delivery.\nIn the subsequent stage, the final products are packed and placed at a temperature of zero degree. After that, all the packages with their cold store are sent for the distribution. Ultimately, the distributors deliver the packages to fish shops making them accessible for consumers.",
+  "word_count": 159,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the process of smoked fish production, covering the main stages outlined in the flowchart. However, there are some inaccuracies and omissions in the description of the process.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but there are instances of inaccuracies and repetition. Some more precise and varied vocabulary could enhance the quality of the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, article usage, and prepositions that impact the overall grammatical accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

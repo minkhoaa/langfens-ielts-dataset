@@ -1,0 +1,21 @@
+{
+  "id": "d4d61211-dd77-4605-86a3-af7ed74e273c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2823 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table provides information on different railroad networks in 6 metropolitans, compared in 3 separate categories.\nIn general, European cities have the oldest and longest systems of railway with a great number of passengers, while the figures for railway networks belonging to cities in America and Japan remained the opposite.\nConcerning the establishing date, opened in 1863, the city of London is in possession of the most ancient railway system. Followed by that of Paris and Tokyo, which were established in the first mid of the twentieth century whereas Los Angeles owns the most modern network.\nRegarding the two remaining categories, while London holds the dominating figure of 394 kilometers in length, Tokyo has the greatest number of passengers per year, with exactly 1928 million passengers. In contrast, the city of Kyoto counted for both the shortest route and the least number of users, with respectively 11 kilometers and 45 million passengers.",
+  "word_count": 153,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed. For example, it could mention the specific years the other cities opened their systems. It could also provide more specific comparisons between the cities, rather than just general statements about Europe vs. America and Japan.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows logically. However, there are a few places where the language could be more concise and precise.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used. For example, the phrase 'in possession of' could be replaced with 'has' or 'possesses'.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors. For example, the phrase 'in the first mid of the twentieth century' is not grammatically correct. Overall, the grammar is accurate and clear."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

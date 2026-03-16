@@ -1,0 +1,21 @@
+{
+  "id": "359a4522-eb1d-4f55-8326-d98f57279f45",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8898 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart describes the yearly salaries of doctors compared to other careers in seven nations in 2004.\nOverall, it is clear to see that doctors earned significantly higher annual pay than people doing other jobs in all seven countries. Moreover, the US paid the highest salaries for both doctors and other workers.\nIn terms of the annual salaries of doctors, the United States ranked first with a considerable $120,000 per year, followed by France and Switzerland, where doctors earned the same amount of $70,000 yearly. By contrast, the annual income of doctors in Finland earned the least at only $50,000 annually, $10,000 lower than those working in Italy, the Czech Republic and Germany had annual earnings of approximately $60,000.\nAlthough the US has the largest pay gap between their doctors and other workers, the non-doctors were still the biggest earners among those in other countries, earning about $45,000. Meanwhile, Switzerland ranks second at $40,000, while in France the salary of non-doctors differs from that of Switzerland by about $10,000, at $30,000. At the bottom of the list is Germany, the Czech Republic and Italy, paying their other workers $20,000 on average annually. Additionally, the salaries of the non-doctor professionals in Finland is slightly higher than three countries at the bottom position at $25,000.",
+  "word_count": 214,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart, highlighting the differences in salaries between doctors and other workers in the seven countries. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction and overview. There is a logical progression of ideas, and the information is presented in a structured manner. Some minor issues with cohesion and coherence are present, such as the transition between paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words to describe the data. However, there are instances of inaccuracies and awkward phrasing that affect the overall lexical resource score.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some complexity. The majority of the grammar is accurate, but there are a few errors in sentence construction and verb tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

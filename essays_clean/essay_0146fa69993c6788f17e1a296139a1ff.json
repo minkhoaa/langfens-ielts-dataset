@@ -1,0 +1,21 @@
+{
+  "id": "cc9376f9-476a-494d-bdaf-9abb41ee1011",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1595 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the amount of travels done by children of 5 and 6 years in a country in 1990 and 2010, using 5 transportation modes (cars, on foot, bicycle, on foot + bus, bus). A unit in the chart corresponds to a million of trips.\nOverall, the amount of children going to school by car rose steadly over the period, while the other means of transport fell. Students in 1990 were more prone to travel by public transportation and cycles than those in 2010. In particular, children trips by bike in 2010 are the lesser.\nFor what concerns students going to school by car, their number in 2010 almost triplicates with respect to 1990 (around 11 and 4 million of trips respectively). Contrarily, in 1990, children were used to walk more as opposed to 2010; indeed, in the former there were more than 12 million children trips on foot, while only 6 million in 2010. The smaller trips amount is achieved by students going to school by bike in 2010 – exactly 2 million – contrary to those in 1990 which were almost three times more – around 6 million.\nThe small difference is represented by students travelling by bus in 1990 and 2010 (almost 7 million and 5 million of trips). Finally, also students going to school by coupling bus and walking decreased in 2010: from almost 6 million in 1990 to 3 million in 2010.",
+  "word_count": 239,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comparison of the number of trips made by children in a country in 1990 and 2010 using different modes of transport, as shown in the bar graph. However, the report focuses on children aged 5 and 6, while the graph includes children aged 5-12. Additionally, the report contains some inaccuracies in the data presented.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, and the information is presented in a structured manner. However, there are some issues with cohesion, as some sentences could be more smoothly connected to improve the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that slightly affect the lexical resource score. Some more precise and varied vocabulary could enhance the overall quality of the report.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence structure and verb tense usage. Additionally, there are punctuation errors that impact the overall clarity of the report. More attention to grammatical accuracy would improve the score in this criterion."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

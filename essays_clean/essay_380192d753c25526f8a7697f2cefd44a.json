@@ -1,0 +1,21 @@
+{
+  "id": "d5bd9eaa-9020-444e-b438-38f150a520ec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The charts illustrate the distribution of energy use and the corresponding greenhouse gas emissions in an average Australian household.\nIn terms of energy consumption, heating constitutes the largest share, accounting for 42%, followed by water heating at 30%. Other appliances also use a notable portion at 15%, while refrigeration and lighting account for 7% and 4%, respectively. Cooling, however, has the lowest energy use at just 2%.\nIn contrast, greenhouse gas emissions show a different pattern. Water heating generates the highest emissions at 32%, even though it is second in energy use. Other appliances contribute significantly to emissions at 28%, while heating, which consumes the most energy, only produces 15% of emissions. Refrigeration and lighting, responsible for 7% and 4% of energy use respectively, produce 14% and 8% of emissions. Cooling has minimal impact in both categories, with just 2% of energy use and 3% of emissions.\nOverall, while heating uses the most energy, it generates relatively low emissions, whereas water heating and other appliances produce higher emissions relative to their energy use.",
+  "word_count": 173,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the charts are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between sections.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

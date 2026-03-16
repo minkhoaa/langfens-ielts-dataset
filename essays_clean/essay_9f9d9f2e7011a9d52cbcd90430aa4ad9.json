@@ -1,0 +1,21 @@
+{
+  "id": "df67dd67-d160-4b08-8e9d-602f0f35a6be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates how to produce olive oil.\nOverall, there are eight main steps in this process, beginning with picking up the olives and ending with delivering to shops.\nThe first step is collecting the olives by raking from the tree before being put in a big vat from 2 to 3 days. The next step is cleaning them under the cool water to remove soil and dirt, after which they are placed on a conveyor belt to be crushed into olive paste by the three hammers with their stones separated and moved to a container.\nThe fifth step is pressing and sorting, in which the olive paste is run through a long pipe before coming to a specialized machine, used to extract the oil, then it is filtered from the impurities. When the sorting is complete, the resulting oil flows into a centrifuge, where it is spun at a enough speed to divide into water and oil before taking into bottles. The process ends with transporting these oil bottles to shop by the trucks and then consuming.",
+  "word_count": 178,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate. The report could be improved by including more specific information about the process, such as the purpose of each step and the specific equipment used.",
+    "coherence": "The report is generally well-organized, but there are some grammatical errors that affect the flow of the text. The report could be improved by using more cohesive devices, such as transition words and phrases, to connect the ideas more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately. The report could be improved by using more precise and sophisticated vocabulary.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

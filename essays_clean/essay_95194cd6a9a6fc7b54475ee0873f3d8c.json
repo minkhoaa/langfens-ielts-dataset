@@ -1,0 +1,21 @@
+{
+  "id": "be849dbe-f995-4ce0-9873-0e229e0a37cf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2218 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following report interprets a bar chart depicting the production and consumption of electricity by the top ten countries in 2014.\nThe bar graph illustrates the quantities of electricity produced and consumed in billion kWh by the top ten countries in 2014. China leads in both production and consumption, while the Republic of Korea ranks lowest in the list.\nChina and the United States held the top positions in electricity generation and utilization, with China producing 5,398 billion kWh and consuming 5,322 billion kWh. Following them were Russia, Japan, and India with production levels ranging from 1,057 to 871 billion kWh and consumption from 1,038 to 698.8 billion kWh.\nCanada, France, Brazil, Germany, and the Republic of Korea completed the list, with production figures ranging from 618.9 to 485.1 billion kWh and consumption ranging from 582.5 to 449.5 billion kWh. Notably, Korea demonstrated the lowest values in both electricity production and consumption among the top ten countries.",
+  "word_count": 157,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features of the bar chart, highlighting the top countries for electricity production and consumption in 2014. The comparisons are made effectively, but there could have been more emphasis on the consumption values in the summary.",
+    "coherence": "The report is well-organized with a clear introduction, body, and conclusion. The information is presented logically, and there is a good use of cohesive devices to connect ideas. Paragraphing is effectively used to separate different countries' data.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data, such as 'generation,' 'utilization,' 'completed the list,' and 'demonstrated the lowest values.' The report demonstrates a good control of lexical features and precise vocabulary.",
+    "grammar": "A variety of grammatical structures is used appropriately throughout the report. The sentences are well-constructed, and there are minimal errors in grammar and punctuation. Overall, the report shows a good level of grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

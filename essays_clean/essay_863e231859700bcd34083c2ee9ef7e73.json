@@ -1,0 +1,21 @@
+{
+  "id": "cc9a22a5-ff71-4d78-a28a-183559fe231b",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Many countries spend large amounts of money on preparing competitors in major world sporting events such as the Olympic Games and football World Cup.  Instead, this money can be spent on encouraging children to take up sports at a young age.To what extent do you agree or disagree?",
+  "essay_text": "Different countries have different budgets and their government decide to where it will use and how much. Government used their budget in different section such as health care, education, defense, sports etc. Those people who interested in sports and doing some sports activity like cycling, swimming, etc government used their budget on them not on those woh are not interested in sports.",
+  "word_count": 62,
+  "band_overall": 3.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issue:* The essay is severely under-length. It barely addresses the prompt. It talks about general budgeting rather than the specific debate (elite sports vs. children's sports). There is no clear position (agree/disagree) on the specific question asked.\n        *   *Score:* It's hard to judge because it's so short, but the content is largely irrelevant to the specific prompt. It's a general statement about budgeting, not an argument about the specific topic.\n        *   *Estimate:* < 4.5 (Probably 3.0 or 4.0 due to length and off-topic nature). Let's go with 3.0 because it doesn't answer the specific question.",
+    "lexical": "*   *Issue:* Very basic vocabulary (\"different budgets\", \"health care\", \"education\", \"cycling\"). Spelling error (\"woh\").\n        *   *Score:* 4.0. Basic range, errors in spelling/word formation."
+  },
+  "level": "A2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay (approx. 60 words) responding to the prompt about government spending on elite sports vs. grassroots sports for children.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific sections req",
+  "_original_topic": "Many countries spend large amounts of money on preparing competitors in major world sporting events such as the Olympic Games and football World Cup.  Instead, this money can be spent on encouraging children to take up sports at a young age.To what extent do you agree or disagree?\n\nDifferent countries have different budgets and their government decide to where it will use and how much. Government used their budget in different section such as health care, education, defense, sports etc. Those people who interested in sports and doing some sports activity like cycling, swimming, etc government used their budget on them not on those woh are not interested in sports."
+}

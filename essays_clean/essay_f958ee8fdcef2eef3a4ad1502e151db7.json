@@ -1,0 +1,21 @@
+{
+  "id": "172dd54e-946c-4a26-b4f0-4740f8c952e9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the linear process of producing instant noodles.\nOverall, the process encompasses eight stages, commencing with transporting flour into storage silos and concluding with the application of labels and sealing. Notably, almost all steps are carried out automatically.\nThe process initiates with flour being delivered to the storage area via trucks. At this facility, flour undergoes a blending process with oil and water in an ingredient mixer. Rollers are then employed to flatten the resultant mixture into dough sheets, which are subsequently sliced into dough strips by a cutting machine in the fourth stage.\nHaving undergone the shaping step, the fifth stage involves molding the dough strips into noodle discs. Following this, the noodle discs are fried with oil and subsequently dried. Once these processes are complete, the noodle discs are placed into separate cups and vegetables and spices are then added. Finally, the cups are attached with labels and sealed, ready for delivery to retail outlets.",
+  "word_count": 159,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the process, highlighting the key stages and making comparisons where relevant. The report demonstrates a good understanding of the information presented in the diagram.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, with clear transitions between paragraphs and sentences. The use of cohesive devices is effective and contributes to the overall coherence of the report.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, which are used accurately and appropriately. The language is clear and concise, and the report demonstrates a good command of lexical resources.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, which are used accurately and appropriately. The grammar is error-free, and the punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0dc3046c-bbb0-414b-85f3-e3ca9d6d3caf",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that teenagers should be required to do unpaid work in their free time to help the local community. They believe this would benefit both the teenagers and society as a whole. Do you agree or disagree?",
+  "essay_text": "The treatment plan for Asthma required appropriate oxygenation to the fetus , especially the patient is a pregnant woman.There is no relation between using SABAs, montelukast, theophylline, or inhaled corticosteroids and an increased risk of fetal malformations.\r\n\r\nBecause of its safety profile, albuterol is the preferred beta-agonist for pregnant women since it is less likely to impact uterine contractions. By using two puffs from a metered-dose inhaler containing 90 mcg every 4-6 hours as necessary and if an aggravation occurs, repeat the dose in 5–10 minutes. The preferred long-term control medication is inhaled corticosteroid, and the drug with the most evidence about its safety in pregnant women is budesonide, which is used at a low dose of 180–600 mcg, and inhaled 1-2 daily.",
+  "word_count": 123,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It is completely off-topic. The score must be very low. According to the guidelines: \"If a criterion falls clearly below an acceptable basic level (e.g., off-topic...), label that criterion as '<4.5'\". In this case, it's a 0 or 1 because it's a completely different text. I will label it as <4.5 (specifically Band 1 - Task not addressed).",
+    "lexical": "The vocabulary is specific to medicine (oxygenation, fetus, malformations, beta-agonist, uterine contractions). It is precise for the *wrong* topic. It doesn't demonstrate the ability to discuss social issues or argue a point. However, the language itself is sophisticated. But since it's not an essay response, I can't really give it a high score for \"IELTS Writing Task 2\". I will mark it low because it fails to fulfill the task requirements. Let's stick to the \"<4.5\" rule for TR, but for LR and GRA, I have to evaluate the English provided. The English is actually quite good (complex medical terms), but it's not an essay. I will likely give a low overall score because the task is not addressed."
+  },
+  "level": "A1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think that teenagers should be required to do unpaid work in their free time to help the local community. They believe this would benefit both the teenagers and society as a whole. Do you agree or disagree?\"\n    *   **Essay Content:** The user has pasted a medical text about asthma treatment for pregnant women. This is completely unrelated to the IELTS Task 2 prompt provided.\n\n2.  **Determine the Scoring Strategy:**\n    *",
+  "_original_topic": "Some people think that teenagers should be required to do unpaid work in their free time to help the local community. They believe this would benefit both the teenagers and society as a whole. Do you agree or disagree?\n\nThe treatment plan for Asthma required appropriate oxygenation to the fetus , especially the patient is a pregnant woman.There is no relation between using SABAs, montelukast, theophylline, or inhaled corticosteroids and an increased risk of fetal malformations.\r\n\r\nBecause of its safety profile, albuterol is the preferred beta-agonist for pregnant women since it is less likely to impact uterine contractions. By using two puffs from a metered-dose inhaler containing 90 mcg every 4-6 hours as necessary and if an aggravation occurs, repeat the dose in 5–10 minutes. The preferred long-term control medication is inhaled corticosteroid, and the drug with the most evidence about its safety in pregnant women is budesonide, which is used at a low dose of 180–600 mcg, and inhaled 1-2 daily."
+}

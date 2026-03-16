@@ -1,0 +1,21 @@
+{
+  "id": "b45bbc6a-cc84-49e4-98b4-7b9e96abe471",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10463 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table provides intricate information about week-to-week food consumption per capita, measured in gram, in a certain European nation over a course of twenty years beginning from 1992.\nIn essence, vegetables were the most prevalent type of food in an individual diet, while cheese made up the smallest portion people’s food intake. Additionally, it is evident that almost figures exhibited an upward trajectory throughout the observed period, excluding the consumption of meat, which experienced a significant decline, and cheese, which entered a period of stagnation in the last decade of the timeline.\nGetting back to the details, vegetables were consistently at the lead, registering a constant increase over the twenty-year period, rising slightly from 2140 grams in 1992 to 2190 grams in 2002, then surging to 2220 grams in 2012. Subsequently, meat consumption followed closely with 1148 grams in 1992 before undergoing a drastic growth, reaching 1211 grams in 2002. However, this data thereafter displayed a notable descent, dropping back to just 1132 grams in 2012.\nFollowing this, wheat steadily made up the third position in the consumption ranking. Specifically, one person consumed an amount of 837 grams wheat on average in 1992. Afterwards, this figure described a boost over twenty years later, peaking at 977 grams at the end of the witnessed timeline. Likewise, the consumption of bean also saw a stable increase, growing from 532 grams in 1992 to 546 grams in 2002, then closing at 590 grams in 2012.\nFurthermore, it witnessed a noticeable divergence in the figure for cheese with the other types of food. Particularly, cheese had the lowest portion in an individual diet, accounting for merely 113 grams in 1992. It then demonstrated an upward trend, increasing to 125 grams in 2002. Nevertheless, this data remained immutable until the end of the twenty-year period.",
+  "word_count": 301,
+  "band_overall": 8.0,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the table. All key trends and figures are correctly identified and explained.",
+    "coherence": "The report is well-organized and easy to follow. The flow of information is logical, and the paragraphs are well-structured. Minor improvements in paragraph transitions could enhance the overall coherence.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices enhance the clarity and precision of the description.",
+    "grammar": "While the report demonstrates a good command of grammar, a few minor errors are present. Focusing on accuracy and precision in grammar will further improve the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

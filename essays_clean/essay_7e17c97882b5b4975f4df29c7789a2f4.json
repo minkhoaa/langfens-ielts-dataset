@@ -1,0 +1,21 @@
+{
+  "id": "4fa12cb7-0fc4-4f9e-8669-363a0f44d6a1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7003 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the trends in immigration, emigration, and net migration to and from the UK between 1999 and 2008. Overall, both immigration and emigration figures showed an upward trend over the period, with immigration consistently exceeding emigration. Net migration, calculated as the difference between immigration and emigration, also generally increased, reaching a peak in 2004 and 2007.\nIn 1999, approximately 450,000 people immigrated to the UK, while over 300,000 emigrated, resulting in a net migration figure of just under 200,000. This pattern remained relatively stable until 2003, with net migration fluctuating around 200,000. However, in 2004, a significant increase in immigration, reaching around 550,000, coupled with a slight rise in emigration, led to a peak in net migration at over 250,000.\nAfter 2004, immigration continued to remain high, with figures fluctuating between 450,000 and 550,000. Emigration figures, however, exhibited greater variability. While there was a slight decrease in 2005, there was a significant surge in 2008, reaching over 450,000. This fluctuation in emigration resulted in a second peak in net migration in 2007, again exceeding 250,000, before declining to around 200,000 in 2008.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate analysis of the data presented in the graph.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and patterns in the data.",
+    "grammar": "The report is grammatically accurate and uses a variety of complex sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

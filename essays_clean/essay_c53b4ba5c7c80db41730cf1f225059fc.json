@@ -1,0 +1,21 @@
+{
+  "id": "ca54cb51-bedc-4e8e-8a9b-9ce5288a19fa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The figure illustrates how electricity is produced using geothermal energy.\nOverall, the plant undergoes five major steps to generate electricity: cold water being pumped in, heating the water, hot water being pumped out, collected in a condenser, using steam to rotate the turbine.\nThe process starts with pumping cold water 4.5 km beneath the ground into the injection well where the water comes in contact with the geothermal zone (hot rocks). Water temperature then changes from a cold state to a hot state in the geothermal zone and further moves towards the production well. Here the hot water is pumped up and collected in the condenser.\nOnce the hot water is collected in the condenser due to its high temperature, steam will be generated which will play a vital role in generating power. Steam is then channelized in such a way that once it hits the blade of the turbine it starts rotating. Connected to the turbine with a shaft is the generator which generates electricity, which is then connected to a tower which will help send the current generated to faraway places.",
+  "word_count": 183,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of producing electricity using geothermal energy. However, some key components mentioned in the description, such as the injection well, production well, and condenser, could have been included for a more detailed explanation.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical flow of information. However, there are some instances of repetition and wordiness that could be improved for better clarity and conciseness.",
+    "lexical": "There is a good range of vocabulary used to describe the process. However, some inaccuracies and awkward phrasings are present, affecting the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. While there are some grammatical errors and awkward constructions, overall, the grammar is mostly accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

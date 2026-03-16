@@ -1,0 +1,21 @@
+{
+  "id": "005cffcf-65b2-4afc-8919-b8549f560b6f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1566 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables display changes in sales of labelled coffee and bananas in 1999 and 2004 in 5 European countries.\nOverall, the sales of coffee increased over time in all countries and rose significantly in the UK. For bananas, it also went up for most countries.\nIn the United Kingdom, the sales grew from 1,5 million at the start of the period to 20 million by the end, which had more income than the other countries. For Switzerland, the sales doubled in 2004 to 6 million euros.\nIn Denmark, Belgium, and Sweden, all sales increased in 2004 to 2, 1, and 1 respectively.\nBanana sales, on the other hand, experienced a dramatic increase in Switzerland, they went from 15 to 447 million which was the largest sales in both years. In the UK and Sweden, sales went up 5,5 and 4 million in 2004 respectively. However, in Sweden and Denmark, the sales decreased to 1 and,9 million for both countries.",
+  "word_count": 159,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the sales of Fairtrade-labelled coffee and bananas in 1999 and 2004 in five European countries. However, there are some inaccuracies and omissions in the specific data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency in presenting the data, which affects the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and repetitions. More precise and varied vocabulary could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in punctuation, verb tense consistency, and sentence construction that impact the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

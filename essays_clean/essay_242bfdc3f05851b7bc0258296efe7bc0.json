@@ -1,0 +1,21 @@
+{
+  "id": "868cba52-fba6-47cc-b3db-d2a2ab58d905",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "As well as making money, businesses also have social responsibilities. To what extent do you agree or disagree?",
+  "essay_text": "felt so bad in the morning.. So I went to the pharmacy. And I try speaking to Chemist about my symptom.\r\n\r\n“ I have phlegm and runny nose So I had a medicine for a week but it didn’t work.” \r\n\r\nI thought that wrong sentence. But I don’t know I just have to explain my symptom.😭\r\n\r\nBut he was really kind. And he said “if you take the medicine for 3days and It doesn’t working. You should go to see a doctor.”\r\n\r\nSo I came back home and took a medicine. It was working for me. Because I feel better than before!",
+  "word_count": 102,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It is not an essay; it is a personal story. Score: < 4.5 (specifically, Band 1 or 2 - \"Task not attempted\" or \"Does not address the task\").",
+    "lexical": "Vocabulary is very basic (\"felt so bad\", \"medicine\", \"kind\"). There are errors (\"symptom\" used as a plural concept but singular noun, \"chemist\" instead of pharmacist/pharmacy, \"It doesn't working\"). Score: < 4.5."
+  },
+  "level": "B2",
+  "quality_tier": "essay_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"As well as making money, businesses also have social responsibilities. To what extent do you agree or disagree?\"\n    *   **User's Essay:** The user has *not* written an essay responding to the prompt. Instead, they have written a short narrative about going to a pharmacy because they felt sick.\n    *   **Content:**\n        *   \"felt so bad in the morning.. So I went to the pharmacy.\"\n        *   \"And I try speaking to Chemist about m",
+  "_original_topic": "As well as making money, businesses also have social responsibilities. To what extent do you agree or disagree?\n\nfelt so bad in the morning.. So I went to the pharmacy. And I try speaking to Chemist about my symptom.\r\n\r\n“ I have phlegm and runny nose So I had a medicine for a week but it didn’t work.” \r\n\r\nI thought that wrong sentence. But I don’t know I just have to explain my symptom.😭\r\n\r\nBut he was really kind. And he said “if you take the medicine for 3days and It doesn’t working. You should go to see a doctor.”\r\n\r\nSo I came back home and took a medicine. It was working for me. Because I feel better than before!"
+}

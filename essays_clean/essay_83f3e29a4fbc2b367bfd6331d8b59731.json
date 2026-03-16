@@ -1,0 +1,21 @@
+{
+  "id": "5afcff6e-12dd-42b3-9904-11470d6da8bc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10417 from hai2131/IELTS-essays-task-1",
+  "essay_text": "A glance at the bar chart provided delineates the car possesion by households during the timescale of three decades, starting from 1971.\nOverall, the data on households that didn’t have any cars triggered a downward trend while the two remaining families fluctuated to varying extents.It is clear that two cars ownership rate maintained the least position over the most period, except in 2001, when no car took the least.\nStanding at roughly 50%, the proportion of one-car owners in 1991 was the highest, which was double that rate of car-less households in the same year, followed by the figure for two cars with more or less 21%, taking the smallest portion of this year. Furthermore, the year 2001 recorded a similar percentage in no-car owners and dual-car owners, which were approximately 30%, whereas households with just once car, again, occupied the top rank with virtually 45%.\nIn 1971 and 1981, no car held the highest percentage among the households, at roughly 49% and 42%, respectively. At the same time, the families which had a single car and dual cars accounted for approximately 34% and 18%, respectively, in 1971, after which the former dropped slightly to about 2% and the latter climbed substantially by 10%.",
+  "word_count": 204,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. The writer provides a general overview of the chart, but fails to provide a clear comparison of the data across the years.",
+    "coherence": "The report is mostly coherent, but there are some issues with cohesion. The writer uses transitional phrases, but the connections between sentences are not always logical. The paragraphing is not well-managed, making the report hard to follow at times.",
+    "lexical": "The writer demonstrates a good range of vocabulary, but there are some inaccuracies and unnatural uses. The language is mostly precise, but there are some instances of word choice errors.",
+    "grammar": "The writer demonstrates a good range of grammatical structures, but there are some errors in punctuation and grammar. The sentences are mostly clear, but there are some instances of awkward phrasing and incorrect verb tenses."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

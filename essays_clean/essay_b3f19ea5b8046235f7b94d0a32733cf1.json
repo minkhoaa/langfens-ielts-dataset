@@ -1,0 +1,21 @@
+{
+  "id": "88904d49-a83e-4655-b1cc-0fd095522f1e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below show the condition of paradise island in the past and now. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The maps depict the transformation of Paradise Island from past to present.\nOverall, it is apparent that the island has undergone substantial shifts, cutting out some natural beauty and providing more spaces for recreational purposes.\nThe island used to have a small pier situated on the westernmost side, which could only accommodate small boats. This was later expanded to welcome large cruise ships nowadays. The northwestern beach, which used to be tourist-free, has been prohibited for swimming.\nIn the heart of the island, the palm trees were chopped down to pave the way for the construction of recreational infrastructures, namely an open restaurant, a BBQ area, and a cycle path, which are located in the northern and southern regions, respectively. The scientific research station was replaced by a hotel complex with an adjacent swimming pool. Amid these areas, there is a roundabout facing almost all infrastructures. Finally, a scenic lookout was constructed on the northeastern rocks site, while the natural spring remained, and a café was operated south of it.",
+  "word_count": 170,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but misses some details about the beach and the swimming prohibition.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise.",
+    "grammar": "There are a few grammatical errors that detract from the overall clarity of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

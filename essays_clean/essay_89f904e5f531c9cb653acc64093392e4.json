@@ -1,0 +1,21 @@
+{
+  "id": "30b579d6-80ab-4366-aa85-c33542344c1a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10604 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates data on the proportion of the population aged 65 and above in Canada, Germany, and the UK for the years 1988, 2000, and 2030.\nOverall, Germany had the highest percentage of elderly population in 1988 at 20.45% and is also predicted to have the highest increase by 2030. Conversely, the UK had the lowest percentage in both 1988 and the projected 2030.\nIn 1988, Canada had the lowest percentage at 16.32%, with a 5% increase by 2000 and a predicted 5% increase by 2030. On the other hand, the UK had a marginal increase of less than 1% from 1988 to 2000, but its percentage is expected to significantly rise to 20.35% after 30 years.\nBy contrast, Germany had the highest percentage in 1988, which increased to 25% by 2000 and is anticipated to reach 30% after 3 decades, reflecting the greatest increase among the three countries.",
+  "word_count": 150,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task, providing an overview of the data and making comparisons between the countries. However, there are some inaccuracies in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with clear paragraphing and a logical progression of ideas. Some improvements can be made to enhance the overall flow and cohesion.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetition are present. More precise and varied word choices would enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used, and the majority of the grammar is accurate. However, there are a few errors in sentence structure and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

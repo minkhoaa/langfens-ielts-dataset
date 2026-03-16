@@ -1,0 +1,21 @@
+{
+  "id": "6a9d7b65-54c3-4e92-b251-0b4e0c57ae49",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8888 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates yearly income for doctors and other employers in seven nations in 2004.\nOverall, it is evident that doctors prevailed over other professions regarding the salary rate each year in all seven countries. Additionally, the annual pay for doctors was the highest in the US, while the opposite was true for that in Finland.\nAt first glance, the US exceeded other countries in terms of the pay rate each year for doctors, with the figure being 120 dollars. This was followed by France and Switzerland as both countries recorded the same income for doctors ( approximately 75 dollars ). Yearly payment for other laborers in the US also overtook that in the remaining countries, followed by Switzerland paying for other workers 40 dollars yearly.\nAs for Italy, Czech Republic and Germany, their figures were roughly similar to one another in terms of the annual pay rate for doctors and other employers. However, their figures for the professions except doctors were the lowest compared to other countries. Finland ranked last with 44 dollars for doctors each year while doctors in the remaining countries received over 60 dollars every year.",
+  "word_count": 192,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart, highlighting the differences in annual pay between doctors and other workers in the seven countries. However, there are some inaccuracies and omissions in the report, such as incorrect values and missing comparisons for some countries.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with the flow of information and the organization of ideas, leading to occasional confusion for the reader.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in grammar, punctuation, and sentence construction that affect the overall clarity and accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

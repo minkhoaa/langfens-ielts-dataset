@@ -1,0 +1,21 @@
+{
+  "id": "892fc4d5-e9e3-4b76-974c-686eefa5fc75",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how rain water is collected and then treated to be used as drinking water in an Australian town. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The provided diagram illustrates the process of rain water harvesting in an Australian Town, highlighting the collection of rain water and then treating into drinking water.\nOverall, the process of converting rain water into drinking water involves a series of steps. These steps involves: collection, filteration, storage, water treatment, and then conversion into drinking water.\nInitially, all the rainwater is streamlined from the roof using a drain and transfered for underground water filteration. This filtered water is then stored underground in a storage. Moving forward, the filtered water is sent using a pipeline to water treatment plant, in this plant further decontamination of water is done through chemical. Finally, the water is free from all the impurities and is sent to local households via pipeline. This procedure is called rain water harvesting.\nIn conclusion, it seems like the most eco-friendly way of water treatment, as it does not require to dig deep holes and drpping the ground water level.",
+  "word_count": 159,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the diagram, covering the steps involved in collecting and treating rainwater for drinking. However, there could be more specific details about the process and comparisons where relevant to enhance the response further.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect the information. Some minor improvements could be made in transitioning between ideas for even smoother coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the process of rainwater harvesting and treatment. Some more varied and precise vocabulary could be incorporated to elevate the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is employed with overall accuracy. Some minor errors in article and preposition usage can be addressed to enhance grammatical accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

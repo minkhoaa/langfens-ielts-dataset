@@ -1,0 +1,21 @@
+{
+  "id": "31b7f7c4-d37b-46ca-95e3-780b00c6f3c0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5057 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table shows the percentage of household income spent on various categories in France, Germany, the UK, Turkey, and Spain each month. Overall, it is evident that all countries allocated a significant portion of their income to ‘Food and Drink’ and ‘Housing’, while ‘Clothing’ was least popular in all countries except Turkey.\nStarting with France, Germany, and the UK, these countries allocated just over half of their income to ‘Food and Drink’ and ‘Housing’ (55-64%). Notably, France and the UK spent a lower percentage (7% and 11% respectively) on clothing compared to Germany (15%). Moreover, Germany had higher entertainment expenses (19%) compared to both France and the UK (13% and 11% respectively).\nOn the other hand, Turkey and Spain devoted the highest proportions of their income to ‘Food and Drink’, with figures of 36% and 31% respectively. In contrast, Turkish expenditure on entertainment accounted for only a tenth of their budget. Spain allocated 15% to entertainment and ‘Clothing’ was the least popular category, with 8% of the budget allocated to it.",
+  "word_count": 171,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and concise summary of the main features presented in the table, highlighting the key points of comparison between the countries. The overview is well-structured and meets the requirements of the task. However, some specific data points could have been included to enhance the completeness of the report.",
+    "coherence": "The report is logically organized with a clear introduction, body paragraphs discussing the expenditure patterns of different countries, and a conclusion. The use of cohesive devices helps in maintaining the flow of ideas. Paragraphing is effectively utilized to separate different aspects of the analysis.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating precision and accuracy. The candidate effectively conveys meaning and shows flexibility in word choice. Some more sophisticated vocabulary could be incorporated to further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is employed with accuracy. The report demonstrates control over sentence structures and punctuation. Some minor errors are present, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c75b9659-b5f7-4e4a-9a42-9ab8cfd1e9d6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts provide an overview of the annual spending by a specific UK school in the years 1981, 1991, and 2001.\nIn 1981, the school allocated the highest portion of its budget, 40%, to teachers’ salaries. Other workers’ salaries constituted 28% of the spending, while resources such as books and furniture/equipment each accounted for 15%. Insurance made up the smallest expenditure at 2%.\nBy 1991, the spending pattern had shifted. Teachers’ salaries increased to 50%, making it the largest expenditure. The proportion allocated to other workers’ salaries decreased to 22%, while spending on resources (books, etc.) remained stable at 15%. There was a notable reduction in the budget for furniture and equipment, dropping to 5%. Insurance spending rose slightly to 3%.\nIn 2001, the distribution of the budget changed significantly. Teachers’ salaries, although still the largest category, decreased slightly to 45%. Other workers’ salaries continued to decline, reaching 15%. The expenditure on resources stayed constant at 15%, while spending on furniture and equipment saw a significant increase to 23%. Insurance costs also rose considerably, accounting for 8% of the total budget.\nIn summary, teachers’ salaries consistently represented the largest share of the school’s budget over the 20-year period, despite some fluctuations. Notable trends include a substantial increase in spending on furniture and equipment by 2001 and a gradual decline in the allocation for other workers’ salaries.",
+  "word_count": 227,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared effectively.",
+    "coherence": "The report is very well-organized and easy to follow. The information is presented logically and coherently.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

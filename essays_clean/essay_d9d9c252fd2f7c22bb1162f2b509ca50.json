@@ -1,0 +1,21 @@
+{
+  "id": "25c01be2-8c73-439f-9176-bdfa85f03459",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The diagram provide the process of hydroelectric power station to produce the electricity. Overall, this process consists of three main stages, starting with collecting water and ending up with sending electricity to national grid.\nFirst of all, river flows into a high-level reservior where it has a dam opening at the day and closing at night. When a reservoir has enough water at the day, it flows through a tube and gets into a power station in order to generate electricity. Reversible turbines are one of the important elements of operating generator and this sends power to the power lines and national grid.\nConversely, at night, water from low-level reservoir flows into reversible turbines where they pump water into a high-level reservoir passing the tube of pumping of water. Finally, water need to wait for the day when the dam opens and reaches high-level reservior and the cycle repeats itself.",
+  "word_count": 150,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the hydroelectric power station process, including the collection of water, electricity generation, and distribution to the national grid. However, there are some inaccuracies and omissions in the description of the process, such as the role of the dam, the operation of the reversible turbines, and the pumping of water at night. Additionally, the comparisons between day and night operations could be more explicit.",
+    "coherence": "The report is generally coherent and the main stages of the process are presented in a logical order. However, there are some issues with cohesion, as the connections between the stages and the comparisons between day and night operations are not consistently clear. Additionally, the paragraphing could be improved to enhance the overall organization of the report.",
+    "lexical": "The report demonstrates an attempt to use a range of vocabulary, but there are inaccuracies and some imprecise word choices. There is also a lack of variety in vocabulary related to the generation of electricity and the operation of the power station. More precise and varied vocabulary would enhance the overall lexical resource.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, but there are some errors in sentence construction, verb tense usage, and subject-verb agreement. Additionally, there are punctuation errors and inconsistencies in the use of articles. More attention to grammatical accuracy and sentence structure is needed to improve the overall range and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

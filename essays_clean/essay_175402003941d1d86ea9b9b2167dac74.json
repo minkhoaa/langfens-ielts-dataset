@@ -1,0 +1,21 @@
+{
+  "id": "2a032c18-c876-4e95-b074-1e31973a8f57",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2671 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart depicts information about the volumes of factory employees in England and Wales every ten years between 1851 and 1901.\nOverall, what stands out from the table is that the total count of personnel fell dramatically, whereas there was a considerable drop in the number of factories over the period in question.\nLooking at the details, in 1851 the majority of staff were males with 287,100 compared to 190,000 females out of a total workforce of 477,100. However, having decreased gradually from decade to decade, the numbers of men and women became equal (31,000 and 30,000 respectively), totaling 61,000 employees in 1901. In contrast to the declining trend in the quantity of factory workers, there was a significant increase in the number of factories, despite some fluctuations throughout the period. The count of industrial units started from 225 in 1851 and soared reaching its peak at 721 factories in 1881, after which the figure had fallen to 600 by 1901.",
+  "word_count": 161,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview and key details of the information presented in the table. However, there are some inaccuracies in the interpretation of the data, as the focus should be on the number of employees and factories, not just factory employees. Additionally, the report should mention the specific numbers provided in the table for each year.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas within and between sentences. However, there could be a smoother transition between the overview and specific details.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the candidate demonstrates a strong command of lexical resources. Some inaccuracies and repetitions are present, but they do not significantly hinder understanding.",
+    "grammar": "A wide range of grammatical structures is used with accuracy. The candidate shows control over sentence structures, tenses, and subject-verb agreement. Some minor errors in punctuation and word choice are noted."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

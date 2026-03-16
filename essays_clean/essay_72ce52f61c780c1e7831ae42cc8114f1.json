@@ -1,0 +1,21 @@
+{
+  "id": "bffd0e4e-5cad-4f1d-b4b5-0cb214859621",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The diagram illustrates how tomato ketchup is manufactured.\nOverall, for ketchup to be consumed, there are various stages, including harvesting, processing, and distribution.\nThe process begins on the farm, where tomatoes are hand-picked by farmers and put into baskets. Then, the farmers sort the tomatoes into good and bad ones. Once the tomatoes are sorted, a truck transports them to the factory. In the factory, the tomatoes go through the process of cleaning: they are peeled, and the stalks and seeds are removed. After they are cleaned, the tomatoes are placed into a container and crushed to get tomato juice, in which sugar, vinegar, and salt are added to create the ketchup flavor. After this, the mixture is boiled. Before pouring the mixture into the ketchup bottles, the mixture is left to cool down for two hours.\nDuring the next several stages, the ketchup reaches the consumers. After being labeled, the bottles should pass quality control. It is after all these procedures that the bottles of ketchup are packed and distributed across supermarkets, where people may enjoy them with hamburgers and fries.",
+  "word_count": 182,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the process of making tomato ketchup. However, some steps in the process are not accurately represented, such as the specific ingredients added and the exact sequence of some actions.",
+    "coherence": "The report is well-organized with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect the different stages of the process.",
+    "lexical": "There is a good range of vocabulary used to describe the process of making ketchup. Some technical terms related to the process are accurately used, enhancing the lexical resource.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. There are only minor errors in grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

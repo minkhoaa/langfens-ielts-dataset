@@ -1,0 +1,21 @@
+{
+  "id": "24f47e4c-e2ce-4f71-ab91-0fd8cbde2f5d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11163 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph delineates the worldwide sales revenue of four distinct categories of digital games– mobile phone, online, console, and handheld games, spanning from the year 2000 to 2006.\nOverall, the data demonstrates a substantial dominance of handheld games in terms of revenue among the four types. Furthermore, a clear upward trajectory can be observed for three categories over the six-year period.\nIn 2000, handheld games generated the highest revenue at nearly 11 billion dollars, almost doubling that of console games which stood at just under 6 billion. Notably, data for mobile and online games was absent in this year. Subsequently, from 2001 to 2006, sales for handheld games surged to just below 18 billion dollars. A similar pattern was visible for mobile phone and online games, with online game revenues escalating from approximately 1 billion dollars to 9 billion dollars over the same period. Mobile game earnings also experienced significant growth, increasing by 6 billion dollars between 2002 and 2006. Conversely, a notable decline was observed in console game sales, dropping by 3 billion dollars throughout the six years.\nAs for console games, sales remained steady at around 16 billion dollars from 2004 to 2006, with a peak of 17 billion in 2005. In contrast, both mobile and online games displayed a consistent rise in revenue during the same period. Mobile game sales hit 10 billion dollars in 2006, whereas online games reached 11 billion dollars. The data underscores a prominent shift in consumer preferences towards mobile and online games, evident from the substantial increase in revenue for these categories compared to console games.",
+  "word_count": 265,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the global sales of different types of digital games from 2000 to 2006, addressing the key trends and patterns observed in the data. However, there are a few minor inaccuracies and omissions in the report, such as incorrect figures and missing data for certain years.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas and maintain the flow of the report. However, there are a few instances where the progression of ideas could be smoother.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic of digital games sales. There is evidence of precise word choice and varied expressions throughout the report. Some minor improvements could be made by incorporating more sophisticated vocabulary.",
+    "grammar": "A wide range of grammatical structures is used effectively in the report, showcasing the writer's flexibility and control of language. The majority of sentences are grammatically accurate, but there are a few instances of minor errors in punctuation and sentence structure."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

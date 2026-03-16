@@ -1,0 +1,21 @@
+{
+  "id": "070a748f-9807-4995-b34b-b99dfda91af6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12598 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The supplied bar chart efficiently depicts the yearly number of people visiting Grandville Stadium in 2017, 2020, and predicted 2030. According to the x-axis and y-axis, the graph presents attendance for different types of activities -such as theater, sporting events, and concerts.\nLooking from the overall perspective, what stands out the most is the rising trend for every kind of event. Throughout the years, sporting events stayed as the most distinguished, and theater as the least frequently visited amongst the three.\nIn detail, although sports events did not experience a huge change, the other two underwent a dramatic rise. Standing at around 15000 people by 2017, the number of visitors gradually increased to around 20000 by 2020 and is predicted to rocket to almost 50000 in upcoming 2030. Similarly, concerts, standing at around 25000 by 2017, had slightly climbed to almost 40000 by 2020. As it is forecasted, the number of concert listeners will exponentially rise to around 120000.\nHowever, the sports activities experienced a sluggish climb, staying in diapazon of 150000 attended individuals between 2017 and 2020. Also, sporting events await an indifferent increase of about 5000 people by 2030.",
+  "word_count": 191,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but there are some inaccuracies in the data. The report also misses some opportunities to make comparisons between the different event types.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow that make it difficult to follow at times.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

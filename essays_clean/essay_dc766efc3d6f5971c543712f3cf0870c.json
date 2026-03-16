@@ -1,0 +1,21 @@
+{
+  "id": "5e1d62a3-3573-4a26-b7d2-132928e7a960",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #867 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart depicts the amount of adults practicing the principal sports in a country, in the years 1997 and 2017. A unity in the graph corresponds to a thousand of adults.\nOverall, tennis was the most played sport in both years. On the contrary, basketball and cricket were the least played in 1997 and 2017, respectively.\nThe major sport was tennis, as it was played by exactly 50 thousand of people in 1997, and approximately 55 thousand in 2017. On the other hand, the least chosen sport was basketball, which had been chosen by a few less than 10 thousand of adults in 1997. Also, it was the second-least played sport in 2017, with slightly more than 20 thousand of people. Meanwhile, the last practicised sport in 2017 was cricket, with less than 9 thousand participants, even if they were largely above 20 thousands in 1997.\nOther sports, namely golf, football and rugby, had a similar amount of participants in 1997, which were more than 30 thousands. While this value almost remained unaltered in 2017 for golf (it increased slightly), it was one-third higher for the other two sports (i.e., close to 50 thousand). Finally, the amount of swimmers was around 35 thousand in both 1997 and 2017.",
+  "word_count": 209,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the chart have been identified and compared, but there are some inaccuracies in the data mentioned, such as the number of participants in basketball and cricket in 1997 and 2017.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with accuracy and clarity in presenting the data.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and accurate vocabulary could be used to enhance the report.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

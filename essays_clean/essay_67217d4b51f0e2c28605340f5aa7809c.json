@@ -1,0 +1,21 @@
+{
+  "id": "f4e26473-6d96-4660-a087-991a86ba66b8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8762 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate the proportion of the total energy produced using different resources in the United States of America for two separate year, 1980 and 1990.\nOverall, oil is the most used resource for the production of energy in both the years, followed by coal and natural gas. The share of coal and nuclear power has shown increase in usage. Whereas, the usage of oil and natural gas declined.\nIn the year 1980, oil was the largest contributor to energy generation with almost half (about 42%) of the total energy produced from it. Furthermore, coal and natural gas also had a decent share in the total production of energy around 22% and 26%, respectively. The nuclear resources and hydroelectric resources were the least used with approximately 5% of the total energy produced by each.\nAfter a decade later, in 1990, the usage of oil has shown significant reduction, resulting only 33% of the total energy produced from it. In contrast, the share of nuclear power and coal increased to about 10% and 27%, respectively. The portion of hydroelectric power remained the same at 5%, and natural gas decreased only one percent to 25%.",
+  "word_count": 194,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, accurately describing the trends and key changes. There is a minor omission in the description of the natural gas usage in 1990, which should be 27% instead of 25%.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized, and the transitions between them are smooth.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms, and the language is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

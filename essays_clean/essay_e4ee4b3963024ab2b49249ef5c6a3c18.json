@@ -1,0 +1,21 @@
+{
+  "id": "af41ecae-298a-495f-8e4f-900c1e3d4d1d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph and pie chart provide insights into crime statistics in the UK over the past year. Notably, individuals between the ages of 10 and 60 have been involved in criminal activities.\nInterestingly, 20-year-olds were the most prolific offenders, responsible for 80,000 crimes last year. Close behind were 16-year-olds and 24-year-olds, who committed 70,000 and 60,000 crimes, respectively. While the crime rate appears relatively lower between the ages of 28 and 60, it is still a concern.\nIt is alarming to note that 46% of all crimes committed were violent in nature, whereas only 9% were related to disrupting public order. Property crimes account for 23% of the pie, and drug-related crimes occupy the remaining 22%.\nUnfortunately, it is evident that young people, from as young as 12 years old to around 28 years old, are involved in heinous crimes. What’s even more disturbing is the high level of violence associated with these crimes. We must learn from these statistics and strive to strengthen our laws to mitigate these crimes as much as possible.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, selecting and reporting the main features of the graphs. However, some minor inaccuracies and omissions are present, such as the incorrect age range of criminal involvement and the lack of comparison between the graphs.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and the conclusion feels slightly disconnected from the rest of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated expressions such as 'prolific offenders' and 'heinous crimes'. However, some word choices are not entirely accurate, and there is room for more precise and nuanced vocabulary.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors in punctuation and verb tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

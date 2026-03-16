@@ -1,0 +1,21 @@
+{
+  "id": "07622b6e-4592-4edb-80ac-84b5572ffcfe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The flow chart illustrates the development of a frog from egg during its life cycle.\nOverall, it is clear that there are six distinct stages illustrated in the process, commencing with producing eggs in the water and ending with the development of a mature frog.\nThe first stage is when the eggs, shown as frogspawn, float on the surface of the lake.\nThe next step after this is the emergence of the small tadpole after the frogspawn hatches. At this point in the cycle, the small tadpole has a small body with a long tail.\nOver time, the tadpole grows and its body becomes bigger while the tail becomes longer. At the same time, the legs begin to form so as to prepare the tadpole’s future life on land. Eventually, the tadpole starts to grow into a young frog with a wider mouth, a shorter tail and larger legs although it continues to live in the water. Gradually, the frog becomes mature, ready to leave the water and moves onto the land. When being on land, it starts to breathe air and loses the tail. The final stage of the cycle is when the adult frog finds a mate in order to lay eggs. Having completed all these steps, the lifecycle will then begin again.",
+  "word_count": 215,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the frog's life cycle, covering all the key stages. There is a minor omission in the description of the tadpole's transition to pulmonary breathing, but overall, the report demonstrates a good understanding of the process.",
+    "coherence": "The report is well-organized and easy to follow. The stages are presented in a logical order, and the use of cohesive devices helps to create a smooth flow of information.",
+    "lexical": "The report uses a wide range of vocabulary related to the topic, demonstrating a good command of the language. The vocabulary is used accurately and appropriately, and there is a good level of sophistication in the language.",
+    "grammar": "The report demonstrates a good command of grammar, with a variety of sentence structures used effectively. However, there are a few minor grammatical errors that could be corrected to improve the overall accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

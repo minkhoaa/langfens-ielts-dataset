@@ -1,0 +1,21 @@
+{
+  "id": "68add53a-4127-4ee3-b1d0-2648a20fd8d5",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people say that governments should focus on reducing environmental pollution and housing problems to help people prevent illness and disease. To what extent do you agree or disagree?",
+  "essay_text": "One of the impacts of the disaster on the declining quality of life of the population can be seen from various public health problems that occur. Disasters that are followed by displacement have the potential to cause health problems that are actually preceded by problems in other sectors / sectors. Earthquakes, floods, landslides and volcanic eruptions, in the short term can have an impact on the victims died, victims of serious injuries that require intensive care, increased risk of infectious diseases, damage to health facilities and water supply systems. The emergence of health problems, among others, starts from a lack of clean water, which results in poor personal hygiene, poor environmental sanitation which is the beginning of the proliferation of several types of infectious diseases. Natural disasters can have a detrimental impact on several places. One of them is that infrastructure damage can disrupt social activities and loss of shelter. Meanwhile the other impact is the destruction of forests that protect the land.",
+  "word_count": 163,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is fundamentally off-topic. It addresses \"natural disasters\" instead of \"environmental pollution and housing problems.\" It does not agree or disagree. It does not discuss government responsibility. Score: **<4.5** (Specifically, a 3.0 or 3.5 because it has some relevance to \"health\" but ignores the core prompt requirements).",
+    "lexical": "Uses some relevant vocabulary (infectious diseases, sanitation, infrastructure), but range is limited and repetitive. Some word formation issues (\"victims died\"). Score: **5.0** (Minimally adequate range for the topic written, but not for the prompt)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay responding to the prompt: \"Some people say that governments should focus on reducing environmental pollution and housing problems to help people prevent illness and disease. To what extent do you agree or disagree?\"\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Band",
+  "_original_topic": "Some people say that governments should focus on reducing environmental pollution and housing problems to help people prevent illness and disease. To what extent do you agree or disagree?\n\nOne of the impacts of the disaster on the declining quality of life of the population can be seen from various public health problems that occur. Disasters that are followed by displacement have the potential to cause health problems that are actually preceded by problems in other sectors / sectors. Earthquakes, floods, landslides and volcanic eruptions, in the short term can have an impact on the victims died, victims of serious injuries that require intensive care, increased risk of infectious diseases, damage to health facilities and water supply systems. The emergence of health problems, among others, starts from a lack of clean water, which results in poor personal hygiene, poor environmental sanitation which is the beginning of the proliferation of several types of infectious diseases. Natural disasters can have a detrimental impact on several places. One of them is that infrastructure damage can disrupt social activities and loss of shelter. Meanwhile the other impact is the destruction of forests that protect the land."
+}

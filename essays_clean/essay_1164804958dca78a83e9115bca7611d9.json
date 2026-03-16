@@ -1,0 +1,21 @@
+{
+  "id": "7a12a123-1d21-455b-a761-90c382499d1e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7762 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph depicts the levels of timber , pulp and paper production over two decades, from 1980 to 2000. The figures are measured in millions of tonnes.\nIn general, the amount of paper produced increased consistently and significantly over this period, and in 2000 it became the highest item of production. In contrast, timber figures rose slightly after several years of fluctuations, while pulp production levels increased moderately but ended up being the lowest compared to the others.\nInitially, in 1980, paper production was the lowest figure, which skyrocketed from 3 to 9 million tonnes respectively . It continued a slower upward in 2000, reaching its peak to 10 million tonnes.\nThe figure of pulp production also rose by 2 million tonnes over two decades . It started at 4 million tonnes and, despite a period of slight decline between 1985 and 1990, gradually went up to 6 million tonnes , making it the least produced item in the country’s forest industry.\nIn 1980, the largest volume was timber production . Over the next five years, this figure reached its peak of 9 million tonnes , after which there was a steady decline to around 6.5 million tonnes.From 1995, timber-production picked up again, closing at nearly 8 million tonnes.",
+  "word_count": 210,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, summarizing the trends in timber, pulp, and paper production over the two decades. However, there are some inaccuracies in the data presented, such as the figures for paper production in 1980 and the peak timber production in 1985. Additionally, the comparison between the three products could be more detailed.",
+    "coherence": "The report is generally coherent and easy to follow. Paragraphing is mostly well-managed, but there are some instances of repetitive language use that could be improved for better cohesion. Transition words could also be used more effectively to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could be employed to enhance the lexical resource. Additionally, some repetition of words like 'production' could be avoided by using synonyms.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. However, there are instances of tense inconsistencies and errors in subject-verb agreement that affect the overall accuracy. Punctuation use is mostly correct but could be improved for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

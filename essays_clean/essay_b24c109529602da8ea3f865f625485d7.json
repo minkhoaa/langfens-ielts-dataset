@@ -1,0 +1,21 @@
+{
+  "id": "159a7a75-a459-4717-9d90-f0cbe490f23a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2488 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart data provides insights into the distribution of water usage for industrial, agricultural, and domestic purposes across six different regions.\nOverall, the patterns indicate that developed regions prioritize industrial water use, while developing regions allocate a significant portion of water for agricultural activities. Among the developed regions, North America and Europe stand out for their emphasis on industrial water usage, whereas the developing regions focus more on agricultural water consumption.\nIn the developing regions represented by Africa, South America, Southeast Asia, and Central Asia, agricultural water use is prominent, with Central Asia allocating the highest percentage at 88%. Water consumption for domestic purposes is minimal in these regions, with percentages below 10%. Meanwhile, in terms of industrial water usage, all these regions allocate around 10% of the total water, with Central Asia having the lowest percentage.\nConversely, North America and Europe, as developed regions, allocate a significant proportion of water for industrial purposes, with North America at 48% and Europe at 53%. Agricultural water use follows, with North America allocating 39% and Europe allocating 32%. Domestic water usage is the lowest in these regions, accounting for 13% in North America and 15% in Europe.",
+  "word_count": 196,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the data are well summarized, and relevant comparisons are made. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is well-organized with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively, but there are a few instances where the flow could be improved.",
+    "lexical": "A wide range of vocabulary is used appropriately, enhancing the overall quality of the report. Some minor improvements can be made to further elevate the lexical resource.",
+    "grammar": "There is a good range of grammatical structures used accurately throughout the report. Some minor errors in punctuation and sentence structure can be addressed for further improvement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b9cd5c2a-6ad7-4708-b791-21048680321f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1850 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides information on the number of participants in various activities at a social center in Melbourne, Australia, from 2000 to 2020. The activities include film club, martial arts, amateur dramatics, table tennis, and musical performances.\nThe film club consistently had the highest number of participants, starting at around 60 in 2000 and slightly increasing to about 65 by 2020. Martial arts began with approximately 35 participants in 2000 but gradually declined to around 25 by 2020. Amateur dramatics had about 25 participants in 2000, fluctuating to a peak of 30 in 2005 and 2015 before falling to 15 by 2020.\nTable tennis maintained relatively stable numbers, starting at 20 participants in 2000 and increasing slightly to 25 by 2020. Musical performances started with nearly zero participants in 2000 but saw significant growth, reaching around 20 participants by 2020.\nIn summary, the film club remained the most popular activity, while musical performances experienced the most notable increase in participation. In contrast, martial arts and amateur dramatics saw declines, and table tennis showed a slight upward trend.",
+  "word_count": 177,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the paragraphs flow smoothly together.",
+    "lexical": "The report demonstrates a wide range of vocabulary, which is used accurately and appropriately.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

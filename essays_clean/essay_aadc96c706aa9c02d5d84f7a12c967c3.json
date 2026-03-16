@@ -1,0 +1,21 @@
+{
+  "id": "476430ed-078c-4f7c-87c5-cd17db7efd17",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The above diagram shows the process of the water cycle. This cycle happens on a continuing basis. Several factors play a role during the water cycle.\nThe main element that works during this process is water. There are 4 stages to the water cycle. The first stage is the melting of snow and ice from the mountains. The melted snow and other water sources, such as lakes and groundwater, go through an impervious layer. It is not visible on the earth’s surface and is rooted deep inside the earth’s crust. This water goes into the ocean.\nThe second stage is the process of evaporation. The ocean water contributes to 80% of water vapour in the air. Then in the third stage, condensation of water vapour takes place. This water vapour gets hugely overpowered and goes into cloud formation as the next stage. At last, precipitation happens. The collected water in the cloud would pour down onto the land and lakes. In cold regions, it would come down as snow. This same process happens again from stage 1.\nIn conclusion, the water cycle is a looping process. We do not know how it starts or ends. The water on the land and the melted ice would go into the ocean by underground waterways. They are evaporated from the ocean as water vapour and condense. Then cloud formation happens followed by precipitation.",
+  "word_count": 230,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the water cycle, but it misses some key details and comparisons. For example, it doesn't mention the role of transpiration in the cycle, and it doesn't compare the different stages of the cycle in terms of their relative importance.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with coherence and cohesion. For example, the paragraph about the impervious layer is a bit confusing, and the conclusion is not very strong.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and imprecise language.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

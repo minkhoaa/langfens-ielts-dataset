@@ -1,0 +1,21 @@
+{
+  "id": "71b76ba2-71cd-48cd-8433-9aa8b50a4ed7",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "The increase in the production of consumer goods (food, clothing) results in damage to the natural environment. What is the cause of this? What can be done to solve this problem?",
+  "essay_text": "Globalisation and modernisation has led to increase in the consumption of consumer goods such as food and clothing. Consequently, this caused a toll on the natural environment via pollution, forest encroachments and wild-life poaching.\r\n\r\nAn increased demand of food and clothing in the past 2 decades casued a vaccum in supply, which was later filled unethical practices, expoitation of loop-holes in the jurisdiction and creation of illegal markets. The money hungry organisations tried to meet the demans with any means possible, including bribery and crime. We have also seen a rise in exotic furs, different animal meats and cusines. In the past decade, many countries have subsequently banned a lot kinds of meets and wild life poaching, just to protect the animals brought to a brink of extinction by human activities.",
+  "word_count": 131,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "Addresses causes (partially, focuses heavily on poaching/crime rather than general production damage like pollution/waste mentioned in the intro). Completely fails to address solutions. Under length. This will be a very low score.",
+    "lexical": "Attempts at some good vocab (Globalisation, modernisation, encroachments, poaching, jurisdiction, exploitation, loop-holes, exotic furs, extinction). However, there are spelling errors (\"casued\", \"vaccum\", \"demans\", \"cusines\", \"meets\"). \"Money hungry\" is informal. \"Vaccum in supply\" is a slightly odd collocation."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay responding to the prompt: \"The increase in the production of consumer goods (food, clothing) results in damage to the natural environment. What is the cause of this? What can be done to solve this problem?\"\n    *   **Constraints:** Use 0.5 increments, label <4.5 if necessary, calculate overall sco",
+  "_original_topic": "The increase in the production of consumer goods (food, clothing) results in damage to the natural environment. What is the cause of this? What can be done to solve this problem?\n\nGlobalisation and modernisation has led to increase in the consumption of consumer goods such as food and clothing. Consequently, this caused a toll on the natural environment via pollution, forest encroachments and wild-life poaching.\r\n\r\nAn increased demand of food and clothing in the past 2 decades casued a vaccum in supply, which was later filled unethical practices, expoitation of loop-holes in the jurisdiction and creation of illegal markets. The money hungry organisations tried to meet the demans with any means possible, including bribery and crime. We have also seen a rise in exotic furs, different animal meats and cusines. In the past decade, many countries have subsequently banned a lot kinds of meets and wild life poaching, just to protect the animals brought to a brink of extinction by human activities."
+}

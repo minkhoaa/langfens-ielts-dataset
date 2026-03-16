@@ -1,0 +1,21 @@
+{
+  "id": "7b68c9d9-2b67-4f72-80d5-3597e3c16891",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4906 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates how many visitors traveled to a particular Caribbean island over the course of 7 years starting from 2010.\nIn general, the total number of tourists visiting the Caribbean island always increased during the whole period. Additionally, the figure for visitors staying on cruise ships was lower than that for those choosing to stay on the island during most of the period.\nIn 2010, the total quantity of tourists traveling to the Caribbean island stood at exactly 1 million, with 75.000 of them opting for staying on the island, whereas the rest decided to stay on cruise ships. Over the following 2 years, while there was an insignificant drop to reach the lowest point of just below 0.25 million in the number of visitors staying on cruise ships, staying on the island was still a more popular choice with 1.25 million visitors.\nIn the final year, the Caribbean island witnessed a sharp rise to 3.5 million in the total number of visitors. Likewise, the number of tourists who stayed on cruise ships experienced a sharp increase to precisely 2 million, surpassing the figure for those staying on the island (1.5 million).",
+  "word_count": 195,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the data presented, such as incorrect numbers for the total tourists in 2010 and 2017.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure. However, there are some issues with the flow of information and the accuracy of data presented.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings that affect the overall fluency of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

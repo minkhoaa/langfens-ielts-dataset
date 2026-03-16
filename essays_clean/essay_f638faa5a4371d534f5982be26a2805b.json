@@ -1,0 +1,21 @@
+{
+  "id": "9c4966fc-1917-4c44-a5b0-975b8b82b0f4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram depicts the process of recycling plastic bottles. The process consists of almost 9 steps.\nOverall, it is clearly seen that the process begins with collecting bottles and ends with producing products which includes various steps.\nIn the first step, the plastic bottles have been collected by workers from the garbage containers for recycling. Then these bottles are sent to the recycling center via trucks for sorting in which rejected ones are set aside. After sorting the right ones, the bottles are compressed into blocks for crushing with the help of blade rollers. Through this, the plastic is crushed finely.\nIn the subsequent step, crushed bottles has been washed with water, then transformed to machine for producing plastic pellets. Afterwards, pellets are placed for heating to make raw material. The entire process concludes with collecting raw material in container for sending to factories. These materials used to produce high-end products such as bottles, containers, recycled bags, pencils, and t-shirts as well.",
+  "word_count": 163,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part by describing the recycling process of plastic bottles. However, there are inaccuracies in the number of steps mentioned, and some steps are not clearly explained or are missing details.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and the organization of ideas. Some information is presented in a confusing manner, affecting the overall flow of the report.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are present. The report lacks precision in terminology related to the recycling process of plastic bottles.",
+    "grammar": "While a mix of simple and complex structures is attempted, there are errors in sentence structure, verb tense consistency, and word choice. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

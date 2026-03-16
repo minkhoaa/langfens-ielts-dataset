@@ -1,0 +1,21 @@
+{
+  "id": "51221d22-4202-404d-8ddf-8e96d7cb4723",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5560 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph depicts the changes in the distribution of Australian exports to Japan, US, China, and India over a period of 22-year from 1990 to 2012.\nOverall, there was a gradual decline in the proportion of both Japan and the US, while China and India displayed patterns of increasing. Notably, Japan had the highest share in the first year, but China overtook it towards the end of the period.\nIn 1990, Japan recorded the highest percentage, accounting for approximately 14%, whereas The US ranked second, with merely 11%. After that, Japan and the US displayed a similar tendency, decreasing to below 20% and 7% in 1995, respectively. However, there was a difference between them in the rest of the period. Japan’s percentage saw a modest decline from 1995 to 2002, and then it recovered to 20% in 2004, before again dropping to 18%. Although The figure for the US witnessed the opposite pattern, reaching a peak at 11%. It then underwent a decrease, falling to 6% in 2012.\nConversely, the figure for both China and India exhibited the same trend of growing from 1990 to 2008. The figure for China and India modestly grew, climbing from merely 3% and 2% to 14% and 8% in 2008. However, the proportion for India then underwent a decline, dropping to 5%. The US still maintained its pattern, substantially growing to 28% in the end of the period.",
+  "word_count": 235,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data. However, there are some inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "There are a few grammatical errors in the report, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

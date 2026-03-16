@@ -1,0 +1,21 @@
+{
+  "id": "11d33248-375a-4d9a-9029-b4cbb695afcc",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "some people think governments should focus on reducing environmental pollution and hosing problems to help people to prevent illness and disease. to what extent do you agree or disagree?",
+  "essay_text": "nowadays the discussion regarding whether the government should play a crucial role in terms of tackling the environmental issues has sparked off an intense debate among the tax payers. In my honest opinion, I believe that the government should in chatge of governing the envirnment.\r\n\r\non the one hand it is undebateble that the government should be responsible toward the management of the envirnment. Firstly, funded by tremendous amount of the fiscal budget, they governmenyt is only one of the few organizations that are capable to , on a large scale , manage and deal with the environmental issue since most of the issue requie large amont of work force and buget to tackle. For instance in order to solve the promblem of forest wild fire in GuangDong in 2020, the Chinese government gathered more than 500 firefighters.",
+  "word_count": 138,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Prompt:* \"environmental pollution and hosing [housing] problems\".\n        *   *Essay:* Only discusses \"environmental issues\".\n        *   *Status:* The essay is significantly under-length (approx 100 words) and incomplete. It fails to address the second part of the prompt (housing). It fails to fully develop the argument regarding illness and disease prevention. It is just an introduction and half a body paragraph.\n        *   *Score:* Because it is under-length and incomplete, it is penalized heavily. It cannot score above Band 5 for TR. It's likely a Band 4 or 4.5. Let's go with **4.5** because it has a clear position on the part it *did* address, but it's fundamentally incomplete.",
+    "lexical": "*   *Range:* \"sparked off an intense debate\", \"fiscal budget\", \"tremendous amount\". Some attempts at higher-level vocab.\n        *   *Errors:* \"in chatge\", \"envirnment\", \"undebateble\", \"governmenyt\", \"requie\", \"amont\", \"buget\", \"promblem\".\n        *   *Score:* **5.0**. The range is okay, but the spelling errors are frequent and noticeable. \"Hosing\" in the prompt suggests the user might have misread it, but in the essay, the spelling errors are the main issue."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A user-provided essay prompt and a partial essay response.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations",
+  "_original_topic": "some people think governments should focus on reducing environmental pollution and hosing problems to help people to prevent illness and disease. to what extent do you agree or disagree?\n\nnowadays the discussion regarding whether the government should play a crucial role in terms of tackling the environmental issues has sparked off an intense debate among the tax payers. In my honest opinion, I believe that the government should in chatge of governing the envirnment.\r\n\r\non the one hand it is undebateble that the government should be responsible toward the management of the envirnment. Firstly, funded by tremendous amount of the fiscal budget, they governmenyt is only one of the few organizations that are capable to , on a large scale , manage and deal with the environmental issue since most of the issue requie large amont of work force and buget to tackle. For instance in order to solve the promblem of forest wild fire in GuangDong in 2020, the Chinese government gathered more than 500 firefighters."
+}

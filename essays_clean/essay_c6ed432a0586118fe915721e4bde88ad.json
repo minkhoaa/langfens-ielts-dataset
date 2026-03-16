@@ -1,0 +1,21 @@
+{
+  "id": "7f9996fa-e9d5-45a1-aaa6-fc43e2e2530e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9445 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table demonstrates about four different film genres along with cinema viewership in countries such as India, Ireland, New Zealand and Japan.\nFrom an overall perspective, it is evident that the amount of people watching movies in theaters accounted for the largest belongs to India. Besides, action films are the most popular genre among the four movies categories shown by viewers.\nAs can be seen from the table, India is the country with the highest growth rate in all kinds expect horror films with 24.5 million at the cinema. Moreover, Ireland also has number closely following India with 23.3 million viewrs. Likewise, the lowest positions belong to the two countries New Zealand and Japan, which aslo have 3 million and 6 million respectively compared to Ireland.\nIn terms of action movies, a box office hit with viewership achieved at around 7 million to 8 million in each country and reached a peak at nearly 30 million, double the number of horror films. Nevertheless, in Ireland horror movies are the most popular with 6.4 million views in theaters compared to India and Japan with 2.5 million and 2.2 million respectively. The total viewership numbers for the comedy and romance genres are approximately the same at around 20 million audience.",
+  "word_count": 208,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but misses some key comparisons. For example, it could have mentioned that Ireland has the highest viewership for horror films, while India has the highest for all other genres.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

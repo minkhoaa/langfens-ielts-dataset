@@ -1,0 +1,21 @@
+{
+  "id": "9d49b566-8f29-4f68-862b-af86b83fa496",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9008 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives information about the quantity of waste materials produced by 3 companies namely A, B and C from 2000 to 2015, at 5-year intervals. Units measured in tonnes.\nIn general, the production of waste in companies A and B experienced a downward trend , while the opposite trend was observed in the remaining company C, over the period shown. Of particular note is that, in spite of being at the lowest level in terms of producing litter, the third company was the highest in the end of the span.\nIn 2000, the company A produced 12 tonnes of trash, which was the highest number on the chart. After a gradual decrease, this figure fell soaring to just over 8 tonnes in the end. A similar pattern can be seen in the company B, albeit at a lower level. This output rate accounted for 8 tonnes in 2000, a figure that then reached its peak of about 10 tonnes a few years later. Having returned to its initial place in 2010, this production level concluded the span by decreasing notably to 3 tonnes, remaining the lowest among other companies.\nIt was company C’s waste output that witnessed a clear rising trend throughout the duration. This figure was the lowest during the starting phase constituting roughly 4 tonnes in 2000, however, the number had seen a two-fold increase by the end of the given timeframe and eventually surpassing other companies’ production.",
+  "word_count": 242,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the waste production of three companies over a 15-year period, but there are some inaccuracies and deviations from the provided description. The trends are generally well-analyzed, but there are some inconsistencies in the data presented.",
+    "coherence": "The report has a clear structure with an introduction, body paragraphs for each company, and a conclusion. However, there are some issues with coherence and cohesion due to inaccuracies and deviations from the given data. Additionally, some sentences are overly complex and could be simplified for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances of inaccuracies and awkward phrasing that affect the overall lexical resource score. Some improvements in word choice and accuracy are needed.",
+    "grammar": "The report demonstrates a mix of complex and simple sentence structures. However, there are errors in grammar, including tense consistency and subject-verb agreement. More attention to grammatical accuracy is required for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

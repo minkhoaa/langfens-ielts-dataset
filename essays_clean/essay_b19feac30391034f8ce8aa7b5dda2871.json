@@ -1,0 +1,16 @@
+{
+  "id": "65b3e0f7-81bb-47f9-be2c-ae3bf20dcd98",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the total number of minutes (in billions) of telephone calls in the UK, divided into three categories, from 1995-2002. Summarise the information by selecting a reporting the main features, and make comparisons where relevant. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar chart illustrates the total duration of telephone calls in the United Kingdom over an eight-year period from 1995 to 2002. The data is categorized into three specific types of calls: local fixed lines, national and international fixed lines, and mobile calls, with measurements provided in billions of minutes.\n\nOverall, local fixed-line calls were the most popular throughout the entire period, despite a decline in the latter years. In contrast, both national/international fixed lines and mobile calls showed a consistent upward trend, with mobile usage experiencing the most dramatic and rapid growth by the end of the timeframe.\n\nIn 1995, local fixed-line calls started at just over 70 billion minutes and rose steadily to a peak of approximately 90 billion minutes in 1999. However, this figure subsequently fell back to its initial level of around 72 billion minutes by 2002. Meanwhile, calls via national and international fixed lines saw a more stable increase, growing from nearly 40 billion minutes in 1995 to reach just over 60 billion minutes by the final year.\n\nMobile calls began with the lowest usage, accounting for only about 3 billion minutes in 1995. This category saw a slow initial rise until 1999, after which the volume surged exponentially. By 2002, mobile call duration had climbed to approximately 45 billion minutes, representing a more than ten-fold increase and significantly narrowing the gap with the other two categories.",
+  "word_count": 232,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.5,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

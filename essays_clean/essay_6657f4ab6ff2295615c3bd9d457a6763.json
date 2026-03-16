@@ -1,0 +1,21 @@
+{
+  "id": "bb8b6d2b-a88e-462b-9a4e-43e4f56da84f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #541 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following bar chart illustrates the proportion of British men and women studying full-time or part-time in graduate studies for three time periods(1970-1971, 1980-1981, and 1990-1991).\nOverall, part-time education is significantly higher for both genders than full-time studies, and its rate is the highest among women between 1990 and 1991. Women also participated the least in full-time education between 1970 and 1971. As opposed to men, more women took part in part-time studies over the three time periods.\nAmong women, the number of students for both program types increased from about 700 thousand to almost 1100 thousand and from nearly 50 thousand to approximately 200 thousand, respectively for part-time and full-time education.\nMeanwhile, there was a slight reduction in the proportion of male participants in part-time programs from 1000 thousand in 1970-1971 to nearly 900 thousand in 1990-1991. However, similar to their counterpart, the number of men willing to attend full-time education went up from 100 thousand in 1970-1971 to slightly above 200 thousand in 1990-1991.",
+  "word_count": 166,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some inaccuracies in the data presented, such as incorrect numbers and misinterpretation of the information.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with clarity and accuracy, as well as a few awkwardly phrased sentences.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasing that affect the overall accuracy. More attention to grammar and sentence construction is needed for improvement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

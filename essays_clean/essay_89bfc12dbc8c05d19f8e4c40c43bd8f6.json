@@ -1,0 +1,21 @@
+{
+  "id": "013728ed-8ca6-4e0c-84f1-c6397ec19644",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given maps are to describe two different underground tunnel systems for cars in two Australian cities.\nOverall, there are several differences between the two tunnel systems, such as cost, size, length, time of construction, and the surrounding environment. The first tunnel costs lower as half as much and took much longer time when compared to the second tunnel to construct. However, the first tunnel was smaller in terms of length and vehicle capacity.\nThe first tunnel, which took twelve years to construct between 1986 and 1998, cost $555 million, and was built just below water and sand. Meanwhile, the second tunnel only took four years to be fully constructed but cost twice as much, at $1.1 billion, and was constructed under a street road followed by a layer of stone and clay.\nThe size of the tunnels was also significantly different, with the first tunnel being 1.5 meters high and 2.2 kilometres long, and the second tunnel being 2.5m high and 3.6 kilometres long. The first tunnel system is a four car lanes in its wide, whereas the second tunnel is comprised as a six car lanes.",
+  "word_count": 188,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the two tunnel systems. However, it could be improved by providing more specific details about the differences in size and vehicle capacity.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

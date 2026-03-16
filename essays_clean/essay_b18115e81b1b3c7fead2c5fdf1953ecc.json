@@ -1,0 +1,21 @@
+{
+  "id": "1c84e5c1-2947-41ce-b7bc-528e5be01d5d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10405 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates how much postals the Tourist Information Office in an exclusive city gained during a six-month period in the year 2011.\nOver the entire period shown, while the figure for by-hand and phone-call letters experienced an upward trend, the opposite was true for that of emailings. It can be noticeable that in-person enquiries stood out as the dominant trend among three domains.\nRegarding in January, Phoning enquiries is recorded to be the highest tendency among citizens with roughly 900, exceeding that of sending email and face-to-face, indicating respectively nearly 800 and more than 400. During the next one month, sending postals through calling plummeted to 800, accompanied with a slight declination of emailing to approximately 700. Meanwhile, a reverse pattern was experienced by direct enquiries, with figure escalated to 600, before subsequently rocketed to 800 in March. During the same timeframe, the number of telephoning for postals witnessed a surge to 1000, as well as an relatively unchanged condition of emailings.\nFrom March onwards, individuals showed a reduced number of postals through sending emails, evidenced by a significant drop to merely 370 in May and then remained stable at the end of the period. The face-to-face enquiries held steady, but later soared to 1600 at June. Sending letters by direct meeting swelled quite smoothly, marking 1900 at the end of the stage and became the most preferred choices.",
+  "word_count": 232,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main features of the graph, but there are some inaccuracies and omissions in the data interpretation. The comparisons are attempted but could be more precise and detailed.",
+    "coherence": "The report has some coherence and cohesion issues due to inconsistencies in data interpretation and organization. The paragraphing could be improved for better clarity and structure.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices would enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are grammatical errors throughout the report. More attention to grammar accuracy and sentence construction is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

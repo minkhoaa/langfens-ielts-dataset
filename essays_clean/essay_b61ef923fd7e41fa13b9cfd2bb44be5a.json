@@ -1,0 +1,21 @@
+{
+  "id": "1cc97bd9-42a6-4bc6-aab8-134ff1645f19",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the blueprint of a modern landfill designed for the disposal of household waste.\nOverall, the process involves three main stages: construction, usage, and closure.\nInitially, a large hole is dug above a natural rock foundation. Once the hole has been excavated, it is lined with a thick layer of clay, followed by a layer of synthetic material on top of the clay. Additionally, drainage pipes and a drainage tank are installed at the bottom to remove toxic liquids from the landfill.\nDuring the usage stage, the landfill is filled with household waste. As the waste decomposes, liquid waste accumulates in the drainage tank, which is then pumped out through the drainage pipes, thereby minimizing the buildup of gasses.\nFinally, once the landfill reaches its capacity, it is sealed with a clay lid. Over time, as the waste decomposes, gasses are generated and released through the installed pipes, ensuring safe gas emissions from the landfill.",
+  "word_count": 158,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes all the key features of the diagram and provides a clear and concise overview of the landfill process.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the landfill process. The language is natural and appropriate for the task.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is correct and contributes to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

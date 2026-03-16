@@ -1,0 +1,16 @@
+{
+  "id": "2df83c74-f75f-4e69-9c6d-9ac9ab3f2176",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The bar chart shows the amount of waste disposed of in one European country using three different methods (landfill, burning, and dumping at sea) from 2005 to 2008.",
+  "essay_text": "The bar chart illustrates the amount of waste disposed of using three different methods—landfill, burning, and dumping at sea—in one European country between 2005 and 2008.\nOverall, from 2005 to 2008, the quantity of waste disposed of by dumping at sea remained relatively stable, while landfill and burning showed contrasting trends over the period. Notably, landfills accounted for the highest amount of waste disposal throughout most of the years, although it declined steadily.\nIn 2005, landfill was the most widely used method, at an average of 1,800 million tonnes. In comparison, the amount disposed of by dumping at sea was about one-third of that figure, at 600 million tonnes, while burning was slightly lower at around 500 million tonnes. One year later, the quantity of waste sent to landfill fell sharply to 1,200 million tonnes, a decrease of 600 million tonnes, whereas both burning and dumping at sea were equal, at 600 million tonnes.\nThe amount of waste disposed of in landfills continued to decline to about 900 million tonnes in 2007 and 600 million tonnes in 2008. By contrast, burning showed a steady rise to nearly 700 million tonnes in 2007 and approximately 900 million tonnes in 2008, overtaking landfill in the final year. Meanwhile, dumping at sea remained at around 600 million tonnes until 2007, before dropping slightly in 2008.",
+  "word_count": 222,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

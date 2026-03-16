@@ -1,0 +1,21 @@
+{
+  "id": "1922e24a-bc80-4a9e-955a-d936b832dc7f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9483 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presents data on weekly hospital admissions across five hospitals in a European country between 2004 and 2018: Fortsmith, Adlin, Stanton, Bardley, and Oxley.\nOverall, all hospitals experienced an increase during this period; however, Oxley was the only hospital that saw a significant drop. Bardley’s admission figures remained relatively consistent throughout the period and outnumbered every other hospital following a sharp incline in 2006. In contrast, Oxley’s admission figures notably dropped in 2006, and by the end of the period, it had the lowest admissions, despite its earlier figures in 2004.\nFortsmith’s weekly hospital admissions fluctuated around 200 for the entire period, maintaining third place in 2018. In contrast, the number of people admitted to Adlin rose dramatically from just over 100 in the first year to 250 by 2018, boosting its position from fourth to second place. As for Stanton, approximately 70 people were admitted in 2008, and this gradually climbed to slightly over 150 by 2018, which was above Oxley.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate or omitted. The report could be improved by providing more specific information about the trends for each hospital.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the ideas flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be used more effectively.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

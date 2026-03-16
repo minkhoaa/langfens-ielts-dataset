@@ -1,0 +1,21 @@
+{
+  "id": "4e3c9e9e-b358-43f8-98b1-29a1c30f638d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11325 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart gives information about the change in monthly prices for copper, nickel and zinc over the course of 2014. Overall, there were declines for the prices of copper and especially nickel, and a moderate rise for zinc. By the end of the period, the changes had become less extreme and nickel clearly experienced the greatest month-to-month volatility.\nIn January of 2014, the percentage change for nickel based on the previous month was 6%, by far higher than copper (2%) and zinc (1%). This trend reversed for nickel with the percentage changes dropping to 1% by March and a low of -3% by June. The divergences for the other minerals were more moderate with a high of a 3% change for zinc in February before a declining trend over the remainder of the first half of the year. Copper prices similarly fell but were grouped slightly lower around 1% to -1%.\nIn the second half of the year, nickel production declined (-1% over most months) before a sharp rise to finish the year with 1% increases. Copper, in contrast, hovered near 1% from July onwards with a slight uptick in December. Zinc was marginally lower with .5% drops for the majority of the latter part of the year, prior to a surge to finish with a 2% rise in December, the highest ending point among all mineral prices.",
+  "word_count": 229,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the graph and making relevant comparisons. The overview is clear and concise. While minor details could be more precise, the overall understanding and presentation are excellent.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the paragraphs are effectively structured to guide the reader through the data. Transitions between paragraphs and ideas are smooth and natural.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The language is precise and sophisticated, enhancing the clarity and impact of the report. While minor improvements in word choice could be made, the overall lexical resource is impressive.",
+    "grammar": "The report displays a good range of grammatical structures, mostly used accurately. While minor grammatical errors are present, they do not significantly impede understanding. Improvements in accuracy would further enhance the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

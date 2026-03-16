@@ -1,0 +1,21 @@
+{
+  "id": "eebb6854-2600-419f-9bfd-3bcf6a6fe50d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11625 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie graphs illustrate the proportions of water consumption for three purposes (industrial, agriculture, and domestic) across six territories of the world – North America, South America, Europe, Africa, Central Asia, and SouthEast Asia.\nWhile it can be derived from the graph that water usage rates for farmland purposes were the highest in all areas, in fact, the dominance was held by industrial use in North America and Europe. Surprisingly, industrial usage contributed the lowest percentage in South America, Africa, and Central Asia.\nNorth America and Europe exhibit a dominance of industrial water usage, accounting for 48% and 53%, respectively. Agricultural use follows in these regions, with North America at 39% and Europe slightly lower at 32%. Domestic use is minimal, contributing only 13% in North America and 15% in Europe.\nIn contrast, South America, Africa, and Central Asia prioritize agriculture, with this sector consuming 71%, 84%, and 88% of water resources, respectively. Industrial usage is negligible in these areas, at 10% in South America, 7% in Africa, and just 5% in Central Asia. Domestic use remains moderate, ranging between 7% and 19%.\nSouth East Asia stands out with a high reliance on agriculture, which accounts for 81% of water use. Industrial consumption is limited to 12%, while domestic use represents just 7%.",
+  "word_count": 213,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts. All key features are discussed and compared effectively.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices create a seamless reading experience.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices enhance the clarity and precision of the description.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor errors are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

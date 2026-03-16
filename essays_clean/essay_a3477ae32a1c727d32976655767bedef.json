@@ -1,0 +1,21 @@
+{
+  "id": "6e96d4c8-4270-413f-8e29-4e626d5aba3a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The provided illustration depicts the overall process of a hydroelectric power station where electricity is produced due to the flow of water.\nIn the given picture, it can be seen that electricity is generated through water reserved in a dam. By the flow of water, electric power is developed by the rotation of turbines.\nFrom the given picture, it is obvious how the power station generates electricity with the help of reversible turbines. The dam works as a water storage which allows water to flow at a speed enough to rotate the turbines. During broad sunlight, the water intake is open with the flow of water to generate electricity. On the other hand, at night the intake is closed and water flows in an upward direction towards the high-level reservoir. Turbines can function in reverse too. In daylight, it rotates turbines making the generator work, whereas at night, it pumps water into the high-level water storage. By all these processes, it is confirmed how the power supply of electricity is done to the national grid.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process of electricity generation in a hydroelectric power station. It covers all the key elements of the diagram and explains the flow of water and the role of the turbines and generator.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and the ideas flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are well-constructed and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

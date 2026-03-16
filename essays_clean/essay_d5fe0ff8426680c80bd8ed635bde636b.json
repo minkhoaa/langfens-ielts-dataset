@@ -1,0 +1,21 @@
+{
+  "id": "72e2cf4d-6e71-484f-a1f8-9058f81fe0d1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram outlines the basic steps of producing ethanol, a type of biofuel.\nIn general, the process involves physical, chemical, and biological treatments to produce ethanol from trees and plants. Ethanol is then used as an alternative to fossil fuels to reduce pollution.\nAt the beginning of the six-stage process, plants and trees absorb carbon dioxide and sunlight from the atmosphere. A process called photosynthesis helps convert these two ingredients into energy, which directly contributes to the growth of these plants and trees. As they reach maturity, people harvest them using machinery. The harvested products will undergo a pre-processing process, which breaks them down into strands of cellulose by crushing. With the help of chemicals, these cellulose strands are further deconstructed into different sugar molecules.\nAfter the aforementioned physical and chemical treatment steps, these sugar molecules are then biologically processed. Microbes are added to convert the sugars into ethanol, which in turn is used as a fuel to power vehicles with combustion engines such as cars, trucks, and planes. These vehicles burn up the ethanol, releasing carbon dioxide as waste into the atmosphere. The trees and plants, in turn, consume this as their food, and the cycle restarts.",
+  "word_count": 198,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the ethanol production process, highlighting the key stages and their relationships. It accurately describes the role of photosynthesis and the conversion of cellulose to sugars. However, it could benefit from a more explicit comparison of the carbon dioxide emissions at different stages.",
+    "coherence": "The report is well-structured and easy to follow. The information is presented logically, with clear transitions between stages. The use of linking words and phrases enhances the flow of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, using terms like 'pre-processing,' 'cellulose,' and 'fermentation' appropriately. The language is clear and precise, conveying the information effectively.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are well-constructed and varied, demonstrating a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

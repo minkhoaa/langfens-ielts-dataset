@@ -1,0 +1,21 @@
+{
+  "id": "a0972f78-3752-4527-b9ae-1975684ffe2a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10821 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average yearly amount of money spent on cell phone, domestic and global fixed-line services in America over the course of 9 years, starting from 2001.\nOverall, it is clear that in this 9-year period, there was a similar trend in all statics, with the exception of domestic fixed-line services. Additionally, mobile phone services registered dramatic increases and had the highest rates throughout the period.\nIn 2001, the yearly expenditure on cell phone services stood at about $200 (the lowest figure that year). Between 2001 and 2006, the average figure amount spent on mobile phone rose to around $500. Over the next four years, it witnessed a sharply increase of nearly $800, becoming the top position among three types of services surveyed.\nAlso in the first year, the amount of money spent on national and international fixed-line services were higher at around $250 and $700, respectively. However, these two types of services witnessed inverse trend, with the former decreasing to $500 and the latter increasing to $300 in 2006. Over the course of 4 years, while national fixed-line services continued to decrease to only $400, global fixed-line services remained unchanged.",
+  "word_count": 194,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing. However, there are some issues with the flow of information and the accuracy of details.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c632df5e-ddf4-43ee-a172-ba866dc3b5e0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9101 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph provides information about the number of exported rubber ducks in UK , EU and UK between 2013 and 2017 .\nOverall , it is evident that the figures for UK and EU increased , except for USA . It is also worth-noting that EU was the highest in starting and ending points, while USA was the lowest in the numbers of exported rubber ducks over the period .\nAs the graph shows , EU’s rubber duck export figure started at 30 thousand in 2013 followed by a small increase to around 32. 000 in 2014 . Then , it declined sharply to just over 20 . 000 in 2015 . For the rest of the year , it increased steadily to 40 .000 in the final year (2017).\nOn the other hand , UK’s exports , in 2013 , they exported 20.000 ducks . The figure fell to about 19 .000 in 2014, but then their exports experienced considerable growth to about 39.000 in 2017 . Regarding USA’s exports , it stood at 10.000 in initial year followed by a rise in 2014 at just above 15.000 , but this number fell slightly to below 15.000 . Then , the exports decreased deeply to 1.000 in 2017.",
+  "word_count": 211,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The task is mostly addressed, but there are some inaccuracies and omissions in the report. The overall trends are identified, but there are inconsistencies in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and linking ideas. Some sentences are overly complex and could be clearer.",
+    "lexical": "There is a good range of vocabulary used, but there are inaccuracies and imprecise expressions throughout the report. More precise and accurate word choices would enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tenses, prepositions, and sentence construction. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

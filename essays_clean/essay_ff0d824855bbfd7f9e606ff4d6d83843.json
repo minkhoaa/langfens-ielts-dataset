@@ -1,0 +1,21 @@
+{
+  "id": "564427ec-b2f0-47b8-9a97-b408e4ffd8f0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8502 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph provides a comparison of 4 different countries- namely Japan, France, Germany, and the USA- based on the per kilogram price of bananas. The data is presented for a ten-year period, with US $ serving as the unit of measurement.\nAlthough there were minor fluctuations, overall, while Japan and the USA prices experienced an upward trajectory from 1994 to 2004, the opposite was true for France and Germany. Of particular note is Japan, which stood out as the frontrunner throughout the period.\nFocusing on countries, which grow the overall price of bananas,Japan consistently had the highest price of bananas, ranging from nearly $2.70 per kilogram in 1994 to close to $3.00 in 1998. After a decline to around $2.00 in 2001, the price rose to $2.50 in 2003 and remained at this level for the remainder of the period. In contrast, the price of bananas in the USA varied much less significantly. Although there was a considerable increase in price from $0.60 per kilogram in 1994 to $1.20 in 1998, the price decreased to $0.80 by 2004.\nRegarding other countries, the price of bananas in France exhibited a relatively stable pattern, starting at around $1.00 per kilogram in 1994 and gradually increasing to around $1.10 in 2004. Germany’s price of bananas fluctuated more than in France, but less dramatically than in Japan. Prices began at around $1.50 per kilogram in 1994, peaked at $2.50 in 1996, before decreasing to $2.00 by 2004.",
+  "word_count": 243,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. There are some minor inaccuracies in the data, but these do not detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is some repetition of words and phrases, but this does not significantly impact the overall quality of the report.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are a few minor errors, but these do not significantly affect the overall clarity and accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

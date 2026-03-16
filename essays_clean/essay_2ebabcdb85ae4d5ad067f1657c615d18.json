@@ -1,0 +1,21 @@
+{
+  "id": "8ac50fd2-a61b-4929-85ae-2355a85e7c58",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2257 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table depicts the percentage of needy people in Australia in 1990, categorizing/presenting them based on different family structures. Overall, families consisting of single parents or single adults with no children are more likely to encounter poverty than those of couples with children or couples without children.\nThere was a 21% probability that people living in sole-parent families suffered economic difficulties, almost doubling the data for all households, which was 11%.\nFamilies comprising single adults without children also had a high-level poverty rate of 19%, with a total number of 359,000 destitute people, which is more than the former family type at 232,000 deprived people. However, the situation became better if the family was composed of a couple, such as couples with children or without children, whose poverty rates are 12% and 7%, respectively.\nIn addition, the likelihood of aged people becoming impoverished was lower than other groups. Single-aged families accounted for a 6% poverty rate, which is over half of the average poverty line at 11%, and aged couple family structures got a 4% poverty rate, being under half of the average poverty line.",
+  "word_count": 185,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear summary of the main features of the table and makes relevant comparisons between different family types. The key information is accurately presented, but there are minor inaccuracies in the data (e.g., the year mentioned is 1990 instead of 1999).",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs focusing on different family types, and a conclusion. The ideas are logically connected, and there is good usage of cohesive devices. However, there are a few instances where sentence structures could be more varied for better coherence.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. The candidate demonstrates a good command of lexical resources, with precise word choice and accurate terminology related to poverty and family structures.",
+    "grammar": "The report showcases a variety of grammatical structures used accurately. The candidate effectively uses complex sentences and demonstrates control over grammar and punctuation. However, there are a few areas where sentence structures could be further diversified for enhancement."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e40a2d36-6899-4de8-a465-057fb8a3d20b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5594 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provided delineates the U.S. government’s expenditure on five major research categories from 1980 to 2008.\nOverall, it is evident that health research consistently received the most significant funding, whereas general science attracted the least investment over the 28-year span. Notably, expenditure trends varied across categories, with significant fluctuations observed in energy and other expenditures.\nBeginning with health research, the expenditure experienced a steady ascent from approximately $5 billion in 1980 to about $23 billion by 2008, despite a slight dip to around $18 billion in 2004. Conversely, spending on space research exhibited notable fluctuations, oscillating between $15 billion and $20 billion throughout the period, ultimately concluding at nearly $10 billion in 2008. General science funding, while remaining the lowest overall, saw a gradual increase from $5 billion at the beginning to approximately $7 billion in the closing years of the period.\nIn contrast, energy expenditure displayed significant volatility: starting at $10 billion in 1980, it experienced a decline to about $5 billion by 1992, followed by a peak of $8 billion in 1996, before ultimately settling at approximately $7 billion in 2008. The ‘other categories’ of research also demonstrated fluctuating patterns, beginning at around $7 billion in 1980, descending to $5 billion in 1984, and then experiencing slight increases and decreases until reaching a similar $5 billion level in 2008.",
+  "word_count": 223,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency"
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

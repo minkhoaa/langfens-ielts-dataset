@@ -1,0 +1,21 @@
+{
+  "id": "bb79fb31-c5f4-4a42-b8bc-093708ab41c2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The first diagram illustrates the overall structure of a wind turbine, while the second diagram compares the pros and cons of different locations for wind turbine installation.\nWind power is a clever way to generate electricity, and the system operates at maximum efficiency with the aid of a computer. The design of a turbine is relatively simple.\nA wind turbine typically consists of a tall steel tower with three long blades attached to a generator. The blades can be made from wood or fiberglass. As the wind turns the blades, the generator produces electricity. To achieve maximum efficiency, the tower is equipped with a sensor that detects the speed and direction of the wind, which is connected to a computer on the ground that controls the direction of the turbine, ensuring it always faces the wind direction. A standard wind turbine can have an output of around 1.5 megawatts.\nThere are various types of wind turbines, including smaller models that produce around 100 kilowatts for domestic use. Larger turbines are usually installed in remote areas, such as on hilltops and near coastlines. While installing turbines at higher elevations can generate more energy due to higher wind speeds, they may not be aesthetically pleasing. In contrast, turbines installed near the coast produce less energy, but they do not spoil the landscape.",
+  "word_count": 220,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the wind turbine's design and its locations, but it could be more focused on the diagrams and provide more specific details about the labeled parts and the terrain features.",
+    "coherence": "The report is well-organized and easy to follow, but some connections between sentences could be more logical, and some transitions could be smoother.",
+    "lexical": "The report uses a good range of vocabulary, including some precise and technical terms like 'generator', 'sensor', and 'megawatts'. However, some word choices could be more precise, and there is room for more sophisticated vocabulary.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors. However, there is room for more complex sentence structures and more precise use of verb tenses."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

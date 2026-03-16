@@ -1,0 +1,21 @@
+{
+  "id": "7fe69fb4-53a1-4c3c-bcba-fd4e8cf43882",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The first chart illustrates energy consumption in an average Australian family, while the second chart displays the greenhouse gas emissions that result from this energy use.\nOverall, heating and water heating are the two largest uses of energy in the average household; however, the highest percentages of greenhouse gas emissions result from water heating and other appliances.\nAs can be seen from the first graph, the majority of energy in an average Australian household is used by heating and water heating, at 42% and 30%, respectively. However, 15% of this energy is consumed by other appliances, which is twice the amount used for refrigeration, at 7%. Lightening and cooling use a very small amount of energy, at 4% and 2%.\nIf we turn to the percentage of greenhouse gas emissions, we can see that most of these emissions come from water heating and other appliances, at 32% ans 28%, respectively. While only 15% of these emissions result from heating, almost the same portion comes from refrigeration. The lowest proportion of these emissions comes from lightening and cooling, at only 2 and 8 percentage, respectively.",
+  "word_count": 184,
+  "band_overall": 7.5,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear overview of the charts and highlighting the main features. However, there are some minor inaccuracies, such as 'lightening' instead of 'lighting', and 'ans' instead of 'and'.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the charts. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise, such as 'family' instead of 'household'. Additionally, there is some repetition of vocabulary, and more sophisticated lexical items could be used to convey the same meaning.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation, such as missing articles and incorrect verb tenses. Additionally, some sentences could be more concise and clear."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

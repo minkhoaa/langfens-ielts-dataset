@@ -1,0 +1,21 @@
+{
+  "id": "94d06d25-3ff5-44a1-ba4d-7dd022ce6d74",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10276 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph shows data about how many methods of communication were used by teenagers aged 12-19 in one state of the USA between November 2006 and September 2009. Overall, the most striking feature was the sharp rise in text messaging, while other methods of communication for teenagers kept a fairly similar level with minor fluctuations.\nThe level of text messaging began approximately 30% in November 2006 and rose steadily to just under 40% but then in February 2008 it climbed rapidly to become a common means of communication for over half of the US teenagers. Using cell phones to make calls, on the other hand, remained virtually unchanged with a negligible rise from 35% to 38%.\nIn the same area of the graph figures for talking face-to-face fluctuated between 30% and 39%, while emails remained a minority method for teenagers, with a drop around 15% but then there had been a drop to below 10% by September 2009.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph, highlighting the significant increase in text messaging and the decline in other methods of communication. However, some minor details, such as the exact percentages, are not accurately reported.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs. However, some sentences could be more cohesive, and paragraphing could be more skillfully managed.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'fairly similar level' instead of 'stable'). Additionally, there is room for more sophisticated vocabulary and idiomatic expressions.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors in verb tense consistency and sentence structure."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

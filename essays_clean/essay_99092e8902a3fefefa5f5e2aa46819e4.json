@@ -1,0 +1,21 @@
+{
+  "id": "50f5ba3c-e55d-4971-8e51-6266e42b5325",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the different types of courses, which were followed by the students during the years of 1984, 1994 and 2004. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts provided depict the distribution of students participating in various course types—face-to-face, correspondence, mixed media, and online—across the years 1984, 1994, and 2004.\nThe overview illustrates the changes in student enrollment percentages in different course types over the years, with a shift towards mixed media courses and a decline in face-to-face course participation.\nIn 1984, the predominant course type was face-to-face, with 67% of students opting for this mode of learning. Correspondence courses were the second choice at 20%, followed by mixed media courses at 13%. Notably, online courses were not part of the options in this year.\nMoving to 1994, face-to-face courses maintained their popularity but decreased to 54%, whereas correspondence courses remained constant at 20%. Mixed media courses experienced a slight increase to 15%, while online courses made their debut at 11%. In 2004, face-to-face courses continued their downward trend to 40%, with mixed media courses rising significantly to 35%. Correspondence courses declined to 15%, and online courses slightly dropped to 10%. Ultimately, the data highlights a shift from traditional face-to-face courses towards mixed media alternatives, with correspondence courses remaining relatively stable initially but eventually diminishing, and online courses showing minor fluctuations.",
+  "word_count": 196,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared effectively.",
+    "coherence": "The report is very well-organized and easy to follow. The information flows smoothly and logically.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

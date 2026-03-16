@@ -1,0 +1,21 @@
+{
+  "id": "8f7bf999-8eea-4d89-ade8-647d9a7a2eeb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #222 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of 3 different kinds of spreads(Margarine, low fat & reduced spreads, Butter) which were consumed between 1981 and 2007. Units are measured in grams.\nOverall, margarine and butter spreads showed a downward trend over a period, while the percentage of low fat & reduced spreads rose. Initially, Butter was the most used spread, however, low-fat & reduced spreads remained popular by the end.\nWith regards to the amount of butter consumed, it began at around 140g in 1891 and rose to almost 160g in 5 years(1896), the consumption rate dramatically decreased to 100g in 1991 and less than 60g in 2007. Likewise, approximately 90g of margarine was consumed in the first year then the rate dropped to 90g and rose to 100g in 1986 and 1991 respectively. The consumption rate remained neutral from 1981 to 1996 but dropped significantly to almost 80g in 2001 and 40g at the end being the least consumed spread by 2007.\non the other hand, less than 20g of low-fat & reduced spreads were considered during 1996. However, the amount rapidly rose to more than 80g in 2001 and slightly reduced approximately to 70g in 2007 nevertheless, being the most consumed spreads.",
+  "word_count": 203,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the consumption of 3 spreads from 1981 to 2007. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive information.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary could enhance the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tenses and word choice that affect clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

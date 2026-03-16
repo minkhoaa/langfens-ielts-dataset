@@ -1,0 +1,21 @@
+{
+  "id": "f207085b-2a96-400c-8f0a-0e39a56318b2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9843 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates how often Americans visited fast food restaurants over a decade from 2003 to 2013.\nOverall, the most common frequencies of eating at fast food restaurants were “once a week” and “a few times a month,” while the least common were “every day” and “never.” There were noticeable changes in these patterns over the three years.\nIn 2003, the percentage of people who ate at fast food restaurants every day was just under 5%, and this figure remained almost unchanged in 2006 and 2013. Similarly, the proportion of Americans who never ate at fast food restaurants was around 5% in 2003, with a slight increase over the subsequent years.\nThe categories of “several times a week” and “a few times a year” had relatively stable percentages across all three years, with figures ranging from approximately 13% to 20%. The proportion of people who ate fast food several times a week slightly decreased from 20% in 2003 to around 16% in 2013, while those eating a few times a year remained relatively consistent.\nThe highest percentages were observed in the “once a week” and “once or twice a month” categories. In 2003, these two categories had similar proportions, both at about 30%. However, there was a significant shift in 2006, where the proportion of people eating out once a week peaked at approximately 33%, while those eating once or twice a month dropped to 25%. By 2013, the trend reversed, with the percentage of people eating out once or twice a month rising to about 33%, while those eating once a week fell to around 27%.",
+  "word_count": 268,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and uses a variety of grammatical structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

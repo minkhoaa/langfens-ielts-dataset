@@ -1,0 +1,21 @@
+{
+  "id": "cb6cc3de-d55f-47da-a552-9e3ffcb16eb2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of producing sugar from sugarcane, outlining seven distinct stages from cultivation to the final product.\nOverall, the process begins with the growth and harvesting of sugarcane, followed by extraction, purification, and crystallization of the sugar. The entire procedure involves both mechanical and chemical processes.\nInitially, sugarcane is grown for 12 to 18 months before being harvested either manually, using a machete, or mechanically, with a harvester. The harvested sugarcane is then crushed to extract its juice. This juice undergoes a purification process by passing through a limestone filter which removes impurities.\nNext, the purified juice is heated in an evaporator, where leftover water is removed, transforming the liquid into a concentrated syrup. This syrup is then processed in a centrifuge, which separates the sugar crystals from the liquid. Finally, the extracted sugar crystals undergo drying and cooling, resulting in the refined sugar that is ready for distribution.",
+  "word_count": 152,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the whole process. All stages are clearly described and compared where relevant.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

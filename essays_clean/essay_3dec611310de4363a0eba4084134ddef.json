@@ -1,0 +1,21 @@
+{
+  "id": "ed6fb1e2-9202-4fed-9f06-6dabba1a6885",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture depicts how sugar is manufactured from sugar canes. Looking from an overall perspective, it is readily apparent that this man-made process comprises various stages, beginning with sugar canes being planted for a specific amount of time, followed by a variety of physical steps, and ending with finished products being formed after being dried and cooled.\nAt the first stage of the process, sugar canes are grown in a suitable environment for approximately 12 to 18 months, after which they are either harvested automatically by a special type of vehicle or manually chopped by farmers. In the subsequent step, sugar canes are gathered and go through a specialized machine where juice is extracted and carefully collected with a container.\nThe process continues with cane juice being purified by using a funnel consisting of a limestone filter. Following this, filtered juice is poured into an evaporator in order to eliminate the presence of excess water and turn the juice into a more syrup-like form. Subsequently, sugar syrup goes through a centrifuge in which sugar crystals are fully separated from the syrup. Finally, sugar is dried and cooled in a large container under appropriate conditions.",
+  "word_count": 194,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response appropriately summarizes the main features of the sugar production process from sugar canes. The key stages are covered, and relevant comparisons are made. However, there could be a more detailed comparison of the stages or the final products to enhance the response further.",
+    "coherence": "The report is well-organized with clear progression of ideas. The use of cohesive devices and paragraphing is effective, contributing to the overall coherence. Some minor improvements in linking words and referencing could enhance cohesion further.",
+    "lexical": "The vocabulary used is varied and precise, demonstrating a wide range of lexical resources. The terminology related to the sugar production process is accurately used, and there is a good control of lexical features. However, some more sophisticated or domain-specific vocabulary could be incorporated to elevate the lexical resource further.",
+    "grammar": "The report exhibits a wide range of grammatical structures with flexibility and control. The use of punctuation and grammar is accurate throughout the response. To enhance grammatical range and accuracy, more complex sentence structures or varied grammatical forms could be utilized."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

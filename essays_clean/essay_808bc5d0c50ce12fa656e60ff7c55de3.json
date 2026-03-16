@@ -1,0 +1,21 @@
+{
+  "id": "a5e1c1a7-d7cd-4704-ae98-b4f36692f500",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the systematic process involved in the production of sugar from sugarcane.\nOverall, the sugar manufacturing process encompasses seven distinct stages, demonstrating a linear progression from cultivation to the final sugar product. The entire process spans a period of 12 to 18 months.\nInitially, sugarcane is cultivated over a duration of 12 to 18 months in designated sugarcane fields. Upon reaching maturity, the harvesting phase commences, where farmers can opt for manual labor or utilize mechanized trucks for the extraction. Subsequently, the harvested cane is subjected to crushing, which effectively extracts the juice. This juice is then purified through a limestone filtration process, ensuring the removal of impurities.\nIn the subsequent phase, the purified juice is evaporated at elevated temperatures, allowing it to transform into a concentrated syrup. The syrup then undergoes centrifugation, a process that separates sugar crystals from the remaining syrup. Finally, the resultant sugar crystals are subjected to drying and cooling, culminating in the production of the final sugar product.",
+  "word_count": 165,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the sugar manufacturing process, covering all key stages and details. It demonstrates a strong understanding of the visual information.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences. The flow of information is smooth and easy to follow.",
+    "lexical": "The report uses a wide range of vocabulary, including specific terms related to the sugar manufacturing process, with accuracy and precision. The language is sophisticated and appropriate for the task.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. Sentences are grammatically correct and varied, showcasing a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "6fe456cd-6366-4c41-8b24-d28cef0d0553",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The given pie charts representing Australian household energy use and greenhouse gas emissions respectively.\nAccording to energy chart, heating has the highest amount with 42% and water heating follows it with 30%. Refrigeration 7%, other appliances 15%, lighting 4%, and cooling 2%.\nIn the greenhouse gas emissions chart show that, despite the heating is the most using energy, greenhouse gas emission is lower with 15%. Only heating has lower greenhouse gas emission. Refrigeration and lighting is same trend in greenhouse gas emission with 14% and 8% respectively. Because first pie chart shows that they are used half the rate of greenhouse they give. Other appliances has similar trend with 28%. Cooling has the lowest rate in the second chart with 3% and water heating has the highest rate with 32%. However, we can say that cooling produces more gas than water heating proportionally.\nOverall it is clear that heating is the most eco-friendly energy use and lighting and refrigeration are the worst energy use for our environment.",
+  "word_count": 167,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the charts and makes relevant comparisons. However, there are some minor lapses in accurately presenting the information from the charts.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some instances of unclear pronoun references and awkward sentence structures that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in subject-verb agreement, verb tense consistency, and word choice. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

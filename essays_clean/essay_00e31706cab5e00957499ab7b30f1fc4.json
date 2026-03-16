@@ -1,0 +1,21 @@
+{
+  "id": "0362ad5f-2b6f-4c41-872f-8cf87fa2efac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11108 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart provides the information about the varitions in the amount of recycling of different materials such as paper and cardboards, glass containers, aluminium cans and plastics over 28 years of the period i.e. from 1982 to 2010.\nOverall, the recycling rate of glass, aluminium and plastics have been increased over the years while the recycling rate of paper and cardboard fluctuated. Additionally, The rate of overall product had drop in 1990.\nTo begin, There was an increase in the paper and cardboard recycling rate from 65% in 1982 then peaked to 80% in 1994. The graph declined after the peak and ended to 70% in 2010.\nHowever, The rate at which the glass was being recycled had a drop in 1990 at 40%. It started at 50% in 1982 and after the drop it remain to rise gradually till 2010 at 60%. Moreover, Aluminium recycling rate had been increased rapidly from 5% in 1982 to 45% in 2010.Lastly, plastics rates have been in slow increase from 3% to 9% from 1990 to 2010.\nIn the nut shell, the overall recycling rate was higher in 2010 compared to 1982. However, their individual trends have been different such as glass and aluminium had a notable change and increment whereas plastics had very slow growth and paper, cardboard had many ups and downs.",
+  "word_count": 222,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but there are some inaccuracies in the data. The report also misses some key details, such as the sharp rise in aluminium recycling in the early 1990s.",
+    "coherence": "The report is generally well-organized, but the flow of ideas is sometimes disrupted by grammatical errors and awkward phrasing. The use of paragraphs is inconsistent.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and coherence of the message. The use of tenses and articles is inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

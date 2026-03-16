@@ -1,0 +1,21 @@
+{
+  "id": "0be60b2f-324d-41c4-96b7-30beec8ef5ec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2597 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart compares the money allocation between the UK and France for 6 items during 2010. The units are measured in pounds sterling.\nFrom an overall perspective, it is clear that spending in both countries was relatively consistent, with the exception of cameras and books, where the UK largely dominated over France.\nTurning to the details, car expenditures were the most highly valued in both countries, with an approximate figure of £400,000 from France and £460,000 from the UK. However, France showed a slight dominance in computers and perfume. Despite allocating £350,000 to computers, the UK fell short of France’s spending, which was just under £390,000. Meanwhile, the UK’s spending on perfume was the lowest, never reaching £150,000.\nAs for the rest, the gap between the two countries in terms of the remaining goods was significant, and to be precise, people residing in the UK spent over £100,000 on books and over £200,000 on cameras.",
+  "word_count": 157,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by mentioning the specific figures for the UK's spending on computers and perfume.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but it could be enhanced by using more specific and precise language.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

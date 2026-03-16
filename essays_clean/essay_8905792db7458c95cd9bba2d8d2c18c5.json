@@ -1,0 +1,21 @@
+{
+  "id": "b52e1d7b-3cce-4b05-941d-a6071628cea6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1859 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of members participating in various activities at a social center in Melbourne, Australia between 2000 and 2020.\nOverall, it is evident that the attendance for Martial Arts and Film clubs remained relatively stable throughout the period. Table Tennis and Musical Performance saw an increase over the years, whereas Amateur Dramatics experienced a decline in popularity.\nInitially, Table Tennis was the most popular activity in 2000 with around 65 participants. It then dropped to 60 by 2010 before returning to 65 in 2020. Similarly, Martial Arts ranked second in 2000 with just over 35 participants, experienced fluctuations, but eventually settled back to the initial level (35), albeit dropping to the third spot behind Table Tennis. In contrast, Table Tennis, initially unpopular with 25 participants in 2000, saw a significant surge with just under 55 participants by 2020.\nAdditionally, two other activities, Musical Performance and Amateur Dramatics, are examined. Musical Performance debuted in 2005 with zero participants and attracted about 15 individuals over the span of 15 years. Meanwhile, there were 25 participants interested in Amateur Dramatics, but this number dwindled to approximately 5 individuals, making it the least popular activity.",
+  "word_count": 195,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data, which could be improved.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fb7a7069-d273-4ef3-a099-6bb3e4898945",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The picture below illustrates the continuos cyclic movement of water in forest and in city centers. This process begins from rain and back to the clouds.\nIn urban areas there is evidence of reduced evaporation and transpiration, while in trees growing areas there is increased water escape and water loss. This is a continuous process and both cases originates from rainfall.\nOn the other hand, in the cities,there’s a lot of soil erosion as compared to forested areas with plenty of trees. Also increased infiltration of water into the soil in well planted areas than in town,\nwhere liquid is not well absorbed by the soil which causes bedding to be poor. At the end runoff is either polluted or not polluted as a result the process continues and it begins a fresh form precipitation to water escape and water is generated depending on the source at the end of it.",
+  "word_count": 151,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a basic summary of the information but lacks detail and misses some key comparisons. It also includes some inaccuracies.",
+    "coherence": "The report is difficult to follow due to grammatical errors and unclear sentence structure. The ideas are not always logically connected.",
+    "lexical": "The report uses a limited range of vocabulary and some words are used inappropriately.",
+    "grammar": "The report contains numerous grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors significantly impact the clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

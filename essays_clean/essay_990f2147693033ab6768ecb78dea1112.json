@@ -1,0 +1,21 @@
+{
+  "id": "f35ce3ea-b303-4859-8b25-6616505b163b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9516 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The maps shows the road access to a hospital in city ‘I’ in 2007 and 2010.\nOverall the maps shows that traffic problem was reduced around the city hospital by improvement in infrastructure.\nIn 2007, the city road from East to West crossed the hospital road and there was a bus stops along the hospital road which was used for transportation. The City Hospital was surrounded by single road. In the south direction, there was same car park for staff as well as for public (above the city road). Bus stops caused traffic jam because they were in the front of main entrance of hospital.\nAfter three years, Development take place in the infrastructure. There was roundabout which was installed in the junction of City road and hospital road also one was build between the ring road and hospital road. Bus Station was build in the direction of west which was connected with both roundabout. Moreover, the Car park for public was build separately from the staff car park. The public car park was too made in the direction of East.",
+  "word_count": 181,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes in road access to the hospital. However, it misses some key details, such as the specific changes to the road layout and the impact of these changes on traffic flow.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the argument.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The vocabulary is not always precise or sophisticated.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The use of tenses and sentence structure is inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

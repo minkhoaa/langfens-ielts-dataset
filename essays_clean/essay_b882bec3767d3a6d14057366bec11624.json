@@ -1,0 +1,21 @@
+{
+  "id": "708ace21-28a1-4580-8ae6-c2a95205a563",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9671 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided data table depicts the information pertaning to the accounted consumers in the underground railway stations in six cities ( London , Paris ,Tokyo , Washigton DC , Kyoto , Loas Angeles ) from 1863 to 2001, the unit of mesurement is was in millions for users.\nFirstly focusing on the the data tabel it can be seen that London was the first city which had underground railway facilitie in 1863,and it had 394 kilometers long railway route.Beside this , in early 1900 paris had accounted 1191 paid users which was significantly higher than london but less then tokyo respectively 775(london ) , 1927(Tokyo).Besides this Tokyo had 155 km route which was smallest as compared to Paris and London.\nFurether more , in 2001 Los Angeles become the last city to introduce underground public transport. along with it had accounted 50 millions users which was slightly higher then Kyoto, However Kyoto had uderground railway system in 1981, and it had negligible railway line which was 11 km only. beside this Washington DC had significantly longer railway track as compared to Kyoto and Los Angeles which was 126 km.\nover all, it can be seen that London become the first city to implement railway system and Los Angeles was the last one , and Tokyo was the dominating country in terms of number of accounted users.However ,Kyoto was the country which had lowest number of passengers",
+  "word_count": 236,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information, but it misses some key comparisons and details. For example, it doesn't mention the relationship between route length and passenger numbers.",
+    "coherence": "The report is difficult to follow due to numerous grammatical errors and unclear sentence structure. The organization could be improved by using more cohesive transitions and clearer paragraphing.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The language is not always precise or sophisticated.",
+    "grammar": "The report contains numerous grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors significantly affect the clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f134c9ac-689c-4338-b681-7359eabc35aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8865 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the consumption of fish, chicken, lamb, and beef in a European country from 1979 to 2004.\nOverall, the consumption of chicken showed a significant increase over the period, while the consumption of beef and lamb demonstrated a noticeable decline. The consumption of fish remained constant throughout the years. In 1979, the consumption of beef per person per week was around 220 grams which fell dramatically to about 100 grams. Like beef, lamb consumption also decreased from about 150 grams per person per week in 1979 to 60 grams in 2004.\nStarting with 53 grams of consumption of fish in the year 1979 it went down to just 47 grams. The consumption of fish was more stable compared to beef and lamb. The consumption of chicken displayed an upward trend, starting with 140 grams per person per week in 1979 soared to 200 grams by the year 2004. People ate around 140 grams of chicken weekly which was three times higher than fish. Chicken consumption was also higher than other products. Unlike chicken, figures for fish fell minimally in the same interval.",
+  "word_count": 185,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, there are some minor inaccuracies in the data, and some details are omitted.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "There are a few minor grammatical errors in the report, but they do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c593a5df-fcd3-48cb-827f-fbab38b07c1c",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that instead of preventing the climate change, we need to find a way to live with it. \nTo what extent do you agree or disagree?",
+  "essay_text": "Climate plays important role in our day to day life.Many believe that instead of  taking precautions against climate change they should find a option to live with it.I completely deny the above statement because climate change causes several natural disasters like global warming and uneven weather.\n\nClimate change is a major issue to cause global warming.Global warming",
+  "word_count": 57,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "* The position is stated (\"I completely deny\"), but there is no development, no examples, and no conclusion. It fails to address the task fully.\n    *",
+    "lexical": "* Basic vocabulary (\"important role\", \"major issue\", \"natural disasters\").\n    *   *Grammar:* Basic errors (\"plays important role\", \"a option\", \"issue to cause\").\n\n4.  **Drafting the Scores (Mental Draft):**\n    *"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay (two sentences in the intro, two in the first body paragraph, cut off).\n    *   **Scoring:** Strict adherence to official criteria (TR, CC, LR, GRA), 0.5 increments, average for overall score.\n    *   **Output Format:** Specific sections required (Intro, Topic, Overall Score, Deta",
+  "_original_topic": "Some people think that instead of preventing the climate change, we need to find a way to live with it. \nTo what extent do you agree or disagree?\n\nClimate plays important role in our day to day life.Many believe that instead of  taking precautions against climate change they should find a option to live with it.I completely deny the above statement because climate change causes several natural disasters like global warming and uneven weather.\n\nClimate change is a major issue to cause global warming.Global warming"
+}

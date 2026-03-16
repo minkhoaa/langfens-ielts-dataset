@@ -1,0 +1,21 @@
+{
+  "id": "fc69a66a-9ab1-4b71-8801-62671c78d803",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4914 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph delineates the influx of tourists visiting a specific Caribbean island over the period from 2010 to 2017.\nThe chart displays three distinct lines representing visitors staying on cruise ships (illustrated by a dotted line), visitors opting to stay on the island (depicted with a dashed line), and the total number of visitors (shown as a solid line). Beginning in 2010 with 1 million visitors opting for cruise ship accommodations, 0.5 million staying on the island, cumulatively totaling 1.5 million tourists, the numbers escalated by 2017 to 2.5 million cruise ship visitors, 1 million island stayers, resulting in a cumulative 3.5 million visitors.\nDuring the period under review, island accommodations initially garnered higher preference compared to cruise ship stays until 2015, after which a significant shift transpired, catapulting cruise ship preferences. Notably, the majority of visitors opted for island stays, hovering around 1.5 million, displaying minimal growth. Conversely, the cruise ship enthusiasts surged to approximately 2 million by the endpoint of the analysis, indicating a substantial rise.\nThe population of cruise ship devotees exhibited a consistent increase from 2010 onwards, albeit experiencing a slight decline in 2011, following which a remarkable upsurge ensued, reaching its zenith. In contrast, in 2010, the minority of tourists, numbering less than half a million, favored cruise ship stays.",
+  "word_count": 217,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features of the graph, highlighting the trends in the number of tourists visiting the Caribbean island between 2010 and 2017. The comparisons made between visitors staying on cruise ships and the island are relevant and well-analyzed. However, there are a few minor inaccuracies in the data presented.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are effectively used to connect ideas and maintain the flow of the report. Overall, the coherence and cohesion are strong, but there are a few instances where sentence structures could be more varied for better fluency.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate word choices throughout. The use of sophisticated language enhances the overall quality of the report. However, there is room for even more varied and nuanced vocabulary to further elevate the lexical resource.",
+    "grammar": "A variety of grammatical structures are effectively employed in the report, showcasing a good command of grammar. The sentences are mostly error-free, contributing to the overall clarity of the report. To enhance grammatical range and accuracy further, consider incorporating more complex sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ab8c5da0-fdb9-49fc-bb6d-1f1164f9b203",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided charts display the percentage of energy used by Australian households and the resulting greenhouse gas emissions.\nOverall, heating accounts for the largest proportion of energy used by Australian households, at 42%, followed by water heating at 30%. Cooling and lighting represent the smallest proportions, at 3% and 8% respectively.\nIn the first chart, water heating consumes twice as much energy as other appliances. Refrigeration and lighting account for 2% and 4% of energy use respectively. However, these appliances have a greater impact on greenhouse gas emissions, with their combined proportion being twice as high in the second chart.\nHeating, which contributes 42% to energy consumption, contributes only 15% to greenhouse gas emissions. In contrast, water heating, while contributing a significant portion of energy usage, only accounts for 2% of emissions. This suggests that heating processes are less efficient in terms of energy utilization, leading to a higher relative contribution to emissions.\nCooling remains the least significant energy consumer in both charts, while heating stands out as the dominant category, with water heating contributing the least to greenhouse gas emissions.",
+  "word_count": 181,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate analysis of the data presented in the charts. All key features are identified and discussed in detail.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly and effortlessly, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The language is natural and appropriate for the academic context.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A wide range of grammatical structures is used correctly and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

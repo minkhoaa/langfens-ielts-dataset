@@ -1,0 +1,21 @@
+{
+  "id": "ce4cf3e6-c723-436e-8e86-faaf5f33d013",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The given line graph illustrates the proportions of total music sales by method across three distinct categories over a seven-year period, commencing in 2011.\nOverall, it is evident that all categories, with the exception of streams, experienced a substantial decline. Notably, the proportion of music sales through streams emerged as the highest by the end of the period.\nAnalyzing the increasing trend, the share of music sales through streams began with a gradual ascent to 20% in 2015. Subsequently, this figure exhibited a notable rise, reaching slightly above 40% by the conclusion of the period.\nConsidering the diminishing percentages, in the initial year, the proportion of music sales from CDs plummeted to 40%, juxtaposed with downloads which surpassed 40% in 2013. The percentage attributed to CDs continued to decline, stabilizing at around 25% in 2018. In contrast, the share of downloads escalated to 43% before witnessing a gradual decline, settling at 30% in the final period",
+  "word_count": 156,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task, providing an overview of the music sales by method over the given period. However, the report could have included a specific mention of the years 2011 to 2018, as stated in the task description.",
+    "coherence": "The message is presented coherently and with good cohesion. The information is well-organized, and the paragraphs are skillfully managed. However, there are minor lapses in coherence and cohesion, as the report could have been more explicit in connecting the trends to the specific years mentioned in the task description.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. There is a good control of lexical features, and the language used is natural and sophisticated. However, there is room for improvement in the precision of vocabulary use and the expression of ideas.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are mostly used correctly and appropriately throughout the report. However, there are a few instances of minor grammatical errors and awkward phrasing that could be improved."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

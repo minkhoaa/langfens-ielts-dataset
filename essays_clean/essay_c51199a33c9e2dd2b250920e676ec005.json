@@ -1,0 +1,21 @@
+{
+  "id": "e9d75c28-631e-4d41-a2ab-3c18dc68a0c8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The two pie charts illustrate the proportion of five types of energy production in France in 1995 and 2005.\nOverall, in both years, the most significant sources of energy were gas and coal, which together accounted for over half the production of energy, while nuclear and other kinds of energy sources generated the least amount of energy in France. In all types of energy production there was only minimal change over the 10 year period.\nEnergy produced by coal comprised of 29.80% in the first year and this showed only a very slight increase of about a mere 1 % to 30.9% in 2005. Likewise, in 1995, gas generated 29.63% which rose marginally to 30.1% 10 years later.\nWith regards to the remaining methods of producing energy, there was an approximate 5% growth in production from both nuclear power and other sources to 10.10% and 9.10% respectively. Petrol, on the other hand, was the only source of energy which decreased in production from 29.27% in 1995 to around a fifth (19.55%) in 2005.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the different kinds of energy production in France in 1995 and 2005. The overview provided is clear and covers the main trends observed in the pie charts. However, there are some minor inaccuracies and omissions in the specific data mentioned.",
+    "coherence": "The report is generally well-organized with clear paragraphing. Ideas are logically presented, and there is a good use of cohesive devices. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the energy production trends. The report demonstrates a good control of lexical resources with some sophisticated word choices.",
+    "grammar": "A variety of sentence structures are used effectively throughout the report. The grammar and punctuation are mostly accurate, contributing to the overall clarity of the response."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

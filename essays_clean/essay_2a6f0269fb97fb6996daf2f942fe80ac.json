@@ -1,0 +1,21 @@
+{
+  "id": "1921e15f-1d60-44f4-b6f3-e2bf2189b6e6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #268 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the proportion of males and females across various age groups engaging in daily physical exercises in Australia in 2010. Overall, females exhibited higher participation rates than males in physical activities. Males aged 15-24 were the most active, while females in the 45-54 and 55-64 age groups showed the highest engagement in exercise.\nAmong males, those aged 15-24 had the highest participation rate at 52.8%, followed by individuals aged 65 or older at 46.7%. The 25-34, 45-54, and 55-64 age groups had relatively similar participation rates at 42.2%, 43.1%, and 45.1%, respectively. However, the 35-44 age group had a lower participation rate of 39.5%.\nIn contrast, females displayed a higher overall participation rate. The 45-54 age group led with 53.3%, closely followed by the 55-64 age group at 53%. The 25-34 and 35-44 age groups also showed significant participation levels, recording rates of 48.9% and 52.5%, respectively. The youngest and oldest female age groups had relatively lower participation rates, both around 47%.",
+  "word_count": 165,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the bar chart, highlighting the participation rates of Australian men and women in different age groups engaging in regular physical activity in 2010. However, there are some discrepancies in the specific percentages mentioned, and the focus on the highest participation rates for each gender in different age groups could be more aligned with the data provided.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs discussing male and female participation rates in different age groups, and a conclusion summarizing the findings. The use of transition words could be improved to enhance the overall coherence and cohesion of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary related to physical activity and age groups. However, there is room for improvement in using more precise and varied vocabulary to describe the data accurately. Additionally, some inaccuracies in reporting the specific percentages affect the lexical resource score.",
+    "grammar": "The report showcases a variety of sentence structures and demonstrates a good command of grammar. However, there are instances of inaccuracies in subject-verb agreement and verb tense consistency that slightly impact the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

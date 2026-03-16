@@ -1,0 +1,21 @@
+{
+  "id": "40b6cb58-a450-4378-8448-416a7f93c893",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8796 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts compare projected global production by sector in the world in terms of six important categories in the years of 2040 and 2060.\nOverall, it is clear that the production in just two categories such as energy and agriculture will be decreased slightly while the production in four categories namely services, manufacturing, info-com tech and materials will be increased by sector in the world between 2040 and 2060.\nThe greatest proportion of production will rise in services with 40 and 41 percentages, while the figure for materials sector will increase only with 3 and 4 percentages in 2040 and 2060 respectively. Moreover, in the sectors of manufacturing and energy there will be growth from 31% and 15% in 2040 to 33% and 16% in 2060.\nIn contrast, the indicators for the sector of energy will slightly decline by 2 % from 7% to 5% in a year 2060. It will be decreased the proportion of production in the agricultural sector by 3%. So, the percentage will be 1% in this field.",
+  "word_count": 174,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task adequately, but there are some minor inaccuracies and omissions. For example, the report states that the production in the Info-Com Tech sector will increase, but the chart shows a decrease from 3% to 1%. Additionally, the report does not mention the exact percentages for the Agriculture sector.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some minor issues with cohesion. For example, the transition between the second and third paragraphs is not very smooth, and some sentences are a bit hard to understand due to grammatical errors.",
+    "lexical": "The report uses a range of vocabulary, but there are some limitations. Some words and phrases are repeated, and there is a lack of precise vocabulary in some places. For example, 'will be decreased slightly' could be replaced with 'will experience a slight decline'.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some grammatical errors throughout the report. For example, 'the production in just two categories such as energy and agriculture will be decreased slightly' should be 'the production in the two categories of energy and agriculture will decrease slightly'."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

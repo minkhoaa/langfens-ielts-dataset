@@ -1,0 +1,16 @@
+{
+  "id": "1bdb91bf-bb73-4d51-b052-d3c666be07bd",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The bar chart shows the percentage of elderly citizens in three countries in 1980, 2000 and 20230.",
+  "essay_text": "The chart illustrates the percentage of elderly people residing in Canada, Germany, and the UK across 1980 and 2000 with the projections for 2030.\nOverall, out of the three countries, Germany has been keeping the record of having the highest aging population, while Canada catches up with the UK and will likely surpass them in the future.\nIn 1980, it was witnessed that Germany had the highest number of 15% elderly population, 5% higher than Canada, and slightly higher than the UK. In 2000, there was an escalation in the number of senior citizens in all three countries, up to 20% in Germany, whereas Canada and the UK had the same figure of 15%.\nBy 2030, it is predicted that Germany will have an increased number of elderly people at a constant rate of 25%, while Canada will have the percentage of 22% and overtake the UK, whose number is anticipated to be slightly under 20%.",
+  "word_count": 156,
+  "band_overall": 5.5,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.5,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

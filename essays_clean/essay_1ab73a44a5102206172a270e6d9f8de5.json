@@ -1,0 +1,21 @@
+{
+  "id": "af93bf2d-ced1-421a-96d0-e0046046f1cb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6701 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates a country’s government spending on health, education and roads and railroads as a portion of its GDP from 2000 until now and provides projections for 2025. It is clear that by 2025, the scale of healthcare expenditure in proportion to the GDP will have grown, while the figures for education and road infrastructure will have shrunk. Additionally, healthcare spending is predicted to be the most significant item.\nIn 2000, education spending started as the highest, with 5%, whereas the data of health and transport infrastructure were both around 4.3%. The figure for education then rose to a high of 7.0% in 2010, after which it declined to 6% in 2015. Health outlay, meanwhile, grew steadily in scale to approximately 6% in 2015, catching up to that of education. Roads and railroads expenditure first dipped to an all-time low of 3.5% in 2005 before reaching its peak in 2015, with nearly 5%.\nAfter 2015, all figures witnessed consistent trajectories. While health spending continued to rise, overtaking that of education in the process, both the figures for education and road infrastructure fell. It is projected that healthcare expenditure will have been slightly over 7% of this country’s GDP, becoming the largest figure by 2025. Outlays on education, along with on roads and railways, meanwhile, are expected to drop to 4.2% and 3.9%, respectively.",
+  "word_count": 225,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the data presented in the graph, including trends and projections. However, there are some inaccuracies in the specific data points mentioned, such as the percentages of spending in certain years.",
+    "coherence": "The report is generally well-organized and coherent, with a clear progression of ideas. However, there are some instances where the flow could be improved for better cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of terms related to government spending and economic indicators. Some phrases could be more precise and sophisticated.",
+    "grammar": "There is a wide range of grammatical structures used appropriately throughout the report. Some minor errors in sentence structure and word choice are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

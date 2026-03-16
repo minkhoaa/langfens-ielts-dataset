@@ -1,0 +1,21 @@
+{
+  "id": "7bce1ca6-19af-4d29-8026-e810d9e2a79e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #26 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph represents the percentages of australian export with four countries. The graph provides information about the percentage of australian exports to 4 four countries from 1990 to 2012. Overall , the percentage of australian exports to china increased remarkably. however, japan and usa experienced a great down fall. At the start of the period, japan had the highest percentage of australian exports (around 25%).\nBut it started to decline rapdily and fluctuated between 1995 to 2005 and by 2012, the the percentage of the australian eports went down to around 20 percent. The US , just like Japan experienced a downward trend. Its percentage had a sharp rise in 2000 but started to decline after 2000 and had a slight increase after a decade. Of all the 4 countries, india had the the least percentage of australian exports at the start of the period. It experienced a gradual increase from 1990 to 1995. It experienced a steady rise soon after, it experienced a pull back.\nSimilarly , china did not have more australian exports at the start . It experienced a gradual increase from 1990 to 2000. From 2000 it experienced a surge and by 2012 its australian export percentage went from around 3% to 30%",
+  "word_count": 208,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the line graph, mentioning the trends for each country over the period. However, there are some inaccuracies and omissions in the description of the data, such as incorrect percentages and inconsistent trends mentioned.",
+    "coherence": "The report has some coherence and cohesion issues. The overall structure is clear with an introduction, body paragraphs for each country, and a conclusion. However, there are repetitive phrases and some awkward sentence constructions that affect the flow of the report.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and repetitions. Some technical terms related to exports and trends are missing, and there are instances of wordiness that could be improved.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including subject-verb agreement issues, tense inconsistencies, and punctuation errors that impact the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

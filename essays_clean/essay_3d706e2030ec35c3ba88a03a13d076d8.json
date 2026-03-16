@@ -1,0 +1,21 @@
+{
+  "id": "2f6aa725-e9f2-4a7a-a7c9-c7d51ce32022",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of electricity generation using geothermal energy in the geothermal power plant.\nAt the first stage of electricity generation, cold water is pumped down into the injection well, the depth of the well is 4.5km. Next, the cold water enters to the geothermal area consisted with hot rocks in order to heat the cold water into hot water. The hot water is then pumped up from the production well which is wider than the injection well and is the same length as it into the condenser.\nWhen hot water is pumped up into the condenser, it will be condensed in order to convert it into steam and then the steam is sent to the turbine. The turbine can be powered by the steam to make it spin to trigger the generator. Finally, the generator is powered by the turbine and generate amounts of electricity.\nWe can see that it will need 6 steps to transform cold water into electric power and the generator is powered by water indirectly.",
+  "word_count": 172,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the process of electricity generation using geothermal energy. However, there are some inaccuracies and omissions in the report, such as not mentioning the condenser pumping the water back down to complete the cycle and not making relevant comparisons as instructed by the task.",
+    "coherence": "The report is generally coherent and cohesive, but there are some issues with paragraphing and some lapses in coherence and cohesion due to the lack of clear progression of ideas and some repetition.",
+    "lexical": "There is a range of vocabulary used, but it lacks precision and accuracy in some instances. The report would benefit from more varied and sophisticated vocabulary related to the process of geothermal energy generation.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are noticeable grammatical errors and inaccuracies throughout the report, particularly in the use of verb tenses and prepositions."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

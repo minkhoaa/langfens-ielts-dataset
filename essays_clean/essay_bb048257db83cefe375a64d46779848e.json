@@ -1,0 +1,21 @@
+{
+  "id": "a479adfd-cd4b-4863-8334-baf64a8a7866",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1114 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph gives information about how the indicators of people who used TV and radio in UK, from october to december in 1992.\nOverall, the rate of watching TV was much higher than that of listening to the radio. Both indicators increased at the beginning of the period but then there were a moderate decrease both of them at the end of the period.\nAs can be seen from the graph, the radio hearing rate reached about 25 percent at 9a.m. But next there was a slow decline until 6 midnight. The pesentage of those who used television experienced a drop, till they were 15 percent.At 1p.m the number of viewers reached aproximately 15 percent and at that time it was the same of radio listeners.Television viewers increased enermously and peaked at about 50 percent by 9p.m. By contrast it reduced steeply to 2 percent between 10.00 and 2.00 midnight. It should also be mentioned the number of viewers became the same as indicator of radio listeners from 2.00 to 4.00 midnight.",
+  "word_count": 173,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main trends in TV and radio audiences throughout the day in 1992. However, there are some inaccuracies and omissions in the report, such as not mentioning the specific months (October to December) and inaccuracies in the percentages mentioned. More specific details and comparisons could have been included.",
+    "coherence": "The report is somewhat coherent and cohesive, with an attempt at organizing information into paragraphs. However, there are some issues with clarity and logical progression. Some sentences are unclear or awkwardly phrased, affecting the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to data description could have been used. Additionally, there are some grammatical errors that impact the lexical resource score.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are several grammatical errors throughout the report. Issues with verb tense consistency, subject-verb agreement, and sentence structure affect the overall grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

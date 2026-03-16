@@ -1,0 +1,21 @@
+{
+  "id": "4df7d6d0-83cd-430c-8150-2ce2842da0c6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #336 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the amount of tourist that visited three different areas in a European country from 1987 to 2007.\nOverall, all these areas witnessed an increase in the number of visitors during this 20 years; for the coast and the lakes it was higher compared to the mountains where tourism slightly increased.\nThe coast obseverd a little decline in visitors between 1987 and 1992, with a decrease from 40 thousands to just over 30 thousands, even though, after 1992, there was a dramatically increase reaching the peak with more than 70 thousands of tourists in 2007. The strongest increase occured in the number of people that visited lakes, in fact it steadly rose, from 1987 to 2002, reaching the maximum point at just over 70 thousands. Then it decreased up to 50 thousands in 2007. The mountains saw a constant increase in the number of visitors during all the period, starting from 10 thousands in 1987 to just above 30 thousands in 2007.",
+  "word_count": 165,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by summarizing the main features and making relevant comparisons. However, there are some inaccuracies in the data, such as the description of a decline in visitors to the coast between 1987 and 1992, which is not supported by the given data.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and the use of cohesive devices to link ideas. However, there are some instances of repetition and wordiness that could be improved for better cohesion.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, there are some awkward expressions and grammatical errors that affect the overall lexical resource.",
+    "grammar": "There is evidence of a range of grammatical structures, but the report also contains several grammatical errors, especially in the use of verb tenses and sentence structures. Punctuation is generally accurate, but there are some errors in comma usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

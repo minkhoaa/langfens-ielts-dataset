@@ -1,0 +1,21 @@
+{
+  "id": "dd5f20ca-bb3d-4b89-b1f4-f98a3237f5a9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11651 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the Australian exports to four countries: Japan, US, China, and India, over a period of 32 years from 1990 to 2012. Overall, it seems that Japan was the highest figure among the others at the beginning. After couples of years, China took the peak being the highest.\nTo begin with, Japan’s trend was at approximately 27 percent in 1990, and had a steady decline approaching 17 percent in 2012. Afterwards, US’s figure was just above 11 percent then had a slight decrease reaching around 7 percent in 1995, followed by a minor increase to be at about 12 percent, then had a gradual dip approaching 6 percent in 2012.\nIn 1990, China’s and India’s rate were around 2 percent and 3 percent, respectively. Afterwards, China’s trend experienced a slow increase reaching 5 percent in 2000, followed by a sharp jump approaching 27 percent in 2012. In contrast, India’s figure remained the same until 2000, then slightly rose reaching 5 percent in 2012.",
+  "word_count": 166,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends, but it misses some key details and comparisons. For example, it doesn't mention the peak of China's exports in 2012, or the fact that India's exports remained relatively stable throughout the period.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not quite accurate or precise.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

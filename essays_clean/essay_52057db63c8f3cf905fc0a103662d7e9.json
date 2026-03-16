@@ -1,0 +1,21 @@
+{
+  "id": "75bef188-4839-40e8-8673-e1fe627242d8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #18 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the proportion of Australian international trade with different countries over a 12-year period from 1990 to 2012.\nIt can be clearly observed that the figures for both Japan and the US experienced a rapid rise at the end of the period, whereas the figures for China and India were reversed. They followed a fairly similar pattern, with both nations experiencing dramatic changes, especially in China.\nAccording to the graph, Japan had the highest export percentage, starting at approximately 27% in 1990. It then dropped significantly to 20% in 1995 and remained between 19% and 17% at the end of the period. Moreover, the US noticeably fell from 12% in 1990 to 9% in 1995, with fluctuations between 1995 and 2005. The line intersected with India, reaching approximately 6% between 2005 and 2011.\nIn addition, China’s figure rose sharply from 2% in 1990 and intersected with both the US and Japan, reaching approximately 9% and 18% by the end of the period, peaking at 30% in 2012. Nevertheless, India experienced a moderate increase from 2% in 1990 to approximately 7% in 2011, then slightly dropping to 6% at the end of the period.",
+  "word_count": 196,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a comparison of the Australian export percentages to different countries over a 12-year period, which is not entirely accurate as the data spans from 1990 to 2012, a 22-year period. The trends for each country are not consistently described, and some inaccuracies are present.",
+    "coherence": "The report lacks overall coherence as the trends for each country are not consistently presented. The information is not well-organized, and there are some abrupt shifts between countries. Paragraphing is attempted but could be improved for clearer structure.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices to better describe the trends shown in the graph.",
+    "grammar": "While a variety of sentence structures are attempted, there are grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence construction is needed for clearer communication."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

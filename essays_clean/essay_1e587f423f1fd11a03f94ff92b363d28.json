@@ -1,0 +1,21 @@
+{
+  "id": "eb05e840-0008-4930-af22-d2d2ea24d9d3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #929 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the level of production of the three kinds of fuel in the UK from 1981 to 2000.\nOverall, in the 1981 Petroleum had the highest fuel production in the UK, and the Natural gas had the lowest production. There was an increase in the levels of the Petroleum and Natural gas production. However there was a decrease in the level of the Coal production.\nThe start in 1981 there was a significant rise in the Petroleum production until 140 units and then it stayed flat until 1987. Between 1988 and 1990 there was a decrease in the amount of Petrol from 140 to 100 million tonnes, but then it rose to a peak at 1999.\nThe most production from Coal is only 80 units and stayed flat until 1983, and then there was a significant fall to under 40 units. There was a significant rise to 60 units, but then there was a slight fall again until the end of 2000.",
+  "word_count": 165,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the production levels of the three types of fuel in the UK between 1981 and 2000. However, there are some inaccuracies and omissions in the report, such as not mentioning the peak production levels of petroleum, coal, and natural gas, and not adequately comparing the trends over the years.",
+    "coherence": "The report is somewhat coherent and cohesive, with some attempt at organizing information into paragraphs. However, there are issues with clarity and logical progression of ideas. The report would benefit from better paragraph structuring and smoother transitions between sentences.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are present. The report lacks precision in describing the data, and there is room for improvement in the choice of words and expressions.",
+    "grammar": "While a mix of simple and complex structures is attempted, there are noticeable grammatical errors throughout the report. Issues with verb tenses, subject-verb agreement, and sentence structure affect the overall clarity and accuracy of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

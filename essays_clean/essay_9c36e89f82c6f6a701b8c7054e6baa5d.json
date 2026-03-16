@@ -1,0 +1,21 @@
+{
+  "id": "932510bc-1126-4d26-a987-352f02c5e4d5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10731 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the increase and decrease in birth and death rates in New Zealand from 1901 to 2021, along with the projection of the next 80 years.\nOverall, New Zealand witnessed a significant increase in birth rates while death rates increased steadily, birth rates were significantly higher than death rates all the while. However, Death rates are projected to surpass birth rates.\nInitially, in 1901 New Zealand witnessed around 20000 newborns. This figure doubled in 1941, by 1961 birth rates peaked at approximately 65000. After that birth rates increased and decreased up to 2001. in 2021, birth rate was above 50000.\nOn the other hand, death rate was half of birth rate in 1901 with approximately 10000 death per year. However, death rate increased steadily over the next century reaching at under 30000 in 2001. by 2021, death rate was above around 32000.\nThe death rate is projected to rise dramatically. By 2041, the death rate will outrace the birth rate and it will continue to grow rapidly. Nevertheless, The birth rate will decline over the next eight decades reaching approximately 42000 by 2101.",
+  "word_count": 186,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. However, there are some inaccuracies in the data interpretation, particularly regarding the peak birth rate and the projected birth rate in 2101.",
+    "coherence": "The report is generally well-organized, but the flow of information could be improved. Some sentences are grammatically incorrect, which affects the overall coherence and cohesion.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

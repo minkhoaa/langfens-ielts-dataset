@@ -1,0 +1,21 @@
+{
+  "id": "3f82d315-f788-4deb-b36a-aefa90173e2c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1888 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar graph presents data from a survey conducted on the coffee and tea consumption patterns of residents in five major Australian cities.\nOverall, the graph indicates varying preferences among the cities for purchasing or consuming fresh coffee, instant coffee, and visiting cafes for coffee or tea.\nThe data highlights that a considerable number of residents in Melbourne, Hobart, and Sydney preferred visiting cafes for coffee or tea, with percentages of 55%, 50%, and 60% respectively. In comparison, Brisbane and Adelaide had lower proportions, where approximately 38-40% of individuals chose cafes for their beverage consumption.\nFurthermore, the statistics reveal that Hobart residents showed a higher tendency towards buying instant coffee compared to Brisbane and Adelaide, with figures of around 40% versus 38-42%. Conversely, purchasing fresh coffee was more prevalent in Sydney and Melbourne, with rates of 65% and 55% respectively, while Brisbane and Adelaide had lower percentages of about 50% and 45% correspondingly.",
+  "word_count": 154,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by summarizing the key points from the bar graph. Some minor inaccuracies in the data were noted, such as the percentages for Brisbane and Adelaide. However, the overall trends and comparisons are well-analyzed.",
+    "coherence": "The report is well-structured with clear paragraphs discussing different aspects of the data. Cohesive devices are used effectively to link ideas and create a smooth flow of information. Some improvements could be made in transitioning between comparisons of different cities.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data and make comparisons between the cities. The report demonstrates a good command of lexical resources, although some more sophisticated vocabulary could enhance the analysis further.",
+    "grammar": "A variety of grammatical structures are used correctly throughout the report. The sentences are mostly error-free, showcasing a strong command of grammar and punctuation. Some minor improvements could be made to enhance complexity and variety in sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

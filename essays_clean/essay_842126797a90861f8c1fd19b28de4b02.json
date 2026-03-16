@@ -1,0 +1,21 @@
+{
+  "id": "d75745ff-7a2b-4dea-8608-0335ff76a8af",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9449 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates cinema viewing figures for films across four different genres (Action, Romance, Comedy, and Horror) in four countries (India, Ireland, New Zealand, and Japan), along with the total figures for each genre.\nIndia leads in total cinema viewing figures with 24.5 million, driven largely by action films (8 million) followed closely by romance (7.5 million). Ireland follows closely with a total of 23.3 million views, with action films being the most popular genre. New Zealand stands at 20.3 million views, where action films also dominate. Japan has the lowest total viewing figures at 17.8 million, with action films leading here as well.\nOverall, action films appear to be the most popular genre in all four countries, followed by romance and comedy. Horror films have the lowest viewing figures across the board. India has the highest total viewing figures among the four countries, indicating a strong cinema culture. Ireland and New Zealand have similar total viewing figures, while Japan has the lowest overall figures.",
+  "word_count": 165,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the table, making relevant comparisons between countries and genres. However, it could be improved by providing more detailed comparisons and highlighting more specific trends.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between sentences and paragraphs. However, some sentences could be more cohesive, and the use of linking words could be more varied.",
+    "lexical": "The report uses a good range of vocabulary, including some precise and nuanced words (e.g., 'dominate', 'culture'). However, there is some repetition of words and phrases, and more complex vocabulary could be used to enhance the report.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors. However, there is some repetition of sentence structures, and more complex grammatical structures could be used to enhance the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

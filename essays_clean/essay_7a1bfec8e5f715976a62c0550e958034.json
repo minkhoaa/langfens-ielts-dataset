@@ -1,0 +1,21 @@
+{
+  "id": "f4680067-a95f-4852-b546-87a7f8c52082",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #420 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the varying production frequencies of fuel in the United Kingdom from 1981 to 2000.\nOverall, there were three types of changes in all the categories included, with fluctuations in petroleum, an increase in gas, and an unstable downward trend in coal. It is evident that both petroleum and gas had higher figures in the final year compared to the initial year, with petroleum consistently having the highest energy units over time.\nInitially, coal production from 1981 to 1986 experienced a significant decrease after a stable increase in the first few years, almost halving from the starting number of 80 units. In contrast, petroleum saw a dramatic increase in the same period, rising from around 85 to 140.\nOn the other hand, gas production appeared relatively stable and unchanged, but in 1991, natural gas units surpassed coal and experienced a steep increase over the following 9 years to reach approximately 100 units. Additionally, petroleum showed fluctuating patterns from 1991 to 2000, remaining the highest produced fuel throughout the entire period.",
+  "word_count": 173,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main trends in fuel production in the UK between 1981 and 2000, mentioning the fluctuations in petroleum, the increase in gas, and the decline in coal. However, there are some inaccuracies and omissions in the specific data mentioned.",
+    "coherence": "The report is generally well-organized with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect information. Some minor lapses in coherence and cohesion are present.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in fuel production. However, there is room for improvement in terms of more precise and varied vocabulary choices.",
+    "grammar": "A variety of sentence structures are used throughout the report, showcasing a good level of grammatical range. Some minor errors in grammar and punctuation are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

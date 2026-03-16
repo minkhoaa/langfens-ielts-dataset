@@ -1,0 +1,21 @@
+{
+  "id": "2e403a39-933d-46b0-b737-7590cabed084",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The illustrations provide information about a developed landfill for household pollutants.\nOverall, the design includes three particular stages which are construction, use and closure. This process starts from an original dumpsite and finishes with the gradual reduction of wastes.\nIn the first step, an artificial storage is prepared underground which is right on a layer of natural rock. After that, a thick coverage of clay is put in the bottom of the hole, being the foundation for a drainage system. This system contains a filter tank with some drainage pipes, with the pipes leading to the outside of the man-made hole. In addition, the whole construction is covered by a synthetic substance.\nMoving to the usage stage, when the residential waste is discarded into the disposal area, the fermentation process soon begins with the leakage of waste liquid, which therefore will be stored in the drainage tank. After undergoing layers of clay and natural rocks under, this mixture is considerably filtered and infiltrates into the soil. In the final step, with the gradual reduction of the pollutant in the hole, a substantial layer of clay is filled on the top of the tank, preventing gases from being emitted into the atmosphere. This gas follows the pipes, escaping to the soil outside.",
+  "word_count": 211,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the landfill design. However, it misses some details, such as the purpose of the synthetic substance and the specific type of gas released.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows logically.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

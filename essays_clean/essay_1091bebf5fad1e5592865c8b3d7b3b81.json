@@ -1,0 +1,16 @@
+{
+  "id": "a985357b-5f9b-46b8-8a48-ea2e82313880",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1201 from karanzrk/ielts",
+  "essay_text": "The table illustrates information about the underground railway system in six significant cities around the world such as (London, Paris, Tokyo, Washington DC, Kyoto, and Los Angeles). The length of the route was calculated in kilometers, whereas the number of passengers was given per year in million.\nOverall, as shown in the table London is having the oldest railway system which was opened in 1863, and the longest route 394 km, compared to other cities London is having almost twice the length of the route. However, Tokyo was having the highest number of passengers which is 1927 million.\nOn the other hand, the most recent railway system opening was in 2001 in Los Angeles, where the number of passengers recorded a lower value at 50 million. In addition, the least value recorded for passengers per year was in Kyoto at 45 million.\nBoth Los angles and Kyoto are having the shortest route length which is 28 km and 11 km. But as for Paris, the route length is 199 km coming in the second longest route among the given cities.",
+  "word_count": 180,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

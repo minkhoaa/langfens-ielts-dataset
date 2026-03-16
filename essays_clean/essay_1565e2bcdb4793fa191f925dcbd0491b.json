@@ -1,0 +1,21 @@
+{
+  "id": "d2db5c4d-b5b0-440e-85a1-906689be0811",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates the process of collecting and treating rainwater for potable use in an Australian town.\nThe system comprises five distinct stages, commencing with rainwater collection and culminating in the delivery of treated drinking water, while excess water is appropriately drained.\nInitially, rainwater is captured from rooftops and paved surfaces through a series of pipe systems, directing the water into a cylindrical filter. This filtration mechanism is crucial for removing debris and impurities prior to further processing. Following filtration, the collected rainwater is channeled via pipelines into a rectangular storage reservoir, where it is temporarily held in anticipation of treatment.\nSubsequent to the storage phase, the water is transported to a square-shaped treatment facility. At this juncture, chemical agents are introduced to disinfect and enhance the quality of the water, rendering it safe for human consumption. Ultimately, the treated water is conveyed through pipelines to household faucets, facilitating accessible drinking water for the town’s residents, while any surplus water is expelled through a dedicated drain outlet.",
+  "word_count": 167,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All elements of the diagram are accurately described in a logical order.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and smooth.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The lexical choices enhance the clarity and precision of the description.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

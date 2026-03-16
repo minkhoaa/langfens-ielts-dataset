@@ -1,0 +1,21 @@
+{
+  "id": "789d2222-5b77-4ede-93b3-b9e81356234f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11623 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts delineate the distribution of water usage across six areas of the world.\nOverall, a noticeable disparity in water utilization for agriculture, industrial, and domestic purposes is evident, with agriculture dominating consumption in most regions.\nIn terms of agriculture use, Africa, Central Asia, and Southeast Asia exhibit the largest percentages, with Central Asia taking the lead (88%), followed closely by Africa at 84%, and Southeast Asia at 81%. Conversely, North America prioritizes industrial use significantly, with 48%, while only 39% is used for agriculture purposes. Europe reflects a balanced approach with 53% devoted to industrial use, which is the highest across the regions, and a notable 32% allocated to agriculture use.\nWhen evaluating domestic water consumption, all six regions report relatively low proportions, with Central Asia and Southeast Asia at 7%, Africa at 9%, and South Africa account for the largest percentage than the others (about 19%). Additionally, Europe displays the lowest agriculture usage at 71%, yet maintains a distinct industrial usage proportion at 53%. In this respect, North America also follows a similar trend, dedicating 48% of its water to industrial use while maintaining an adequate agriculture need. The contrast between regions illustrates varying priorities dictated by geographical and developmental factors.",
+  "word_count": 204,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report successfully addresses the task by summarizing the main features and making relevant comparisons. Minor inaccuracies in data reporting do not detract significantly from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. Cohesion is effectively managed.",
+    "lexical": "A wide range of vocabulary is used, although some instances could be more precise or sophisticated. The language is generally accurate and appropriate.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, minor errors are present. Improved accuracy would enhance the overall grammatical score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

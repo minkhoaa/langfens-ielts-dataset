@@ -1,0 +1,21 @@
+{
+  "id": "e70069ea-068b-4bb8-863f-17d0011a22fc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The given diagram is a pictorial representation of processes used in the manufacturing of breaks for construction industry.\nOverall, it can be observed that seven steps involve in the manufacturing process starting from digging of clay to delivery.\nThe initial step is the digging of clay using a digger, then the clay is placed in a roller with the metal grids and this step is followed by the mixing of clay with sand and water. After the mixing process, the brick is moulded in two different ways, either with help of wire cutter or with the help of moulds.\nFurthermore, the bricks are dried in the oven for a couple of days. After the drying step, the bricks are passed through two kilns. The first kiln has a temperature of 200 degree Celsius to 980 degree Celsius, while the second one has a temperature of 870 degree Celsius to 1300 degree Celsius. Then the bricks are allowed to cool in a cooling chamber for two to three days. After the cooling procedure, bricks are packed and delivered to the construction sites.",
+  "word_count": 181,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, with a clear overview of the manufacturing process. Minor inaccuracies in terminology ('breaks' instead of 'bricks') and some missing details (e.g., specific durations) slightly impact the score.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor lapses in cohesion and coherence are present, such as the inconsistent use of 'brick' terminology.",
+    "lexical": "There is a good range of vocabulary used accurately throughout the report. Some minor inaccuracies and repetitions are present, but overall, the vocabulary is precise and appropriate for the task.",
+    "grammar": "A wide range of grammatical structures is used with good control. The report demonstrates a strong command of grammar and punctuation, with only a few minor errors present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

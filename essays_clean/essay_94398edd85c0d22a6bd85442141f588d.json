@@ -1,0 +1,16 @@
+{
+  "id": "a84dc2cd-06c8-4b66-90f6-487fdef3ed92",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below shows the percentage of part-time workers in each country of the United Kingdom in 1980 and 2010. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar chart compares the percentage of the workforce employed part-time in the four constituent countries of the United Kingdom—England, Northern Ireland, Scotland, and Wales—across two specific years, 1980 and 2010.\n\nOverall, the proportion of part-time workers increased in England, Scotland, and Wales over the thirty-year period. Wales consistently had the highest percentage of part-time employees in both years. In contrast, Northern Ireland was the only country to experience a decrease in part-time employment.\n\nIn 1980, Wales had the largest share of part-time workers at approximately 33%. This figure rose slightly to roughly 35% by 2010, maintaining its position as the country with the highest rate. England followed a similar upward trend, starting at exactly 25% in 1980 and growing to just over 30% in 2010.\n\nScotland experienced the most significant relative growth during this period. While it had the lowest percentage of part-time workers in 1980 at roughly 11%, this figure nearly doubled to just under 20% by 2010. Conversely, Northern Ireland bucked the trend; starting with around 15% in 1980, it saw a slight decline to approximately 13% in 2010, ending the period with the lowest percentage among the four nations.",
+  "word_count": 193,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": null,
+  "level": "C1",
+  "quality_tier": "scored"
+}

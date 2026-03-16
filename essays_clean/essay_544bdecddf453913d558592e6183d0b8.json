@@ -1,0 +1,21 @@
+{
+  "id": "30c313fb-8c26-416f-9f5b-502719487a13",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The table and charts below give information on the police budget for 2017 and 2018 in one area of Britain. The table shows where the money came from and the cgarts show how it was distributed.",
+  "essay_text": "The presented table details the funding sources for the police force in a specific British region, while the accompanying pie charts visually depict the distribution of this budget for the years 2017 and 2018.\nBroadly speaking, there is a noticeable upward trend in funding from all sources, notably with a substantial surge in contributions from local taxes. Regarding expenses, salaries remained the primary focus of the budget, although there was a distinct rise in funding for technology. In particular, there were no alterations in the budget allocations for buildings and transport.\nSpecifically, the government’s contribution was £175.5 million in 2017 and slightly increased to £177.8 million in 2018. In contrast, local taxes experienced a significant boost from £91.2 million to £102.3 million. Funding from other sources, including grants, saw a modest uptick from £38 million to £38.5 million. Consequently, the overall budget showed an increase of £13.9 million, reaching a total of £318.6 million in 2018.\nIn terms of budget distribution, salaries comprised 75% of the total budget in 2017, but this proportion decreased to 69% in 2018. In contrast, funding designated for technology nearly doubled, rising from 8% to 14%. Expenditure for buildings and transport remained steady at 17% in both years.",
+  "word_count": 203,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the table and charts. Minor inaccuracies are present, such as stating 'there was a distinct rise in funding for technology' when it remained the same, but these do not significantly impact the overall response.",
+    "coherence": "The report is well-structured with clear paragraphs discussing funding sources and budget allocations for both years. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made in transitioning between paragraphs for even smoother coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a precise choice of words. Some sophisticated vocabulary is employed, enhancing the overall quality of the writing. Minor errors in word choice and repetition are present but do not detract from the overall lexical resource.",
+    "grammar": "A wide range of grammatical structures is used accurately, contributing to the overall clarity of the report. The sentences are well-constructed with minor errors that do not impede understanding. Punctuation is appropriately used, although some areas could benefit from more varied punctuation for enhanced readability."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

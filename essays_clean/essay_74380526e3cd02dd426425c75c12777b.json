@@ -1,0 +1,21 @@
+{
+  "id": "d31e05da-b883-4052-b213-bafe9be3cdff",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The first plot illustrates the link between the number of crimes in the UK and the age of the perpetrators. While the second shows the distribution of these crimes for the last year into different categories.\nOverall, the line graph indicates that a relationship exists between age and crime, and that adolescents and young adults are more likely to commit crimes than elderly people and children. While the pie chart shows that almost half of the crimes taking place in the UK are considered violent crimes, and that the other half mostly consists of drug and property crimes.\nAccording to the graph, it is very unlikely for a child to commit a felony before reaching the age of 12. After that, the number of crimes explodes to reach a maximum of around 800’000 committed by people aged 20 to 23. Before plummeting down to close to 200’000 before people celebrate their 30th birthday.\nProperty crime, drug crime, and public order crime represent, 23%, 22%, and 9%, respectively. Thus, violent crimes represent by far the biggest category.",
+  "word_count": 176,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of both the line graph and pie chart are appropriately summarized, and relevant comparisons are made. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized and connected. However, there are some issues with paragraphing and a few instances where the flow could be improved.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a relatively sophisticated control of lexical features. However, there are some inaccuracies and repetitions that slightly affect the overall lexical resource.",
+    "grammar": "A wide range of grammatical structures is used, and there is evidence of control throughout. However, there are some errors in punctuation and sentence structure that impact the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

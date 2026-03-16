@@ -1,0 +1,21 @@
+{
+  "id": "c8b153ec-40c7-4177-8014-9b1b89fce531",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The illustration gives information about the water circulation in nature.\nOverall, there are three main stages of the water process. Beginning with the water evaporation and condesation, the formed of a cloud as result of previous action, and ending with the act of water in surface before it goes back to ocean.\nAt first stage of the cycle, the water from the sea is taken roughly 80% of total water vapour in air. The water is condense, as a result from sun’s heat before it is formed to become cloud. Following this, the water is go down either to become snow or rainfall water, a half of the water is went to the lake, this action called precipitation.\nAt the following stages, the ground is absorbed the water from trees and flows down to be groundwater. This step called impervious layer. By this stage, the groundwater experienced salt water intrusion before it ended up to the sea. Finally, this cycle starts over again.",
+  "word_count": 163,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by providing an overview of the water cycle and describing the different stages. However, there are some inaccuracies and omissions in the report, such as missing details about surface runoff, lakes, and the role of mountains in the cycle.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with the organization of ideas and the flow of information. The report lacks clear paragraphing and transitions between different stages of the water cycle.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the water cycle could enhance the lexical resource score.",
+    "grammar": "While a variety of grammatical structures are attempted, there are several errors in sentence structure, verb tense consistency, and word choice. More attention to grammar accuracy and sentence construction is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

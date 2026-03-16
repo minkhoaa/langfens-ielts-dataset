@@ -1,0 +1,21 @@
+{
+  "id": "c9ee7f8e-bb78-4a42-ae9b-b122927d89e6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the series of steps involved in producing sugar from sugar canes.\nOverall, the process consists of growing sugar canes for 12-18 months, harvesting and juicing them, purifying the juice with a limestone filter, evaporating it to form syrup, and separating sugar crystals using a centrifuge, while the remaining juice is dried and cooled.\nInitially, sugar canes are cultivated for a period of 12-18 months and then harvested either manually or with the help of automated machinery. The harvested canes are processed to extract the juice using a specialized machine. The extracted juice then undergoes purification through a limestone filter to remove impurities.\nSubsequently, the purified juice is passed through an evaporator to eliminate excess water, transforming it into a syrup-like substance. This syrup is then subjected to separation in a centrifuge, which leads to the extraction of sugar crystals. Finally, the sugar crystals are dried and cooled, making them ready for packaging and distribution.",
+  "word_count": 158,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a thorough and accurate summary of the main features of the sugar production process from sugar canes. The comparisons are made where relevant, and the key stages are clearly presented.",
+    "coherence": "The report is very well-organized, with clear and logical progression of ideas. The use of cohesive devices and paragraphing is skillfully managed, leading to effortless understanding.",
+    "lexical": "The vocabulary used is precise and varied, demonstrating a wide range of lexical resources. The terminology related to the sugar production process is accurately and appropriately used, showcasing sophisticated control of lexical features.",
+    "grammar": "A wide range of grammatical structures is used with full flexibility and control. Punctuation and grammar are consistently accurate, contributing to the overall coherence and clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

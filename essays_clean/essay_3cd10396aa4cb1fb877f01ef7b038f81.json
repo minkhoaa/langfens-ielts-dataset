@@ -1,0 +1,21 @@
+{
+  "id": "87c0f2d6-4ac8-4f65-9343-6c3bc6a9d3da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram provides information about the construction stage of a simple water filter and how it works to manufacture clean drinking water. Overall, the process begins with the added water into the filter and finishes the storage drum container.\nIn the first stage, the plastic lid that is located at the top of the filter is removed by a human, and then water is added to the filter container. The filter container has three types of goods such as sand, charcoal, and gravel. The pink gravel is placed at the bottom of the machine, the brown charcoal is located above the gravel, and the yellow sand is placed below the water in the plastic barrel.\nIn the following stage, the added water is mixed with the products to purify water. The mixed goods are transferred to a storage drum with the help of a tube, and then the cleaned water is flowed into the cup, and ready to drink.",
+  "word_count": 159,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the construction and functioning of a simple water filter. However, there are some inaccuracies and omissions in the report, such as not mentioning the plastic barrel, the order of the layers in the filter, and the purpose of each layer.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are some issues with paragraphing and organization of ideas. The flow of information could be improved for better clarity and structure.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the water filter construction and functioning could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, article usage, and prepositions. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

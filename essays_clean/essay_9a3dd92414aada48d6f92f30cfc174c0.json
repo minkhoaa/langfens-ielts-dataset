@@ -1,0 +1,21 @@
+{
+  "id": "d2f05609-b765-4dac-a485-5be8b846f1e8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10508 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the annual visitor numbers for three prominent museums in London from 2007 to 2012.\nOverall, the National Gallery experienced a steady increase in visitor numbers, while the Victoria and Albert Museum saw a decline. The British Museum maintained the highest visitor numbers throughout the period, culminating in a notable surge in 2012.\nSpecifically, the National Gallery’s visitor count rose from 5 million in 2007 to approximately 6 million by 2012, indicating a consistent upward trajectory. Notably, visitor numbers remained stable at around 11 million during the years 2010 and 2011. Conversely, the Victoria and Albert Museum showcased a fluctuating trend, peaking at 12 million in 2007 before experiencing a gradual decline to 11 million visitors in 2012. This decline was particularly marked between 2009 and 2010, during which the museum reached its lowest visitor count.\nIn contrast, the British Museum consistently attracted the highest number of visitors, fluctuating between 15 and 18 million each year. Initially, in 2007, it recorded around 15 million visitors, making it the second most popular museum at that time. However, it later surpassed the Victoria and Albert Museum as visitor numbers began to dwindle there. Remarkably, by 2012, the British Museum saw a resurgence, with nearly 18 million visitors, solidifying its status as London’s most frequented museum during the assessed period.",
+  "word_count": 220,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main trends and comparisons. All key features are accurately described.",
+    "coherence": "The report flows smoothly and logically. Paragraphing is well-managed, and the connections between ideas are clear.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is natural and precise.",
+    "grammar": "The grammar is flawless. A wide range of structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

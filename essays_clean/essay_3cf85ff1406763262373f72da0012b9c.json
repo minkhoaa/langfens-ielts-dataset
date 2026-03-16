@@ -1,0 +1,21 @@
+{
+  "id": "526393b7-b162-471e-8c98-9562944117a1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #866 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graph illustrates the number of adults engaging in different major sports in a specific region during 1997 and 2017, measured in thousands.\nOverall, tennis remained the most popular sport in both years, while basketball and cricket exhibited noticeable variations in participation levels.\nSignificantly, tennis experienced a substantial increase of 50,000 participants over the decade, signaling a growing interest. Rugby and football also witnessed considerable growth in participants, showing an increment of 70,000 to 80,000 individuals within the same timeframe. Notably, basketball displayed a notable surge of 13,000 participants, whereas golf saw a modest rise of 1,000. Conversely, cricket saw a sharp decline from 25,000 to 7,000 participants, marking a substantial decrease.\nOf particular interest is the contrasting trend between basketball and cricket. In 1997, basketball had 90,000 participants compared to cricket’s 25,000 participants. However, by 2017, basketball participation had reduced to 22,000, while cricket participation decreased to 8,000, reflecting a significant shift in popularity between the two sports over the two decades.",
+  "word_count": 165,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the chart have been appropriately summarized, and relevant comparisons have been made. However, there are some minor inaccuracies in the data mentioned.",
+    "coherence": "The report is well-structured with clear paragraphs and logical progression of ideas. Cohesive devices are used effectively to connect sentences and ideas.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the trends in sports participation. Some sophisticated vocabulary and expressions are employed to convey the information effectively.",
+    "grammar": "A variety of sentence structures are used appropriately throughout the report. There are minor errors in grammar and punctuation, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

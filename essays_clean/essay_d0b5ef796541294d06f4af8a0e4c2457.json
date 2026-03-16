@@ -1,0 +1,21 @@
+{
+  "id": "27af562f-4061-4784-ac58-decb4a5b586f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the percentage of time working adults spent on different activities in a particular country in 1958 and 2008. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram provided displays the proportion of time spent on various activities by working individuals of one country in 1958 and 2008.\nOverall, working and sleeping were the most significant activities with highest proportion of time spend on, while travel and other interest were the least of all.\nIn both the years people spent the most time of the day working and sleeping. In 1958 the time was spent on work accounted for about 33% which increased by 10 % in 2008, while sleeping decreased from 32% to 25%. Similarly, adults went out more in the year 1958 by 19% only to decrease to 6% by 2008.\nConversely, time spent relaxing at home was seen to be less comparatively in 1958 accounted for 8% which hiked in 2008 by 5%. Other interest and travel to work were comparatively low in both the years with 6% and 2% in the past and 8% for both in 2008.",
+  "word_count": 156,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features are well summarized, and relevant comparisons are made. However, there are some inaccuracies in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and linking ideas.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure and verb tense consistency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

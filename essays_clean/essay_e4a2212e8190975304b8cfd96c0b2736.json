@@ -1,0 +1,21 @@
+{
+  "id": "bea8b137-5def-4de8-a0a2-8419a0bba321",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the different types of courses, which were followed by the students during the years of 1984, 1994 and 2004. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts illustrate the percentage distribution of students enrolled in different types of courses (communication, mixed media, face-to-face, and online) across three decades: 1984, 1994, and 2004.\nOverall, communication courses showed minimal variation in their popularity over time, while face-to-face courses experienced the largest decline, primarily due to the emergence of online courses. Mixed media courses, on the other hand, gained significant popularity by the end of the period.\nIn 1984, face-to-face courses dominated, with 67% of students enrolled in them, making them the most popular option. Communication courses were chosen by 20% of students, while mixed media courses were the least popular, accounting for only 13% of enrollments. Online courses were not available at this time.\nBy 1994, online courses had been introduced, capturing 11% of enrollments. Consequently, face-to-face course participation dropped to 54%, a decline of 13%. Communication courses remained stable at 20%, while mixed media courses saw a slight increase to 15%.\nIn 2004, the popularity of face-to-face courses decreased further, falling to 35%. Online courses saw a slight decline, representing 10% of total enrollments. Mixed media courses, however, experienced substantial growth, reaching 35% and accounting for more than a third of all enrollments. Meanwhile, communication courses dropped slightly to 15%, marking the only modest change in their popularity over the three decades.",
+  "word_count": 217,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is impeccable. A wide range of structures is used with full flexibility and control"
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

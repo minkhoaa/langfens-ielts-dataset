@@ -1,0 +1,21 @@
+{
+  "id": "ef740623-e264-4029-bd43-e34e5231b498",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie graphs below show the result of a survey of children's activities. The first graph shows the cultural and leisure activities that boys participate in, whereas the second graph shows the activities in which the girls participate. Write a report describing the information shown in the two pie graphs.",
+  "essay_text": "The provided visual information presents a survey of children’s activities, specifically focusing on cultural and leisure activities of boys and girls.\nOverall, boys primarily engage in Computer Games, Basketball, and Soccer, while girls are more involved in Dancing, Reading, and Gymnastics. Notably, Reading is significantly higher among girls compared to boys, and Computer Games are a common activity for both genders.\nBoys’ dominantly participate in Computer Games at 34%, followed by Basketball at 26% and Soccer at 17%. Skateboarding and Listening to Music account for 11% and 10% respectively. Surprisingly, Reading is the least preferred activity among boys, with only 2% engaging in this leisurely pursuit.\nIn contrast, girls are more inclined towards Dancing, which comprises 27% of their cultural and leisure activities. Reading follows closely at 21%, indicating a strong interest in literary pursuits. Gymnastics and Listening to Music are equally common at 11% each. Computer Games and Netball occupy 16% and 15% respectively, reflecting a varied range of interests among girls",
+  "word_count": 163,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the key points from the two pie charts. However, there are minor omissions in mentioning Skateboarding for boys and Netball for girls.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some improvements could be made in transitioning between the comparison of boys' and girls' activities.",
+    "lexical": "There is a good range of vocabulary used to describe the activities of boys and girls. The report demonstrates precise vocabulary and a variety of terms related to cultural and leisure activities. Some more sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. The sentences are well-constructed, and there are only minor errors in punctuation and grammar. To improve, more complex structures could be incorporated."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

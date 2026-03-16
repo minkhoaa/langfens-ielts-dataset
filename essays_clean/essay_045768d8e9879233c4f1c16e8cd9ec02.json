@@ -1,0 +1,21 @@
+{
+  "id": "2dbf6921-5ff6-445d-a05d-c61c0f76bc44",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "In some countries, there has been an increase in the number of parents who educate their children themselves at home instead of sending them to school. Do you think the advantages of this outweigh the disadvantages?",
+  "essay_text": "Many parents in Vietnam choose to teach their kids at home instead of sending them to school. Some children feel sad because they miss playing with friends, while others are happy to skip homework. I'll explain my thoughts on this topic.\r\n\r\nOpponents of homeschooling say kids miss out on social skills by not meeting many people outside their family. This could make it tough for them in jobs or new situations. They also argue that homeschooled kids might struggle to get into college because they lack standard certificates. This could limit their opportunities for higher education.\r\n\r\nHowever, supporters of homeschooling see positives. They mention a child who excelled in physics because her parents taught her extensively. They also highlight the close bond between parents and kids when learning together, which strengthens their relationship.\r\n\r\nIn my opinion, homeschooling has more positives than negatives. But for it to work well, parents need to provide recognized diplomas for their kids to enter universities.",
+  "word_count": 160,
+  "band_overall": 6.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses the prompt? Yes, discusses pros and cons and gives an opinion.\n        *   Position? Clear in the conclusion.\n        *   Development? Very underdeveloped. The points are superficial. The word count is way too low (approx 140 words). This is a severe penalty. It's impossible to fully develop arguments in this length.",
+    "lexical": "*   Range? Basic to moderate. \"Skip homework\", \"tough\", \"positives\", \"negatives\".\n        *   Precision? Okay, but not sophisticated."
+  },
+  "level": "B2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay on the topic of homeschooling (advantages vs. disadvantages).\n    *   **Guidelines:** Use 0.5 increments, label <4.5 if necessary, calculate overall score by averaging.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocati",
+  "_original_topic": "In some countries, there has been an increase in the number of parents who educate their children themselves at home instead of sending them to school. Do you think the advantages of this outweigh the disadvantages?\n\nMany parents in Vietnam choose to teach their kids at home instead of sending them to school. Some children feel sad because they miss playing with friends, while others are happy to skip homework. I'll explain my thoughts on this topic.\r\n\r\nOpponents of homeschooling say kids miss out on social skills by not meeting many people outside their family. This could make it tough for them in jobs or new situations. They also argue that homeschooled kids might struggle to get into college because they lack standard certificates. This could limit their opportunities for higher education.\r\n\r\nHowever, supporters of homeschooling see positives. They mention a child who excelled in physics because her parents taught her extensively. They also highlight the close bond between parents and kids when learning together, which strengthens their relationship.\r\n\r\nIn my opinion, homeschooling has more positives than negatives. But for it to work well, parents need to provide recognized diplomas for their kids to enter universities."
+}

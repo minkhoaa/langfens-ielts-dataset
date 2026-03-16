@@ -1,0 +1,21 @@
+{
+  "id": "4111b602-4083-4b64-8095-f558c3258eeb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11678 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line chart delineates the mean numbers of daily UK travelers who use cars, buses, or trains since 1970 and the prediction of the average numbers until 2030, and all numbers were given in millions.\nOverall, it can be seen that the number of car and train users witnessed an upward trend. By contrast, the number of bus users faced a downward trend, in the beginning, the car users recorded the highest rate while the train users recorded the lowest rate, but in the end, it is predicted that the number of train users will fall to be the lowest.\nIn 1970, the average number of daily travelers who use cars was around 5 million and remained steady until 1980, then it increased sharply to nearly 7 million in 2000 From 2000 to 2010 it returned steadily again, and it is predicted to increase gradually until 2030 to reach around 9 million. The mean number of train users on the other hand increased steadily to 3 million from 1970 until 2000 and then leveled off until 2010, and it is predicted to increase dramatically to about 4 million in 2030.\nRegarding the average number of travelers who use buses, in 1970 was around 3.5 million then decreased gradually until became equal with the train users in a period between 2010 and 2020, and it is speculated to continue decreasing until 2030 to reach its lowest point at around 3 million.",
+  "word_count": 241,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and detailed descriptions of the trends. However, there are some minor inaccuracies in the data, such as the initial number of car users in 1970 being around 3.6 million, not 5 million.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the graph. The cohesion is good, with effective use of transitional phrases and linking words. However, some sentences could be more concise and clear.",
+    "lexical": "The report uses a range of vocabulary, including some precise and sophisticated words such as 'delineates', 'witnessed', and 'speculated'. However, there are some minor errors in word choice and collocation, and the language could be more precise and concise in some places.",
+    "grammar": "The report demonstrates a good range of sentence structures, including complex sentences and subordinate clauses. However, there are some minor errors in grammar, such as subject-verb agreement and tense consistency, and some sentences could be more concise and clear."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

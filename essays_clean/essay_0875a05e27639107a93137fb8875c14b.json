@@ -1,0 +1,21 @@
+{
+  "id": "0254f12a-22f4-418d-a9cf-6c561d73965c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The chart shows the leading contributors to pineapple exports and the price breakdown per pineapple.\nOverall, Country B was the dominant exporter at first , yet Country A surpassed it, which experienced fivefold increase. Distribution and retail received the largest share, taking one-third of the total price, while export costs made up the smallest segment.\nIn terms of exports in 2009, Country B was dominant with 4 million metric tons, but it increased by only half in the next decade. In contrast, Country A, which surpassed Country B in 2019, saw a sharp growth of 8 million metric tons, peaking at 10 million. Meanwhile, Country C, the smallest contributor, experienced a slight rise throughtout the period.\nIn 2019, distribution and retail made up the largest portion of the cost for a pineapple, accounting for 35%, while profit and taxes contributed 18% and 16%, respectively. International transport and import licenses were lower, comprising 12% and 10% of the cost. The smallest portions were producer and export costs, at 5% and 4%, respectively.",
+  "word_count": 171,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the graphs, including comparisons between the countries and the cost breakdown components. However, there are a few minor inaccuracies and omissions that slightly affect the overall completeness.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs discussing the exports by country and cost breakdown, and a conclusion. The use of cohesive devices helps in maintaining the flow of ideas, but there are a few instances where smoother transitions could enhance coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a variety of terms related to exports and costs. Some minor errors in word choice and collocations are present, but overall, the vocabulary is precise and appropriate for the task.",
+    "grammar": "The report showcases a wide range of grammatical structures, including complex sentences and accurate use of tenses. Some errors in subject-verb agreement and prepositions are noted, but they do not significantly impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

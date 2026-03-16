@@ -1,0 +1,21 @@
+{
+  "id": "73d0fdd1-8424-491c-bb0e-d552139f7e6e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the complete manufacturing process of olive oil.\nOverall, the process of olive oil production consists of eight main stages, commencing with the collection of olives from trees and ending with the transportation of the final product to retail stores.\nIn the initial stage, workers use rakes to harvest olives from trees, after which the olives are stored in vats for a period of two to three days. Following storage, the olives undergo a washing process using cool water and the fourth stage involves a crushing mechanism where cylindrical hammers break down the olives, separating them into two products: olive stones which are collected in a container below, and olive paste which is channeled through pipes to the next stage.\nThe latter half of the process begins with the olive paste being subjected to pressure and filtration using a hydraulic press, which produces the initial olive oil. This oil then goes through a spinning and separation process, where it is spun in a centrifuge to remove any remaining water. Next, the pure olive oil is packaged into bottles on a production line before being loaded onto trucks for transport to retail stores.",
+  "word_count": 194,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the whole process. All stages are described accurately and concisely.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow between stages is clear and natural.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The language is natural and fluent.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

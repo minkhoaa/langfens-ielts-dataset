@@ -1,0 +1,21 @@
+{
+  "id": "5c0c4b32-c35a-4082-9a8e-562e352d78fb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10441 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the cost of a cup of coffee in six different cities in Australia in 2010 and 2014\nOverall, there were increases in the cost of a cup of coffee in most cities after 4 years, except for Brisbane, which its figure remained unchanged. the price of each cup of coffee was highest in Sydney in both years, while the opposite was true of Canberra.\nRegarding the table in 2010, the price of a coffee drink in Sydney was 2,9 dollars, followed by Melbourne with 2,4$ for each cup. Meanwhile, there was no consider difference between the figure for Brisbane and Perth, with 2,25$ for the former and 2,1$ for the latter. Besides, Canberra and Adelaide sold 1,5$ and 1,87$ for a cup of coffee, respectively.\nIn 2014, the most dramic rise in the price of a cup of coffee was seen in Melbourne, with its figure increasing by 20,8%. Similarly, the cost of a cup of coffee in Sydney escalated to 3.17$, thus it was also the largest price. The cost of coffee drink in Canberra and Adelaide rose slightly by 6,25% and 6,95%, respectively. Finally, the figure for Brisbane remained statics at 2,25$, which was also the cost of each cup of coffee in Perth.",
+  "word_count": 209,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more concise and focused on the key comparisons.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less clear.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

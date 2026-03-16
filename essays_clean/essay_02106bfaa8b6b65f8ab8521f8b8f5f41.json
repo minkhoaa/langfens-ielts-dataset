@@ -1,0 +1,21 @@
+{
+  "id": "06d2fcdb-1a47-41fa-82c9-174aedf2b12d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1576 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two tables contain data about sales for Fairtrade coffee and bananas in 1999 and 2004 in five European nations.\nOverall, Switzerland had the highest coffee sales in 1999 and dominated banana sales in both, 1999 and 2004. Sweden sold the least coffee in both, 1999 and 2004, whereas Belgium and Denmark sold the least bananas in 1999 and 2004, respectively.\nRegarding coffee, Switzerland was the most profitable in 1999, yielding 3 million euros. However, in 2004, although it had doubled its sales, it was far outranked by the UK, which soared from just 1.5 million euros in 1999 to a whopping 20 million euros in 2004. Conversely, Denmark and Sweden experienced minimal growth, and Belgium experienced a modest increase from a million euros in 1999 to 1.7 million euros in 2004.\nConsidering bananas, Switzerland not only earned the highest revenue in 1999 (15 million euros), but it also more than tripled its sales in 2004. The UK and Belgium made modest growth from an average of 0.8 million euros in 1999 to around 4.3 million euros in 2004, while Sweden and Denmark both declined by a factor of about a million euros.",
+  "word_count": 193,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the tables. However, there are a few inaccuracies in the details, such as the mention of 'revenue' instead of 'sales' and the misinterpretation of the data for Belgium's banana sales.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The use of cohesive devices helps to connect ideas throughout the report. However, there are a few instances where the information could be presented more clearly and accurately.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses it with precision. There is evidence of sophisticated control of lexical features, although some inaccuracies and imprecise word choices are present.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The majority of the grammar and punctuation is accurate, but there are a few minor errors and awkward phrasings."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

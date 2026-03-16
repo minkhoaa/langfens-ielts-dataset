@@ -1,0 +1,21 @@
+{
+  "id": "b8867cea-f4ea-417e-9184-1b400121f165",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4868 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the consumption of fast food by Australian teenagers between 1975 and 2000, specifying three different types of fast food: pizza, fish and chips, and hamburgers. Units are measured in the number of times eaten per year.\nOverall, it is clearly seen that the consumption of fish and chips declined significantly over the years. In contrast, the consumption of pizza and hamburgers surged rapidly, with one of them becoming a major type of fast food eaten in the second half of the period.\nThe consumption of fish and chips started at its peak of 100 times eaten in 1975, then dropped to 85 by 1980. Between 1980 and 1985, it experienced a slight surge to 93, almost reaching its peak again. However, the consumption of fish and chips continued to dip quickly, as shown in the graph, until 2000.\nOn the other hand, the consumption of pizza and hamburgers did not encounter any drops. They both started at their lowest, with only 5 and 10 times in 1975. Among 1975 and 1995, the consumption of hamburgers and pizza experienced a rapid and slight increase to 100 and 83, respectively. By the end of the period, they stabilized at the same points.",
+  "word_count": 204,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the graph, making relevant comparisons. However, there are some inaccuracies and omissions, such as the incorrect statement that fish and chips consumption declined significantly over the years, and the failure to mention the convergence of the three types of fast food consumption by 2000.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing. However, some cohesion devices could be used more effectively to link ideas between sentences and paragraphs.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'surged rapidly' instead of 'increased significantly'). Additionally, there is some repetition of vocabulary (e.g., 'consumption' is used multiple times).",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as the incorrect use of 'between 1980 and 1985' instead of 'from 1980 to 1985'."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

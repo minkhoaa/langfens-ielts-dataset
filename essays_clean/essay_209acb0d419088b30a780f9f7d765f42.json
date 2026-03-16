@@ -1,0 +1,21 @@
+{
+  "id": "891e092b-8542-4343-a4f3-5b42569ef1b8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7532 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line chart depicts how the average time the four car companies took to manufacture transportation in America changed over seven years, commencing from 1998.\nLooking at an overall perspective, there was a decrease in the average time of four factories, with the most dramatic fall being seen in the figure for General Motor. Noticeably, the figure for Ford saw the most significant change among all categories.\nIn the beginning year of the period, General Motor and Ford recorded the highest number with 32 and 28 hours, respectively. Over the next three years, there was a remarkable increase in the figure of the average time of Ford to 31 hours in 2001, followed by a sharp fall to nearly 22 hours in 2005. Meanwhile, throughout the 7-year period, the figure for General Motor experienced a steep decline to 22 hours.\nTurning to the statistics for Toyota and Honda, they came in third and fourth place in 1998, with approximately 22 hours. In the next four years, they witnessed a fluctuating change and then rose to nearly 24 hours in 2002. From 2002 to 2005, both factories experienced a moderate fall to 20 hours, making them stay unchanged in the overall order of the four companies.",
+  "word_count": 206,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph and describes the trends observed over the years. However, there are some inaccuracies and omissions in the specific data mentioned, such as incorrect figures for the starting hours of General Motor and Ford in 1998.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs, and conclusion. There is a logical progression of ideas, but some sentences could be more concise for better coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words. However, there are instances of repetition and some inaccuracies in word choice.",
+    "grammar": "There is a mix of simple and complex sentence structures used throughout the report. While most of the grammar is accurate, there are a few errors in sentence construction and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

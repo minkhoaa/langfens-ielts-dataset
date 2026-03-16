@@ -1,0 +1,21 @@
+{
+  "id": "3e1f7763-e7cc-4b61-a108-d1aca8d57ff3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9672 from hai2131/IELTS-essays-task-1",
+  "essay_text": "We are provided with the table, presenting the information regarding the underground railway systems, revealing their date opened, kilometres of route and passengers (in millions), per year, in six different cities. Generally speaking, the numbers are decreasing in the categories of the route’s length and the number of passengers while going forward in years.\nUpon closer inspection, we can compare that London’s railway system, constructed in 1863, was 394 km in length and totalled 775 million of people used that per year, while in Paris the one opened in 1900 was smaller in kilometres, 199, but had significantly bigger number of passengers, 1191. Additionally, it is also seen that by the end of 19th, in other cities such as Kyoto, and Los Angeles, railways dated in 1981 and 2001 years, decreased dramatically in both length and number of passengers compared to the first aforementioned two.\nApart from that, some minor difference can be observed between Paris and Tokyo, having the route of 155 kilometres and counting 1927 million of people. In other words, an increase of its popularity among the citizens appeared with even shorter routes in the latter city.\nThe statistics help us to remark that throughout the time cities developed the railway systems differently. Particularly, by analysing the data, it might be concluded that the demand for trains has fallen down since 1863 so their routes have been shortened as well.",
+  "word_count": 233,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the table. However, it could be improved by providing more specific comparisons and analysis of the data.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be smoother. Some sentences are grammatically incorrect, which affects the overall coherence.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

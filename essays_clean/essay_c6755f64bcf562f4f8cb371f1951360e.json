@@ -1,0 +1,21 @@
+{
+  "id": "f68a4a92-19e7-4653-a8ae-1af738d76fb3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the results of a survey conducted by a university on the opinions of full-time and part-time students about its services.",
+  "essay_text": "The pie charts display the satisfaction and dissatisfaction level of full-time and part-time students about the IT services and its starting hours provided by a university. Overall, it can be seen that full-time students seem very happy with the IT services whereas part-time students feel otherwise. Similarly, both full-time and part-time students are extremely happy about the recent starting hours and only minimal fraction of both students doesn’t feel same.\n54% of the full-time students are very happy,31% are quite happy and only 15% of them are not satisfied with the IT support offered by the university. In contrast, majority (45%) of the part-time students are not happy with the IT services and only 20% of them seem very happy.\nBoth the full-time and part-time students are highly satisfied with the recent opening hours,87% and 72% respectively. Only 1% and 5% of full-time and part-time students respectively are not happy at all with the IT services. The proportion of part-time students quite happy with the IT services increased by 11% than that of full-time students.",
+  "word_count": 175,
+  "band_overall": 6.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the pie charts showing satisfaction levels of full-time and part-time students about university services. However, the report incorrectly mentions IT services and starting hours, which are not part of the description. Additionally, there is a slight misinterpretation of the data, as the report states that part-time students are not happy with the IT services, whereas the description indicates that they are quite happy.",
+    "coherence": "The report is well-organized with clear paragraphs discussing each set of data. There is a logical flow of information from one point to the next. However, there are some minor coherence issues due to inaccuracies in data interpretation and deviation from the given description.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of expressions. Some inaccuracies and repetitions are present, affecting the overall lexical resource score.",
+    "grammar": "There is a mix of simple and complex sentence structures used throughout the report. However, there are some grammatical errors and awkward phrasings that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

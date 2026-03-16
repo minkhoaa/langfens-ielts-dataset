@@ -1,0 +1,21 @@
+{
+  "id": "6f078e74-26ad-418b-848c-976f09bb29c8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6493 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts illustrate the proportion of water consumption for industrial, agricultural, and domestic use in six world regions. Overall, it is evident that the western regions spent the majority of their water for industrial and domestic sectors, while the eastern regions heavily spent their water for the agricultural sector.\nThe first sector of water consumption, the industrial sector, is seen to be more heavily concentrated in the western part of the world, such as Europe and North America, which took up to 53% and 48% of the total water usage, respectively. Meanwhile, in the eastern part of the world, such as Africa and Asia, more water is depicted to be used for the agricultural sector, reaching up to 88% in Central Asia, 84% in Africa, and 81% in Southeast Asia.\nOn the other hand, the domestic sector is shown to have taken up less than 20% of the total water consumption in each region, led by America at 19%, followed by Europe at 15%, and North America at 13%.",
+  "word_count": 171,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the data and makes relevant comparisons. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent. There is a logical flow of information, and paragraphs are appropriately used. Some minor issues with cohesion and coherence are present.",
+    "lexical": "The vocabulary used is varied and mostly accurate. There is a good range of vocabulary demonstrating a strong command of lexical resources.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are minor errors, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

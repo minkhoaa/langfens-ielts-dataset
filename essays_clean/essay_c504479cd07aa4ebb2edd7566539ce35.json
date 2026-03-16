@@ -1,0 +1,21 @@
+{
+  "id": "1d17ec19-440a-4997-b090-52b68a02cde0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2990 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table describes how many individuals from five European countries lived in each other’s countries in 2011.\nOverall, Germany had the most foreign people among these countries, most of whom were Italian; after that, Britain had the most foreigners, and the majority of them were Polish. The lowest number of foreigners was in Poland.\nAccording to the data, Germany had the most foreigners, about 1,200,000, and approximately 550,000 of them were Italian. The total number of foreign people who lived in Britain was less than the foreign people in Germany by about 1,000,000 persons in 2011, and 550,000 of them were Polish.\nTurning to other countries, about 860,000 foreign people lived in Spain, and approximately 390,000 of them were British. The number of foreign people who lived in Italy and Poland was about 190,000 and 6,000 persons, respectively, with the majority of them being Polish and German, about 100,000 and 4,500 in number, respectively.",
+  "word_count": 155,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed in its analysis. For example, it could mention the specific number of British people living in Germany, or the number of Spanish people living in Italy.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a wide range of vocabulary, but it could be more precise in its use of language. For example, instead of saying \"about 1,200,000\", the report could use a more specific number.",
+    "grammar": "The report is grammatically accurate and uses a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

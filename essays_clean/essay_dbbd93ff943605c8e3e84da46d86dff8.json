@@ -1,0 +1,21 @@
+{
+  "id": "5bc4cb27-bcce-4b1e-9887-d84c973f252f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12475 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the birth and death rate patterns in New Zealand from 1901 to 2001, with projections reaching up to 2101.\nOverall, there are significant differences between the number of births and deaths. It is evident that birth rates are higher than death rates during most of the given period, but this is anticipated to change after 2041.\nAt the outset, birth figures were noticeably higher than deaths—20,000 births compared to under 10,000 deaths. The next 60 years saw a dramatic leap in birth numbers, peaking at nearly 70,000 in 1961, rapidly widening this gap. However, following minimal fluctuations, a sharp decline to 50,000 in 1981 abruptly broke this upward trend. Despite a slight recovery between 1982 and 2001, it is estimated that the figures will continue to shrink steadily and remain stable at under 50,000 in 2101.\nIn contrast, death rates demonstrated a consistent upward trajectory from 1901 and reached around 25,000 in 2001. Despite being relatively lower than birth figures at this point, it is expected that there will be a massive boom to exceed 60,000 in 2061, which eventually surpasses the births. From 2061 onward, the figures are predicted to remain unchanged.",
+  "word_count": 197,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the trends in birth and death rates, but it misses some key details and makes a few inaccuracies. For example, it doesn't mention the specific rates per 1000 people, and it incorrectly states that death rates will exceed birth rates in 2061.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

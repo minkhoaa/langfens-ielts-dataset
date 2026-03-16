@@ -1,0 +1,16 @@
+{
+  "id": "df544fe6-0336-42c9-9067-30bcef89c3bf",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below gives information on the number of participants for different activities at one social centre in Melbourne, Australia for the period 2000 to 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph shows how many people joined different activities in a social centre in Melbourne from 2000 to 2020. The activities include film club, martial arts, amateur dramatics, table tennis, and musical performances.\nOverall, the film club was always the most popular activity during the whole period, while musical performances had the least participants. Table tennis showed the most significant increase.\nIn 2000, the film club had around 65 participants and stayed quite stable, ending at nearly the same level in 2020. Martial arts had about 35 people in 2000 and stayed between 30 and 40 throughout the years. Amateur dramatics started at 25 but dropped gradually to around 12 in 2020. Table tennis began at about 15 and rose sharply to nearly 50 participants in 2020. Musical performances had zero participants in 2000 but slowly increased to just under 20 by 2020.\nIn conclusion, film club stayed on top, while table tennis gained popularity quickly. Amateur dramatics lost many participants over the years.",
+  "word_count": 165,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

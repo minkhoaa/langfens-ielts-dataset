@@ -1,0 +1,21 @@
+{
+  "id": "80e817da-a011-4bb9-a06c-5e9d41ed251c",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. do you agree or disagree?",
+  "essay_text": "Humans will lack job opportunities taken over by artificially intelligent robots in the coming age. while heavy computation jobs shall be done by robots, jobs which require personal Interaction will still require humans to handle them. This essay will discuss why most of the jobs in future will be carried out by artificially intelligent robots.",
+  "word_count": 55,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Address all parts?* No. It's just an introduction. No body paragraphs, no conclusion.\n        *   *Clear position?* The thesis statement says \"most jobs... will be carried out by robots.\" The previous sentence says interaction jobs need humans. There is a slight contradiction or lack of clarity in the final position (is it \"all\" or \"most\"?).\n        *   *Development?* None. It's too short.\n        *   *Score:* This is a major issue. The word count is way below 250. The penalty for under-length is severe. Usually, if it's under length, the score is capped. However, as an AI evaluator, I should score the *content provided* while heavily penalizing the lack of development. It reads like a Band 4 or 5 for TR because it doesn't actually answer the question in a full essay format. It's just a plan/intro. Let's be generous but realistic: The prompt asks to evaluate the *essay*. Since it's incomplete, the score will be low. Let's estimate TR at 4.0 (under length, insufficient development).",
+    "lexical": "*   *Range?* \"artificially intelligent robots\", \"heavy computation\", \"personal Interaction\". Some attempt at topic-specific vocabulary.\n        *   *Errors?* \"Interaction\" is capitalized unnecessarily. \"humans to handle them\" is a bit repetitive (\"jobs... require humans to handle them\").\n        *   *Score:* The vocabulary is actually decent for the short length. It's not too basic. 6.0 seems fair (adequate range, some attempts at less common vocab)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay (actually, it looks like an introduction and maybe a start of body paragraphs, but it's very short - only 3 sentences). Wait, let me re-read the input.\n    *   **Input Text:** \"Humans will lack job opportunities taken over by artificially intelligent robots in the coming age. while heavy computation",
+  "_original_topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots. do you agree or disagree?\n\nHumans will lack job opportunities taken over by artificially intelligent robots in the coming age. while heavy computation jobs shall be done by robots, jobs which require personal Interaction will still require humans to handle them. This essay will discuss why most of the jobs in future will be carried out by artificially intelligent robots."
+}

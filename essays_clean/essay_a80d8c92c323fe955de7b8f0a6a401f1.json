@@ -1,0 +1,21 @@
+{
+  "id": "28f23878-3127-4605-b663-84f79a708e85",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1645 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts provide a comprehensive analysis of the percentage distribution of films released and cinema ticket sales across four genres—Drama, Comedy, Fantasy, and Romance—in the years 1996 and 2000. These charts reveal significant trends and shifts in the film industry and consumer behavior over the given period.\nIn 1996, Drama was the leading genre in terms of releases, making up nearly 35% of the total. However, by 2000, its share had slightly decreased, reflecting a reduced emphasis on this genre. Comedy, which constituted about 25% of releases in 1996, gained prominence by 2000, becoming the most released genre. Fantasy and Romance had smaller shares, with Fantasy experiencing a slight increase in releases, while Romance saw a marginal decline.\nTicket sales data show that Comedy was the most favored genre among audiences in both years, with its sales percentage rising from 1996 to 2000. Drama maintained a significant but slightly reduced share of ticket sales over this period. Fantasy, although less popular initially, saw an increase in ticket sales, whereas Romance experienced a decline in audience interest by 2000.\nIn conclusion, the data illustrate a notable shift in both the film industry’s focus and audience preferences between 1996 and 2000, with Comedy emerging as a dominant genre in both releases and ticket sales, highlighting evolving trends in entertainment consumption.",
+  "word_count": 219,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the information presented in the graphs. It effectively identifies the main features and makes relevant comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The language is natural and appropriate for the task.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is correct and contributes to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

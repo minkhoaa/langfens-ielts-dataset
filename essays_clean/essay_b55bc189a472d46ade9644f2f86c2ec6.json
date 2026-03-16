@@ -1,0 +1,21 @@
+{
+  "id": "85a71d6b-1ba9-40f6-8f6c-667d36472fc7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "Depicted by a line graph and pie chart are the UK’s crime statistics for the last year. Overall, the line graph shows that crime rates increase during adolescence, peaking at the age of 20, and continue to drop as individuals age. The pie chart, on the other hand, portrays the percentage of the types of crimes committed.\nThe line graph shows that crime begins at the age of 12 and increases dramatically at with about 71 thousand crimes committed by 16-year-olds. The chart reaches its peak at 80 thousand for 20-year-olds and starts dropping drastically to a rate of 20 thousand crimes. This number continues to decrease into the age of 60.\nAs for the pie chart, the largest portion of crimes committed last year falls under the violent crimes category at 46%, followed by property crime, drug crime, and public order crime, which make up 23%, 22%, and 9% of the chart respectively.",
+  "word_count": 154,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be improved by including more specific details and comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise and varied in places.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

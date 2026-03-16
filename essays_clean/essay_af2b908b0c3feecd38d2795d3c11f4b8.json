@@ -1,0 +1,21 @@
+{
+  "id": "9f60d56b-034a-44b0-b5a6-81b594b00ad7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10363 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the percentage of visitors to four places in Edinburgh, including the aquarium, castle, zoo, and festival, over a 30-year period. It is clear that while the proportion of people visiting the castle and zoo witnessed an upward trend, the opposite was true for the aquarium and festival. In addition, it is notable that the castle was the most popular tourist attraction for most of the period.\nIn 1980, the percentage of people who chose to visit the castle was about 25%. After the following 25 years, this figure went on to rise significantly and attained its highest point of around 45% in 1995. Since then, it experienced a steady decline to approximately 35% in 2010. The figure for the zoo also increased to 20% despite minor fluctuations around 10% to 15% between 1980 and 1995.\nLooking at the other attractions, the proportion of travelers paying a visit to the aquarium stood at 20% in the first examined year. In 1985, it reached its peak of roughly 35%, which was the highest point of that year. However, after that, this figure fell considerably to below 10% in 2010. The figure for the festival also saw a gradual decrease throughout the period. It reclaimed the highest point at about 30% in 1980, but then declined moderately to nearly 25% at the end of the period.",
+  "word_count": 227,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it misses some key details and makes a few inaccuracies. For example, the report states that the castle was the most popular attraction for most of the period, but the graph shows that the festival was more popular in the early 1980s. The report also mentions that the zoo's figure increased to 20%, but the graph shows that it fluctuated between 10% and 20%.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language. For example, the report uses the phrase 'highest point' several times, which could be replaced with more specific language.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

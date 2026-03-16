@@ -1,0 +1,21 @@
+{
+  "id": "20af9ea5-f02f-409e-8984-8bae2b5aeed9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1055 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The maps illustrate the road access to the city hospital in 2007 and 2010. Overall, the single road connecting the city road to the hospital was developed to include two roundabouts and a bus station.\nIn 2007, the hospital road had six bus stops lined up on its east and west sides. There was a car park on the east side, designated for both staff and the public, with a single entrance from the ring road.\nIn 2010, the ring road around the city hospital had a public car park on its east side. A roundabout was built on the south of the ring road, connecting it to the bus station on the west of hospital road. The car park on the east side of hospital road was changed to staff-only parking and the three bus stops on the east side of hospital road were removed. The junction of city road and hospital road is altered to a roundabout.",
+  "word_count": 159,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but misses some details about the relocation of the bus stop and the new roundabout.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

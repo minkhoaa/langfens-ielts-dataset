@@ -1,0 +1,21 @@
+{
+  "id": "5fee4990-d474-412d-9837-a77ba0e548f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The given process diagram depicts the various stages involved in the production of recycle paper from the used one. Overall, the paper recycling process involves four stages, beginning with making pulp of used paper and ending with manufacture of a new recycled paper.\nFirstly, used papers are put through a conveyor belt and dumped in a box containing water and chemicals in order to make pulp of those papers. Following this, the next step filtering begins with the filtration of the unfiltered pulp to filtered pulp.\nAfter filtering is complete, the clarified paper pulp is sent by a tube to a container with water and soap to be further cleaned. Air is pumped into the vessel and ink is removed. Then, additional cleaning is done before putting the filtered and cleaned pulp in a conveyor belt which then is flattened by heated rollers through which excess water is removed. Now, the new recycled papers are ready for distribution.",
+  "word_count": 158,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of paper recycling with the four main stages. However, there are some inaccuracies and omissions in the description of the filtering and cleaning processes.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical progression of ideas. Paragraphing is appropriately used. Some improvements can be made to enhance the overall flow and connection between sentences.",
+    "lexical": "There is a good range of vocabulary used to describe the paper recycling process. However, some inaccuracies and repetitions are present. More precise and varied word choices could be used to improve lexical resource.",
+    "grammar": "A variety of sentence structures are used with mostly accurate grammar. Some errors in verb tense consistency and word form are noticeable. Punctuation is generally used correctly."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

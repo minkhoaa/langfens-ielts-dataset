@@ -1,0 +1,21 @@
+{
+  "id": "9686ce89-285a-469b-b91f-6977905ed3ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram demonstrates the evolutionary process of the horse, emphasising the notable alterations in its foot structure. From an overall perspective, it is evident that this species underwent significant evolutionary changes, resulting in a larger body size and the development of a single, elongated hoof in place of its ancestral digits.\nThe information indicates that the Eohippus, an early ancestor of the modern horse, originated approximately 40 million years ago and was distinguished by its distinctive paw structure, comprising four separate toes. Approximately 30 million years ago, the horse’s evolution progressed to the Mesohippus stage, characterised by an increase in body size and the development of three distinct toes.\nThe Merychippus emerged 15 million years ago and was more similar to the modern horse, demonstrating greater bulk and a subtle increase in length relative to previous iterations. This direct line of evolution has led to the contemporary horse, which is characterised by its larger size, a flowing mane and a single hoof resulting from the merging of ancestral digits.",
+  "word_count": 169,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor details could be more precise for a perfect score.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The progression of ideas is natural and logical.",
+    "lexical": "The vocabulary is sophisticated and precise. A few more varied and precise terms could elevate the report further.",
+    "grammar": "While the grammar is largely accurate, minor errors prevent a higher score. Improved grammatical accuracy would enhance the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

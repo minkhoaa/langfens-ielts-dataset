@@ -1,0 +1,21 @@
+{
+  "id": "0ffff804-f9e8-4e32-8268-35d18bdd57d6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram illustrates the process for manufacturing recycled paper.\nOverall, this is a mechanical process comprising four main stages: pulp creation, filtration, cleansing, and paper production.\nThe first stage starts with the collection of used paper, which is placed onto a conveyor belt. The paper is then transferred into a pulping machine, where it is mixed with water and chemicals to break it down into a slurry.\nDuring the second stage, the pulpy mixture is sieved, which results in a more homogeneous and cleaner pulp. The third stage is the cleaning phase, where the pulp is thoroughly washed with water and soap. Additionally, the air is fed into the pulp so that smaller impurities, such as ink particles, can be removed. The pulp thereafter undergoes another round of chemical and water treatment.\nOnce the cleaning step has been completed, the pulp is laid out on a conveyor belt and passed through heated rollers, which press and dry the pulp into paper. The paper is subsequently rolled up, resulting in rolls of recycled paper ready for distribution and use.",
+  "word_count": 178,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the process, highlighting the four key stages and their respective steps. It also effectively compares the different stages, demonstrating a good understanding of the information presented in the diagram.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences. The information flows smoothly and effortlessly, making it easy for the reader to follow the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the process. The language is sophisticated and natural, with no signs of repetition or redundancy.",
+    "grammar": "The report exhibits a wide range of grammatical structures, including complex sentences and varied sentence lengths. The grammar is accurate and error-free, contributing to the overall clarity and fluency of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

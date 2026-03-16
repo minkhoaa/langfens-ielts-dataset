@@ -1,0 +1,21 @@
+{
+  "id": "88391513-471a-40b7-9a60-9ab2ad64050c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10637 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph compares five European countries in terms of the 15-25 age bracket unemployment rate and that of the total population in 2005.\nOverall, Poland recorded the highest proportion of jobless individuals aged 15 to 24 and Denmark experienced the opposite results. Another key observation is the unemployment rate by far exceeded these figures of total population in five countries.\nIn Poland, there were over 35% of jobless individuals aged 15 to 24, which more than double the figure for overall unemployment. Italy and Germany displayed the similar trend, with approximately 24% and 17% of young people unemployed. Meanwhile, the proportion of overall unemployment in both countries was pretty low, about 8\nGermany showed a low rate of unemployed young people, just under 15%, which exceeded the total counterparts by 5%. Only 7% of young Germans didn’t have a job, and this figure for the total population was insignificant, under 5%.",
+  "word_count": 151,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but there are some inaccuracies and omissions. The report does not mention Hungary, and the data for Poland and Germany is not entirely accurate. The report also does not make clear comparisons between the countries.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of information. The report is also repetitive in places.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5e5063e4-7d49-4a30-999e-a23804c3dfcc",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people shay that advertising has positive economic effects, others think is has negative social effects because it will make people feel dissatisfied with who they are and what they have. Discuss both views and give your own opinion.",
+  "essay_text": "While some people argue that advertising has many merits such as accelarating businesses' income, others say that it has many detrimental issues that lead to impulsive purchases and making people dissatisfied themselves. \r\n\r\nOn the one hand, advertising is a main tool for businesses, making their new products and services more familier for customers. In contrast, consumers find easily things,that can be useful for daily necessities, via advertisements on the TV's, newspapers and other advertising materials.",
+  "word_count": 75,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks to \"Discuss both views and give your own opinion.\"\n        *   The essay introduces both views but doesn't fully develop them.\n        *   It stops abruptly after the first body paragraph (On the one hand...).\n        *   There is no \"On the other hand\" paragraph discussing the negative social effects (dissatisfaction).\n        *   There is no conclusion or personal opinion.\n        *   *Score Implication:* This is a major issue. It's incomplete. Usually, this caps the score significantly. However, I must evaluate what is there while penalizing the lack of completion. Since it's a partial response, the TR score will be low.",
+    "lexical": "*   \"accelarating\" (spelling error), \"familiier\" (spelling error), \"TV's\" (incorrect apostrophe).\n        *   Vocabulary is okay but basic (\"main tool\", \"useful\", \"daily necessities\").\n        *   \"detrimental issues\" is good.\n        *   *Score Implication:* Spelling errors are frequent. Range is limited."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay (two paragraphs) on the topic of advertising's economic vs. social effects.\n    *   **Guidelines:** Use 0.5 increments, label low scores <4.5, average for overall score.\n    *   **Output Format:** Specific sections (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, C",
+  "_original_topic": "Some people shay that advertising has positive economic effects, others think is has negative social effects because it will make people feel dissatisfied with who they are and what they have. Discuss both views and give your own opinion.\n\nWhile some people argue that advertising has many merits such as accelarating businesses' income, others say that it has many detrimental issues that lead to impulsive purchases and making people dissatisfied themselves. \r\n\r\nOn the one hand, advertising is a main tool for businesses, making their new products and services more familier for customers. In contrast, consumers find easily things,that can be useful for daily necessities, via advertisements on the TV's, newspapers and other advertising materials."
+}

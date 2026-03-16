@@ -1,0 +1,21 @@
+{
+  "id": "c6898c23-c1c0-489f-ac21-5b883a63bfdb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11366 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart outlines how much waste was recovered and recycled in the US between 1960 and 2011. The garbage recovery is presented in million tons while the recycling is presented in percentages.\nGenerally speaking, both waste recovery and recycling in the US after 1985 increased remarkably despite the fact that a big proportion of litter remained unrecycled.\nAs the data suggests, 5.6 million tons of rubbish was recovered in the USA in 1960 and just 6.4% was recycled this year. Recycling in 1965 slightly declined but increased in 1970 when 6.6% of waste recycling took place out of 8 tons. In 1980, more than 14 million tons of garbage were collected and almost 10% was recycled. The recycling rate further developed by almost 2% after 5 years. After a decade, 16% of total waste was recycled and this ratio after that increased steadily and sharply and so did the waste recovery.\nAlmost one-third of the surplus was recycled in 2005 when waste recovery was nearly 80 million tons, about 8 times higher than that of 25 years earlier. A thorough observation indicates that a great percentage of scrap in the US is not recycled during this time. For instance, out of 80 million tons, only about 32% of waste recycling figure in the US shows that another 50 million tons were not recycled. Finally, in 2011, more than one-third of rubbish was recycled which accounted for around 30 million tons of waste produced in the USA while the remaining 60 million tons were not recycled.",
+  "word_count": 256,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be more detailed and specific in its analysis. For example, it could mention the specific years when the recycling rate increased most significantly.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be smoother. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used as precisely as they could be. For example, 'surplus' could be replaced with a more specific term.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. These errors should be corrected for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

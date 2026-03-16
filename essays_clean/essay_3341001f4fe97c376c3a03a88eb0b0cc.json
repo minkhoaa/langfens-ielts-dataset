@@ -1,0 +1,21 @@
+{
+  "id": "32bd4d77-24a0-45d2-8030-38dc971c1986",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "Overall, the entire sugar-making process consists of 7 steps, beginning with growing sugar canes and ending with drying and cooling to get the final product is unrefined sugar.\nFirstly, sugar canes are planted. It takes about 10-12 months for them to grow up. Then, sugarcane is harvested by farmers using sickle (a basic tool for farming, normally sugarcane is harvested by it.) and it is cut in pieces. In the next stage, sugar canes are crushed to get the sugarcane juice, which is sweet liquid\nThe process continues with purifying the juice by using a limestone filter. After turning into juice, the purified sugarcane juice is evaporated at high temperature and changes into syrup. Following this, the syrup is separated to get the sugar crystals. The process finishes with drying and cooling these sugar crystals, and the final product is raw sugar. This raw sugar is used as an important ingredient in foods.",
+  "word_count": 153,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the sugar production process, but there are some inaccuracies and omissions in the content. The report mentions 7 steps instead of the correct 6 steps, and there are some details missing, such as the use of a centrifuge to separate sugar crystals.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear progression of ideas. However, there are some issues with paragraphing and the flow of information could be improved for better organization.",
+    "lexical": "There is a reasonable range of vocabulary used, but some inaccuracies and repetitions are present. The report lacks the precise vocabulary related to sugar production processes and could benefit from more sophisticated lexical choices.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in grammar and punctuation throughout the report. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

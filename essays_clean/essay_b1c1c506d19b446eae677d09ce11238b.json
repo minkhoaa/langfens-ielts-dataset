@@ -1,0 +1,21 @@
+{
+  "id": "35cd46cc-9514-4df2-b5ed-812e18aa8577",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Large public places such as parks and squares are essential in both citites and towns Do you agree or disagree?",
+  "essay_text": "The tax system in some countries varies a lot, but this has a lot of benefits for education and healthcare. In my opinion healthcare and education should be the responsibility of the government.\r\n\r\nOn the one hand, many people believe that the government is responsible for providing healthcare, for example, the government is able to provide support to all people when they have an unfortunate accident or suffer a disease that is easily treatable. Additionally, they can support education for all ages because some families can support a child to study, for example in lower class areas where a person can pay for a child to study, and the government should assist these people.\r\n\r\nIn contrast, some people believe that healthcare and education should not be funded by taxes because they believe it is unfair for education and healthcare to be funded by taxes. For example, some people work hard and should pay more taxes than others, and these people think they cannot afford healthcare and education.\r\n\r\nTherefore, although the tax has some pros and cons, I believe that as long as countries have a fair tax, everyone will support it.",
+  "word_count": 191,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 5.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The essay does not address the prompt at all.\n        *   Score: <4.5 (Specifically, Band 3 or 4). Band 3 is \"does not adequately address any part of the task.\" Band 4 is \"responds to the task only in a minimal way or the answer is tangential.\" Since there is no attempt to address parks/squares, it's a Band 3. Let's stick to the instruction: \"label that criterion as '<4.5'\".",
+    "lexical": "*   Vocabulary is basic but adequate for the *wrong* topic (tax, government, healthcare, education, unfortunate accident).\n        *   Some errors: \"citites\" (in prompt, not essay), \"lower class areas\" (a bit informal/colloquial).\n        *   Range is limited.\n        *   Score: 5.0."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input Essay:** A short essay (approx. 140 words).\n    *   **Prompt:** \"Large public places such as parks and squares are essential in both citites and towns Do you agree or disagree?\"\n    *   **Constraint Checklist & Confidence Score:**\n        1. Use 0.5 increments? Yes.\n        2. Label <4.5 if applicable? Yes.\n ",
+  "_original_topic": "Large public places such as parks and squares are essential in both citites and towns Do you agree or disagree?\n\nThe tax system in some countries varies a lot, but this has a lot of benefits for education and healthcare. In my opinion healthcare and education should be the responsibility of the government.\r\n\r\nOn the one hand, many people believe that the government is responsible for providing healthcare, for example, the government is able to provide support to all people when they have an unfortunate accident or suffer a disease that is easily treatable. Additionally, they can support education for all ages because some families can support a child to study, for example in lower class areas where a person can pay for a child to study, and the government should assist these people.\r\n\r\nIn contrast, some people believe that healthcare and education should not be funded by taxes because they believe it is unfair for education and healthcare to be funded by taxes. For example, some people work hard and should pay more taxes than others, and these people think they cannot afford healthcare and education.\r\n\r\nTherefore, although the tax has some pros and cons, I believe that as long as countries have a fair tax, everyone will support it."
+}

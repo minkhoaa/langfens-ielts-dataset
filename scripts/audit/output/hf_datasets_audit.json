@@ -1,0 +1,748 @@
+{
+  "total_folders": 39,
+  "total_files": 179538,
+  "missing_expected_datasets": [
+    "vietnanh0802__ielts_writing_training_data_prepared",
+    "JackRong__IELTS-writing-feedback-reasoning"
+  ],
+  "datasets": [
+    {
+      "folder": "123Harr__IELTS-WT2-LLaMa3-1k",
+      "file_count": 1000,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": 710,
+      "raw_fields": [
+        "formatted"
+      ],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": ""
+    },
+    {
+      "folder": "Batonia__Ielts_Outline",
+      "file_count": 198,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": 54,
+      "raw_fields": [
+        "Question",
+        "Response"
+      ],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": "Crime dramas on TV negatively influence viewers. Do you agree or disagree?",
+      "note": ""
+    },
+    {
+      "folder": "Binhminh1210__ieltswriting_aiannotatedgradingtask",
+      "file_count": 429,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 215,
+      "raw_fields": [
+        "CC_Details",
+        "CC_Improvements",
+        "CC_Reason",
+        "CC_Score",
+        "CC_Strengths",
+        "Essay",
+        "Evaluation_Id",
+        "Evaluation_Suggestions",
+        "GA_Details",
+        "GA_Improvements",
+        "GA_Reason",
+        "GA_Score",
+        "GA_Strengths",
+        "Image_URL",
+        "LR_Details",
+        "LR_Improvements",
+        "LR_Reason",
+        "LR_Score",
+        "LR_Strengths",
+        "OverallSummary",
+        "Question",
+        "Question_Type",
+        "TA_Details",
+        "TA_Improvements",
+        "TA_Reason",
+        "TA_Score",
+        "TA_Strengths",
+        "TaskType"
+      ],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by sel...",
+      "note": ""
+    },
+    {
+      "folder": "IELTS8__academic_qa",
+      "file_count": 0,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": null,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": "EMPTY"
+    },
+    {
+      "folder": "Jackrong__IELTS-writing-feedback-reasoning",
+      "file_count": 8946,
+      "skill": "writing",
+      "has_band_score_pct": 100,
+      "avg_word_count": 1062,
+      "raw_fields": [
+        "conversation",
+        "evaluation",
+        "generator",
+        "id",
+        "reasoning"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "In some countries, more and more people are becoming interested in finding out about the history of the house or buildin...",
+      "note": ""
+    },
+    {
+      "folder": "NicholasHuang__ieltsmaptask",
+      "file_count": 0,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": null,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": "EMPTY"
+    },
+    {
+      "folder": "R0b000__Ielts_Project",
+      "file_count": 0,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": null,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": "EMPTY"
+    },
+    {
+      "folder": "Steven111223__IELTs-Speaking-answer",
+      "file_count": 216,
+      "skill": "speaking",
+      "has_band_score_pct": 0,
+      "avg_word_count": 34,
+      "raw_fields": [],
+      "usability": [
+        "M2_speaking_finetune"
+      ],
+      "sample_prompt": "What do you not share with others?",
+      "note": ""
+    },
+    {
+      "folder": "Steven111223__coherence-speaking-part2-ielts",
+      "file_count": 1615,
+      "skill": "speaking",
+      "has_band_score_pct": 100,
+      "avg_word_count": 35,
+      "raw_fields": [
+        "avg_subject_position",
+        "conj_cefr_avg",
+        "conj_cefr_max",
+        "conj_count",
+        "conj_norm",
+        "conj_types_used",
+        "conj_variety",
+        "conjunction_score",
+        "elli_norm",
+        "ellipsis_score",
+        "ellipsis_similarity_score",
+        "final_base",
+        "final_score",
+        "final_score_raw",
+        "global_relevance",
+        "id",
+        "lex_norm",
+        "lexical_score",
+        "local_overlap_max",
+        "local_overlap_mean",
+        "local_overlap_min",
+        "penalty",
+        "quecard",
+        "ref_norm",
+        "reference_score",
+        "reference_semantic_support",
+        "sentence_count",
+        "theme_is_topic_ratio",
+        "theme_norm",
+        "theme_score"
+      ],
+      "usability": [
+        "M2_speaking_finetune"
+      ],
+      "sample_prompt": "Describe a busy day at work.",
+      "note": ""
+    },
+    {
+      "folder": "TraTacXiMuoi__Ielts_writing_task1_academic",
+      "file_count": 0,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": null,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": "EMPTY"
+    },
+    {
+      "folder": "binhng__scoring_ielts_dataset_v1",
+      "file_count": 4360,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": 404,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": ""
+    },
+    {
+      "folder": "binhng__scoring_ielts_dataset_v2",
+      "file_count": 4360,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": 6,
+      "raw_fields": [
+        "Instruction",
+        "Response",
+        "chat"
+      ],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": "You are an Ielts examiner and you need to grade the following essay. Focus on the logical structure, presence of introdu...",
+      "note": ""
+    },
+    {
+      "folder": "btnotpt__ielts_task_2",
+      "file_count": 10219,
+      "skill": "unknown",
+      "has_band_score_pct": 100,
+      "avg_word_count": 310,
+      "raw_fields": [
+        "feedback"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "In many countries, very few young people read newspapers or follow the news on TV. What do you think are causes of this?...",
+      "note": ""
+    },
+    {
+      "folder": "chillies__DPO_ielts_writing",
+      "file_count": 768,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 314,
+      "raw_fields": [
+        "chosen",
+        "rejected\r\r"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "It is a fact that the majority of people who are sent to prison commit further crime after their release.What is causing...",
+      "note": ""
+    },
+    {
+      "folder": "chillies__IELTS-writing-task-2-evaluation",
+      "file_count": 10324,
+      "skill": "writing",
+      "has_band_score_pct": 90,
+      "avg_word_count": 270,
+      "raw_fields": [
+        "evaluation"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "men and women are different in terms of their characteristics and abilities. for this reason, their jobs are better done...",
+      "note": ""
+    },
+    {
+      "folder": "chillies__IELTS_essay_human_feedback",
+      "file_count": 1762,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 313,
+      "raw_fields": [
+        "chosen",
+        "rejected"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Today, the high sales of popular consumer goods reflect the power of advertising and not the real needs of the society i...",
+      "note": ""
+    },
+    {
+      "folder": "chillies__IELTS_evaluations",
+      "file_count": 10407,
+      "skill": "unknown",
+      "has_band_score_pct": 80,
+      "avg_word_count": 298,
+      "raw_fields": [
+        "evaluation"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Directors of organizations receive higher salaries than the ordinary worker, some people think it is necessary while oth...",
+      "note": ""
+    },
+    {
+      "folder": "duwuonline__ielts_science1_v1",
+      "file_count": 0,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": null,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": "EMPTY"
+    },
+    {
+      "folder": "duwuonline__ielts_science1_v2",
+      "file_count": 0,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": null,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": "EMPTY"
+    },
+    {
+      "folder": "duwuonline__task2_ielts",
+      "file_count": 0,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": null,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": "EMPTY"
+    },
+    {
+      "folder": "felixnatanaelbutarbutar__coherence-ielts-part1-part2",
+      "file_count": 932,
+      "skill": "speaking",
+      "has_band_score_pct": 100,
+      "avg_word_count": 43,
+      "raw_fields": [
+        "adj_sim",
+        "bullet_frac",
+        "bullet_target",
+        "conn_density",
+        "connector_density",
+        "id",
+        "orig_class_synth",
+        "orig_id",
+        "part",
+        "qa_coverage",
+        "rel_score",
+        "rel_target",
+        "sent_count"
+      ],
+      "usability": [
+        "M2_speaking_finetune"
+      ],
+      "sample_prompt": "What do you do in your free time?",
+      "note": ""
+    },
+    {
+      "folder": "felixnatanaelbutarbutar__part2-ielts-coherence",
+      "file_count": 1615,
+      "skill": "speaking",
+      "has_band_score_pct": 100,
+      "avg_word_count": 35,
+      "raw_fields": [
+        "avg_subject_position",
+        "conj_cefr_avg",
+        "conj_cefr_max",
+        "conj_count",
+        "conj_norm",
+        "conj_types_used",
+        "conj_variety",
+        "conjunction_score",
+        "elli_norm",
+        "ellipsis_score",
+        "ellipsis_similarity_score",
+        "final_base",
+        "final_score",
+        "final_score_raw",
+        "global_relevance",
+        "id",
+        "lex_norm",
+        "lexical_score",
+        "local_overlap_max",
+        "local_overlap_mean",
+        "local_overlap_min",
+        "penalty",
+        "quecard",
+        "ref_norm",
+        "reference_score",
+        "reference_semantic_support",
+        "sentence_count",
+        "theme_is_topic_ratio",
+        "theme_norm",
+        "theme_score"
+      ],
+      "usability": [
+        "M2_speaking_finetune"
+      ],
+      "sample_prompt": "Describe a busy day at work.",
+      "note": ""
+    },
+    {
+      "folder": "hadeelbkh__IELTS-Writing-Task-2-Instruction-Tuning-Dataset",
+      "file_count": 10324,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 573,
+      "raw_fields": [],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": null,
+      "note": ""
+    },
+    {
+      "folder": "hadeelbkh__tokenized-IELTS-writing-task-2-evaluation-DialoGPT-medium",
+      "file_count": 9874,
+      "skill": "writing",
+      "has_band_score_pct": 80,
+      "avg_word_count": 256,
+      "raw_fields": [
+        "__index_level_0__",
+        "attention_mask",
+        "evaluation",
+        "input_ids",
+        "input_text",
+        "labels",
+        "target_text"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "in many countries today, parents are able to choose to sent their children to single-sex schools or co-educational schoo...",
+      "note": ""
+    },
+    {
+      "folder": "hai2131__IELTS-essays-task-1",
+      "file_count": 13925,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 199,
+      "raw_fields": [
+        "coherence_cohesion_description",
+        "coherence_cohesion_score",
+        "grammatical_range_accuracy_description",
+        "grammatical_range_accuracy_score",
+        "image",
+        "image_description",
+        "lexical_resource_description",
+        "lexical_resource_score",
+        "overall_band_score",
+        "subject",
+        "task_response_description",
+        "task_response_score"
+      ],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": "Multiple Graphs",
+      "note": ""
+    },
+    {
+      "folder": "j-hyeok__CLEAN-IELTS-writing-task-2-evaluation",
+      "file_count": 7919,
+      "skill": "writing",
+      "has_band_score_pct": 100,
+      "avg_word_count": 287,
+      "raw_fields": [],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Some people think that art is an essential subject for children at school while others think it is a waste of time. Disc...",
+      "note": ""
+    },
+    {
+      "folder": "jassiyu__ielts_writing_cleaned",
+      "file_count": 541,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 303,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": ""
+    },
+    {
+      "folder": "karanzrk__ielts",
+      "file_count": 1435,
+      "skill": "unknown",
+      "has_band_score_pct": 100,
+      "avg_word_count": 232,
+      "raw_fields": [],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": null,
+      "note": ""
+    },
+    {
+      "folder": "lijinyang0226__IELTS_dataset_5000_v2",
+      "file_count": 5000,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": 382,
+      "raw_fields": [],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": "Based on the IELTS writing scoring criteria, please evaluate the following essay on four aspects:\n\n1. Task Achievement (...",
+      "note": ""
+    },
+    {
+      "folder": "mshojaei77__ielts-practice-sentences",
+      "file_count": 43057,
+      "skill": "unknown",
+      "has_band_score_pct": 0,
+      "avg_word_count": 14,
+      "raw_fields": [
+        "Keywords"
+      ],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": ""
+    },
+    {
+      "folder": "qwertyuiopasdfg__IELTs-Speaking-answer",
+      "file_count": 216,
+      "skill": "speaking",
+      "has_band_score_pct": 0,
+      "avg_word_count": 34,
+      "raw_fields": [],
+      "usability": [
+        "M2_speaking_finetune"
+      ],
+      "sample_prompt": "What do you not share with others?",
+      "note": ""
+    },
+    {
+      "folder": "toppro225__DPO_Dataset_Ielts_Writing_Task1_General_Final",
+      "file_count": 500,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 132,
+      "raw_fields": [
+        "Unnamed: 0",
+        "chosen",
+        "rejected"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "You recently ate at a restaurant and the service was very slow and the food was cold. Write a letter to the restaurant m...",
+      "note": ""
+    },
+    {
+      "folder": "toppro225__dpo_dataset_ielts_writing_task1_general",
+      "file_count": 248,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 147,
+      "raw_fields": [
+        "chosen",
+        "rejected"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Your company is sending you to an overseas office for six months. You want to rent out your apartment while you are away...",
+      "note": ""
+    },
+    {
+      "folder": "toppro225__ielts_writing",
+      "file_count": 499,
+      "skill": "writing",
+      "has_band_score_pct": 100,
+      "avg_word_count": 252,
+      "raw_fields": [
+        "evaluate",
+        "task_type"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "The diagram below shows the life cycle of the honey bee.Write a report for a university, lecturer describing the informa...",
+      "note": ""
+    },
+    {
+      "folder": "toppro225__ielts_writing_task1_general",
+      "file_count": 500,
+      "skill": "writing",
+      "has_band_score_pct": 100,
+      "avg_word_count": 135,
+      "raw_fields": [
+        "Essay",
+        "Evaluation",
+        "Prompt"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Your company is sending you to an overseas office for six months. You want to rent out your apartment while you are away...",
+      "note": ""
+    },
+    {
+      "folder": "vietanh0802__ielts_writing_gold_standard_test_set_no_eval",
+      "file_count": 100,
+      "skill": "writing",
+      "has_band_score_pct": 100,
+      "avg_word_count": 307,
+      "raw_fields": [
+        "__index_level_0__",
+        "band_numeric",
+        "coherence_cohesion",
+        "evaluation",
+        "grammatical_range",
+        "lexical_resource",
+        "task_achievement"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Some people think that children should not watch television because it has negative effects, while others believe that t...",
+      "note": ""
+    },
+    {
+      "folder": "vietanh0802__ielts_writing_task_2_mismatches_filtered",
+      "file_count": 9659,
+      "skill": "writing",
+      "has_band_score_pct": 100,
+      "avg_word_count": 290,
+      "raw_fields": [
+        "__index_level_0__",
+        "evaluation"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Some people believe that eventually all jobs will be done by artificial intelligence (AI) robots.\nWhat is your opinion?",
+      "note": ""
+    },
+    {
+      "folder": "vietanh0802__ielts_writing_task_2_mismatches_filtered_structured",
+      "file_count": 9600,
+      "skill": "writing",
+      "has_band_score_pct": 90,
+      "avg_word_count": 278,
+      "raw_fields": [
+        "__index_level_0__",
+        "coherence_cohesion",
+        "evaluation",
+        "grammatical_range",
+        "lexical_resource",
+        "task_achievement"
+      ],
+      "usability": [
+        "M1_writing_finetune"
+      ],
+      "sample_prompt": "Advertisements are becoming more and more common in everyday life. Is it a positive or negative development?",
+      "note": ""
+    },
+    {
+      "folder": "vietanh0802__ielts_writing_training_data_prepared",
+      "file_count": 8990,
+      "skill": "writing",
+      "has_band_score_pct": 0,
+      "avg_word_count": 777,
+      "raw_fields": [
+        "training_text"
+      ],
+      "usability": [
+        "none"
+      ],
+      "sample_prompt": null,
+      "note": ""
+    }
+  ],
+  "summary": {
+    "M1_writing_usable": {
+      "count": 17,
+      "total_files": 93084,
+      "datasets": [
+        "Jackrong__IELTS-writing-feedback-reasoning",
+        "btnotpt__ielts_task_2",
+        "chillies__DPO_ielts_writing",
+        "chillies__IELTS-writing-task-2-evaluation",
+        "chillies__IELTS_essay_human_feedback",
+        "chillies__IELTS_evaluations",
+        "hadeelbkh__IELTS-Writing-Task-2-Instruction-Tuning-Dataset",
+        "hadeelbkh__tokenized-IELTS-writing-task-2-evaluation-DialoGPT-medium",
+        "j-hyeok__CLEAN-IELTS-writing-task-2-evaluation",
+        "karanzrk__ielts",
+        "toppro225__DPO_Dataset_Ielts_Writing_Task1_General_Final",
+        "toppro225__dpo_dataset_ielts_writing_task1_general",
+        "toppro225__ielts_writing",
+        "toppro225__ielts_writing_task1_general",
+        "vietanh0802__ielts_writing_gold_standard_test_set_no_eval",
+        "vietanh0802__ielts_writing_task_2_mismatches_filtered",
+        "vietanh0802__ielts_writing_task_2_mismatches_filtered_structured"
+      ]
+    },
+    "M2_speaking_usable": {
+      "count": 5,
+      "total_files": 4594,
+      "datasets": [
+        "Steven111223__IELTs-Speaking-answer",
+        "Steven111223__coherence-speaking-part2-ielts",
+        "felixnatanaelbutarbutar__coherence-ielts-part1-part2",
+        "felixnatanaelbutarbutar__part2-ielts-coherence",
+        "qwertyuiopasdfg__IELTs-Speaking-answer"
+      ]
+    },
+    "M3_grammar_usable": {
+      "count": 0,
+      "total_files": 0,
+      "datasets": []
+    },
+    "not_usable": 17
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8c800d0f-5ec3-4dec-9a8b-f0745e50956f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8385 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the map of Garldson, a town with a population of 65,000, and the possible location for one or two new supermarkets.\nOverall, Garldson is one of the largest towns in the area, which limits with Cransdon in the Southeast (25 km away), Bransdon in the Southwest (16 km away) and Hindon in the northwest (12 km away). In particular, one Main road crosses the town from the south to the north and some railways depart from the urban zone towards other towns.\nGarldson is composed of two main areas, one of which is the bigger one known as the Countryside. A new supermarket is supposed to be built in the northwest of this area, between the railway and the main road to Hindon.\nOn the other hand, located within the Countryside is the urban zone, which is composed of the Housing zone, the Industry zone and the Town Centre (where no traffic is allowed). Precisely, the second new supermarket is planned to be developed there.",
+  "word_count": 168,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the map and identifying the two possible sites for the supermarket. However, some minor inaccuracies and omissions are present, such as referring to the visual information as a 'graph' instead of a 'map'.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph logically connected to the previous one. However, some cohesion devices could be used more effectively to link ideas between sentences.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not entirely accurate (e.g., 'limits with' instead of 'borders with'). Additionally, some phrases, such as 'one of the largest towns in the area', could be rephrased for more precision.",
+    "grammar": "The report demonstrates a good range of sentence structures, but some minor errors in grammar and punctuation are present (e.g., missing articles, incorrect verb tenses)."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

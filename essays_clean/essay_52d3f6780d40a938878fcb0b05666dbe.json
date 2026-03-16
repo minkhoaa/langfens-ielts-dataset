@@ -1,0 +1,21 @@
+{
+  "id": "f29163ee-e21c-4dcd-a3e7-cdadfb942366",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The three given pie charts compare the percentage of total school spending in UK in 1981, 1991 and 2001.\nIn 1981 there was an equal spending on furniture and equipment and resources, which took 15% each. Total spending on other workers’ salaried was 28%. Spending on Insurance was least, only 2% whereas teachers’ salaries had minimum of school spending.\nIn 1991, half of school’s budget was for teachers’ salaries, which was rose of 10% from figures of 1981. Total spending on furniture and equipment and other workers’ salaries slightly decreased by 10% and 6% respectively. Whereas, there was minor increase in resources(books) from 15% in 1981 to 20% in 1991 and insurance from 2% in 1981 to 3% in 2001.\nIn 2001, total spending on teacher’s salaries(45%), resources(9%) and other worker’s salaries(15%) fell slightly. Whereas, insurance climb minimally. Furniture and equipment gain the spending again after two decades(23%).\nOverall it can be seen that there was fluctuation in each category, except insurance because it keep climbing.",
+  "word_count": 166,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by comparing the percentage of total school spending in the UK in 1981, 1991, and 2001. However, there are some inaccuracies and omissions in the reporting of the data, such as the incorrect comparison of insurance expenses and the lack of specific percentages for 'other workers' salaries' in 1991 and 2001.",
+    "coherence": "The message is generally coherent and cohesive, but there are some issues with paragraphing and organization. The report would benefit from clearer paragraph structure and more cohesive linking of ideas.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, but there are some inaccuracies and imprecise word choices. Additionally, there is a need for more varied and sophisticated vocabulary to describe the changes in spending.",
+    "grammar": "There is evidence of a range of grammatical structures, but there are also noticeable errors in sentence structure, tense usage, and subject-verb agreement. Punctuation and grammatical accuracy need improvement for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

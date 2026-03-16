@@ -1,0 +1,21 @@
+{
+  "id": "b709a735-69e9-4255-a8ee-b2e73536594d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12478 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph shows changes in the birth and death rates in New Zealand since 1901, and forecasts trends tip until 2101.\nBetween 1901 and the present day, the birth rate has been consistently higher than the death rate. It stood at 20,000 at the start of this period and increased to a peak of 66,000 in 1961. Since then the rate has fluctuated between 65 and 50 thousand and it is expected to decline slowly to around 45,000 births by the end of the century.\nIn contrast, the death rate started below 10,000 and has increased steadily until the present time. This increase is expected to be more rapid between 2021 and 2051 when the rate will probably level off at around 60,000, before dropping slightly in 2101.\nOverall, these opposing trends mean that the death rate will probably overtake the birth rate in around 2041 and the large gap between the two levels will be reversed in the later part of this century.",
+  "word_count": 164,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the trends in birth and death rates in New Zealand. However, there are some minor inaccuracies in the data, such as the birth rate starting at 20,000, which is not mentioned in the graph.",
+    "coherence": "The report is well-organized and easy to follow, with each paragraph focusing on a specific aspect of the graph. However, some cohesion devices could be used more effectively to link the paragraphs together.",
+    "lexical": "The report uses a range of vocabulary, but some words and phrases are repeated, and there is limited use of more precise and sophisticated vocabulary. Additionally, some phrases, such as 'tip until 2101', are not idiomatic.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as the use of commas, and some sentences could be more concise and clear."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

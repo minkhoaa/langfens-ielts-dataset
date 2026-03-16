@@ -1,0 +1,21 @@
+{
+  "id": "a48ae3a4-29ec-4aea-9415-4c70f20a3ed3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The pie chart shows the amount of revenue and expenditure in 2016 for a children’s charity in the USA. Overall, we can see that donated food accounted for the majority of the income, while program services accounted for the most expenditure.\nIn detail, the donated food has the provided most of the revenue for the charity, at 86.6%. Similarlly , with regards to expenditures the program service, acounted for nearly all of the outgoings with 95.8%.\nThe other categories were much smaller. Community contributions which were the second largest revenue source, brought in 10.4% of the overall income, and this was followed by program revenue at 2.2%. Investment income, government grants, and other income were very small sources of revenue, accounting for only 0.8% combined.\nAside from program services, ther were only two more expenditures, funraising an.d general, accounting with 2.6% and 1.6%.The total amount of income was $53,561,580, which was just enough to cover the expenditures of $53,224,896",
+  "word_count": 159,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the visual information, discussing the revenue sources and expenditures of a children's charity in the USA in 2016. However, there are some inaccuracies and omissions in the details, such as the incorrect mention of 'program revenue' as 'program service' and the omission of 'management/general' in the discussion of expenditures.",
+    "coherence": "The overall structure is clear, with an introduction, detailed body paragraphs, and a conclusion. However, there are some issues with coherence and cohesion, such as repetitive use of certain phrases and inconsistencies in the presentation of information.",
+    "lexical": "There is a good range of vocabulary used to describe the visual information. However, there are some inaccuracies and imprecise word choices, and some sentences are awkwardly phrased.",
+    "grammar": "A variety of sentence structures are attempted, but there are noticeable errors in punctuation, subject-verb agreement, and word forms. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "13f097bd-8965-4a07-bd95-e345857989e6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11529 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provided illustrates the percentage of men and women who consumed a necessary daily amount of fruit and vegetables in the UK in 2006. Overall, people between the ages of 55-64 led among others.\nRegarding women who eat five or more portions of fruit and vegetables per day, the highest number is in the group of females of the age 55-64, which is almost 35%. It is followed by the next age group of 65-74, whose number is 30%, and the third place belongs to females older than 75 years old with 25%. The next positions took women of 45-54, 35-44, 25-34, and 19-24, respectively. Thus, it can be observed that in these age categories, the older women were, the more vegetables and fruit they consumed.\nSimilar statistics can be seen among men. Men aged 55-64 have a leading number, that is around 32%, followed by men of 65-74 years old with approximately 27% and men of 75 years old with the same number that women had, of 25%. The male tendency across the other ages is also the same as across females.",
+  "word_count": 185,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 3.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the data but lacks specific details mentioned in the description. The focus on age groups consuming the recommended portions of fruit and vegetables is not entirely accurate.",
+    "coherence": "The report lacks overall coherence and cohesion. The organization of ideas is unclear, and there are abrupt transitions between different age groups and genders.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetition are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement and word choice that affect the overall accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

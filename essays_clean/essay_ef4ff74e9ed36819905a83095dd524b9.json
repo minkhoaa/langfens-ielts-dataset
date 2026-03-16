@@ -1,0 +1,21 @@
+{
+  "id": "d79c3d3c-2f59-4a8f-862c-e6b1329df586",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The given pie charts provide information the proportion of funds spent and received in a year by a children’s charity situated in the USA in 2016.\nOverall, the general trend showed that the total from revenue sources is higher than expenditures of the children’s charity in USA in one year.\nIn the first, we can see greater revenue sources for donated food is three-quarters. Additionally, one-tenth from community contribution which is 10 per cent. Nevertheless, less than 5 proportion from program revenue. In addition, other income least numbered 0.4%. Moreover, investment income and from government grants have the same percentages it is 0.2% smaller than other income.\nIn stark contrast, it can be seen the largest proportion of expenditures is for program services is 95.8%. Just in the same way, spending for fundraising amounted to 2.6 percent. Lastly, outgoing to management and general expenses smaller than fundraising at 1.6 percent.",
+  "word_count": 150,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the pie charts, comparing revenue sources and expenditures. However, there are some inaccuracies in the data representation, such as stating 'three-quarters' for donated food when it is actually 86.6%. The report meets the word count requirement and provides a clear overview.",
+    "coherence": "The report is generally coherent and cohesive, with a clear introduction, body, and conclusion. There is a logical progression of ideas, but some sentences are overly complex or unclear, affecting the overall flow. Paragraphing is mostly appropriate, but some sentences could be better connected for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances of inaccuracies and awkward phrasing that hinder the clarity of the message. Some terms could be more precisely used, and there are minor grammatical errors present.",
+    "grammar": "While a variety of sentence structures are attempted, there are some grammatical errors and awkward constructions that impact the overall accuracy. Punctuation is generally used correctly, but there are issues with verb tense consistency and word choice."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

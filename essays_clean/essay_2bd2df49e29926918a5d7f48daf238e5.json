@@ -1,0 +1,21 @@
+{
+  "id": "f9863e7b-2a9e-4af3-9086-28c1b318afcc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6377 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the rates of unemployment in the US and Japan from March 1993 to March 1999.\nOverall, it is evident that during this six-year period, the unemployment rates in the US decreased, whereas more people consistently became jobless in Japan.\nDuring March 1993, 7 percent of the workforce in the United States was unemployed, which was the highest proportion within the period. This figure then declined rapidly over the next two years and by March 1995, it reached a low of approximately 5.4 percent and remained relatively stable around this number for the following years until 1997, when it continued to fluctuate downwards. By March 1999, it had plummeted to roughly 4.1% of the workforce.\nOn the other hand, unemployment rates in Japan started off at around 2.3 percent in 1993 and continuously rose over the period with minor fluctuations. Ultimately, the proportion of jobless Japanese citizens peaked at 4.7% by March 1999.",
+  "word_count": 156,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the graph, highlighting the key trends and making relevant comparisons between the US and Japan.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically and smoothly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the trends and make comparisons. The language is sophisticated and natural.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. Punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

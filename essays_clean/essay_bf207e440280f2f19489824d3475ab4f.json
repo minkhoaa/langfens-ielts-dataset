@@ -1,0 +1,21 @@
+{
+  "id": "103a37be-d077-4dd0-9af1-5d5dcfc3a66e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4902 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how many tourists visited the Caribbean island in the period from 2010 to 2017.\nOverall, it can be clearly seen that there was a growth in the total number of tourists who visited the island.\nAccording to the graph, at the beginning of the given period, the difference between the number of tourists who stayed on cruise ships (0.25 million) and those who stayed on the island (0.75 million) was approximately 0.5 million people. However, in 2011, the gap between the two types of tourists reduced. In the next 5.5 years, from 2011 to 2015, the rise in popularity for both increased and reached the same number of tourists, accounting for a bit less than 1.5 million tourists. From that period, the popularity of staying on cruise ships continued increasing and reached its peak by the year 2017 with 2 million tourists in total. However, there was a slight decline in the number of tourists staying on the island that appeared in 2016. Yet, the number of tourists for this category rolled back to the number of the period from 2013 to 2015 when it reached its highest point.",
+  "word_count": 193,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between the number of tourists staying on cruise ships and the island are not consistently made throughout the report.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with the logical progression of ideas and the organization of information. The report would benefit from clearer paragraphing to improve overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report would benefit from more precise and varied word choices to enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in sentence construction and tense usage. More attention to grammatical accuracy is needed to improve the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

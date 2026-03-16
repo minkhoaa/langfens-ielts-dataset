@@ -1,0 +1,21 @@
+{
+  "id": "08e711aa-f71a-4178-a2e5-b4f6768882a7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The image illustrates the process by which sugar is produced from sugar cane\nIn total, the process has 7 steps starting with planting sugar cane and ending with the real sugar for sale\nIn the first step, the farmer plants sugar cane 12 -18 months before harvesting, which can be done by people or machines. Following this, they use a specialized machine called the crusher machine, which has large roller presses to crush sugar cane and make juice from it. The next step is to the juice will be refined with a limestone filter. The subsequent step is evaporation, during the resulting juice is heated and thickened to make syrup\nThe sixth step in the sugar-producing process is crystallization: the crystals are spun in a centrifuge to remove the liquid and produce raw sugar. Finally, the sugar is dried and cooled before being packed and shipped to grocery stores or other consumption",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the sugar production process are covered, but some details are missing, such as the specific order of the steps and the comparison between them.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

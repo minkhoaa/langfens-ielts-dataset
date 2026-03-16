@@ -1,0 +1,21 @@
+{
+  "id": "4c0f3f76-9f59-4f35-b455-6da2adef8d38",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5538 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the most widely consumed sources of energy (oil, natural gas, coal, hydroelectric power, nuclear power) in the USA in 1980 and 1990. Units are measured in percentages.\nOverall, the pie graph clearly depicts the increasing and decreasing popularity of energy in the UK in the given period. The majority consumption in 1980 belongs to oil and natural gas energy, and in 1990 it was oil and coal while hydroelectric power and nuclear power hit the bottom of the list due to the smallest expenditure during the period given.\nIn 1980, the small quantity of hydroelectric power and nuclear power consisted of only 5% but the biggest number of consumed energy was oil which made up 42%.\nIn 1990, the percentage of nuclear power increased to 10% whereas hydroelectric power bottomed out at 5%.At the same time oil energy decreased to 33% but still remained with the highest index. Furthermore insignificant differences appeared in coal (from 22% to 27%) and natural gas (from 26% to 25%).",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the charts. However, there are some minor inaccuracies in the data, such as the statement about the 'smallest expenditure' for hydroelectric and nuclear power. The report could also benefit from a more detailed analysis of the changes in energy consumption between 1980 and 1990.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some minor issues with sentence structure and flow, which could be improved with more careful editing.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. These errors could be corrected with more careful proofreading."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

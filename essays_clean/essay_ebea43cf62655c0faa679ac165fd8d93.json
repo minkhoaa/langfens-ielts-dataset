@@ -1,0 +1,21 @@
+{
+  "id": "ae36ffa4-c988-4b5e-bac7-f9984e55965f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7510 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average number of hours required to produce a vehicle by four car manufacturers (General Motors, Ford, Toyota, and Honda) in the US between 1998 and 2005.\nOverall, General Motors and Ford consistently spent more time producing cars compared to Toyota and Honda throughout the period. However, both General Motors and Ford showed a significant reduction in production time by 2005. In contrast, Toyota and Honda experienced relatively minor fluctuations and remained more stable over the years.\nIn 1998, General Motors required the most time to manufacture a vehicle, taking approximately 32 hours per unit. This figure steadily decreased over the years, falling to around 24 hours by 2005. Ford also showed a similar downward trend but with more variation. Between 1998 and 2001, the time rose from 28 to 31 hours, before dropping sharply to match General Motors at 24 hours in 2005.\nToyota’s production time was relatively stable, hovering around 22 hours from 1998 to 2001. However, it saw a slight rise to nearly 24 hours in 2002 and 2003 before declining to 20 hours in 2005, making it the most efficient manufacturer by the end of the period. Similarly, Honda’s production time fluctuated between 20 and 24 hours but did not show any significant long-term change.",
+  "word_count": 213,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main trends. All key features are accurately described.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

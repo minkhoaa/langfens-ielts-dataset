@@ -1,0 +1,21 @@
+{
+  "id": "15854d86-1e94-4712-adf7-e0f3d45a4a3a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "The pie charts illustrate a comparison of five types of energy production (coal, gas, nuclear, petro, and others) in France for the years 1995 and 2005, with units measured in percentages.\nOverall, in both years, coal made up the largest portion of energy production, while “others” constituted the smallest portion. Additionally, the share of petro decreased, whereas the other four types of energy increased.\nIn 1995, the coal sector accounted for 29.80% of energy production in France and experienced a slight growth of around 1.1% by 2005. At the beginning of the period, nuclear and other energy production comprised 6.40% and 4.90% of the pie chart, respectively, and these figures rose to 10.10% and 9.10% in 2005.\nOn the other hand, the gas sector, which showed the smallest growth throughout the period, was at 29.63% in 1995 and increased by about 0.7% over ten years. Furthermore, petro, which comprised almost a quarter of France’s energy production in 1995, fell to 19.55% in 2005.",
+  "word_count": 163,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main trends and provides specific data points. However, there are minor inaccuracies in the data, which could be improved with more careful analysis of the visual information.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly, with clear transitions between ideas.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. However, there are a few instances where more precise language could be used.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency. The sentences are well-constructed and varied, with no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

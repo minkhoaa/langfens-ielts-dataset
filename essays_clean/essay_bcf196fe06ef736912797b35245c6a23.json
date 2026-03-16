@@ -1,0 +1,21 @@
+{
+  "id": "1d4a0cc8-8578-4370-9f25-bea138658529",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8901 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates the average salaries per year of doctors and other workers in seven nations in 2004.\nIn general, it is clear that the pay of doctors registered the highest position compared to other professions in the countries surveyed. Additionally, both doctors and non-doctor occupations of the United States were paid salaries which outnumbered the figure for the others.\nRegarding the jobs’ annual pay in the United States, the remuneration medical professionals received was $120.000 in 2004, exceeding that of Italian doctors by a ratio of 2 to 1. Relatively similar to earnings for them in Italy, those in the Czech Republic and Germany accounted for the same proportion, each at just over $60.000. Besides, there was a similarity in the figures for other occupations’ payings among three distinct areas named Italy, the Czech Republic and Germany, which were less than a third of the salaries of doctors in these three countries ( roughly $20.000). Moreover, workers in Italy and the Czech Republic were earners, paid the lowest earnings among those in other countries, while other American professions’ salaries were the highest, at more than $40.000.\nIn comparison with health professionals’ pay in France and Switzerland, demonstrating an equal share ($70.000), that in Finland was around $20.000 less than the former. In addition, it could be observed that the salaries of French non-doctors professions differ from that of Swiss ones by approximately $10.000, standing at $30.000 and $40.000, respectively. Furthermore, there is a slight disparity between the remuneration of other Finnish workers and that of its German counterpart, with the former being $5.000 higher than the latter.",
+  "word_count": 270,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart, highlighting the pay differences between doctors and other workers in the seven countries. However, there are some inaccuracies and omissions in the data presented, such as incorrect salary figures and missing comparisons for some countries.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of unclear pronoun references and awkward phrasing that affect the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report, with some attempts at using more sophisticated language. However, there are instances of inaccuracies and repetition that could be improved.",
+    "grammar": "A wide range of grammatical structures is attempted, and the report demonstrates good control of grammar and punctuation. However, there are some errors in sentence structure and verb tense consistency that could be refined."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

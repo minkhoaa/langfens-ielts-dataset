@@ -1,0 +1,21 @@
+{
+  "id": "5bb47475-ba49-4b80-a534-c6c52b4646e5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The two bara illustrates the electricity produced through renewable and non-renewable energy in United States over a period of 10 years. The generation of energy was in large scale and, hence it was measured in billion kilowatt per hours.\nOverview, it can be clearly seen that the non-renewable energy sources was more significantly more popular than the renewable source of energy throughout the time. However, a certain decrease in the non-renewable energy was noted over the years which is not in the case of renewable sources of energy.\nIn 2019, the natural gas was greatly produced in year of 2019 which was 1582 billion killowatt-hours, whereas the coal was most produced in year of 2009. The production of petroleum was very low in the both year which was 57 billions killowatt-hours in 2009 and 40 billions killowatts-hours in 2019. The production of renewable energy sources of wind was produced highest over the period of times and the solar energy sources was produced lowest in year 2009.",
+  "word_count": 166,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The main features are identified, but there are some inaccuracies and omissions in the report. The comparison between renewable and non-renewable energy sources is not clearly presented.",
+    "coherence": "The report lacks coherence and cohesion due to the disjointed presentation of information. Paragraphing is not effectively managed.",
+    "lexical": "There is a limited range of vocabulary used, and some inaccuracies in word choice and expression. More precise and varied vocabulary could enhance the report.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence structure is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

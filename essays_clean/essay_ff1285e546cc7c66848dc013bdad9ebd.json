@@ -1,0 +1,21 @@
+{
+  "id": "cc6d580a-81af-46d4-b9a7-6b1aedfeb6c1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The bar chart illustrates about how much people living in New York spent on swimming costumes, whereas line chart gives information about temperature of City from January to June of 2012.\nIn general, sales of bathing suit is much more in April then in other month, while least number of sales is in June. Furthermore, the temperature in mid of the years is highest compare to the starting of the year.\nAs per the data, We can see lot of fluctuation in sales of suits. In January, the sales was 100 thousand dollar which keep on increasing and reached almost 300 thousand doller in April which is the highest. However, after that the sales start to decline and in mid of the year the sales reached the lowest which is around 20 thousand dollar.\nIn line chart, we can clearly see the rising of temperature ever month. Starting of the year the temperature was 30 degree which keep on inclining and reached around 50. F in April. Likewise, at the mid of the year the temperature reached 65 degree Fahrenheit.",
+  "word_count": 180,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it misses some key details and comparisons. For example, it doesn't mention the positive correlation between sales and temperature, and it doesn't accurately describe the sales trend in June.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The paragraphs are not always well-structured, and some sentences are difficult to understand.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The language is not always precise or sophisticated.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The errors include incorrect verb tenses, articles, and prepositions."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

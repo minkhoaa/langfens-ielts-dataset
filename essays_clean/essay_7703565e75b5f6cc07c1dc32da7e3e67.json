@@ -1,0 +1,21 @@
+{
+  "id": "678babcb-19b5-49c3-8934-996425e26446",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The given picture illustrates how the olive oil production process takes place.\nLooking at the illustration, it is immediately evident that the oil-making procedure is a man-made linear process that requires a combination of both human labor and machines. Additionally, there are a total of seven main steps involved, beginning with the harvesting of olive fruits and culminating in the marketable final products.\nIn the first step, olives are collected from trees and then washed thoroughly in cold water by a rinsing machine. After which, the olives are transferred through a conveyor belt to be smashed. The smashing machine separates the fruits into paste and stones. Once the classification has been completed, the olive paste is stuffed into perforated bags, and the process continues while the remaining are eliminated.\nIn step five, the newly packaged bags go through a pressing treat. Following this, these olives are differentiated into water and oil. Having been separated from excess water, the oil is then stored and ready to be sold and used for various purposes. The process ends when the olive oil is delivered to shops where it can be sold.",
+  "word_count": 188,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "There are a few grammatical errors that affect the clarity of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

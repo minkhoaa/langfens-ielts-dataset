@@ -1,0 +1,21 @@
+{
+  "id": "bea996cf-ed14-433a-b871-f277c5d2812e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7522 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The information about the average time to produce different modes of car manufacturers was delineated through the line graph.\nLooking at an overall perspective, there was a decline in the average time of four factories with the most dramatic fall being seen in General Motors.\nFrom 1998 to 2001, the correlation could be seen in all modes of car, in which, concerning Ford and General Motor, both of them not only accounted for the largest amount of time being produced but also showed a reverse tendency when a considerable fall was for General Motor, which was from a peak at 32 hours to under 28 hours in 2001, the other experienced an upward pattern when having risen from 28 to nearly 32 hours over the period. A similar tendency once appeared in the two others, Toyota and Honda, with their starting point at 22 hours in 1998 but the latter decreased by about 2 hours just after one year, the increased portion by approximately 1 hour was seen in Toyota. However, for the next timescale, the recovery occurred in both types of car manufacturers when they backed to the beginning mark after having moved increasingly and decreasingly respectively.\nAfter a year from 2001, Ford started to keep a similar down pace as General Motor, when having decreased to under 30 hours, which was still higher than under 26 hours of General Motor. Toyota and Honda also kept the same trend when having increased to 24 hours in 2002 at the same time. Nevertheless, for the last period, a fluctuation continually happened, in which, Ford constantly went down, evenly losing its position to be under General Motors with nearly 22 hours in the manufacturing process, General Motors still kept a downward trend and reached the point at 22 hours. Meanwhile, the two others, from 2002 to 2005, both of companies witnessed a fall to 20 hours, which was just lower by about 2 hours compared to the beginning point.",
+  "word_count": 328,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed analysis of the data presented in the line graph, discussing the trends for each car manufacturer over the years. However, there are some inaccuracies and omissions in the data interpretation, affecting the overall task response score.",
+    "coherence": "The report is mostly coherent and well-organized, with clear paragraphing. However, there are some issues with the flow of ideas and coherence, making it slightly challenging to follow in some parts.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances of awkward phrasing and inaccuracies that slightly impact the lexical resource score.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence structure, tense consistency, and word choice that affect the overall grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

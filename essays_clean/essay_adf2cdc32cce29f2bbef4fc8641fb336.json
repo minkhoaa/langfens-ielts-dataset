@@ -1,0 +1,21 @@
+{
+  "id": "181303c7-a025-49c4-bf0b-13d2c1db70a4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The scheme below shows the process of clay bricks production including several stages from clay mining to transportation.\nAt the beginning, clay is being dug from the ground by an excavator. Afterwards it is sent to manufacture where it is processed. The first step of this is separating raw materials through a metal guid to exclude the largest fraction. Then a fine-grained part of the clay falls to a roller where it moves to the stage of adding sand and water.\nAfter that, the resulting mixture is sent to a wire cutter or a mould where it is formed into bricks. At the next step the future bricks are placed in a drying oven for one or two days, afterwards they are moved to a kiln for a two-steps burn. At first it is being heated to moderate temperature of 200-980 °C, then to high temperature of 870-1300 °C. When it is done, the bricks should be placed in a cooling chamber for 2-3 days. When they are cooled, they are transported to the stage of packing and delivery.",
+  "word_count": 179,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the brick manufacturing process, covering the stages from clay extraction to transportation. However, there are some inaccuracies and omissions in the description of the process, such as the specific temperatures and durations mentioned in the image description.",
+    "coherence": "The report is generally well-organized and coherent, with clear progression from one stage of the process to the next. Paragraphing is effectively used to separate different stages. Some minor cohesion issues could be addressed to improve the overall flow.",
+    "lexical": "There is a good range of vocabulary used to describe the manufacturing process. However, some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used to describe the process, showcasing some complexity. There are, however, some grammatical errors and awkward phrasings that slightly affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

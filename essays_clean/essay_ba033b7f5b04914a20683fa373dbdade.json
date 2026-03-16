@@ -1,0 +1,21 @@
+{
+  "id": "b7518dc0-11c9-4eda-97c2-f30014bb1e26",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1671 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the frequency of eating at fast food restaurants among people in the USA for the years 2003, 2006, and 2013. It categorizes the data into six frequency groups: every day, several times a week, once a week, once or twice a month, a few times a year, and never.\nOverall, most people ate at fast food restaurants either once a week or once or twice a month during all three years, while very few visited daily or never ate at such establishments. The trends shifted slightly over the years, with noticeable differences in the mid-range frequencies.\nIn 2003, approximately 31% of people ate at fast food restaurants once a week, making it the most common frequency. This figure rose slightly to about 33% in 2006 before declining to 27% in 2013. Meanwhile, those who ate once or twice a month increased steadily from around 30% in 2003 to 33% in 2013, overtaking the “once a week” category by the end of the period.\nThe proportion of individuals eating at fast food restaurants several times a week remained relatively stable, fluctuating between 15% and 20%. In contrast, the percentage of those who ate every day or never were consistently low, both staying under 5% across the three years.\nFinally, the percentage of people who visited a few times a year declined over the period, dropping from 15% in 2006 to around 13% in 2013.",
+  "word_count": 237,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the data presented in the bar chart. All key features are discussed and analyzed effectively.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices create a seamless reading experience.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices enhance the clarity and precision of the analysis.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is grammatically impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

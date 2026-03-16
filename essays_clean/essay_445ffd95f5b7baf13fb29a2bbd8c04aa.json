@@ -1,0 +1,21 @@
+{
+  "id": "4354b4ad-0f12-4d17-9df2-313fb9ef5e44",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process diagram illustrates how the plastic bottles are recycled.\nOverall, the plastic recycling process consists of the collection of plastic bottles, conversion into plastic pellets, and preparation of raw materials for producing new products. In these processes, various kinds of machines and tools are used.\nIn the first step, unwanted plastic bottles are collected in the dustbins. Then, these collections are transported to the recycling center by the garbage truck. The sorting of plastic bottles is done manually over there.\nIn the next step, the sorted bottles are compressed into blocks to send them into the crushing area. In this area, blocks are crushed into small pieces and washed thoroughly. After that, these pieces are passed into a machine, which converts them into pellets. Later, pellets are heated homogeneously to form the raw material of the plastic.\nFinally, these raw materials are collected in the sacks and piled up to be transported to the customer, where new products such as bottles, trays, bags, pencils, and clothes are made at their premises.",
+  "word_count": 172,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the plastic recycling process, covering the collection of plastic bottles, conversion into plastic pellets, and preparation of raw materials for new products. However, some key details from the diagram, such as the specific processing stages like crushing, washing, and compressing into cubes, are not fully addressed.",
+    "coherence": "The report is generally well-organized with a clear introduction, body paragraphs describing the recycling process, and a conclusion. There is a logical progression of ideas, but some information could be better connected for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used to describe the recycling process, machines, and tools involved. However, there is room for improvement in using more precise and varied vocabulary to accurately reflect the details presented in the diagram.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. Some minor errors in sentence construction and word choice are present, but they do not impede overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

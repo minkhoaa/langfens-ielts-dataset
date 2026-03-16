@@ -1,0 +1,21 @@
+{
+  "id": "6bf048f3-3f57-43ae-993f-0eb64be580b3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The given diagram demonstrates how milk production is made. It can be seen that 7 stages in the process, beginning with cows eating grass and ending with milk and many related products are sold in supermarkets and shops.\nThe first stage in the process involves the cows being grazed in fields, during that, they are taken from the pasture to the milking facility to milking twice a day by a machine that specializes in milking. Subsequently, the amount of milk from this process is stored in refrigeration, after which it is transported to the dairy factory by the milk tanker daily.\nAt the dairy, the milk is used in two ways. Some of them are pasteurized and packaged into the bottle for sale. The rest, are converted to other products: cheese, cream and butter. Finally, the finished products are transported to shops and supermarkets where they may be purchased by the general publics.",
+  "word_count": 153,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the process of milk production with 7 stages instead of 8 as shown in the diagram. Minor inaccuracies and omissions are present, such as missing the step of refrigeration storage and inaccurately stating that cows are taken to the milking facility instead of using a machine in the field. Overall, the response provides a clear overview of the process.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas from one stage of the process to the next. Paragraphing is appropriately used to separate different stages. Some minor issues with cohesion include the transition between the stages at the dairy and the conclusion. Overall, the report is easy to follow.",
+    "lexical": "The report demonstrates a good range of vocabulary related to milk production, such as 'grazed', 'pasteurized', 'converted', and 'transported'. However, there are some inaccuracies and repetitions in vocabulary use, like 'general publics' instead of 'general public'. More varied and precise vocabulary could enhance the lexical resource score.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are instances of grammatical errors, such as subject-verb agreement ('are taken' instead of 'is taken') and article usage ('the milk is used' instead of 'milk is used'). More attention to grammatical accuracy would improve the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

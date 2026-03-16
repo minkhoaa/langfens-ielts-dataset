@@ -1,0 +1,21 @@
+{
+  "id": "f0914aea-5ab3-4c17-a502-d66180e57cc5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The diagram outlines one particular way of production of ceramic pots.\nOverall, it is apparent that chemical process can be grouped into three main stages: collecting materials, forming these materials into pots, and finishing the process with heating and colouring them.\nTo start with, raw materials are dug out of the ground with diggers before being transported via truck to a factory where the next 11 steps are fulfilled for manufacturing the pots.\nIn the subsequent stage, raw materials are crushed into powder through crushing process. Then, the powder is mixed with water which follows with pouring the outcome to the moulds. Afterwards, these moulds are dried for 4-6 hours to make assembled clay pots.\nIn the following stage, pots are heated in the oven with temperature of 1000 degrees celsius. Once they are ready, they are colored and heated in another oven for colour firing. The outcome of this step is finished ceramic pots.",
+  "word_count": 155,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details from the diagram.",
+    "coherence": "The report is generally well-organized, but some sentences are not smoothly connected.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not quite accurate.",
+    "grammar": "The report contains some grammatical errors that affect the clarity of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

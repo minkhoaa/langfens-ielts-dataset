@@ -1,0 +1,21 @@
+{
+  "id": "6097c366-76f5-447e-b766-92a8eb91566c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #783 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates common carbon dioxide (CO2) emissions per person in the United Kingdom, Sweden, Italy and Portugal from 1967 to 2007.\nOverall, average emission of CO2 experienced different trends over the period. While CO2 emissions of Italy and Portugal had an upward tendency throughout 40 years, UK and Sweden witnessed a downward trend in emissions for the majority of the period.\nIt can be seen from the graph, that carbon dioxide in Portugal was released about 1.3 metric tonnes in 1967, and followed by substantially increase to 5.2 metric tonnes in 1997. Regarding Italy, pollution also gradually rose from 4.2 to 7.8 metric tonnes during first three decades. Then the number of CO2 remained stable over the last decade in both countries. Focusing on Scandinavian country, the graph indicates the substantially decrease from 10.3 to 5.3 metric tonnes between 1977 and 2007, after growth during the first decade. As is shown by the chart, that Sweden and Portugal experienced similar release of CO2 by 2007. Looking at Great Britain, the level of CO2 witnessed a slightly decline from 10.5 to 8.5 metric tonnes. Furthermore, it is obviously that the highest amount of pollution observed in United Kingdom.",
+  "word_count": 199,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons are made, but there are some errors in the trends identified.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of ideas. Some sentences are overly complex and could be clearer.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tenses, subject-verb agreement, and prepositions. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

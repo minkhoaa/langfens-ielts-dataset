@@ -1,0 +1,21 @@
+{
+  "id": "e4e603c4-aaa0-4d5b-ba54-b04f874abcbd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram illustrates the process of chocolate production, starting from harvesting cacao pods to obtaining liquid chocolate. The production involves several key stages, which transform raw cacao into a finished product.\nFirst, cacao trees, which are primarily grown in South America, Africa, and Indonesia, produce ripe red pods. These pods are harvested and split open to extract white cocoa beans. The beans are then fermented in controlled conditions to enhance their flavor. Once fermentation is complete, the beans are spread out in the sun to dry thoroughly.\nAfter drying, the beans are collected and packed into large sacks. These sacks are transported to factories by train or lorry. At the factory, the beans are roasted at high temperatures to develop a rich flavor. Next, the roasted beans are crushed, and their outer shells are removed, leaving only the inner parts. Finally, the inner portions are pressed to produce liquid chocolate.\nThis methodical process ensures the transformation of raw cacao beans into a versatile and widely consumed product.",
+  "word_count": 167,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "All key stages are covered comprehensively and accurately.",
+    "coherence": "The report flows smoothly and logically with effective use of cohesive devices. Paragraphing is well-managed.",
+    "lexical": "Vocabulary is wide-ranging, sophisticated, and used precisely throughout the report.",
+    "grammar": "Grammar and punctuation are flawless, demonstrating excellent control of language."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

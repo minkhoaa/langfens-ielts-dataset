@@ -1,0 +1,21 @@
+{
+  "id": "2ec40b77-aa83-4e33-92d6-2441c7319614",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2842 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table displays how many non-permanent immigrant laborers were employed in Australia, New Zealand, the United Kingdom, and the United States in 2003 and 2006, and the figure for this foreign workforce per 1,000 people in the countries given in 2006.\nOverall, the short-term employee numbers increased in all countries throughout the period given. The U.S. had the greatest numbers in both years, while Great Britain had the sharpest rise. New Zealand had the highest worker number per 1,000 individuals in 2006.\nThe U.S. accepted 577,000 workers from overseas in 2003, which increased to 678,000 three years later. In contrast to the highest demand for workers, it had the lowest density of worker number per thousand people in 2006. The United Kingdom employed 137,000 staff members at the beginning of the period; however, it nearly doubled to 266,000 in 2006, making it the nation with the second-highest temporary employees.\nAustralia’s immigrant staff number significantly increased by approximately a third from 152,000 to 219,000 across the years, compared to New Zealand’s extra laborer demand, which rose from 65,000 in 2003 to 87,000 in 2006. Nevertheless, almost 21 out of 1,000 people were migrant employees there.",
+  "word_count": 194,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the table, highlighting the increase in temporary migrant worker numbers in all countries over the given period and making relevant comparisons. However, there are a few inaccuracies in the data presented.",
+    "coherence": "The report is generally well-structured with clear paragraphs discussing each country's data. There is a good use of cohesive devices to link ideas. However, some sentences are a bit complex and could be simplified for better coherence.",
+    "lexical": "There is a wide range of vocabulary used appropriately throughout the report. Some minor inaccuracies and repetitions are present, but overall, the vocabulary is varied and precise.",
+    "grammar": "A variety of grammatical structures are used effectively, showcasing a good range of sentence structures. There are a few errors in subject-verb agreement and article usage that slightly affect accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

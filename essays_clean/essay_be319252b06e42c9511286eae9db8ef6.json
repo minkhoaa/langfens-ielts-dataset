@@ -1,0 +1,21 @@
+{
+  "id": "89eb1e76-d6c2-443a-9c16-b63694e10ac5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #631 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table has the information about the change of population of New Zealand in a year. By the report, the population of New Zealand in 2011 was slightly less than 4.4 million. Nevertheless, throughout the next year it passed 4.4 million. It experienced a total of 0.6 percent increase.\nMoreover, individuals with ages between 15 and 39 have the largest portion of the New Zealand society by approximately building up 35.7 percent of the population, followed up by the age interval of 40-64 as the second lead. Besides, the smallest amount of population belongs to the people older than 65 years.\nAnother interesting exhibition which worth pointing out is the fact that the population of the youth (with ages less than 40) has been falling and in the opposite side, the population of the elderly individuals has been increasing. It could be worrying, since all the societies want to use the power of younger people. Hence, they want to increase their youth population which in New Zealand is not the case.",
+  "word_count": 171,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it misses some key details and comparisons. For example, it doesn't mention the specific percentage changes for each age group, which is a key aspect of the task.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by awkward phrasing and unclear connections between ideas. The grammar errors also contribute to a lack of clarity.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not entirely appropriate or accurate. There is also some repetition of words and phrases.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The errors are frequent and varied, indicating a lack of control over grammar."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

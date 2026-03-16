@@ -1,0 +1,21 @@
+{
+  "id": "b47d18fa-145a-43cf-96b3-b8b0a45417da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5611 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart demonstrates data about the U.S. government’s expenditures in different figures on research over a 28-year period from 1980 to 2008.\nOverall, there has been a slight increase in most figures, except for another research subject. In addition, Health dominated the chart with the highest government spreading whereas General Science had the lowest spending in this period.\nA closer look at the diagram highlights the fact that Health stood at nearly 7.5 billion dollars in 1980, which was approximately three times as much as General Science. Over the next 4 years, Health spending fell slightly to 7 billion. It then increased gradually until 2004, it peaked at 22 billion. The period between 2004 and 2008 saw a drop in Health to 18 billion, however, it still remained dominant on the chart. In contrast, General Science rose moderately, from 2.5 billion in 1980 to 5 billion in 2008.\nRegarding Space and Energy spending, they increased during this period, starting at nearly 5 billion in 1980 and reaching 7 billion and 9 billion in 2008, respectively. However, other spending decreased over a 28-year period, from 7.5 billion in 1980 to 5 billion in 2008.",
+  "word_count": 194,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph and describes the trends in government spending on research from 1980 to 2008. However, there are some inaccuracies and omissions in the specific details, and the focus on 'another research subject' is not clear.",
+    "coherence": "The report is generally coherent and well-organized, with a clear introduction and overview of the trends. There is a good use of paragraphing to separate the discussion of different categories. However, there are some issues with cohesion, as the report lacks clear connections between sentences and ideas.",
+    "lexical": "The report demonstrates a fairly wide range of vocabulary, and there is an attempt to use some less common words and phrases. However, there are instances of inaccurate word choices and some awkward phrasing, which affect the overall lexical resource.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, and there is an attempt to use a variety of grammatical constructions. However, there are several grammatical errors, including subject-verb agreement issues, tense inconsistencies, and awkward phrasing, which impact the overall accuracy and range."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

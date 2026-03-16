@@ -1,0 +1,21 @@
+{
+  "id": "ed010fe7-3c21-42e0-a312-9f85ac1b0d01",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1913 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of energy sources consumed in the USA since 1980, with predicted figure until 2030.\nOverall, it is clear that the consumption of all energy sources in the USA witnesses a tremendous leap, except for the figure of hydropower, which is projected to remain relatively constant over the surveyed period. Additionally, petroleum and oil have been the predominant power sources compared to others and are expected to maintain their leading position by 2030.\nIn 1980, petroleum and oil consumption was the highest among others, with the figure constituting about 35 quadrillion, followed by natural gas at 20 quadrillion and coal at just over 15 quadrillion. Over the following 40 years, there was a notable rise in the figure of petrol and oil, increasing to just under 45 quadrillion. A similar pattern was seen in the amount of coal, whose figure surpassed that of natural gas to become the second largest source of energy, with nearly 25 quadrillion of the total consumption in America. Meanwhile, nuclear and renewable energy sources experienced a modest increase, accounting for approximately 5 quadrillion each.\nBy 2030, it is predicted that petroleum and oil will remain the primary energy sources in America, reaching a peak of just under 50 quadrillion. Furthermore, the figures for nuclear and renewable sources are also expected to see a growth, but a slower pace, with about 6 quadrillion of nuclear energy and roughly 5 quadrillion of renewable sources, including solar and wind energy by 2030. Conversely, hydropower is projected to remain consistently, maintaining a level of just under 5 quadrillion at the end of the period.",
+  "word_count": 270,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the information presented in the graph. It effectively addresses all key aspects of the task, demonstrating a strong understanding of the data.",
+    "coherence": "The report is well-structured and logically organized. The ideas flow smoothly, and the use of cohesive devices is seamless, creating a clear and engaging narrative.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and patterns in the data. The choice of words is accurate and appropriate, enhancing the clarity and impact of the report.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A wide range of grammatical structures is used correctly and effectively, contributing to the overall clarity and sophistication of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

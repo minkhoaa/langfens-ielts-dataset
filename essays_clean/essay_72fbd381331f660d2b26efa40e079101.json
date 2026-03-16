@@ -1,0 +1,21 @@
+{
+  "id": "e8c77a61-b05f-47e2-a117-93fb27eda59b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10937 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares four different countries – Australia, Germany, Norway, and Iceland – in terms of the proportion of renewable energy in the total energy supply in the years 2000, 2004, and 2007.\nOverall, although the share of renewable energy supply in Norway and Germany experienced upward trends, Iceland and Australia followed a similar downward trend, albeit with various degrees of decline by the end of the period. Of particular note is Norway, which stands out as the country with the highest proportion of renewable energy in its total energy supply throughout the period.\nIn 2000, Norway utilized 60% renewable energy in its total energy provision, showing a steady increase to just below 70% by 2007. Similarly, Germany’s use of renewable power increased steadily, starting the period with approximately 12% and reaching roughly 18% by the conclusion of the period.\nIn contrast, the renewable energy usage in Iceland increased gradually, reaching 60% before dropping to nearly 53% by the close of the period. As for Australia, the renewable power supply stood at only 10% in 2000. After a slight increase, this figure fell back to 10% by 2007.",
+  "word_count": 189,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the data interpretation. The report should focus on the provided data and avoid making assumptions or drawing conclusions that are not supported by the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e8fc026c-fde3-4f85-a643-53f6849603be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagram illustrates the production of electricity using geothermal energy.\nIn general, the process of generating electricity undergoes five systematic and complex stages, starting with the injection of cold water down the well.\nFirstly, the water is pumped down under high pressure from the reservoir next to the plant. Notably, the depth of both tunnels through which the water goes down and is later pumped up is 4.5 km, and they are connected by a geothermal shaft zone where the hot rocks heat up the water before it is pumped up. Once the water is heated, it travels up to a condenser chamber on the other side of the power plant via the production well.\nRetained there for a while, the water is converted into steam, which is forced into a shaft leading to the final chamber where two main components are positioned: a turbine and a generator. Here, the steam causes the turbine to spin, which in turn powers the generator to produce electricity.\nFinally, the electricity is delivered to the plant via a cable attached to the generator.",
+  "word_count": 180,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the process shown in the diagram. Minor details are omitted, but the overall understanding is excellent.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is highly effective.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could enhance the sophistication of the language.",
+    "grammar": "The report is virtually error-free, demonstrating a wide range of grammatical structures used with precision and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

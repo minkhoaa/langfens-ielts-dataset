@@ -1,0 +1,21 @@
+{
+  "id": "5523707a-0e7b-4532-af86-ee13329b8a49",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The provided diagram illustrates the process of producing noodles by means of utilizing automated processes.\nOverall, what stands out from the illustration is that the whole operation comprises eight distinct steps commencing with bringing flour into mixer from storage silos and culminating with decorating the ready to consume products with labels.\nMoving onto the specifications, the initial stage of making noodles starts with bringing flour into mixer with water and oil in order to make dough. Then, ready dough is rolled and cut it into strips. Next, as dough is stripped, noodles are automatically made discs before sending them to cook with oil and dry. After this, dried noodles are put into cups and they are alloyed with variety vegetables and spices to give them delectable taste. Finally, in the last part of the process ready to consume noodles are sent to decorate its cups with labels before dispense the delicious noodles to storages.",
+  "word_count": 154,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of making instant noodles. However, there are some inaccuracies and omissions in the report, such as not mentioning the steps of rolling the dough into sheets and forming noodle discs. More specific details from the diagram could have been included.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear progression of ideas. However, there are some issues with paragraphing and the flow of information. Some sentences are overly complex and could be simplified for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances of inaccuracies and awkward phrasing that affect the overall lexical resource score. Some vocabulary choices could be improved for better precision.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence structure and tense consistency. Punctuation and grammatical accuracy could be improved for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

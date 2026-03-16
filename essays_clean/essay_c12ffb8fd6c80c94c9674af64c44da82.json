@@ -1,0 +1,21 @@
+{
+  "id": "e71e42d1-452d-4101-afe4-5150e05d60c9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the process by which milk and related products are produced.",
+  "essay_text": "The diagram shows the various stages of milk processing methods and the production of dairy products, milk packets, and their techniques.\nLooking at the diagram as a whole, it is evident that there are eight stages involved in this milk production process that starts with cows grazing and end with the final products reaching the demanded customers.\nTo begin with, the milk production starts with the cows grazing, and then they are milked by the automated milking machine twice a day. In the next stage, the fresh milk is stored in the huge refrigerator storage before delivery to the dairy. The processes of milk collecting, storing, and transporting to dairy factories are repeated daily.\nOnce fresh milk is delivered to the dairy, some of the milk is pasteurized and packaged to prepare for delivery. Moreover, the remaining milk is converted into dairy products such as cheese, cream, and butter. Ultimately, the final products are moved to supermarkets for sale to customers.",
+  "word_count": 161,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the stages of milk production and processing, but it lacks specific details mentioned in the description, such as the milk tanker delivery and the flow of the process. Minor inaccuracies are present.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor lapses in cohesion, such as the abrupt transition between some stages.",
+    "lexical": "There is a good range of vocabulary used to describe the milk production process. However, some terms could be more specific, and there is room for improvement in lexical diversity and precision.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. Some errors in sentence construction and word choice are present, affecting overall fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

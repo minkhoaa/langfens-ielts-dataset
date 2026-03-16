@@ -1,0 +1,21 @@
+{
+  "id": "4354d1ff-43f4-4bef-99d0-9ebe0f6801c2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram presents a comparative graphical depiction of water runoff in forested and urban settings.There are no numerical data points or percentages provided.\nBoth sections of the graph start with precipitation elements at the top. The water falls over preameble topsoil and first step called “Infilteration” starts where water is absorb into soil. Then it passes through the less premeable subsoil on rock, and reaches the water table wahere the baseflow drains water to runoff. Meanwhile, water returns to the sky due to the evaporation and transpiration process, and cycle start to repeat it phases again.\nHowever, forested and urban areas have different consequences through out the the cycle. Compared to forest areas, due to the presence of huge amount of constructions, urban areas having the changes in pearmiability of soil, reduced infiltration and, reduced baseflow. Moreover, it shows increased soil erosion which couse the increased polluted runoff as well. Significantly, reduction of efficiency in evaporation and transpiration also can be seen in the urban areas.",
+  "word_count": 166,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, identifying the main features of the water cycle in both forested and urban areas and making comparisons where relevant. However, some minor lapses in content are present, such as the incorrect term 'preamble topsoil' and the unclear phrase 'cycle start to repeat it phases again'.",
+    "coherence": "The report is generally well-organized and easy to follow, with clear paragraphing. However, some cohesion issues are present, such as the abrupt transition between the general description of the water cycle and the comparison between forested and urban areas.",
+    "lexical": "The report uses a range of vocabulary, but with some inaccuracies and limitations. For example, 'preamble topsoil' is incorrect, and 'pearmiability' should be 'permeability'. Additionally, some phrases, such as 'cycle start to repeat it phases again', are unclear and could be rephrased for better precision.",
+    "grammar": "The report demonstrates a range of sentence structures, but with some grammatical errors and inaccuracies. For example, 'the water falls over preameble topsoil' should be 'the water falls on the permeable topsoil', and 'due to the presence of huge amount of constructions' should be 'due to the presence of a large number of constructions'."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

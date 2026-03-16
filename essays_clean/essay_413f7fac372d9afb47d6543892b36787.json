@@ -1,0 +1,21 @@
+{
+  "id": "24f7a7a6-7c27-4b7c-b8c0-62a3aff570c1",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people believe that studying at university or college is the best route to a successful career, while others believe that it is better to get a job straight after school.\nDiscuss both views",
+  "essay_text": "Higher education is one of the direct ways to reach your dream profession. However, some students choose to work after  high school, In my opinion,it's better to complete the schooling to get into a profession rather than opting to work casual jobs to attain money. But this depends on personal preference and environment thus, it is not a debatable topic.\n\nIn one hand, the students are studying for the first quarter of their life, this period  is much important and beneficial for their future development and career. For example,most of the kids stop the schooling at a point and start earning some of them does not wants to go back to school because they don't want to lose their current job for higher studies because they can not do both at the same time. This  is going to affect the future in a crucial way.",
+  "word_count": 145,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks to \"Discuss both views.\"\n        *   The writer gives an opinion (\"In my opinion, it's better to complete the schooling...\").\n        *   The writer mentions \"In one hand, the students are studying...\" but doesn't really discuss the *view* of working after school as a valid alternative. They just say it's bad.\n        *   The second paragraph is a bit confusing. It talks about students studying for the first quarter of their life, then says \"most of the kids stop the schooling...\". It doesn't clearly contrast the two views.\n        *   The conclusion is missing or merged into the intro (\"But this depends on personal preference...\").\n        *   *Score:* Likely very low due to length and failure to fully address the prompt structure (Discuss both views). Probably Band 4.0 or 4.5.",
+    "lexical": "*   Vocabulary: \"Higher education,\" \"dream profession,\" \"casual jobs,\" \"personal preference,\" \"environment,\" \"crucial way.\"\n        *   Range: Limited. Repetitive.\n        *   Errors: \"In one hand\" (wrong idiom), \"schooling\" (used a bit repetitively), \"kids\" (informal for an academic essay).\n        *   *Score:* Band 5.0. Minimum range, some errors but meaning is clear."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt (\"Some people believe that studying at university or college is the best route to a successful career, while others believe that it is better to get a job straight after school. Discuss both views\") and a user's response.\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria",
+  "_original_topic": "Some people believe that studying at university or college is the best route to a successful career, while others believe that it is better to get a job straight after school.\nDiscuss both views\n\nHigher education is one of the direct ways to reach your dream profession. However, some students choose to work after  high school, In my opinion,it's better to complete the schooling to get into a profession rather than opting to work casual jobs to attain money. But this depends on personal preference and environment thus, it is not a debatable topic.\n\nIn one hand, the students are studying for the first quarter of their life, this period  is much important and beneficial for their future development and career. For example,most of the kids stop the schooling at a point and start earning some of them does not wants to go back to school because they don't want to lose their current job for higher studies because they can not do both at the same time. This  is going to affect the future in a crucial way."
+}

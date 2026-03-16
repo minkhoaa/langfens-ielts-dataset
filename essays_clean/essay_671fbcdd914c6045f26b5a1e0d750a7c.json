@@ -1,0 +1,21 @@
+{
+  "id": "1f018aaa-cea3-4b73-9f70-cf7310b0c882",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The diagram illustrates the process of manufacturing noodles from flour.\nIt is clear that the manufacturing process of noodles from flour consists of eight different stages and a number of various tools and infrastructures from the flour which is stored in silos to the labeling.\nAt the first stage of the process, the flour is stored in silos then the water and oil are mixed in a mixer using rollers.After the mixing process,it is made into dough sheets.After that the dough is prepared for stripping. Therefore, the piece of noodle disc is ready.\nIn the following stage, the piece of noodle is cooked with oil as well as it is processed for drying. When the drying is complete, the noodles are stacked in cups and mixed with vegetable spices. At the final stage of this manufacturing process, the noodle cups are sealed and labeled, ready for selling to the market.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the manufacturing process of instant noodles, but it lacks specific details and comparisons as requested in the task. The report should focus more on the main features presented in the diagram.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure of introduction, body paragraphs, and conclusion. However, there are some instances of repetition and unnecessary details that could be improved for better cohesion.",
+    "lexical": "The report demonstrates a satisfactory range of vocabulary related to the manufacturing process. However, there is room for improvement in terms of more precise and varied vocabulary use to enhance the description of the stages in the process.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. Some grammatical errors and awkward phrasings are present, affecting the overall fluency and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

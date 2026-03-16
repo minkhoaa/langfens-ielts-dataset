@@ -1,0 +1,21 @@
+{
+  "id": "2ef1762c-d227-4e27-ba02-d90dfdeac9ab",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The visuals illustrate the process of generation of electricity through a hydroelectric power station. The main components consist of a dam, reversible turbines and a generator.\nThe river water gets stored by the dam in a high level of reservoir. During the day, the dam is opened to allow the water to flow through the turbines to reach the generator to produce electricity. This electricity is passed on to the power lines and then it reaches various places of the country via the national grid. The remaining water gets stored in the low level reservoir.\nOn the contrary, the turbines help to pump the water back to the dam. Hence it is called reversible turbines as it operates to transport the water back and forth from the dam. The dams, on the other hand, also operates both during the day and night as it opens the flow of water during the day and closes the gates at night.",
+  "word_count": 158,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the hydroelectric power station diagram are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between day and night operations are mentioned, but could be more detailed.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of repetition and minor inconsistencies that slightly affect the overall cohesion.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

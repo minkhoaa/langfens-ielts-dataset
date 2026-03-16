@@ -1,0 +1,21 @@
+{
+  "id": "f73684c0-a782-4056-8691-f689004e5d64",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7584 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates data on the percentage of users commuting to and from work by 4 types of transport in a European city and compares the changes in the years 1960, 1980 and 2000.\nOverall, there was a remarkable surge in the percentage of commuters using cars to work in this city, with cars being by far the most common mode of transport in 2000. By contrast, the figures for those who travelled by bike or on foot decreased dramatically over the given period.\nIn 1960, approximately 18% of commuter travelled by bus to and from work in this city, compared to only over 5% of those going by cars. Over the subsequent 4 decades, the percentage of bus users increased substantially to around 26% in 1980, before undergoing a dramatic decline to roughly 17% in 2000. Meanwhile, the same period witnessed a constant growth in the proportion of those going by cars, which surpassed the bus as the most common mode of transport in 2000, with around 36%.\nIn the case of bikes and walking, there was a general gradual drop in the number of users commuting by these forms of transport. In 1960, both were the most popular types, with the percentage of bike users standing at about 26%, 8% lower than that of pedestrians. Throughout the remainder of the period, the figures for bike usage and people going on foot declined steadily to around 6% and 9% by 2000 respectively.",
+  "word_count": 244,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed overview of the main features of the bar chart, including comparisons between the different modes of transport in 1960, 1980, and 2000. However, there are a few inaccuracies in the specific percentages mentioned, such as the percentage of car users in 1960 and the percentage of bus users in 1980.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body paragraphs that effectively present the data, and a conclusion. The use of cohesive devices helps to guide the reader through the comparisons. However, there are a few instances of awkward phrasing that slightly affect the overall cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to transportation and data description. There is also evidence of precise vocabulary use, particularly in describing the changes over time. However, there are a few instances where more sophisticated vocabulary could be used to enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report also exhibits a high level of grammatical accuracy, with only minor errors in sentence structure and verb tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ab777a2a-dc20-42ee-afc0-a5e08d7a4af7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8797 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts consider the projected global production by sector in 2030 and 2050. The information presented in the charts is given in percentages and divided into 6 major categories: Services, Manufacturing, Materials, Energy, Agriculture, and Info-Com-Tech.\nFirstly, as can be seen both 2030 and 2050 Services as the dominant sector in global production taking more than half(50.2% and 51.2% respectively). With regard to manufacturing sector, it also holds a significant part in both time periods. As for Info-Com-Tech, it maintains a similar percent and takes an essential part in global production. However, Energy and Agriculture sectors are expected to experience a decrease in their respective parts in 2050.\nDespite the decline in some sectors, materials production will grow to 3,5% from 2.9%. The share of services and production will increase by 2.5% and 1%, respectively.\nIn conclusion, it can be said that little changes in the distribution of sectors are predicted from 2030 to 2050. Although there will be some local drops, the major sectors will not only maintain their share but will also grow slightly.",
+  "word_count": 178,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, selecting and reporting the main features of the charts. However, there are some minor inaccuracies and omissions, such as the incorrect percentages for Services and the lack of comparison between the two time periods.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and the conclusion could be more concise.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'essential part' instead of 'significant proportion'). Additionally, there are some minor errors in word form and collocation.",
+    "grammar": "The report demonstrates a good range of sentence structures, but there are some errors in grammar and punctuation, such as subject-verb agreement and comma usage."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "be178da9-60f6-47c6-b0cd-cac6ae8b15b7",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Nowadays celebrities are more famous for their glamour and wealth rather than for their achievements, and this sets a bad example to young people.",
+  "essay_text": "To What extent do you agree or disagree?\n\nDuring the twenty first century, famous personalities are getting name and fame in people heart which was not the case earlier. Nowadays young generation follow personalities whose charm and asset attract them rather than the celebrity known for and setting a wrong example for the future generation. I do not agree with this statement and share the reasons in the following paragraphs.",
+  "word_count": 70,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 5.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Status:* The essay is incomplete. It's just an introduction.\n        *   *Content:* The student states a position (\"I do not agree with this statement\"). However, the prompt asks \"To what extent,\" and the position is a bit vague (do they disagree that celebs are famous for glamour, or disagree that it sets a bad example?).\n        *   *Development:* No development provided because there are no body paragraphs.\n        *   *Score:* Since it's incomplete, it's impossible to score high. However, usually, I should evaluate what is there. But wait, the prompt implies evaluating the *essay*. If the user only provided the intro, I must evaluate it as a partial response or ask for the rest?\n        *   *Decision:* I will treat this as a partial submission. I cannot give a full band score for a full essay based on just an intro. However, the user *asked* me to evaluate the essay. If I say \"Please provide the rest,\" I might not be fulfilling the persona of an examiner evaluating *what is given*.\n        *   *Alternative approach:* I will evaluate the *introduction* specifically and explain that the overall score is an estimate based on this fragment, or explicitly state that the score is capped because it's incomplete.\n        *   *Actually, looking at the prompt again:* The user provided the text. It stops abruptly. I will evaluate the text provided. I will assign scores based on the quality of the writing *so far*, but heavily penalize Task Response because it's incomplete.\n        *   *TR Score:* <4.5 (or 4.0). Why? It doesn't address the task fully. It's just a start. The position is stated but the prompt is \"To what extent,\" and \"I do not agree\" is a bit simplistic but acceptable for a start. The main issue is the lack of development.",
+    "lexical": "*   *Vocabulary:* \"name and fame,\" \"charm and asset,\" \"future generation.\"\n        *   *Errors:* \"people heart\" (pluralization), \"asset\" (usually assets in this context, or wealth), \"young generation\" (the young generation).\n        *   *Range:* Limited. \"Name and fame\" is a bit clichéd.\n        *   *Score:* 5.0. Minimum range for the task, but errors are noticeable."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate a specific IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt (\"Nowadays celebrities are more famous for their glamour and wealth...\") and a partial student response (only the introduction is provided).\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if clearly below basic level.\n        *   Calculate o",
+  "_original_topic": "Nowadays celebrities are more famous for their glamour and wealth rather than for their achievements, and this sets a bad example to young people.\n\nTo What extent do you agree or disagree?\n\nDuring the twenty first century, famous personalities are getting name and fame in people heart which was not the case earlier. Nowadays young generation follow personalities whose charm and asset attract them rather than the celebrity known for and setting a wrong example for the future generation. I do not agree with this statement and share the reasons in the following paragraphs."
+}

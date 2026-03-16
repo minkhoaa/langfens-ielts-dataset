@@ -1,0 +1,21 @@
+{
+  "id": "cafeb876-ac5d-4c90-83e3-5be28ed32514",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6467 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided tables illustrate the world’s population size in billions along with its regional distribution in 1950 and 2000, with a prediction of its size in 2050.\nOverall, it is apparent that the world population grew from 1950 to 2000, and it is estimated to climb further in 2050. Additionally, the most significant contribution comes from Asia, followed by Europe, however, Africa’s population is forecasted to surpass Europe’s in 2050.\nTo begin with, the population of the world stood at 2.5 billion in 1950 and then surged to 6 billion after 5 decades. According to the prediction, this upward trend will be sustained in the next 50 years, though at a lower incremental rate, culminating in a size of 9 billion in 2050.\nGleaning from the continental distribution, it is clear that Asia’s impact on the population was by far the most momentous, as it contributed more than half of the world population at both times of the survey, 56% in 1950, 60% in 2000, and a forecast of 59% in 2050. Also Europe’s proportional contribution decreased from 22% to 12%, and is expected to decline further to 7% by 2050. In contrast, Africa showed an upswing from 9% to 13%, and the forecast maintained this upward trend to reach 20% contribution in 2050. Only a marginal contribution of less than 10% was reported for the remaining three regions, with Latin America contributing the most at above 5% in this timeframe, followed by North America, exhibiting a downward trend and finally Oceania, with only 1% or less contribution.",
+  "word_count": 258,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features presented in the tables, comparing the world population and distribution in 1950, 2000, and the estimated data for 2050. The word count meets the minimum requirement, and the key trends are effectively highlighted.",
+    "coherence": "The report is generally well-organized and coherent, with a logical flow of information. Paragraphing is appropriately used to separate different aspects of the data. Some minor coherence issues exist, such as the transition between discussing continents, which could be smoother.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data, trends, and comparisons. The report demonstrates a good command of lexical resources, with precise and varied word choices enhancing the overall quality of the writing.",
+    "grammar": "A variety of grammatical structures are effectively employed throughout the report, showcasing a good range of sentence structures. The majority of the sentences are grammatically correct, with only a few minor errors in punctuation and prepositions."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

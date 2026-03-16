@@ -1,0 +1,21 @@
+{
+  "id": "64b6ec5d-c16f-4489-8af0-34e1faae7574",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that robots are important for human future development. Others think that robots have negative effects on society. Discuss both views and give your opinion.",
+  "essay_text": "i think that robots are vital urgent for society development. there are many benefits using robots for society. robots help to increase human productifity. role robots in industry erea very urgent to enhance the productifity. the example is the role robots in car industry. many aspecs in working in factory have been subtitute by robots. the positive impact are the woriking can be done more quickly and more eficient. beside that the cost of production more lowest better than all aspect of working by human. on the contrit, there are several impact to be consider before using robot in our working area. robot can increase job unployment because many aspect in our life can switch by robot.",
+  "word_count": 117,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*\n        *   Addresses the prompt? Yes, touches on benefits (productivity, car industry, cost) and negatives (unemployment).\n        *   Opinion? Yes (\"i think that robots are vital urgent\").\n        *   Development? Very superficial. No depth. The \"negative\" view is just one sentence at the end.\n        *   Length? Way too short (approx 100 words). This limits the score significantly.\n        *   *Estimated Score:* 4.0 or 4.5. It addresses the task but is underdeveloped and underlength.\n\n    *",
+    "lexical": "*\n        *   Range? Very limited. \"vital urgent\", \"productifity\", \"erea\", \"aspecs\", \"subtitute\", \"woriking\", \"eficient\", \"contrit\", \"unployment\".\n        *   Spelling? Many errors: *productifity* (productivity), *erea* (area), *aspecs* (aspects), *subtitute* (substituted), *woriking* (working), *eficient* (efficient), *contrit* (contrary), *unployment* (unemployment).\n        *   Collocation? \"increase human productifity\" (okay), \"cost of production more lowest\" (incorrect grammar).\n        *   *Estimated Score:* 4.0. Spelling errors are frequent and cause some strain, though meaning is usually guessable.\n\n    *"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt (\"Some people think that robots are important for human future development...\") and a user response (a short, error-filled paragraph).\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Mark",
+  "_original_topic": "Some people think that robots are important for human future development. Others think that robots have negative effects on society. Discuss both views and give your opinion.\n\ni think that robots are vital urgent for society development. there are many benefits using robots for society. robots help to increase human productifity. role robots in industry erea very urgent to enhance the productifity. the example is the role robots in car industry. many aspecs in working in factory have been subtitute by robots. the positive impact are the woriking can be done more quickly and more eficient. beside that the cost of production more lowest better than all aspect of working by human. on the contrit, there are several impact to be consider before using robot in our working area. robot can increase job unployment because many aspect in our life can switch by robot."
+}

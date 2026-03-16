@@ -1,0 +1,21 @@
+{
+  "id": "c6c44a4d-6c03-416c-8774-f1e46fe78679",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams clarify where wind turbines should be situated and what they look like.\nAccording to the diagrams, there are three possible locations for a turbine. A large industrial turbine would be built high up on a hillside where the wind is strongest, and these turbines can produce 1.5 megawatts of power. On the other hand, smaller turbines that produce 100 kilowatts of power for domestic use can be found on rooftops. The third possible position is in the sea. Here, there is less impact on the countryside, but winds can still be very strong.\nWhile the locations may be different, the turbines themselves all have the same special shape. They consist of a tall tower made of strong steel and on top of this there are three blades made of fibreglass or wood. The turbines are controlled by a computer which can alter the direction and angle of the blades accompanying to the information it receives from a sensor.\nClearly, most wind turbines are genuinely large, and all turbines need to be exposed to a lot of wind.",
+  "word_count": 179,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report partially addresses the task by describing the turbine and its potential locations. However, it introduces additional information (rooftop and sea turbines) not present in the diagrams and omits a direct comparison between the two presented locations. More precise details from the diagrams would improve the response.",
+    "coherence": "The report is generally well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. Minor improvements in the transition between ideas would enhance the overall coherence.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. While the language is generally accurate, more precise and specific vocabulary related to wind turbine technology could elevate the lexical resource score.",
+    "grammar": "The report demonstrates a reasonable range of grammatical structures. However, the presence of minor grammatical errors, as noted by the grammar checker, prevents a higher score in this criterion. Improved accuracy would significantly enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

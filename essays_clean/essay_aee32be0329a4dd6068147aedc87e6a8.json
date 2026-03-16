@@ -1,0 +1,16 @@
+{
+  "id": "c7e050a3-a5a4-4818-8423-70ab688f69fe",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #889 from karanzrk/ielts",
+  "essay_text": "The table indicates the wages of secondary/high school teachers in 2009. It could be seen that Luxembourg has the highest salaries among each group, namely \"Starting\", \"After 15 years\" and \"Maximum\", but there are other properties varying from country to country, such as the ratios between groups and the number of years to reach maximum salary.\nIt is notable from the table, that in Denmark one could reach maximum salary in only eight years, which is the lower value. For comparison: the highest value is 37 years in Japan.\nAnother feature is ratio between starting salary and maximum one. In all the considered countries this ratio exceeds one and a half (in Japan and Korea it is even greater than two), except Denmark, where it is approximately equal to 1.2.\nThe third column is only important for Luxembourg, Japan and Korea, since others have the last column less than 15, and therefore the maximum wage is the same as the wage after 15 years. For the three named countries however, we may analyze the dynamics of salary growth more precisely.",
+  "word_count": 180,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7ea0f213-4e22-49aa-8014-55f0783cf8d7",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Housing shortage in big cities can cause severe social consequences. Some people think only government action can solve this problem.\nTo what extent do you agree or disagree?",
+  "essay_text": "The line graph illustrates the percentage of paper and cardboard, glass containers, plastics and aluminium cans that were recycled in the period between 1982 and 2010. Overall, it seems that paper and cardboard remain the highest recycled material while plastics stayed as the least recycled products throughout the period. \n\nTo begin with, in 1982, the amount of paper and cardboard recycled started out at about 60%, afterwards there was a noticeable rise to 80% in the year 1992 but it later saw a steady decline to 70% in 2010. As compared with glass and containers which is the highest recycled product beginning at 50%,  1988 saw a slight dip, it subsequently rose to 70% in 2010. \n\nOn the other hand, the two least recycled materials saw an increase over the period. Aluminium cans rose significantly from about 3% in 1982 to approximately 47% although plastics saw a minimal increase from 1% to approximately 9% at the end of the period-2010.",
+  "word_count": 160,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the housing shortage prompt at all. It addresses a completely different task (describing a graph). Therefore, TR is heavily penalized. According to the band descriptors, if the response is completely unrelated to the task, the score is very low. Band 0 is for \"Does not attend to the task,\" but usually, if it's a memorized Task 1 essay pasted into a Task 2 slot, it's treated as off-topic. Band 1-2 is \"Task is completely unrelated to the task.\" Band 3-4 is \"Barely addresses the task.\" Since the English is decent but the content is wrong, it's a severe penalty. I will assign a score of **<4.5** (specifically 2.0 or 3.0) because the content is irrelevant to the prompt.",
+    "lexical": "The vocabulary is actually quite good for a Task 1 essay (\"illustrates\", \"noticeable rise\", \"steady decline\", \"subsequently rose\", \"minimal increase\"). This looks like Band 6.0-7.0 vocabulary."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Housing shortage in big cities can cause severe social consequences. Some people think only government action can solve this problem. To what extent do you agree or disagree?\"\n    *   **Essay Content:** The user has provided a response to a *different* prompt. The essay describes a line graph about recycling (paper, cardboard, glass, plastics, aluminium) between 1982 and 2010.\n    *   **Issue:** The essay is completely off-topic (Tas",
+  "_original_topic": "Housing shortage in big cities can cause severe social consequences. Some people think only government action can solve this problem.\nTo what extent do you agree or disagree?\n\nThe line graph illustrates the percentage of paper and cardboard, glass containers, plastics and aluminium cans that were recycled in the period between 1982 and 2010. Overall, it seems that paper and cardboard remain the highest recycled material while plastics stayed as the least recycled products throughout the period. \n\nTo begin with, in 1982, the amount of paper and cardboard recycled started out at about 60%, afterwards there was a noticeable rise to 80% in the year 1992 but it later saw a steady decline to 70% in 2010. As compared with glass and containers which is the highest recycled product beginning at 50%,  1988 saw a slight dip, it subsequently rose to 70% in 2010. \n\nOn the other hand, the two least recycled materials saw an increase over the period. Aluminium cans rose significantly from about 3% in 1982 to approximately 47% although plastics saw a minimal increase from 1% to approximately 9% at the end of the period-2010."
+}

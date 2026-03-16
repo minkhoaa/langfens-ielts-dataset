@@ -1,0 +1,21 @@
+{
+  "id": "e205cd32-d7dd-42f6-9f5f-2270a0d627b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The given picture illustrates the process by which instant noodles are produced.\nOverall, it is clear that there are 8 stages in this linear process, commencing with storing flour in silos and ending with labeling and sealing cups.\nAt the first stage of this process, flour is pumped from a truck into tower silos for storage before being put into a mixing machine, where it is mixed with a combination of water and oil. After this stage has been completed, the resulting mixture is rolled over to create dough sheets, and then going through a machine to be separated into strips.\nDuring the next stage, these dough strips are molded into noodles discs, after which they are cooked with oil and left to dry. Following this, these dried noodles discs, together with vegetables and spices, are put into cups, and the process finally ends with these cups being labeled and sealed.",
+  "word_count": 151,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details, such as the expiration dates and the fact that the noodles are cooked in oil.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors, but overall the grammar is accurate and varied."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

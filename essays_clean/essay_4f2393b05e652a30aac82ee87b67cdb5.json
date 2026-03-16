@@ -1,0 +1,21 @@
+{
+  "id": "e66f978e-770b-4c0f-ac56-322933b4174b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram describes the procedure of recycling plastic bottles. Overall, it consists of nine stages and repeats itself.\nTo begin with, the plastic bottles are being thrown in the large garbage bin by an individual, and then the truck will collect it and deliver it to the the recycling centre, where all the plastic bottles will be sorted and checked manually by the staff. After that, all the plastic bottles that in good condition, will be compressed into blocks. The next step is putting the compressed block into the special machine that will crush the block into small pieces, and then falls to the water for washing.\nSubsequently, after washing the small pieces, it will go through to the other machine that can turn it into much tiny pieces which called plastic pallets, and then it will heat it to form a raw material. Following that, if all raw materials are produced, it will create it into various kind of items such as clothing, eco bags, pencils, containers and bottles.",
+  "word_count": 171,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the recycling process but misses some key details and inaccurately states the number of stages. The comparison of the stages is limited. More specific information and accurate reporting of the main features are needed to improve the score.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat clear, but there are noticeable problems with paragraphing and linking words. The flow of information could be improved for better clarity and coherence.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices would enhance the lexical resource score. Additionally, there are some errors in word forms and collocations that affect the overall lexical quality.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors throughout the text, including verb tense inconsistencies, subject-verb agreement issues, and punctuation errors. More attention to grammatical accuracy is necessary for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f880cd63-f3f9-4f77-8362-b44aa16457bb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The provided diagram delineates the process of electricity generation in a hydroelectric power station.\nOverall, the process involves the intake of water from a high-level reservoir, regulating the water flow through turbines, electricity generation in the power station, and the transmission of electricity to the national grid.\nAt the outset, water from the river is collected in a high-level reservoir behind a dam and is directed towards reversible turbines during the day, while at night the intake is closed, and the water is pumped back into the high-level reservoir. During the day, the flowing water activates the generator in the power station, producing electricity that is then transmitted to the national grid. Conversely, at night, the reversed water flow through the turbines generates additional power, which is also sent to the national grid.\nAdditionally, the power station includes an intake mechanism that regulates the water flow to the reversible turbines, with the process aligning with the demand for electricity. This enables efficient electricity production based on the varying water flow, ensuring a sustainable and consistent supply to the national grid.",
+  "word_count": 180,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the hydroelectric power station diagram. It covers the intake of water, regulation of water flow through turbines, electricity generation, and transmission to the national grid. The comparisons between day and night operations are well-presented. However, there is a slight deviation from the information provided in the description regarding the reversed water flow at night, which is not explicitly mentioned in the diagram.",
+    "coherence": "The report is well-organized with a clear introduction, body, and conclusion. The information is presented in a logical sequence, making it easy to follow. There is effective use of cohesive devices to connect ideas and maintain coherence. Paragraphing is skillfully managed, contributing to the overall coherence of the report. However, there are minor lapses in coherence and cohesion, particularly in the explanation of the reversed water flow at night, which is not explicitly supported by the di",
+    "lexical": "The report demonstrates a wide range of vocabulary related to electricity generation and power stations. The language used is precise and accurate, contributing to a clear and sophisticated presentation of the information. There is evidence of flexibility in vocabulary use, and the control of lexical features is natural and appropriate. However, there is room for further enhancement in the use of specific technical terms related to hydroelectric power generation.",
+    "grammar": "A wide range of grammatical structures is effectively used throughout the report, showcasing flexibility and control. The punctuation and grammar are generally accurate and appropriate, contributing to the overall clarity of the report. However, there are minor errors in sentence structure and word choice that slightly affect the precision of expression."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4fa83947-e70b-440d-914a-11429bc28c93",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1860 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph illustrates the numbers of participants for five different leisure activities at one social center in Melbourne, Australia, from 2000 to 2020. Overall, the number of participants taking part in the film club is the highest, while Australians in this social center are not interested in musical performances in the first few years of the period.\nAccording to the line graph, the film club had the highest number of participants since the beginning of the period, with 64 participants in 2000. After ten years, the number of people taking part in the film club decreased slightly to 60, but in 2010, the trend began to increase gradually to 65 participants in 2020. In contrast, the number of people who enjoyed musical performances in 2000 was zero. In the next ten years, the figures for participants who took part in musical performances rose significantly to 10, ending at 15 people in 2020.\nIt can be seen that the figures for participants doing martial arts underwent a fluctuation trend in the 20-year period, from 38 participants in 2010 to 39 participants in 2020. The number of people interested in table tennis was fewer compared to those like amateur dramatics in 2000, but after ten years, they reached the same point at 20 people in 2010. Since then, they have had an opposite trend, with the number of people taking part in table tennis growing dramatically to around 51 participants in 2020, while the number of amateur dramatics participants declined noticeably to approximately six people at the end of the period.",
+  "word_count": 260,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. The report could be improved by providing more specific details about the trends in each activity.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

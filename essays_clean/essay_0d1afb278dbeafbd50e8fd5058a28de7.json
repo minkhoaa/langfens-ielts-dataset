@@ -1,0 +1,21 @@
+{
+  "id": "25d6cf74-55a0-453e-b4ac-8756b7beec1d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9639 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates the influx of questions received by the Tourist Information Office in a city from January to June in 2011.\nIt is obvious that enquiries sent in person and by telephone recorded a rise, while the number of letters or emails sent to inquire decreased.\nIn the first 3 months, the number of enquiries sent in person ascended continually from 400 to 800. In contrast, sending questions by letter or email saw a gradual downward trend by approximately 100 to about 700 enquiries in March. Meanwhile, the number of phone calls contacts dropped to 800 in February, 100 questions lower than it in the previous month, after which there was a 200-enquiry growth in March 2011.\nIn the following 3 months, the influx of face-to-face inquiring recorded a significant growth peaked at almost 2000 enquiries in June, commencing in the dramatic rise from 800 in March to about 1400 curiosities in April. The trend of contacting through phone calls remained at 1000 in April, followed by a significant rise to 1600 in the end of the period. However, the Tourist Information Office received 400 enquiries, twice less than it in March. It was stable by the end of the period given by the chart.",
+  "word_count": 208,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, covering the trends in enquiries received through different methods over the six-month period. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. There is a good use of cohesive devices to link ideas. However, there are some issues with sentence structure and transitions that slightly affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a variety of words and phrases. However, there are some inaccuracies in word choice and a few awkward expressions that impact the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some errors in subject-verb agreement, verb tense consistency, and word form that affect the overall grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

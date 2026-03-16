@@ -1,0 +1,21 @@
+{
+  "id": "2c01761e-066d-40c7-af13-309bf17cbeda",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pie charts show the percentages of populations’ age in two different countries, named Yemen and Italy in 2000, and how they could be changed by 2050.\nOverall, although there was a balance in percentages in Yemen, the population aged between 15 and 59 is likely to become dominant in both countries coming to the end of the given time interval.\nIn 2000, there was almost a balance of population, with the most contribution made by people aged under 14(50%) and 15-59(46%). In Italy, in comparison, the number of people aged 15-59(61%) was about three and four times higher than ones aged over 60(24%) and under 14(14%) respectively.\nIt is predicted that the majority of Yemen population will be people aged 15-59 with 57%, while the number of people under 14 will be decreased to 37%. In addition, population over 60 is likely to remain almost the same with less contribution of around 5%. To compare, in Italy, children under 14 are expected to contribute for 11%, and the rest of the contributions would be made by others almost in the same numbers.",
+  "word_count": 183,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the data. Minor inaccuracies in data interpretation do not significantly detract from the overall response.",
+    "coherence": "The report is generally coherent, but the flow could be improved in places. Some sentences lack clear connections, and the overall structure could be more logical. Grammatical errors affect the coherence and cohesion.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a range of grammatical structures, but there are several errors that affect clarity and fluency. Improvements in grammar would significantly enhance the overall quality."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

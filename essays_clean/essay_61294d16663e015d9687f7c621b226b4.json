@@ -1,0 +1,21 @@
+{
+  "id": "369f4b48-716e-4351-a1b7-79d4fe6ed716",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram gives information about the production of sugar from sugar cane.\nFrom an overall perspective, the process consists of seven steps, beginning with planting sugar canes and ending with sugar as a final product.\nAt the first stage, sugar canes are grown on plantations for 12 to 18 months. When they are ready to be harvested, a special type of machine can be employed to assist the process of harvesting, or farmers can collect sugar canes manually using a tool. Then, sugar canes are put into a crushing machine to product juice.\nAt the next stage, juice are purified using a limestone filter. This is followed by the process of evaporating juice with heat so that juice can become syrup. Then the syrup goes into a centrifuge, wherein sugar crystals are separated from syrup. Prior to being ready for consumption, sugar is stored in a container for drying and cooling purposes.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the manufacturing process of sugar from sugar cane, covering all the main features and steps mentioned in the description. The comparisons are made where relevant, and the word count exceeds the minimum requirement.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs discussing each stage of the process, and a conclusion. The ideas are logically presented, and transitions are used effectively to guide the reader through the process. Overall, coherence and cohesion are strong.",
+    "lexical": "There is a good range of vocabulary used throughout the report, with precise and accurate terminology related to the sugar manufacturing process. The language is varied and sophisticated, enhancing the overall quality of the writing.",
+    "grammar": "A wide range of grammatical structures is used appropriately, demonstrating control and accuracy in sentence formation. Punctuation and grammar are correctly applied, contributing to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

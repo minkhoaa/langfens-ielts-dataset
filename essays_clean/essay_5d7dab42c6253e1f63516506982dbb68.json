@@ -1,0 +1,21 @@
+{
+  "id": "5731eb2e-926f-451a-b985-a4bb9f5b5438",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8885 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart below gives information about the salary of doctors and other workers received per year from 7 distinct countries in the year of 2004.\nIn general, The US holds the biggest pay for doctors, in contrast to Italy, Czech Republic, Germany all of which hit a low of payment for other workers. Noticeably, doctors’ annual pay is always higher than that of other employees, which could be seen in all 7 nations.\nRegarding the payment of doctors, It could be witnessed that the US reached a peak of 120 thousands of US dollars, the annual pay for doctors. This is followed by France and Switzerland which take the similar values with nearly 70 thousands of US dollars. However, The amount of salary paid for doctors in FindLand is 2 times lower than that in the US which is just nearly 50 thousands dollars per year.\nRegarding the payment of other workers, The US still hit a highest point of 45 thousand dollars, followed by Switzerland with 40 thousand of that unit. Coincidentally, the same pattern could be seen in Italy, Czech Republic, and Germany which take 20 thousands US dollars and just a little lower than 25 thousands US dollars in Finland.",
+  "word_count": 204,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it misses some important details and comparisons. For example, it doesn't mention the Czech Republic's low pay for doctors compared to other countries.",
+    "coherence": "The report is generally well-organized, but the flow of information is sometimes disrupted by grammatical errors and awkward phrasing.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and imprecise language.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

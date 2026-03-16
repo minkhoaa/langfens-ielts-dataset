@@ -1,0 +1,21 @@
+{
+  "id": "a3a3e3a5-95a3-415d-9bf5-1dcf8d541584",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9782 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart presents British Emigration to five different destinations, namely Australia, Spain, New Zealand, USA and France, for the years between 2004 and 2007.\nOverall, it is clear from the graph that Australia was the most popular destination every year, followed by Spain. New Zealand and the USA are more or less similar in popularity, while France was slightly above them on average.\nIf we take a look at Australia, we can see that around 40 thousand british people emigrated here every year, except 2006, when this number was more than 50 thousand. On the other hand, the two countries with the lowest rates had around 20 thousand people, which is significantly lower.\nAccording to the chart, the amount of people choosing a destination was similar over the years, in all cases, however it is interesting to note that there are two noticable outliers. In the afformentioned year 2006, Australia had 50 thousand British emigrants, which is around 10 thousand more, than the other years. The other outlier is France in 2005, having more than 30 thousand emigrants compared to the usual 20-25 thousand.",
+  "word_count": 185,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the data presented in the bar chart. However, there are some inaccuracies and omissions in the report, such as not mentioning the specific numbers for each country in each year as described in the description.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with clarity and accuracy, such as incorrect data interpretation and missing specific details from the chart.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in grammar, punctuation, and sentence construction that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

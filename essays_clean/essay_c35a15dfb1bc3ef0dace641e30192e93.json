@@ -1,0 +1,21 @@
+{
+  "id": "8c103769-4c02-47ec-bd81-c44a76e61e66",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7484 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of trips taken by children aged 5-12 in one country in both 1990 and 2010 for commuting to and from school, using various modes of transportation. These modes include traveling as a car passenger, walking, cycling, taking the bus, and a combination of walking and taking the bus.\nAt first glance, cars were the most popular mode of transport for children in 2010, with a significant 11 million trips. In contrast, in 1990, being a car passenger was the least favored option, accounting for the fewest trips. Instead, children in 1990 preferred walking over other forms of transportation. Other popular options in 1990, such as taking the bus, cycling, and combining walking with bus rides, were relatively equal, with each mode recording at least 6 million trips.\nIn 2010, however, technological advancements seem to have influenced a decline in the use of bicycles, with only 2 million trips made by bike. This is comparable to the number of bus commutes, which accounted for around 3 to 5 million trips. Despite these changes, walking remains a strong and consistent choice, even as times have evolved.",
+  "word_count": 190,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

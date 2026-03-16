@@ -1,0 +1,21 @@
+{
+  "id": "0feea85b-0b79-4f77-bbb4-6061af35acca",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9568 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the distance covered in different means of transport between 1985 and 2000.\nOverall, there was a downward trend for the distance of three types, namely walking, bicycle and local bus from 1985 to 2000, while the opposite trend was true for the remaining ones. Notably, the distance covered by car was predominant across all modes of transport in both 1985 and 2000.\nAmong these means of transport, cars and other types in 1985 noticeably made a higher distance, at 3199 miles and 450 miles respectively, then still remained the highest ranking in 2000, in contrast to taxi. Additionally, The distance of trains and taxis witnessed a slight climb over the period shown, whereas there was a considerate increase in long distance bus.\nTurning to the remaining types of vehicles, the distance of local buses reached 429 miles in 1985, before decreasing remarkably to 274 miles in 2000. Meanwhile, traveling on foot and bikes made a moderate decrease of around 15 miles over the period of 15 years from 255 miles and 51 miles respectively to 237 miles and 41 miles .",
+  "word_count": 184,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and highlights the key trends. There is a minor omission in the report, as it does not mention the total distance covered in 1985 and 2000.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, including some more sophisticated words and phrases. There is some repetition of words and phrases, but this does not detract from the overall clarity of the report.",
+    "grammar": "The report contains a few minor grammatical errors, but these do not significantly affect the overall understanding of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5b6869eb-e04c-4d1b-bbcf-39cb05c95ae5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the developmental stages of the horse through an evolutionary period of 40 million years ago. Specifically, attention is drawn to the changes in foot structure.\nAcross the evolution course, it can be deduced that the foot of the horse has undergone remarkable changes. Initially, the foot resembled human phalanges taking the pentadactyl shape. However, the shape changed into a three-branched structure 15 million years later before undergoing the final modification to the current day appearance.\nFurthermore, it can be observed that, whereas the appearance of the horse’s foot today significantly differs from the original foot 40 million years ago, the structural orientation has been maintained. This is with reference to the number of bones making up the entire length of the foot which remained as four. The MesoHippus and Merychippus, however, maintained similar foot structure despite having an evolutionary time difference of 15 million years.\nOverall, the modern day structure of the horse’s foot appears to be more adapted to movement on the pavements than the ancient one.",
+  "word_count": 171,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the diagram. However, it could be improved by providing more specific details about the changes in foot structure, such as the reduction in the number of toes and the lengthening of the middle toe.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of ideas could be improved. For example, the sentence 'This is with reference to the number of bones making up the entire length of the foot which remained as four' is a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used. For example, the word 'phalanges' could be replaced with a more specific term, such as 'digits' or 'toes'.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. For example, the sentence 'The MesoHippus and Merychippus, however, maintained similar foot structure despite having an evolutionary time difference of 15 million years' is grammatically incorrect."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

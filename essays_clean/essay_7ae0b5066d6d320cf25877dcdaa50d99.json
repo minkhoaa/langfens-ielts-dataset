@@ -1,0 +1,21 @@
+{
+  "id": "15bdfb51-33de-4c37-9820-46109e83d980",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6035 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables illustrate the temperatures and daylight hours in London and Sydney throughout a weekend in December 2018.\nOverall, the temperatures and hours of sunlight in Sydney were higher than those of London. In addition, while the difference between the maximum and minimum temperatures in Australia was marked, that in London was generally marginal.\nThe highest temperature on 28th December in London was more than twice the minimum temperature (9 and 4 degrees celcius respectively). Similarly, the maximum temperature on 20th December was two times higher than the lowest point. There was a pronounced difference of 10 degrees celcius in the highest and lowest temperature on 29th Septemper in London, which was the same for Australia where the temperature peaked at 28 degrees and bottomed at 18 degrees.\nTurning to the daylights hours of the two cities, the amount of time during which the sun shone in London was approximately seven hours for the three studied days. However, longer daylight hours were reported in Sydney, with about 15 hours for each day.",
+  "word_count": 172,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it misses some key details and comparisons. For example, it doesn't mention the specific sunrise and sunset times for each day, and it doesn't compare the temperature ranges in more detail.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "05fe3f79-77aa-4fde-84fc-5c57a4d4d34f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line chart illustrates contribution of three different methods namely, streams, downloads, and CDs to sell music during a period of 7 years, commencing in 2011.\nOverall, it is evident that all categories, except for streams, experienced a substantial decline. Noticeably, the sale of music through streams emerged as the highest by the end of the period. And the role of CDs reduced constantly.\nAnalysing the increasing trend, the share of music scale through streams began with only about 5% in 2011 and gradually increased to 20% in 2015. And subsequently, reached slightly above 40% in 2018.\nThe CDs played a significant role in early years and was a major contributor in selling music. However, a declining pattern can be observed, when it consistently decreased reaching to approximately 25% in 2018. In contrast, the share of downloads escalated to around 42% in 2014, before witnessing a gradual fall, settling at 30% in the final period.",
+  "word_count": 155,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the information presented in the line graph about music sales by different methods from 2011 to 2018. However, there are a few minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and connected. Paragraphing is mostly well-managed. Some improvements can be made to enhance the overall flow and coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words. However, there is room for improvement in terms of more precise and sophisticated vocabulary use.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are minor errors in sentence structures and word choices, but overall, the report shows a strong command of grammar."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9cee585a-cfe9-4514-bc33-e3cb13c84978",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The picture gives information about the process of manufacturing tomato ketchup.\nOverall, it is clear that, there are 15 main stages in the process of making tomato ketchup, beginning with the collection tomatoes, and ending at the consumption of finish product.\nLooking at the picture, it can be seen that, to begin with tomatoes are harvested and put in basket. After that, bad tomatoes are put out of good one’s. In the next stage, good tomatoes are transported to factory by truck. At the factory, tomatoes are removed it’s stalk, seeds and skin then put into container. Following that, tomatoes are crushed by machine. Then, ingredients such as suger, salt and vinegar are put into crushed tomatoes.\nIn the eighth stages of the process, this mixture is heated until boiled. Then it is left out for two hours. The process continues with the tomatoes ketchup is put into bottle. After this stage is complete, ketchup tomatoes are labelled. This is followed by the quality control products before its delivered to the supermarket by truck.",
+  "word_count": 174,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details. It would be helpful to mention the specific steps involved in quality control and packaging.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The use of commas and conjunctions needs improvement.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or in an unnatural way. The vocabulary could be more precise and sophisticated.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The student needs to improve their understanding of basic grammar rules."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

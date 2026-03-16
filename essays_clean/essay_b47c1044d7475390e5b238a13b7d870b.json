@@ -1,0 +1,21 @@
+{
+  "id": "4aabf7b2-c9da-4cfb-bd26-5854a2dbd9b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #945 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph compares how much energy was produced from three different fuels in the UK from 1981 to 2000.\nOverall, it is clear that petroleum production level was significantly higher than coal and natural gas for the entire period. Additionally, while petroleum and natural gas production levels increased during the period, the opposite was evident in coal production.\nIn 1981, the UK produced approximately 90 tonnes of petroleum, then increased significantly to 140 tonnes in 1984 before remaining stable over the next 5 years. By 1991, this figure dropped to the lowest point, reaching only 100 tonnes before experiencing a strong recovery at the end of the period. Meanwhile, natural gas tended to rise much more steadily. Up from less than 40 tonnes in the first year, natural gas surpassed coal production levels in 1991 at approximately 42 tonnes and finished at 100 tonnes.\nBy contrast, the UK produced less and less coal power over 20 years. Starting at 80 tonnes, coal production dropped dramatically to under 40 tonnes in 1983 before returning to 60 tonnes in 1986. Coal production levels gradually decreased over the remaining years, ending the period with 37,38 tonnes.",
+  "word_count": 195,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview and comparison of the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. The trends and key points are appropriately highlighted.",
+    "coherence": "The report is generally well-organized with clear paragraphing. There is a logical flow of information, but some minor coherence and cohesion issues are present, such as the abrupt transition in the last paragraph.",
+    "lexical": "A good range of vocabulary is used to describe the trends in fuel production. However, there are instances where more precise and varied vocabulary could have been employed to enhance the lexical resource.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. Some errors in subject-verb agreement and tense consistency are noted, impacting the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "58a07605-1840-460f-a7c2-0963c162ee92",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4649 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The trend chart gives us information about the mean cost of monthly contract for various cell phones in 2002 starting from January till September, and contracts are measured in euros. Overall Domo has the highest cost, reaching 25 euros in July.\nInitially, the Alpha brand had the lowest price 5 euros from January to June, though it went up to 7 euros in April, but in June the price remained 5 euros. In July, the price increased to 10 euros and reached 25 euros in September. The Sim TX and Lex brands have a similar trend through the timespan with a minor difference of 3 euros starting in January at 9 and 12 euros respectively. Even though the price varied from 2 to 3 euros until May, but in June, Sim TX was priced at 14 euros and Lex had around 13 euros. At last, Lex increased to 17 euros, but the Sim TX declined to 8 euros in September.\nAt the start, the contract price for the Domo was 15 euros in January, and some variations with 2 to 3 euros till April. Then went high in May at 20 euros and the same in June, then rapidly increased to 25 euros and dropped to 23 euros.",
+  "word_count": 208,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the data presented in the chart, but there are some inaccuracies and omissions in the report. The overall trends are captured, but there are inconsistencies in the specific data points mentioned.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. However, there are some issues with coherence and cohesion due to inaccuracies in data interpretation.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions that affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a variety of sentence structures and overall good grammatical control. However, there are some errors in verb tense consistency and sentence construction that impact the accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

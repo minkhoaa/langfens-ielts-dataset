@@ -1,0 +1,21 @@
+{
+  "id": "0cdd70ef-5eaa-4750-b31b-e38434ad9650",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3029 from hai2131/IELTS-essays-task-1",
+  "essay_text": "the pie charts show different the percentage of energy capacity in gigawatts (GW) in the 2015 with the projection for 2040.\nOverall, The most noticeable feature is the drop in the proportion of the annual gross capacity of fossil fuels, with the projected capacity almost doubling from 6.688 to 11.678 gigawatts. It is expected to experience a significant decline, falling from 64% in 2015 to 44% in 2040. By contrast, it is predicted that there will be a dramatic rise in the proportion of energy capacity from solar energy with a jump from 2% to 18% in 2040. While the proportion of the capacity for wind is anticipated to increase more than twofold from 5% in 2015 to 12% in 2040, it is estimated that other renewables will account for a smaller proportion with a decrease from 23% to 21%. The projected proportion for nuclear energy will be 5% in 2040, a slight decline from 6%.\nIt is clear that despite the decline in the proportion of energy capacity from fossil fuels and the rise in solar and wind sources, the former will remain a major energy source in 2040.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by comparing the energy capacity in gigawatts (GW) in 2015 with the predictions for 2040. There are minor inaccuracies in the data representation, such as mentioning a jump in solar energy from 2% to 18% instead of 5% to 12%.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically presented. Paragraphing is well-managed. However, there are some minor lapses in cohesion, such as the transition between paragraphs could be smoother.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the data. The report demonstrates flexibility and precision in vocabulary use. Some minor improvements can be made to enhance the sophistication of lexical features.",
+    "grammar": "A wide range of grammatical structures is used with control. The report shows correct and appropriate use of punctuation and grammar throughout. Some minor errors are present but do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "20a6b6ea-6e3c-484d-8c74-080eced1bb37",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8880 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph compares the amount of consumed fish, chicken, beef, and lamb in a European country for a 25-year period.\nIt is clearly illustrated that chicken was the most important meat that has been consumed during this time. By contrast, fish consumption was incredibly low in comparison with the other demonstrated meats in the graph.\nIn 1979, beef was the most favorite meat in the country, consumed around 220 grams per person per week. Moreover, the consumption of lamb and chicken were close together and was approximately 150 grams per person per week. In addition, fish consumption was by far the lowest amount which was fairly 60 grams per person per week.\nFrom 1979 forwards, chicken consumption overtook beef in 1989 and dramatically soared to 250 grams per person per week with a lot of ups and downs. On the other hand, beef and lamb consumption diminished for the rest of the period and reached to 100 and 60 grams per person per week respectively. Nevertheless, fish consumption experienced a slight down-going fluctuation and was consumed around 50 grams per person per week.",
+  "word_count": 185,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the consumption of fish, chicken, beef, and lamb in a European country between 1979 and 2004. There are minor inaccuracies and omissions in the data, such as inaccuracies in specific quantities consumed, but the overall task is well fulfilled.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized and connected. However, there are some issues with paragraphing and a few instances where the flow could be improved for better clarity and cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in meat consumption. However, there are some inaccuracies and repetitions in vocabulary choices, and some imprecise language used to describe the data.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar throughout the report. Some errors are present, but they do not impede understanding significantly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

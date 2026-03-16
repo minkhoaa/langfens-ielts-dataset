@@ -1,0 +1,21 @@
+{
+  "id": "b2d8912e-9c28-411e-a71f-1d964bc4ab9c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6693 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows data from 2000 to 2025 about the figure for GDP government expenditure on health, education and road & railways.\nOverall, there was a significant decrease in the percentage of money spent on education, whereas the rate of state funds allocated to health increased gradually, and the proportion of government expenditure on roads and railroad saw a slight diminish with fluctuations.\nRegarding education, in 2000, the government spent 5.0% of the money on this area. For the next ten years, there was a noticeable increase in the rate of money spent on education. However, the proportion of government expenditure on education saw a significant decrease from 7% in 2010 to 4% in 2015.\nMoving on to health, in 2000, 4% of the government’s budget was allocated to this field. During the next 25-year period, there was a steady rise in the proportion of money spent on health, increasing significantly to 7.0%, the highest point in all the years in question.\nFinally, in 2000, the government allocated 4% of its funds to road and railroad. The figure for government spending on this area saw a noticeable fluctuation between approximately 3.5% and about 4.8% all over the period. The proportion of expenditure on this category was 3% in the final year, the lowest point in all the years in question.",
+  "word_count": 221,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the graph. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. However, there are a few grammatical errors that affect the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few errors that affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

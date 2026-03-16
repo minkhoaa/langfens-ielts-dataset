@@ -1,0 +1,21 @@
+{
+  "id": "12150a8d-34f0-4f12-b2c6-049993b7ff89",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #777 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line chart illustrates the average carbon dioxide emissions per capita in four different European countries from 1967 to 2007. The countries included are the UK, Sweden, Italy, and Portugal, and the emissions are measured in metric tonnes.\nNotably, the United Kingdom and Sweden experienced downward trends in emissions, while Italy and Portugal showed upward trends over the forty-year period.\nIn 1967, carbon dioxide emissions in the UK stood at approximately 11 metric tonnes. This figure began to decline gradually, reaching around 9 metric tonnes by 2007. In contrast, Sweden’s emissions were about 9 metric tonnes at the start, which was 2 metric tonnes lower than the UK. Although Sweden’s emissions rose moderately over the next decade, peaking at above 11 metric tonnes, they then plunged dramatically between 1977 and 2007, ending below 6 metric tonnes.\nAdditionally, Italy’s emissions were just above 4 metric tonnes in 1967, while Portugal’s emissions were around 1 metric tonne. Both countries saw substantial increases over the next forty years. By 2007, Italy’s emissions had risen to nearly 8 metric tonnes, whereas Portugal’s emissions reached nearly 5 metric tonnes.\nOverall, the emissions of these countries were quite disparate initially; however, they converged to more similar levels by the end of the period.",
+  "word_count": 208,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph, making relevant comparisons between the countries. The writer has successfully identified the trends and patterns in the data, and presented the information in a clear and coherent manner.",
+    "coherence": "The report is extremely well-organized and easy to follow. The writer has used cohesive devices effectively to link the paragraphs and sentences, making the text cohesive and fluent.",
+    "lexical": "The writer has demonstrated a wide range of vocabulary, using precise and accurate terms to describe the data. The language is sophisticated and natural, with no noticeable errors or inaccuracies.",
+    "grammar": "The writer has demonstrated a high level of grammatical control, using a range of sentence structures and verb tenses accurately and appropriately. The text is error-free, with no noticeable grammatical errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

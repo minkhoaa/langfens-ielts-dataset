@@ -1,0 +1,21 @@
+{
+  "id": "e7f6354b-0a95-4da0-9fdd-96ef96fa0f41",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6375 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the amount of the unemployment rates in the US and Japan from March 1993 to March 1999.Overall, March 1999 recorded an identical drop in the amount of unemployment rates in the US and Japan.\nAccording to the line chart, there was a minimum drop in the amount of the unemployment rates in Japan in March 1993.On the other hand, the amount of the unemployment rates in the US rose to 7.0 percent in March 1993. However, the amount of the unemployment rates in the US fluctuated around 5.5 percent during 1995 and 1997. Also, there was a slight fluctuation in the amount of unemployment rates in Japan from 1996 to 1998, peaking around 4.5 percent.\nIn summary, March 1993 marked the highest increase in the amount of unemployment rates in the US, while there was a steady peak in the amount of unemployment rates of both countries from 1998 to 1999, fluctuating around 5.0 percent.",
+  "word_count": 159,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some inaccurate statements. For example, it states that the unemployment rates in the US and Japan were identical in March 1999, which is not accurate. It also fails to mention the overall trend of decreasing unemployment in the US.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way. For example, \"amount\" is used instead of \"rate\" in several instances.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. There are very few errors, and they do not significantly affect the overall clarity of the message."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

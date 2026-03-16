@@ -1,0 +1,21 @@
+{
+  "id": "9f38a049-fb4a-4aaa-b1ca-fe13b36a3c11",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11490 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given tables provide information regarding coffee and bananas sales in two years, 1999 and 2004, in 5 distinct countries.\nOverall, it is transparently evident that the volume of sales for two products increased in almost every country.\nRegrading Fairtrade-labelled coffee, the highest rise in volume is for the UK, which table shows nearly tenfold increase in sales by 2004. Next is Switzerland, the second on the list, its statistics also rose from 3 in 1999 to 6 million of euros in 2004. Other countries on the list – Denmark, Belgium and Sweden- experienced a similar pattern in sales volume, reached to 2, 1.7 and 1 by 2004, respectively.\nTurning to sales of bananas, Switzerland had the most volume of trade in 1999, tripled to 47 by 2004. The UK banana sales also increased from 1 in 1999 to almost 5 by 2004.\nThere is just one inconsistency in data, which is worth mentioning. Unlike other countries, Denmark’s banana sales decreased during the given period, dropped from 2 to approximately 1 by 2004.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the tables about sales of Fairtrade-labelled coffee and bananas in 1999 and 2004 in five European countries. The overview provided is clear and covers the main trends observed in the data. However, there are a few minor inaccuracies and omissions in the report.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is well-managed, aiding the overall organization of the report. However, there are some instances where the flow could be improved for better coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the writer demonstrates an attempt at less common vocabulary. However, there are some inaccuracies and awkward phrasings that slightly affect the overall lexical resource score.",
+    "grammar": "The report showcases a variety of sentence structures and demonstrates a good level of grammatical control. There are only minor errors in grammar and punctuation, which do not impede overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

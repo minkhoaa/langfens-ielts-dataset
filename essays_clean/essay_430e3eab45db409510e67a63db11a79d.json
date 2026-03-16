@@ -1,0 +1,21 @@
+{
+  "id": "503498a4-32f6-40ef-8354-c0bc83325774",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The chart represents the amount of electricity generated in the United States between 2009 and 2019 using renewable and non-renewable sources of energy. The units are measured in billion kilowatt-hours.\nOverall, in 2009, the major source of energy was generated through coal. Whereas, in 2019, natural gas produced most of the essential electricity in the United States. Meanwhile, when considering the renewable sources of energy, wind and hydroelectricity have contributed to the production of electricity in 2009 and 2019.\nA large proportion of electricity was taken from coal, which produced 1,756 billion kilowatt-hours in 2009, and natural gas generated an output of 1,583 billion kilowatt-hours in 2019. However, petroleum made up a relatively small amount of 57 billion kilowatt-hours and 40 billion kilowatt-hours in 2009 and 2019, respectively. Renewable sources like solar and geothermal generated 1 billion kilowatt-hours and 16 billion kilowatt-hours of electricity in 2009 and 2019. On the other hand, hydroelectricity and wind produced 273 and 300 billion kilowatt-hours of energy in 2009 and 2019.\nThe natural gas and coal have produced a very large quantity of electricity in the United States, in comparison to the other sources of energy in the given time period.",
+  "word_count": 197,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the charts and makes relevant comparisons between the years 2009 and 2019. However, there could be more specific details mentioned from the charts to enhance the summary.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made to enhance coherence further.",
+    "lexical": "There is a good range of vocabulary used to describe the data, and the report demonstrates a satisfactory level of lexical resource. To improve, more varied and precise vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar. Some minor errors are present, but they do not impede understanding significantly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

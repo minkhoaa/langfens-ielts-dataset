@@ -1,0 +1,21 @@
+{
+  "id": "fcba2387-4e25-40eb-9853-15a5576f75ba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2074 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the population percentages in urban areas of the Philippines, Malaysia, Thailand, and Indonesia from 1970 to 2020, along with projections for the next twenty years. Across all Asian countries examined, there was a consistent population increase over the observed period, and this upward trend is expected to continue until at least 2040, with Malaysia leading with the highest percentage of urban population by the end of the period.\nMalaysia and Indonesia exhibited the most rapid growth rates, starting below 40% in 1970 and surpassing 60% by the end of the period. Malaysia’s urban population was 30% in 1970, increasing to around 40% in 1980, experiencing a slight slowdown before a significant surge in 1990, with growth sustained thereafter. In contrast, Indonesia started at approximately 12% in 1970 and had its fastest growth between 2000 and 2010, rising from about 28% to around 40%.\nOn the other hand, the Philippines and Thailand showed slower increases in population percentage compared to the other two countries, with the Philippines displaying more fluctuations. In 1970, the urban population of the Philippines was around 31%, steadily growing and peaking at nearly 50% in 1990, then declining to approximately 42% by 2010. Thailand also saw a decline in urban population in 1990, dropping from 30% to around 29% by 2000, though not as pronounced as its counterpart’s decline.",
+  "word_count": 226,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed analysis of the population percentages in urban areas of the four Asian countries from 1970 to 2020, but it lacks a clear focus on the predictions for 2030 and 2040 as outlined in the task description. The trends for the future projections are not adequately addressed.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of ideas. However, there are some issues with paragraphing, as some points could be better organized within distinct paragraphs to enhance clarity and coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words and phrases. However, there is room for improvement in the precision and accuracy of the vocabulary used to describe the trends in the graph more effectively.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a decent range of grammatical structures. However, there are some errors in sentence construction and word choice that slightly affect the overall clarity and accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c0d8d6e1-4390-4a07-8e2f-26085be04043",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "Water cycle is illustrative by diagram , which shows the continuous movement of water up and down from earth ground .\nOverall , there are four steps in water cycle , which commmence with evaporation and culminating with self water intrusion in ocean and this cycle is repeated\nFirstly, when sun rays put on ocean water , it evaporates almost 80% of water into air in the form of vapours . Then water vapour condenses water in cloud and moves to mountain area . After that , these cloud formation precipitate on earth surface . Some water of precipitation freeze on top of mountains in the form of snow .\nAfter that , melted snow flows to ocean again . Some rain water is collected on the ground and then absorb in ground . This ground water flow down to the ocean . At last, this ocean water evaporate in form of water again because of suns heating and this cycle will be repeated",
+  "word_count": 164,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the water cycle, but it misses some key details and the order of events is not entirely accurate.",
+    "coherence": "The report lacks a clear structure and the flow of ideas is not always logical. The use of conjunctions and transition words could be improved.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

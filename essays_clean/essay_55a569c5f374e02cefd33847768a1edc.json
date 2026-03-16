@@ -1,0 +1,21 @@
+{
+  "id": "58f61dd3-e45a-4124-93ab-f5ab46be7787",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The picture illustrates the linear process of manufacturing liquid chocolate. In general, there are 10 distinct steps in total and these can be broadly divided into three separate stages, namely cultivating and preparing raw cocoa beans on a farm, transporting these beans to a factory and subsequently turning them into liquid chocolate.\nTurning our attention to the detail, the process commences with growing pods on cacao trees which typically occurs in South America, Africa, and Indonesia. Once the pods have turned red to indicate their ripeness, they are plucked from the trees and collected. Afterwards, these pods are cracked open to collect white cocoa beans which are then placed on top of large leaves inside open wooden boxes during their natural fermentation process. The fermented beans are subsequently left under the sun to dry and scooped into large sacks before being loaded onto trucks and delivered to factories.\nOnce the cocoa beans have reached the chocolate-making facilities, they are roasted at 350 degrees Celsius and then passed through a crusher. During this step, the outer shell of the beans is eliminated whereas the inner part is released. Finally, these inner parts go through a pressing machine to create liquid chocolate, which is the ultimate product.",
+  "word_count": 205,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the 10-step process of manufacturing liquid chocolate as described in the image. The stages of cultivating and preparing raw cocoa beans, transporting them to a factory, and turning them into liquid chocolate are clearly outlined. However, there is a minor omission in mentioning the transportation of the beans by train or lorry, as stated in the description.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. However, there are a few instances where the use of pronouns could be more precise for smoother transitions.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the chocolate-making process. The report demonstrates a good command of lexical resources with precise terminology related to each step. Some minor improvements could be made by incorporating more varied vocabulary.",
+    "grammar": "A variety of grammatical structures are employed throughout the report, showcasing flexibility and control. The majority of sentences are grammatically correct, with only a few minor errors in sentence structure and word choice. Punctuation is used appropriately to enhance clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

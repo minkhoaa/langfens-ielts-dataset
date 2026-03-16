@@ -1,0 +1,21 @@
+{
+  "id": "72b9c8e1-8a1c-4a2e-be63-118613482bc5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the percentages of Australian exports with respect to four countries over a span of years from 1990 to 2012.\nOverall, China experienced a remarkable increase in its share of Australian exports over the period, surpassing other countries by 2012. On the contrary, Japan saw a consistent decline in its export percentage, while the US and India witnessed fluctuating but relatively stable trends.\nCommencing at approximately 27% in 1990, Japan’s share of Australian exports steadily decreased to below 20% by 2012. In contrast, the US initially stood at just above 10% in 1990, fluctuated between 10% and 12% until 2000, and then marked a downward trend to 7% by 2012.\nChina’s trajectory displayed a significant rise, starting below 5% in 1990 and experiencing exponential growth to nearly 30% by 2012, surpassing the US around 2005. In comparison, India’s share began at around 3% and exhibited gradual growth to about 8% in 2010, followed by a slight decrease to 5% by the end of the period",
+  "word_count": 168,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the line graph, making relevant comparisons, and covering the trends of all four countries over the specified period.",
+    "coherence": "The report is logically structured with clear paragraphing. Ideas are presented cohesively, and transitions are smooth, allowing the reader to follow the information effortlessly.",
+    "lexical": "The report demonstrates a wide range of vocabulary used accurately and effectively. The language is precise, sophisticated, and enhances the overall quality of the report.",
+    "grammar": "There is a full range of grammatical structures used with precision and accuracy. Punctuation and grammar are consistently correct, contributing to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

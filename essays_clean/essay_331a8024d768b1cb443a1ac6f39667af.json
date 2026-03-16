@@ -1,0 +1,21 @@
+{
+  "id": "c0da8263-d73f-4d8a-b320-79eee7782644",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10779 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart shows the percentage of five prominent industries in Brazilian society for each decade, from 2009 to 2019, and provides a forecast for 2029. The finance industry consistently ranks first, regardless of the time period, highlighting the strength of Brazil’s financial sector. By 2029, it is forecasted that the finance industry’s percentage will increase by at least 10%, reaching 42%.\nTourism and fossil energy occupy the middle ranks in Brazil’s economy. In 2009, both industries held the same percentage at around 25%, which was the highest percentage for tourism in 30 years. However, by 2019, fossil fuels, including oil, coal, and gas, had risen by over 10% compared to the stagnation seen in 2009 and the forecasted figures for 2029.\nFood processing is the weakest sector among the five in Brazil’s economy. Due to the impact of the COVID-19 pandemic in 2019, food processing peaked at 20%. However, as the economy returns to normal, the forecast for this market predicts a return to its previous level of 10%.",
+  "word_count": 170,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but there are some inaccuracies in the data. The report should be more precise with the data and avoid making assumptions about the future.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

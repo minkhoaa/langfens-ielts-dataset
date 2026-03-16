@@ -1,0 +1,21 @@
+{
+  "id": "f1a12214-8b73-4840-bc2b-d4f9d102b14a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #727 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph gives information about the transported goods’ numbers in the UK from 1974 to 2002 and the transformations were made by road, water, rail and pipeline.\nOverall, except for rail transportation, other 3 methods showed a significant rise in their goods quantities at the end of the given time, compared to the beginning. Pipeline was the only way that did not experienced a descending trend.\nRoad transportation was the most popular way in 1974 with approximately 70 million tonnes goods. It reached to almost 80% after 1994 and it experienced some ups and downs in the meantime. An increasing trend continued until 2002 to the level of slightly under 100 million tonnes. Rail way had a similar line with road. It started with 40 million in 1974. A shifting pattern was followed until the final rise in between 1998 and 2002. It’s latest value was almost 40 million in 2002.\nPipeline carriage started with around 5 million tonnes goods and escalated to above of 20 million in 1994, with growths in between. It maintained a plateau until 2002. The amount of properties carried by water was similar to rail’s until 1978. It surpassed rail and rised to around 60 million tonnes in between 1978 and 1982. Finally, after a slight drop, it reached to a final value of approximately 62 million tonnes.",
+  "word_count": 225,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons between the different modes of transport. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas within and between paragraphs. However, there are some issues with sentence structure and word choice that affect the overall cohesion.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that hinder clarity. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

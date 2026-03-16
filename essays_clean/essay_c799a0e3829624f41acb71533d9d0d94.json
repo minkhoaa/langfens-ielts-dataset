@@ -1,0 +1,21 @@
+{
+  "id": "127dd754-fe45-40fe-a2d7-bc7fd13871af",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #930 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph delineates the number of production levels in primary type of fuel in UK from 1981 to 2000. Looking from an overal perspective, it can be seen that natural gas had a significant increase and petroleum had fluctuated level of production, while coal declined gradually all of the years.\nIn 1981, Natural gas was produced about 40 energy units, while Coal and Petroleum had around 80 and 90 respectively. Over the following 10 years, the production level of Natural gas was stable and Petroleum fluctuated around 100 units, but Coal saw a decline around over 20 tonnes .\nfrom 1991 to 2000, Production of Natural gas rose considerably around 100 more which was as a peak of Natural Gas production. Afterwards, Petroleum increased significantly approximately 140 in the last years. Compared to Coal production, it droped gradually and it was produced a mere under 40 in the last year.",
+  "word_count": 152,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are identified and compared where relevant. Some minor inaccuracies and omissions in the data.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and linking ideas.",
+    "lexical": "A good range of vocabulary is used, but there are some inaccuracies and awkward phrasings.",
+    "grammar": "A variety of structures are attempted, but there are errors in verb tense consistency and sentence structure."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

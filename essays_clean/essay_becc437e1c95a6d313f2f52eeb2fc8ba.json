@@ -1,0 +1,21 @@
+{
+  "id": "01e18386-5fb2-4d49-a313-1f5aac2f652e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12924 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two pie charts illustrate how electricity was produced by fuel sources in France in the years 1990 and 2010.\nOverall, there were significant changes over the period, at the beginning, coal contributed the largest share, but then in 2010, the main source became nuclear power. Interestingly, hydro power made up the smallest proportion in 1990 and 2010.\nThere were 3 primary sources in 1990, which were coal, oil, natural gas, each of them accounted for about 25%. 2010 then witnessed a decline to 13% in both coal and oil while natural gas drastically dropped to only 4%, being the second least used source by 2010.\nTurning to 1990, hydro and nuclear power represented 17% and 6%, respectively. A substantial growth of 50% was seen in nuclear power by 2010, being the most used source by 2010. On the other hand, hydro power experienced a slight drop to only 2% after 20 years, making up the smallest share in 1990 and 2010.",
+  "word_count": 162,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report could be improved by providing more specific details about the changes in each fuel source.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

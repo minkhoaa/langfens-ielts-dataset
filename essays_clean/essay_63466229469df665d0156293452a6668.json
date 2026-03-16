@@ -1,0 +1,16 @@
+{
+  "id": "4c6b22fd-80bd-42a9-814c-1c33c96d543b",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "**IELTS Writing Task 1:** The diagram below shows the process for recycling plastic bottles. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the cyclical recycling process of plastic bottles, involving several key steps from disposal to the creation of new products.\nOverall, the process consists of nine stages, beginning with the disposal of used plastic bottles and ending with the production of new items. These items eventually return to consumers, who restart the cycle by discarding them after use.\nFirst, consumers throw used bottles into recycling bins, which are later collected by garbage trucks and transported to a recycling centre. At the centre, the bottles are manually sorted to remove any non-plastic materials, then compressed into solid blocks under high pressure.\nIn the next stage, these blocks are fed into a mechanical crusher to be broken into small pieces. These fragments fall into a water tank where they are washed to eliminate dust and impurities. The clean plastic pieces are then placed into a machine that forms plastic pellets, which are later heated to create raw material for manufacturing.\nFinally, this material is used to produce a variety of new products such as plastic containers, clothing, and reusable bags. These products are distributed to consumers, completing the cycle when they are discarded again.",
+  "word_count": 194,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

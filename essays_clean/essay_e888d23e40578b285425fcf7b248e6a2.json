@@ -1,0 +1,21 @@
+{
+  "id": "754d3322-c8c5-48a2-ad9b-d2bf5aad490d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagrams compare the layouts of two different road tunnels between two Australian cities.\nIn general, the second underground path was more modern and advanced than the second one. Despite the difference in their location, their main purpose is to reduce the congestion of the main road, especially during rush hours.\nFirstly, looking at the difference between the location of the two road tunnels, the first one was constructed in the offshore area, while the other was built inside the city. Moreover, two constructions were flanked by thick sand layers and stone and clay layers, respectively. Notably, the tunnel under the road is much more spacious than the first one, which is 2.5×36000 and 1.5×2200 meters, respectively in terms of height and length.\nThe older underground road was built for 12 years, from 1986 to 1998, with the expense of $555 million, whereas the other tunnel was constructed just in 4 years, from 2002, costing nearly double compared to the former, at 1,100 million US dollars. Requiring a higher expenditure, the newer underground road can house three cars in each lane, which is more than in the other tunnel, only two cars per entrance.",
+  "word_count": 194,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the two road tunnels are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons made are relevant, but there are some inconsistencies in the details provided.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some ideas are not logically connected, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but there are instances of inaccuracies and repetition. More precise and varied vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

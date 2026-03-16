@@ -1,0 +1,21 @@
+{
+  "id": "8db148ba-1401-4a72-963a-53b69942b718",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10744 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph depicts data about how the birth and death rates have changed since 1901 in New Zealand with projections to 2101.\nOverall, it is readily apparent that the percentage of death will probably overtake the rates of birth in 2041. The highest percentage of birth was in 1961.\nAnalyzing the indices of death, it is evident that they pursued upward trend between 1901 and 2021 with nearly 30 million deaths in the latter year, and its figures will continue to rise until roughly 2061, accounting for around 58 million. Then, the figures will be at the same level at approximately 57% from 2061 to 2101.\nShifting focus to the number of births, its figures heavily varied between 1961 and 2001. In 1961, they dramatically grew, reaching a peak of around 65 million. After this, there was a considerable decrease to approximately 50 million in 1981, before climbing to the point of nearly 60 million in roughly 1990. It is anticipated, that its figures continue to decline to 2021, after they began to decrease in 1990.",
+  "word_count": 176,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by discussing the changes in birth and death rates in New Zealand between 1901 and 2101. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized. However, there are some issues with the flow of information and the use of cohesive devices.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward constructions that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

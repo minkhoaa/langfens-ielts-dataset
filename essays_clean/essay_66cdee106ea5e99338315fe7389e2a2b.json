@@ -1,0 +1,21 @@
+{
+  "id": "8da29d61-03de-416c-b8d9-d9df43da9786",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4652 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about monthly costs of mobile phone contractors, namely Domo, Sin TX, and Alpha in particular European state from January to September 2002 in euro.\nOverall, prices for Domo and Lex increased steadily and Alpha’s prices incremented significantly. However, prices of Sim Tx stayed relatively the same.\nStarting from 15 and 10 euros, Domo and Lex contactors increased prices for their phones up to approximately 24 and nearly 19 euros respectively, with Domo reaching its peak at exactly 25 euros per month in July. The Alpha’s figures stayed relatively stable at around 5 euros throughout period from January to Jun, before surge by 20 euros, making it the most notable rise among all four contractors.\nIn contrast, Sin Tx followers had to pay nearly 9 euros for their phones in January, with gradual increase to just under 15 euros in June. After that, prices of Sin Tx phones decreased to its initial value the end of the period",
+  "word_count": 162,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the chart, mentioning Domo, Sim TX, Lex, and Alpha. However, there are some inaccuracies and omissions in the data reported, such as missing the starting cost for Lex and inaccurately stating the peak cost for Domo. The report should also include a comparison of all four mobile phone contracts throughout the period.",
+    "coherence": "The report is mostly coherent and organized, with a clear introduction and overview of the data. However, there are some issues with cohesion, such as abrupt transitions between the different contractors' data. Additionally, there are some inaccuracies in the reporting of the data, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, with attempts at less common vocabulary. However, there are some inaccuracies and awkward phrasings that impact the overall lexical resource score. More precise and accurate word choices would enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, showcasing some grammatical range. However, there are errors in subject-verb agreement, verb tense consistency, and preposition usage that affect the overall grammatical accuracy. More attention to these details would improve the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

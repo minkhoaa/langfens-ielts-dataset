@@ -1,0 +1,21 @@
+{
+  "id": "f598a940-944a-4ed6-b772-365cb29fe712",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7494 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph displays the number of trips made by children aged 5-12 in a specific nation between 1990 and 2010, measured in millions. The primary modes of transportation used to commute to and from school include car rides, walking, cycling, combining walking with bus rides, and taking the bus alone.\nInterestingly, walking appears to be the most popular mode of transportation among these five options, while car rides are the least favored. Notably, almost all forms of transportation have witnessed a significant decline in usage over the 20-year period, except for car rides, which have seen a surge in trips.\nIn 1990, walking was the dominant mode of transportation for children, accounting for over 12 million trips to and from school. In contrast, cycling and taking the bus accounted for slightly above 6 million and approximately 6.5 million annual trips, respectively. Meanwhile, the combination of walking and bus rides, as well as car rides alone, were the least popular, with between 4 million to 6 million trips recorded that year.\nHowever, by 2010, the trends had shifted. Walking experienced a significant decline, dropping to around 6 million trips. In contrast, car rides surged, exceeding 11 million trips to and from school. Bus trips declined by a few million, with 5 million trips recorded, while the combination of walking and bus rides was reduced by half, amounting to around 3 million trips. Cycling became the least preferred mode of transportation among children in 2010, with a mere 2 million annual trips.",
+  "word_count": 251,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the chart, making relevant comparisons between 1990 and 2010. However, there are some minor inaccuracies, such as stating that walking was the least favored mode in 1990, when in fact it was the most popular.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some sentences are a bit lengthy and could be broken up for better clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary, with precise and accurate word choices. However, some phrases, such as 'measured in millions' and 'slightly above', could be rephrased for more sophistication.",
+    "grammar": "The report exhibits a good range of sentence structures, with accurate use of grammar and punctuation. However, there are a few minor errors, such as the use of 'almost all forms of transportation have witnessed a significant decline' instead of 'almost all forms of transportation witnessed a significant decline'."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

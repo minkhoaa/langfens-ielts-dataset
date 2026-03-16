@@ -1,0 +1,21 @@
+{
+  "id": "bfdcab02-13c7-4dc8-8cf6-9c9883a4c2f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of water cycle in forested and urban areas. Overall, it is a natural process that starts over again, but their stages are different in both areas.\nIn the area with a large number of forests, the process begins with precipitation from rain as in urban area too. The water particles are transmitted through permeable topsoil. Then in less permeable subsoil on rock, the infiltration process begins. Water is collected in the water table and flows to the river through baseflow. Some part of water goes into evaporation and transpiration process through forests, and the cycle starts over again.\nIn contrast, the water cycle in cities is less eco-friendly like in forested area. The water goes through reduced infiltration. The baseflow is also weak, but the process of erosion in the ground has intensified. Dut to the absence of trees, the evaporation and transpiration processes are reduced, and the polluted runoff is increased.",
+  "word_count": 157,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by summarizing the main features of the water cycle in forested and urban areas and making relevant comparisons. Minor details could be more precisely described for a higher score.",
+    "coherence": "The report is well-organized and easy to follow. The comparison between forested and urban areas is clear. Minor improvements in paragraph structure could enhance flow.",
+    "lexical": "The report uses a range of appropriate vocabulary related to the water cycle. More precise and sophisticated vocabulary could be used to achieve a higher score.",
+    "grammar": "While the report demonstrates grammatical competence, a few errors are present, preventing a higher score. Improved accuracy and range of grammatical structures are needed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e7ef55ab-2b35-470b-a50e-98ebef9a83cf",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "in some countries, more and more people are becoming interested in finding out about the history of the house or building they live in",
+  "essay_text": "what are the reasons for this? How can people research this?\n\nThe majority of society in certain countries are satisfied to get know the story behind the building they  grew in. A number of motives from the owner who adores creating stories from their buildings would be elaborated in this essay.\r\n\r\nMany people believe that getting know the story of the building is the way to establish joy and happiness for the owner. Moreover, they can set up what styles are suitable for their house. For instance, classic or vintage design, modern American type, European Continental method, and many others. \r\n\r\nIn order to know the design adequately, they would come to experts or research on the internet by themselves. Nevertheless,  expert insights are reliable and more capable rather than research by ourselves. \r\n\r\nIn conclusion, it is pivotal to understand the history of your house from the expert in terms of making up the design of your house.",
+  "word_count": 157,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Addressing all parts:* It attempts to answer \"reasons\" and \"how,\" but the interpretation of \"history\" as \"design style\" is a significant misunderstanding. The prompt asks about the *history* (who lived there, when it was built, past events), not just architectural style.\n        *   *Position:* Unclear.\n        *   *Development:* Very limited. Ideas are superficial.\n        *   *Length:* Underlength (approx 150 words). This usually caps the score at 5 or lower depending on the severity. Given the misunderstanding of the topic, it's a strong fail here.\n        *   *Score:* 4.0 (Underlength, irrelevant/confused response to the task).",
+    "lexical": "*   *Range:* Limited. \"Get know,\" \"grew in,\" \"European Continental method,\" \"making up the design.\"\n        *   *Errors:* \"satisfied to get know\" (grammar/vocab mix), \"grew in\" (wrong preposition), \"European Continental method\" (unnatural phrasing).\n        *   *Score:* 4.5 (Limited range, noticeable errors that cause some strain)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay responding to the prompt: \"In some countries, more and more people are becoming interested in finding out about the history of the house or building they live in. What are the reasons for this? How can people research this?\"\n    *   **Constraints:** Use 0.5 increments, label <4.5 if applicable, ca",
+  "_original_topic": "in some countries, more and more people are becoming interested in finding out about the history of the house or building they live in\n\n\nwhat are the reasons for this? How can people research this?\n\nThe majority of society in certain countries are satisfied to get know the story behind the building they  grew in. A number of motives from the owner who adores creating stories from their buildings would be elaborated in this essay.\r\n\r\nMany people believe that getting know the story of the building is the way to establish joy and happiness for the owner. Moreover, they can set up what styles are suitable for their house. For instance, classic or vintage design, modern American type, European Continental method, and many others. \r\n\r\nIn order to know the design adequately, they would come to experts or research on the internet by themselves. Nevertheless,  expert insights are reliable and more capable rather than research by ourselves. \r\n\r\nIn conclusion, it is pivotal to understand the history of your house from the expert in terms of making up the design of your house."
+}

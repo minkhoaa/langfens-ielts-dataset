@@ -1,0 +1,21 @@
+{
+  "id": "0a226c6f-44ee-4878-89c6-9aad7131ca2a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10765 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the amount of the average miles used by adults for each means of transport annually in two years 1997 and 2007.\nIt can be seen that there were seven modes of transport namely walking, bike, car, motorbike, bus, train and taxi while the figure for cars had the highest number in both two years. In addition, the amount of miles which was traveled by car, train and taxi witnessed an increase with the figure for taxi experiencing the most significant increase while the opposite was true for walking, bicycle, motorbike, and bus.\nIn 1997, the amount of miles traveled by car was the highest, at 3500 miles before increasing sharply to 7100 miles in 2007. The similar change can be seen in the figure for taxi which rose four times from 200 miles to 800 miles while there was a slight increase by 100 miles in the annual distance for train.\nThe figure for both bike and motorbike started at 100 miles in 1997 then there was a moderate decrease to 80 miles and 90 miles respectively over the next ten years. Annually, the bus and walking used to travel 800 miles and 400 miles respectively,, followed by a gradual fall by 300 miles and 100 miles in 2007.",
+  "word_count": 212,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the data.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some grammatical errors that affect the flow of the report.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the clarity and accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

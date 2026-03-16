@@ -1,0 +1,21 @@
+{
+  "id": "47957862-b3d9-478a-94ca-2718dbbf99fd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "This picture illustrates a system that generates electricity from wave power. It includes approximately three main steps: air passing through the turbine, making waves in the sea using the air, and generating electricity.\nThis structure has different parts, such as a column, a chamber, a turbine, and a storage area for generating electricity. The whole system can be located on a cliff or a sea wall because it works with sea waves.\nRegarding generating electricity, the air from outside the column goes through the structure to make waves. The air can come through the system using the turbine located in the middle of the column. This air makes a wave in the sea, and then the wave comes through the chamber and makes air that comes back to the turbine.\nThe turbine rotates in the same direction because of the air. Ultimately, the storage of electricity will be complete, and in this picture, there is a lamp, which is a sign of electricity, and after passing through the turbine, the light will be turned on.",
+  "word_count": 175,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by describing the wave energy conversion system. However, some aspects of the process are simplified or not fully explained.",
+    "coherence": "The report's organization is clear, but the flow of information could be improved by more explicitly connecting the different stages of the process. Paragraphing could be more effective.",
+    "lexical": "The report uses a range of vocabulary relevant to the topic. More precise and specific language could enhance the description of the technical aspects.",
+    "grammar": "The grammar is accurate and error-free."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9940da31-f4fa-4d51-8525-08e546a10cbb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The diagrams illustrate two distinct methods of generating electricity using sea energy. Both systems utilize turbines and chambers but differ significantly in their operational mechanisms.\n**System A** relies on wave energy to produce electricity. Key components include a hollow column, a turbine, an air-filled chamber, and a sea wall. As waves approach the structure, they force air within the chamber upward. This pressurized air drives the turbine, which rotates to generate electricity. When the waves recede, air flows back into the chamber, maintaining the turbine’s motion. This bidirectional airflow allows continuous energy production as long as waves are present.\n**System B**, in contrast, uses the kinetic energy of seawater directly. It consists of a column, a turbine (rotating in a single direction), a chamber, and a sea wall. Unlike System A, water enters the chamber and flows through it, propelling the turbine consistently in the same direction. This unidirectional rotation simplifies the turbine design and ensures stable electricity generation, particularly in areas with strong tidal currents.\nThe primary difference lies in the energy source: System A depends on air pressure fluctuations caused by waves, whereas System B harnesses the direct movement of water. Additionally, System A’s turbine operates bidirectionally, while System B’s turbine rotates unidirectionally. Both systems, however, share common features such as a column, chamber, and sea wall, which are essential for structural stability.\nIn summary, while System A and B both generate renewable energy from the sea, their operational principles differ significantly. System A capitalizes on wave-induced air pressure, whereas System B exploits the kinetic energy of moving water. These methods highlight innovative approaches to sustainable energy production.",
+  "word_count": 270,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the diagrams, effectively addressing all aspects of the task.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately throughout. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

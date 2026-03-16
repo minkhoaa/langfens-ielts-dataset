@@ -1,0 +1,21 @@
+{
+  "id": "044afdc6-bd6c-4bbc-b37e-1873107e8a42",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Money offered for post graduate research is limited; as a consequence, some people argue that financial support from the government should only be provided for scientific research rather than research for less useful subjects. Do you agree or disagree?",
+  "essay_text": "In the modern era, education plays a most important role in the life of human beings.owing to this, many Individuals opine that funding should be allocated by the regime on scientific research rather than other fields .i discard with this notion becouse I believe that other subjects also most important for the growth of nation so related information will be articulated in the upcoming paragraphs.\n\nUndeniably,there are multifarious reasons behind why government should give funding to other subjects.the first and foremost reason is that in this era each and every task is operated by the robotic machines not only this but also other works are also completed by easy way like paying bills as well as some others.Apart from this, in the engineering feild mostly the work is operated through the technical devices like checking the quality of material so if the student learn these",
+  "word_count": 145,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "* The essay is incomplete. It fails to develop the argument. The logic in the body paragraph is confusing (it talks about robots and engineering to support funding *other* subjects? Or is it arguing for science? The prompt asks if the writer agrees/disagrees with *only* funding science. The writer says they disagree, but the body paragraph seems to describe a world dominated by technology/robots, which might actually support the argument for science, or it's just confused). Because it is incomplete and under-length, the score is heavily penalized.\n        *   *Score:* <4.5 (Likely 3.0 or 4.0). Let's go with 4.0 because there is a position, but it's underdeveloped and incomplete.\n    *",
+    "lexical": "* Uses some \"big\" words incorrectly (\"regime\", \"multifarious\", \"articulated\", \"opine\"). This suggests memorization without understanding. Spelling errors (\"becouse\", \"feild\").\n        *   *Score:* 4.5. Limited range, errors in word formation/choice.\n    *"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt about funding for postgraduate research (science vs. other subjects) and a partial/incomplete student response.\n    *   **Guidelines:** Use 0.5 increments, label low scores as <4.5, calculate overall score by averaging.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, O",
+  "_original_topic": "Money offered for post graduate research is limited; as a consequence, some people argue that financial support from the government should only be provided for scientific research rather than research for less useful subjects. Do you agree or disagree?\n\nIn the modern era, education plays a most important role in the life of human beings.owing to this, many Individuals opine that funding should be allocated by the regime on scientific research rather than other fields .i discard with this notion becouse I believe that other subjects also most important for the growth of nation so related information will be articulated in the upcoming paragraphs.\n\nUndeniably,there are multifarious reasons behind why government should give funding to other subjects.the first and foremost reason is that in this era each and every task is operated by the robotic machines not only this but also other works are also completed by easy way like paying bills as well as some others.Apart from this, in the engineering feild mostly the work is operated through the technical devices like checking the quality of material so if the student learn these"
+}

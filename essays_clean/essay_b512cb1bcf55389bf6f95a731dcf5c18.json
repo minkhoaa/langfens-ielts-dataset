@@ -1,0 +1,21 @@
+{
+  "id": "55104581-334d-4e8c-9656-705fbb640a80",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8676 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentages of GDP growth rates in Tunisia, Japan, and Ecuador over the four-year period from 2007 to 2010.\nIn general, it is obvious that Tunisia and Japan have contradictory trends, with Tunisia experiencing a remarkable decline and Japan showing a steady increase. Meanwhile, the figure for Ecuador’s GDP growth fluctuated throughout the period.\nLooking at the chart in more detail, the proportion of Tunisia’s GDP started with the highest growth at approximately 6.5% in 2007. Then, this nation saw a downward trend, declining gradually over the years and was overtaken by Japan in 2010. In contrast, the percentage of Japan’s GDP had a lowest point of 2% during the first year of the period. After that, there was a gradual rise from 2007 to 2010, peaking at approximately 6.5% and becoming the fastest-growing economy among the three.\nFurthermore, Ecuador’s GDP growth witnessed a fluctuating trend, beginning with a moderate increase of 3% in 2007, peaking at 5% in the next year. However, this trend dropped remarkably to approximately 1% in 2009, resulting in the lowest growth among the three countries. Despite a slight recovery in 2010, Ecuador remained lower than its 2008 peak.",
+  "word_count": 198,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and addresses all parts of the task. However, there are some minor inaccuracies in the data interpretation that prevent a higher score. The overall summary is good, but some details could be more precise.",
+    "coherence": "The report is very well-organized and easy to follow. The paragraphs are logically structured, and the transitions between them are smooth and effective. The information flows naturally.",
+    "lexical": "The report uses a range of appropriate vocabulary, but some words could be more precise and sophisticated. There is a good level of accuracy, but some expressions could be more natural.",
+    "grammar": "The grammar is excellent throughout the report. A wide range of structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

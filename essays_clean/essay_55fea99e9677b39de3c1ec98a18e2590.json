@@ -1,0 +1,21 @@
+{
+  "id": "80dbbd3a-e1f0-4f10-8a79-3bcc0cae1a7c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #434 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph delineates the production levels of the various aspects of fuel in the UK over a 20-year period from 1981 to 2000.\nOverall, it is clear that petroleum stayed the highest proportion of all time. Moreover, the percentage of coal decreased, while natural gas increased over 20 years.\nIn 1881, petroleum stayed at the highest point, accounting for nearly 100 tons. Meanwhile, in that time, coal and natural gas are not likely to be used, making up 80 in coal and 40 in natural gas. In the next 4 years, the number of coal decreased significantly to 40, while petroleum rocketed to 140 and natural gas remained unchanged.\nIn 1986, petrol still stayed at the highest point whilst it witnessed a noticeable decrease by 40. Moreover, coal and natural gas increased slightly to 60 and 50 respectively. From 1986 to 2000, petrol saw fluctuations and touched a peak at 145. On the other hand, coal decreased slightly over 5 years then stopped at 40. By contrast, natural gas had a remarkable increase, accounting for 100.",
+  "word_count": 178,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a summary of the main features of the fuel production in the UK between 1981 and 2000. However, there are some inaccuracies in the data presented, such as mentioning 1881 instead of 1981. The comparisons made are somewhat unclear and the report lacks the required 150 words.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and the flow of ideas. Some sentences are repetitive and the overall organization could be improved for better clarity and coherence.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some words are misused or inappropriate for the context. The report lacks precision in vocabulary choice and there are grammatical errors that affect the overall lexical resource.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are several grammatical errors throughout the report. Punctuation errors and awkward phrasing also impact the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

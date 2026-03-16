@@ -1,0 +1,21 @@
+{
+  "id": "99e3452f-17a2-4229-bf48-51ac1c0b2708",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagrams illustrate the recycling process of plastic bottles, encompassing nine main stages.\nInitially, the plastinc bottles are gathered together and transported to the recycling centre. Following this, the sorting phase begins, during which bottles are categorized into two: recyclable ones and proposing to be throwed away ones.\nAfter selecting, these bottles undergo a sequence of executed process. At first, these are compressed in to blocks, and crushers crushes them into tiny pieces. These pieces are then washed, removing impurities and sediment. Then, the process directs the producing plastic pellets by passing through the machine, followed by the heating step aims to form the raw material.\nFinally, the raw material are transfered to a variety of products, completing the production of the final products.\nIn summary, the process of recycling bottles made by plastic begin with gathering the bottles and concludes with the transtromation into the raw material, ultimatly resulting in the production of the final various products.",
+  "word_count": 159,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the recycling process of plastic bottles, but there are several inaccuracies and omissions in the description of the stages. The report also fails to make relevant comparisons where necessary.",
+    "coherence": "The report is somewhat coherent, but there are issues with paragraphing and cohesion. The progression of ideas is not always clear, and there are some awkward transitions between stages.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are frequent inaccuracies and misuse of words. Additionally, the report lacks precision and uses some inappropriate terms.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are numerous grammatical errors, including tense inconsistencies, subject-verb agreement issues, and awkward phrasing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

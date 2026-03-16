@@ -1,0 +1,21 @@
+{
+  "id": "07ea3ace-232d-4af2-a8c4-d136e6f82e4f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10302 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph presents information on the percentage of males and females in different age groups participating in regular physical activities in Australia in 2010.\nOverall, the women’s participation was more in the older age group, but in the younger age group men seemed to dominate. The proportion of males fluctuated, while that of the female remained relatively stable.\nMales had their highest participation when they were younger with 52.8%(15-24). Moreover, their participation was decreasing as the age group increased, after 35-44 there was a rise. Although there was a fall from 52.8%(15-24) to 39.5%(35-44) it increased later to 46.7%(65 and above). In general, their overall participation fluctuated and fell.\nFemales belonging to older age groups i.e. 45-54 age have participated more with 53.3%. Notably, their participation was increasing as the age group increased, after 45-54, there was a decline. The participation escalated gradually from 47.7%(15-24) to 53.3%(45-54) and fell to 47.1% (65 and over). By considering as a whole, their participation was stabilized at 47.1% and didn’t fall beyond that.",
+  "word_count": 171,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the bar chart, highlighting the differences in participation between males and females across different age groups. However, there are some inaccuracies in the data interpretation, such as stating that male participation fluctuated when it actually decreased consistently with age. Additionally, the report could benefit from more direct comparisons between genders in each age group.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. However, there are some instances of repetition and awkward phrasing that slightly affect the coherence. More varied transition signals could also enhance the cohesion of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, with attempts at using varied expressions. However, there are some inaccuracies and awkward word choices that slightly impact the lexical resource. More precise and sophisticated vocabulary could be used to improve the overall quality of the language.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a decent range of grammatical structures. However, there are some errors in sentence construction, verb tense consistency, and subject-verb agreement that affect the accuracy of the language. Paying closer attention to grammatical accuracy would enhance the overall quality of the writing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

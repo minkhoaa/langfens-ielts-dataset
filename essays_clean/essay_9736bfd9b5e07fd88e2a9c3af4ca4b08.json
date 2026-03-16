@@ -1,0 +1,21 @@
+{
+  "id": "6a1cd5b0-3030-4b28-b237-5c5ab6c156d9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "the given diagram illustrates the process of creating violin by hand, which includes a number of steps starting from cutting the piece of wood to the varnished final product.\nfirst of all, two thin pieces of wood are being cut in shape of violin using saw, one for the back pack and other for the front. Further, cutting tool is used to make f-hole in the front part, after that a bass bar is installed in the middle of the front part using glue. In the next step, few strips are molded using a heating tool to give them appropriate shape. Then, these ribs are joined together with front and back part with glue.\nIn the further stage, body of violin is ready and the neck need to be installed, it is a horizontal bar , one end is of scroll shape. After connecting the neck some extra parts are assembled such as strings and screws.in the final stage varnishing is done to give it finishing. Going through all these steps the final product is ready to use.",
+  "word_count": 178,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are covered, but some details are missing, such as the carving of the F-hole and shaping the rib with a heating tool. Comparisons between the steps could enhance the report further.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is mostly effective, but some sentences could be more smoothly connected for better cohesion.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the violin-making process could be utilized.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

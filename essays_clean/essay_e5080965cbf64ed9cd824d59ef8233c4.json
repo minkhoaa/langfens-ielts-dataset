@@ -1,0 +1,21 @@
+{
+  "id": "fed78356-bae0-49db-8a25-fc1c7d17d8c0",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think watching tv is bad for children, while  others think that watching tv has more beneficial effects on children . Discuss both view and give your own opinion.",
+  "essay_text": "With the development of technology, More and more families have televisions. There is a problem that is kids watching TV bad for health, but some some don't think so. They think it is good for kids. I completely agree children watching TV.\r\n\r\nThe person think watching TV is a good method for kids. It can encourage children intelligence. We can learn a lot of knowledges by watching TV. For example, There are a variety of TV shows, such as Discovery programs, education programs, food programs, you name it. Children like animals very much when they were a child, So they used to watching TV about  animal programs. They can learn a lot of knowledge taht make them to solved differenet problems. So It's good for kids. Wathcing TV can improve children's intelligence.",
+  "word_count": 132,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issue 1:* Under length. Major penalty applies.\n        *   *Issue 2:* Did not discuss \"both views\". Only discussed the positive view.\n        *   *Issue 3:* Position is stated but not really developed with logical support.\n        *   *Score:* The failure to address one side of the argument and the severe under-length means the score is very low. It's likely a Band 4.0 or 4.5. Let's lean towards 4.0 because the response is so thin and misses half the prompt.",
+    "lexical": "*   *Issue 1:* \"knowledges\" (uncountable noun error).\n        *   *Issue 2:* \"taht\", \"solved\" (spelling).\n        *   *Issue 3:* \"you name it\" (idiom used, but maybe slightly forced).\n        *   *Issue 4:* Very basic vocabulary (\"good\", \"bad\", \"kids\", \"learn\").\n        *   *Score:* Band 4.5 or 5.0. There is some attempt at variety (Discovery programs), but errors are frequent and basic."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay about whether watching TV is bad or good for children.\n    *   **Guidelines:** Strict adherence to scoring criteria (TR, CC, LR, GRA), 0.5 increments, specific output format (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Replacement, Next Steps).\n    *   **T",
+  "_original_topic": "Some people think watching tv is bad for children, while  others think that watching tv has more beneficial effects on children . Discuss both view and give your own opinion.\n\nWith the development of technology, More and more families have televisions. There is a problem that is kids watching TV bad for health, but some some don't think so. They think it is good for kids. I completely agree children watching TV.\r\n\r\nThe person think watching TV is a good method for kids. It can encourage children intelligence. We can learn a lot of knowledges by watching TV. For example, There are a variety of TV shows, such as Discovery programs, education programs, food programs, you name it. Children like animals very much when they were a child, So they used to watching TV about  animal programs. They can learn a lot of knowledge taht make them to solved differenet problems. So It's good for kids. Wathcing TV can improve children's intelligence."
+}

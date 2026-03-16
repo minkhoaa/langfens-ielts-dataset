@@ -1,0 +1,21 @@
+{
+  "id": "be333359-611c-40f1-a129-2a8e22256004",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The flow chart depicts the process of producing fish pie.\nFrom an overall perspective, there are about 17 stages. It commences with delivering potatoes and fresh salmon and culminates with storing and dispatching. It is also worth mentioning that complex machinery and human work are involved.\nFocusing on the preparation of potatoes, the initial stages of producing fish pie start when potatoes are delivered to the factory. Before being peeled, potatoes have to undergo cleaning. Then, they are sliced, and after being cut, they are boiled and fried. Finally, products are stored in bags.\nRegarding the preparation of fresh salmon, the process starts with salmon being delivered to the conveyor belt, where it is marinated with lemon juice and salt. Then, it is sent to a steam oven. After being baked, the skin and bones are removed by workers, and it is inspected by other workers. Prepared peas and sauce are added to the end product. In the final stages, both end-products are wrapped together and frozen, so that they can be stored and dispatched.",
+  "word_count": 175,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the process of producing fish pie, but there are some inaccuracies and omissions in the details provided. The report covers most of the key stages but misses some specific steps mentioned in the description, such as chilling the potatoes and combining the salmon with peas and sauce before wrapping. Overall, the response is clear and relevant to the task.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. Paragraphing is appropriately used to separate information about the potato and salmon preparation processes. Transition words and phrases help connect ideas within and between paragraphs. However, there are some minor issues with accuracy and consistency in the use of pronouns and verb tenses.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the production process, such as 'delivered,' 'undergo,' 'sliced,' 'marinated,' 'inspected,' and 'dispatched.' However, there is room for improvement in terms of lexical precision and sophistication. Some repetition of vocabulary and inaccuracies in word choice are present. More varied and precise vocabulary could enhance the overall quality of the report.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, contributing to a moderate range of grammatical structures. While punctuation and grammar are generally used correctly, there are instances of errors in subject-verb agreement, article usage, and tense consistency. More attention to detail in grammar and sentence structure would elevate the accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

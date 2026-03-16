@@ -1,0 +1,16 @@
+{
+  "id": "896d2a80-4f72-478b-9213-c9ac3a874d3c",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #433 from karanzrk/ielts",
+  "essay_text": "The chart provides information about air pollution rates and its various culprits in four different countries, namely China, America, Japan, and Australia, during 2021.\nOverall, the country with the highest rate of PPM was China, in contrary to Australia with the lowest rate. Roughly, electricity generation seems to be the least common cause of pollution, whilst transportation and pollution from industry seems to have similar levels of PPM.\nJapan and China's PPM trend seems alike, with industry ranking the first in PPM level contribution, transportation ranking second, and electricity generation coming third. China's industry, transportation, and electrical generation was roughly 80 PPM, 70 PPM, and 60 PPM respectively, while all of Japan's pollution causes levels are approximately half of China's, with industry contributing a little more than 40PPM, transportation with 30 PPM, and electricity generation with around 15 PPM.\nAustralia and America, on the other hand, shows no similar patterns to any countries in this chart. America's highest pollution contribution was transporation, with a similar level to that of China's electricity generation, with almost 60 PPM. Transportation and industry's PPM rate in America were alike, with approximately 30 PPM. Meanwhile, all of Australia's sources of pollution's rates were almost the same with 20 PPM, even though electricity generation's PPM level being slightly higher than that of transportation and industry's.",
+  "word_count": 219,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

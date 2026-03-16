@@ -1,0 +1,21 @@
+{
+  "id": "eb69fcb3-bfdf-461e-8f9a-b17a77ab6b2f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how rain water is collected and then treated to be used as drinking water in an Australian town. Summarise the information by selecting and reporting the main features and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The diagram demonstrates the collection of rainwater and its treatment to become utilized as drinking water in an Australian town.\nOverall, the process has five key stages, starting with the water captured during rains and ending with the water treated coming into taps inside households.\nFirstly, when there are pour-downs, the rain runs down the roofs into the drainage pipes installed at each end of the roofs, where they are connected straight to the water filler. This filter is situated under the ground and helps purify water from several houses. After that, the water escapes the filter and goes through another pipe into the large storage tank below.\nIn the next stage, rainwater from the storage passes to the treatment stage, where two types of equipment help cleanse the dirt and toxins and add chemicals to the water. Finally, the water is ready to be delivered from the treatment tank through the flow pipe inside homes, which can be used for domestic purposes.",
+  "word_count": 163,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the diagram, covering the collection of rainwater, treatment process, and its use as drinking water. The comparison between the stages is missing, which could enhance the report further. The word count is sufficient.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is appropriately used. However, some minor issues with cohesion could be addressed to improve the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used to describe the process of rainwater collection and treatment. Some repetition of words like 'water' could be avoided by using synonyms. More varied and precise vocabulary would enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is attempted, showcasing some complexity. However, there are instances of awkward phrasing and errors in sentence structure that slightly affect clarity. More attention to grammatical accuracy would be beneficial."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

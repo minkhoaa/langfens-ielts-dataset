@@ -1,0 +1,21 @@
+{
+  "id": "d6cab6bb-404d-4006-b4c9-51d349dcfc5a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1919 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph delineates information about utilisation of energy in the United States of America from the period of 1982, present time. Further more, it also gives predictions for the same till the year 2030.\nAt first glance, it can be seen that graph provides information regarding different sources of energy which are as follows, petrol and oil, coal, natural gas, nuclear energy, solar wind, power, hydro power. Among the sources, maximum change can be seen in petrol and oil, whereas in case of hydropower There is a negligible change.\nFirstly, utilisation of petrol and oil was nearly 35 quadrillion units in 1980 and after some fluctuations in preceding years, it surged up to 40 units in 2010 whereas, its projected utilisation in 2030 is nearly 50 quadrillion units. There was a kind of static arise in consumption of coal as it rose from 15 units approximately in 1980 to nearly 23 units in 2010. However, it might climb to around 30 units till the year 2030. in case of natural gas consumption, it remained unstable throughout the time period from 1980 to 2010 however, projections for future are static and its consumption will be nearly 25 units till 2030.\nFurther more, utilisation of nuclear power was nearly 4 units in 1980, which showed a minute change and rose to 7 units approximately in 2010 and future predictions for the same are nearly 8 units until year 2030. Consumption of hydro power was about four units in 1980, which came up to nearly 5 units in 2010 and according to projection, it will further rule to nearly 6 units in 2030. Lastly, solar or wind energy consumption was same as nuclear energy in 1980 later in 2010. It came up to 5 units approximately and it will further go to nearly 6 units till 2030.",
+  "word_count": 305,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the graph but lacks specific data and comparisons between the different energy sources over time. The predictions for 2030 are mentioned but not compared to the historical data. More detailed analysis and comparisons are needed to fully address the task.",
+    "coherence": "The report is somewhat coherent and organized into paragraphs, but there are some issues with clarity and logical progression of ideas. Some sentences are overly complex and could be simplified for better coherence. Transition words could also be used more effectively to improve cohesion.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to energy consumption and trends could enhance the lexical resource score. Additionally, some awkward phrasings affect the overall lexical quality.",
+    "grammar": "While a range of grammatical structures is attempted, there are several errors in sentence structure, verb tense consistency, and subject-verb agreement. Punctuation errors and awkward phrasing also impact the overall grammatical accuracy. More attention to sentence structure and grammatical accuracy is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

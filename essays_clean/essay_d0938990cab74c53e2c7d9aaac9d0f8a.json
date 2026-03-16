@@ -1,0 +1,21 @@
+{
+  "id": "d50a2fa3-772c-4fa9-b2b9-00186867fdf7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3341 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart below compares the proportion of families who owned or rented accommodation in England and Wales in 1918 to 2011.\nUpon initial observation, it is evident that two types of accommodation witnessed two opposite trends over a span of 93 years, with the percentage rented ones being higher than that of those owning their homes during the first half of the period; while a contradictory pattern was observed in the last 30 years.\nIn 1918, families renting homes accounted for more than 75%, approximately triple that of those owning accommodation. In the next 53 years, this figure dropped dramatically to just 50%, although a period of stability had been seen between 1939 and 1953. On the contrary, the proportion of families possessing homes, which was standing at just under 25% in 1918, more than doubled over the 53-year period and thus rose to equal that of those renting homes in 1971.\nIn the final 30-year period, the rate of homeownership kept soaring and finally reached a peak of nearly 70% in 2001, before declining slightly by around 5% at the end of the period. Meanwhile, the rate of tenants experienced a rapid decrease to just above 30% in 2001, followed by a small growth of roughly 5% by 2011.",
+  "word_count": 211,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the chart.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends.",
+    "grammar": "The report is grammatically accurate and uses a variety of complex sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

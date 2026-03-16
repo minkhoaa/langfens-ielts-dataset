@@ -1,0 +1,21 @@
+{
+  "id": "86f347ef-d267-474e-87cc-7bc26a753004",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7713 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the consumption patterns of three types of fast food in Britain from 1970 to 1990.\nThe graph reveals a notable shift in the popularity of these fast foods over the two decades, with pizza, hamburgers, and fish and chips exhibiting distinct trends.\nInitially, in 1970, hamburgers were the most consumed fast food, with approximately 300 grams per capita, followed by fish and chips at 100 grams, and pizza at 50 grams. However, by 1990, pizza consumption had surged to 500 grams, surpassing hamburgers at around 350 grams and fish and chips at just over 200 grams.\nA closer examination of the graph reveals that pizza consumption fluctuated over the period, while hamburgers and fish and chips experienced steady growth. Interestingly, fish and chips overtook pizza in popularity after 1980, and by 1990, it had become the second most consumed fast food, with hamburgers emerging as the third most popular option.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph, making relevant comparisons and highlighting the notable shift in the popularity of the fast foods. However, the report could be improved by providing more precise language and avoiding minor inaccuracies, such as the statement about fish and chips overtaking pizza in popularity.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some sentences could be more effectively linked to improve the overall flow of the report.",
+    "lexical": "The report uses a range of vocabulary, but could benefit from more precise and nuanced language to describe the trends and patterns in the graph. Some phrases, such as 'notable shift' and 'distinct trends', are effective, but more varied vocabulary is needed to achieve a higher score.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors. However, to achieve a higher score, the report could benefit from more complex sentence structures and more precise use of grammar and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

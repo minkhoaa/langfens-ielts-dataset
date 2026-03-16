@@ -1,0 +1,21 @@
+{
+  "id": "ac32d03f-96bc-4074-b52a-c2c7f370b705",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The chart presents the portion of graduates that obtained full-time jobs after finishing their degree from a university in Australia, and the median earnings of both these types of graduates, from 2004 to 2012.\nOverall, the ratio of graduates was fluctuating throughout the years. Meanwhile, for their salary they both started at the same amount but one had higher pay after a few years.\nStarting with students who took Math as their major, at the start of the year they had the highest number of workers. As years have passed it only increased a bit and it fluctuated throughout the years. Meanwhile, other graduates who had the lesser portion surpassed the Math graduates in the year 2006 and they both met their break-even in 2008; although both groups declined, they did not go below 50%.\nAs they had their full-time jobs, both of their salaries started at the same amount, and after two years both groups had a raise which both reached an average salary of $43,000. However, in the year 2008, Math graduates received a huge raise; however their raise was unpredictable as years have gone by. Moreover, the other graduates had a stable raise for every 2 years.",
+  "word_count": 200,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it could be more detailed and specific in its analysis.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "06876d07-f78a-4036-b8e3-fce16ac40b7e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9699 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar charts illustrate what percentage of laborers in the three main sectors of agriculture, industry, and services across Germany, the USA, Japan, and China from 1980 to 2010.\nOverall, there is a trend of steady decline in agriculture and services in all four countries. In contrast, the industrial areas all have a rapid growth in percentage except China.\nIn the year 1980, China held the largest percentage of workers in agriculture, at 70%, compared to other countries with about 10% or less. Meanwhile, Germany was standing in first place in the percentage of laborers in industry and services consisting of 60% and 50% workers respectively.\nThe year 2010 witnessed a leap in industrial areas with the most noticeable being Germany and Japan in which the former was above 80% and the latter was approximately 80% in manpower. In contrast, China’s proportion of labor in industry was static for 30 years from 1980. In addition, the workforce of China in services witnessed a fall in percentage making it the lowest bar in the chart and equal to about half of Germany’s workers in the same area.",
+  "word_count": 187,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts, but misses some key details and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "The report contains some minor grammatical errors that detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

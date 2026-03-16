@@ -1,0 +1,21 @@
+{
+  "id": "03df1ca5-fe2c-4841-b6cc-e2204ac10647",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9481 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the hospital admissions for 5 hospitals (Namely, Fortsmith, Adlin, Stanton, Bardley, and Oxley) in an european country from the year 2004 to 2018.\nOverall, the graph depicts among the five hospitals, Oxley topped the graph with higher weekly hospital admissions, i.e., around 240 in the year 2004, faced a mild downfall in 2006, eventually rose up again during 2008 with a count of 230 and then declined over the time until 2018. Bardley ranked second in the graph shows its utmost visibility of good weekly hospital admissions starting from 2004 with initially 200 admissions to significantly increased over the years until 2018 with 260 admissions.\nFortsmith secured third among the five hospitals in terms of numbers of weekly admissions. With time Fortsmith managed to keep the balance among the weekly hospital admission. Initially ranked fourth, Adlin strengthens its name among the five hospitals and rose up throughout the years considerably took a big leap among all other fives. Lastly, Stanton ranked last on the graph during the initial years among all the listed hospitals and kept on maintaining its ranking till the end securing second last position above Oxley.",
+  "word_count": 193,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report does not accurately describe all the data shown in the graph. There are some significant inaccuracies in the description of the trends for several hospitals. While the report attempts to address all parts of the task, the lack of accuracy significantly impacts the score.",
+    "coherence": "The report's organization is somewhat unclear. The descriptions of the hospitals are not presented in a logical or easy-to-follow manner. The flow of information could be improved for better clarity and coherence. Grammatical errors further detract from the overall coherence.",
+    "lexical": "The report uses a sufficient range of vocabulary, but some word choices are not precise or entirely accurate in the context of the data. More precise and sophisticated vocabulary would improve the overall lexical resource score.",
+    "grammar": "The report contains several grammatical errors that affect the clarity and accuracy of the information presented. Improving grammatical accuracy is crucial for achieving a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

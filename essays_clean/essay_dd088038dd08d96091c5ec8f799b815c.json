@@ -1,0 +1,21 @@
+{
+  "id": "dd692d02-d0a0-4aff-ad5c-333f35da04b6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4520 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph shows how the audience distribution of UK population changed during the day in 1992.\nOverall the television was the most followed media by far, but not in every moment: radio had its peak around nine in the morning, when television had its first bump after the night, but still less than 10 percent. On the other hand, when television reached its maximum (8 p.m.), radio too was sliding towards the silence, which arrived around 2 at night.\nLooking at the radio slope, the trend looks pretty regular: a steep rise of numbers in the morning, waking up every citizen to work, until 9 a.m., as written before. After that 30 percent of the population listened to the radio, the number starts to fall slowly but inexorably, with slights bumps around 4 and 10 p.m..\nTelevision had more of an irregular distribution of viewers: a wavy rise throughout the morning, with small falls around 11 a.m. and 3 p.m., towards the highest number of spectators (50 percent of UK population). After the peak at 8 in the evening, the slope drops almost istantaneously to the minimum, touched at 3 at night, when most of the population is asleep.",
+  "word_count": 199,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the graph and makes relevant comparisons between radio and television audiences. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some sentences lack conciseness and the flow could be improved in places. The grammar errors affect the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, although some word choices could be more precise and sophisticated. The language is generally accurate and appropriate.",
+    "grammar": "While the report attempts to use a range of grammatical structures, there are several errors that affect the clarity and accuracy of the writing. Improving grammatical accuracy would significantly enhance the overall quality."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

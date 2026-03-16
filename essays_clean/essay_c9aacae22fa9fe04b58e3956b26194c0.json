@@ -1,0 +1,21 @@
+{
+  "id": "e4e74a67-bfee-463e-b601-7a5f65f8b584",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The diagram illustrates the steps involved in the manual production of a violin.\nOverall, the process is a linear sequence that involves cutting, heating, and assembling various components, culminating in the creation of a fully constructed violin.\nTo begin, the back and front parts of the violin are cut from thin pieces of wood using a saw. Next, the front piece undergoes further refinement, with a mechanical cutting tool creating the f-holes. The bass bar is then glued to the underside of the front piece using strong adhesive. Following this, wooden strips, known as ribs, are heated to become malleable and are shaped to form the sides of the violin.\nOnce the front, back, and ribs have been prepared, they are glued together to form the body of the instrument. After this, the scroll is assembled and attached to the body, followed by the addition of other essential components, such as the neck and fingerboard. Finally, the entire violin is coated with varnish, enhancing its appearance and providing a protective finish. This marks the completion of the manual violin manufacturing process.",
+  "word_count": 181,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the entire violin-making process. All key stages are accurately described.",
+    "coherence": "The report flows logically and smoothly. The sequencing of information is clear and easy to follow.",
+    "lexical": "A wide range of precise and sophisticated vocabulary is used effectively throughout the report.",
+    "grammar": "The grammar is impeccable. A wide range of structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

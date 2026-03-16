@@ -1,0 +1,16 @@
+{
+  "id": "e1ce178d-4def-43b7-b82c-950d96f319b6",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below shows the average house prices in 3 countries between the years 1997-2014. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates how much the housing cost changed from 1997 to 2014 between 3 different countries.\n\nOverall, all of the countries in the chart showed the increasing trends throughout the period shown. Moreover, Country A had a sharp growth for the majority of the timeframe, especially in 2000, this nation started to rise significantly.\n\nTurning to Country A, the residential housing prices was approximately 160.000 thousands in 1997, after which it witnessed a dramatic rise to 520.000 thousands in 2003, before slightly declining to about 460.000 thousands by 2006. Subsequently, the figure for house costs in 2012 was 615.000 thousands, reaching a second peak in prices. At the end of the period, the trend increased gradually at 620.000 thousands.\n\nWith regard to other countries, Country B started at 130.000 thousands, while Country C recorded a lower figure of 100.000 thousands. Housing prices in Country B grow steadily to reach about 375.000 thousands in 2005, with a subsequent sharp decline to 270.000 thousands in 2008. Thereafter, the marker recovered strongly, peaking at around 520.000 thousands in 2012, before experiencing a final slight decrease to 490.000 thousands. Similar changes can be seen in the figure for Country C, which showed a stable increase in 2007 to about 240000 thousands, followed by a significant fall at 150.000 thousands in 2008. However, property values rose again over the following years, closing the period at approximately 280.000 thousands",
+  "word_count": 235,
+  "band_overall": 5.5,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 5.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

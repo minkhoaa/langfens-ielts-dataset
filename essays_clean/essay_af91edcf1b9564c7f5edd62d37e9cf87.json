@@ -1,0 +1,21 @@
+{
+  "id": "257d4496-b20c-4612-98df-38e5dbf861fc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The picture illustrates the steps involved in making tomato ketchup. There are fifteen steps in the diagram, from picking tomatoes and putting them in baskets to eating ketchup with food in home.\nThe first step is that tomatoes are picked and put in basket. After being sorted good and bad tomatoes, tomatoes are loaded onto lorries and are sent to a factory. Once tomatoes’ stalk, seeds and skin have removed, tomatoes are put into container. After being crushed, should add sugar, vinegar and salt.\nThe next step is to put container on stove or fire to boil. Next leave it for two hours so as to cold. After that pour the ketchup into some bottles. When bottles have been labeled, their quality have been controlled and then the bottles are packed into boxes. At this point, the boxes are loaded onto trucks and sent to the supermarket in order to sell to customers. Finally ketchup are available in supermarket where people can buy ketchup and take it home to use as an additive for eating whit their food.",
+  "word_count": 178,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and includes some inaccuracies.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains numerous grammatical errors that significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

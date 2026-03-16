@@ -1,0 +1,21 @@
+{
+  "id": "b3ad778e-6a54-4e57-bad1-35efab2983ac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process for recycling plastic bottles. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the recycling process of plastic waste, for example, bottles.\nIn general, the plastic bottle recycling took place in nine steps, starting with throwing the stuff into recycling bin, and successfully ends by converting the waste into useful products.\nTo begin with, after throwing the trash in the bin, it is further collected by the truck, which is the second step. In the next step, the waste collected is sent to the recycling centre for process of sorting. After segregation, the material is compressed, and then converted into blocks with the help of compressing machine. Then, crushing process takes place. The crushed stuff then undergoes next step, which is washing.\nSubsequently, by using machine, the plastic pellets are produced, which are later heated to form raw material. Lastly, this raw material is used to improvise useful end products, and then delivered to the shops for the sale to the customer.",
+  "word_count": 153,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the given diagram and highlighting the important features. However, there are some inaccuracies in the number of steps and the description of the process.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the organization of ideas. The progression of the recycling process could be presented more clearly.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetition are present. The use of more precise and varied vocabulary would enhance the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in punctuation, tense consistency, and word choice that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

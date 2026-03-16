@@ -1,0 +1,21 @@
+{
+  "id": "99f24c8b-c394-492c-a80e-fab4fbae29be",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture illustrates the design and mechanism of a modern landfill for household use. Overall, the landfill comprises several layers, with two drainage systems and a self-degraded process of household waste, and the closed process occurs underground.\nRegarding the construction, a trapezoid artificial hole is dug deep into the ground above a natural rock layer. Subsequently, a thin clay layer covers the hole, followed by another layer made from synthetic substance, containing a drainage tank and a system of pipes above.\nAs for operation, once the household waste has been disposed into the hole, it is then sealed by another layer of clay on the surface. After a period of time, the trash naturally decomposes into a mud-like form. Meanwhile, the leachate, the by-product of this process, percolates down to the drainage tank and is stored there, from where it turns into gas form and is exuded into the environment through the pipe system.",
+  "word_count": 154,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the landfill design, but there are some inaccuracies and omissions. The description of the stages is not entirely accurate, and the comparison of the stages is lacking.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing and a logical progression of ideas. However, there are some issues with the organization of information and the overall structure of the report.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and imprecise word choices are present. Additionally, there is a need for more sophisticated and precise lexical resources to describe the landfill stages and processes.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are some grammatical errors and inaccuracies in the use of tenses and word forms that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

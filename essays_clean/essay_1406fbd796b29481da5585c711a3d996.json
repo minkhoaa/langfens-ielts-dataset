@@ -1,0 +1,21 @@
+{
+  "id": "ad775000-a9d3-4f1b-afb7-1a36a5ebf417",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the production of olive oil.\nLooking from an overall perspective, this is a largely mechanical process comprising 8 main steps, starting with harvesting the olives from the trees and ending with the transportation to retail outlets.\nAt the beginning of the process, farmers collect the olives by using a rake to shake them off the trees, after which the harvested olives are kept in a vat. After 2 to 3 days of being stored, these fruits are placed on a conveyor belt, where they are washed under cool water to remove dirt. Once cleaned, the olives are sent to a crushing machine in order to be ground into paste by the hammers, while the olive stones are separated and put into a distinguishable container.\nThe process continues with the olive paste passing through a pipe to a special machine that utilizes hydraulic pressers to extract the oil, which is subsequently filtered to withdraw the impurities. When the filtering stage is complete, the resulting oil passes through another pipe to enter a centrifuge, where it is spun at a high sufficient speed to get rid of the unnecessary water. Eventually, the completed oil is poured into bottles prior to being loaded on trucks to be delivered to the stores.",
+  "word_count": 212,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, accurately describing the main steps and making some comparisons. There are a few minor omissions, but overall the task is well addressed.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated choices. There are a few instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder comprehension."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

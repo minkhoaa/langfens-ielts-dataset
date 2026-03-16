@@ -1,0 +1,21 @@
+{
+  "id": "9521a4c9-a76a-4192-8b0d-d298eb9b6d4d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages involved in publishing a book.",
+  "essay_text": "The given diagram illustrates multiple steps of how a book is published.\nOverall, the process comprises a total of 9 steps, from the book’s early version being drafted, through various stages of edit and negotiation, to the end products being distributed to bookstores.\nAt the beginning of the process, authors write their drafts, which are early versions of their books, and send them t to publishing houses in preparation for further stages. At these places, the materials undergo careful evaluation by editors to check for errors and whether any adjustment should be made to the content/material. Once this step finishes, a contract is formed between the writer and the publishers to finalize the terms and ensure the rights of both parties.\nThe publication process subsequently proceeds with the designing of the book’s layout. When the ultimate decision on the layout is made, printing commences. Each printed page is then bound together to create a complete product. The finished books are finally distributed to bookstores for consumption.",
+  "word_count": 166,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task well by discussing the various stages involved in publishing a book. However, there is a minor inaccuracy in stating there are 9 steps instead of 8 as shown in the diagram.",
+    "coherence": "The report is generally coherent and cohesive, with a clear progression of ideas. Paragraphing is well-managed. Some minor improvements could be made in linking ideas more smoothly between sentences.",
+    "lexical": "There is a good range of vocabulary used throughout the report. Some more precise and varied vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used with overall accuracy. Some minor errors in sentence structure and word choice are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

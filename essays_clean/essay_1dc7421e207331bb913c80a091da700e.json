@@ -1,0 +1,21 @@
+{
+  "id": "716d1a0e-f413-4ec3-b264-05c8b52f8ed8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6394 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph compares the unemployment rates in Japan and the USA from 1993 to 1999. As is observed from the given graph, initially in 1993, USA has a higher unemployment rate than it was in Japan but in few years, the USA managed to control this rate and got in a better position than that of Japan.\nAccording to the line graphs, the unemployment rate in the USA was over 7% in 1993 and over time this rate kept on decreasing. Finally, in 1999, the unemployment rate in the USA decreased to just over 4.5% which shows the improvement the USA had been able to achieve. On the contrary, in 1993, Japan had about 2% unemployment rate but that kept on increasing over the year and after 6 years it grew to just over 4.5%. Japanese job market showed a completely opposite trend than the USA job market.\nIn summary, the USA managed to control the unemployment rate better than Japan did for the given period though initially, Japan had less unemployment problem than the USA.",
+  "word_count": 177,
+  "band_overall": 5.5,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but contains some inaccuracies and lacks precision in describing the specific data points from the graph. The overview of the trends in both countries is present, but the comparison could be more specific and accurate.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and a few instances of repetition that could be improved.",
+    "lexical": "There is a range of vocabulary used, but it lacks precision and accuracy in conveying the specific details from the graph. The language could be more sophisticated and precise.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are some errors in sentence structure and word choice that affect clarity and precision."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

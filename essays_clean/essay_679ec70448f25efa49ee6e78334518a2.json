@@ -1,0 +1,21 @@
+{
+  "id": "57985979-b748-4fa2-a160-74e2d39b205c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12017 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of high school students passing their competency exams according to subjects and gender between 2010 and 2011.\nOverall, there were significant differences in subject competencies of male and female students. Among girls, Computer Science was recorded the highest, with 56.3% rate, while boys achieved 42.1%. The figures for Mathematics and Foreign Languages in both sexes were similar, ranging between 46.8% and 49.2%. The figures for Physics were slightly higher among girls, constituting 36.7% compared to 34.6% of boys. Likewise, girls scored slightly better in History, at 25.6% than boys, at 22.9%.\nFor Chemistry lesson, girls had a significantly higher competency, accounting for 30.2% compared to boys, at 14.1%. In contrast, boys managed to score better than girls in Geography, at 30.4% compared to 20.1%.\nIt can be understood that female students demonstrated significant competencies across all six subjects, particularly Computer Science. However, male students exhibited a high competency only in Geography lesson.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately identifies the key trends. There is a minor omission in the report, as it does not mention the overall trend of higher passing rates for girls in most subjects.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be improved."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ab6ec0bb-5a11-46a8-b23f-91584ed0514f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10337 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides information on poverty-related statistics, such as age, average income, and population, among three regions in the United States.\nCalifornia and Florida had the highest average income per person, at $23,000 and $22,000 respectively. These two states also had similar percentages of individuals aged under 18, at 17% and 16% respectively.The poverty level in California and Florida ranged from 16% to 12% respectively.In California, 13% of the population was aged 60 or over, whereas in Florida, the proportion was 23%.\nUtah had the highest percentage of individuals aged under 18 among the three regions, at 28%, as well as the lowest percentage of individuals aged 60 or over, at 8%. The population below the poverty line in Utah ranged from 8% to 9%, and the state had a significantly lower average income than the other regions.Among the three regions, Utah had the highest percentage of individuals aged under 18, at 28%, while Florida had the highest percentage of individuals aged 60 or over, at 23%.",
+  "word_count": 167,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by explicitly stating the average income for Utah.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a good range of vocabulary, but could be further enhanced by using more specific and varied vocabulary.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

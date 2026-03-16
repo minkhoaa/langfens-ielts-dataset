@@ -1,0 +1,21 @@
+{
+  "id": "61f12af3-41fc-499f-86d4-8c3201b22c30",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10746 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates data about changes in the birth and death rates in New Zealand over a 200 years of period.\nOverall, it can be seen that the death rate will overtake the birth rate in the future. After, the large break between birth and death will be decrease in later part of this century.\nBetween 1901 and 2001, the birth rate was sharply fluctuated and hit a high of number, approximately 65. However, from 2001 to 2021 was fluctuated wildly and it is excepted that in the following 60 years the birth level will slowly decrease.\nOn the other hand, the death rate from 1901 to 2001 was severely volatile before suddenly increased. The level of death continued to considerably soared and after ahead the birth rate. At the end, it is predicted that the death rate will wildly fluctuate , while the birth rate will continue slowly fall.\n(~156 words)",
+  "word_count": 154,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but lacks some key details and trends from the graph. The overview is somewhat accurate but could be more specific.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are some issues with paragraphing and the flow of ideas. The progression of information could be improved for better clarity.",
+    "lexical": "There is an attempt at using a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied word choices would enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. More attention to grammar and sentence structure is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

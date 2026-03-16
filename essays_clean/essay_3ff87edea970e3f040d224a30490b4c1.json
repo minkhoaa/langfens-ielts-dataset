@@ -1,0 +1,21 @@
+{
+  "id": "67a99860-6c31-45c2-bb25-7458a7126779",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #23 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph illustrates the rate of Australian trade with the US, Japan, China and India.\nOverall, China had a striking upward trend in the period and experienced the highest variation in the percentage. Whereas, some slight changes occurred for the other countries in the years 1990, 1995, 2000, 2005, 2010 and 2012.\nIn 1990, Japan was the pioneer in trade with over 25 percent of imports, while the lowest amount of exports from Australia were sent to India which was around 1 percent. Moreover, the US and China imported 13 and 3 percent of Australia’s exports respectively. Then, China experienced a dramatic increase in its trade rate and surpassed the US in 2003.\nFurthermore, China’s rate sharply soared from 3 percent in 2000 and reach 30 percent in 2012. In addition, Japan and the US experienced a down-going trend and reached 18 and 6 percent of trade in 2012. India’s rate of trade was less than 5 percent in 2000 and started going up until reached its peak of 8 percent trade in 2010.",
+  "word_count": 175,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the main features and making comparisons. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary related to percentages and trends could be utilized.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

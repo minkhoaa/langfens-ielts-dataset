@@ -1,0 +1,21 @@
+{
+  "id": "6178a368-7d85-4151-9b1d-58152546bf93",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1921 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph, drawn in 2008, provides a breakdown of how much energy was consumed in the USA in the year 1980 with the predictions about 50 years later.\nOverall, the figure for the amount of fossil fuels consumption registers an increase, while renewable energy sources make of negligible part of overall energy sources utilized by people.\nFossil fuels, namely coal, natural gas, petrol, and oil experienced an upward trend beginning from the 1980s. With certain fluctuations, the petrol and oil consumption began at 35 quadrillion units reaching at 40 quadrillion units in the year 2005. By 2030, it is anticipated that reliance on petrol and oil will be too much, precisely, over 45 quadrillion units. Coal also followed a similar trend until 2005 with high volatility. Coal usage is set to witness above 25 quadrillion units in the following years. Natural gas, on the other hand, is the type of energy which experienced the highest fluctuations until it leveled off beginning from 2015, and it is projected to remain stable until 2030.\nTurning to renewable energy sources, all of them followed the same pattern at a small unit until 1990. Later, nuclear consumption gradually increased while solar and wind energy usage registered less amount. Finally, the U.S. saw a stable trend in the consumption of hydropower as of 2010, after certain fluctuations.",
+  "word_count": 222,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the trends in energy consumption in the USA from 1980 to 2030, covering both historical data and projections. However, there are some inaccuracies and omissions in the report, such as not mentioning the units of measurement (quadrillion Btu) and missing some key details like the steady consumption of nuclear energy.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with clarity and accuracy, such as inaccuracies in data interpretation and occasional awkward phrasing.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of terms to describe the trends in energy consumption. However, there are some inaccuracies and imprecise word choices that affect the overall lexical resource score.",
+    "grammar": "There is a variety of sentence structures used in the report, showcasing some flexibility in grammar. However, there are errors in sentence construction, verb tense consistency, and preposition usage that impact the overall grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

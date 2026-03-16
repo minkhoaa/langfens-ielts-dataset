@@ -1,0 +1,21 @@
+{
+  "id": "ffed9743-0760-4e07-90b5-76ec54654e16",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10885 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph presents the variation between the Share of income which the top 1 percent accounts for between 1975 and 2015.\nThe general trend of the graph is that of growth, with the United States growing the most between all the nations mentioned. Meanwhile, France, in comparison, grew the least during this period.\nStarting from the top, the 4 highest countries on the list are the US, the UK, Canada, and Germany. For the US, their top 1% accounts for nearly 19% of the country’s total income in 2015 despite starting at only 7% in 1975. The other 3 countries, which were The UK, Canada and Germany had relatively similar figures with all starting at roughly below 10% in 1975, fluctuated wildly for the entirety of the period and ending at an approximate 14% of the country’s entire income at the end of the period.\nOn the other hand, France, Italy and Japan’s top 1% earns the least percentage compared to the four countries above. The least on the chart is France, with its top earners accounting for about 8% of the country’s total income in 2015. The last two countries shared a similar figure with both beginning at roughly 6% and ending near each other at approximately 8% in 2015.",
+  "word_count": 213,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task for the most part, but there are some inaccuracies and omissions in the content. The overview of the general trend is provided, but the specific details about the countries' income share percentages are not consistently accurate.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and linked. However, there are some issues with paragraphing and a few instances of repetition.",
+    "lexical": "There is a good range of vocabulary used, but some imprecise word choices and inaccuracies affect the overall lexical resource. More precise and varied vocabulary could be employed to enhance the report.",
+    "grammar": "A wide range of grammatical structures is attempted, and the majority are used accurately. However, there are some errors in sentence structure and punctuation that impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

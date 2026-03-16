@@ -1,0 +1,21 @@
+{
+  "id": "d74c7a2d-dc9d-4d82-b600-a9ab601e5e21",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8738 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph illustrates the number of participants taking part in various activities at a social center in Melbourne, Australia, during a span of 20 years.\nOverall, the number of participants at the film club remained unwavering. Table tennis and musical performances experienced significant growth in later years, while amateur dramatics declined.\nThe number of participants at the film club remained high, and the number never dipped lower than 60. Musical performances had zero participants until 2005; afterwards, it showed a minimal increasing trend, which in the end resulted in more participants than amateur dramatics.\nMartial arts remained the same, with slight fluctuations. Both amateur dramatics and table tennis had the same number of participants in 2010, which was soon changed by a dramatic increase in table tennis participants and a steep decline in amateur dramatics participants. All the activities except musical performances had more than 10 participants in the beginning.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be more detailed in its analysis of the trends. For example, it could mention the specific years when the number of participants increased or decreased for each activity.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its use of language. For example, instead of saying 'remained the same,' the report could use a more specific phrase like 'fluctuated slightly.'\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

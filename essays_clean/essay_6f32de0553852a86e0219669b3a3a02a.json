@@ -1,0 +1,21 @@
+{
+  "id": "79b096a5-42dd-4028-9317-c601aec4a274",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram is showing the process of energy produced through geothermal process. It is shown in different stages.\nAs geothermal energy is produced in different phases mentioned in diagram. The energy is produced by passing water from different phases by converting it into steam through which electricity is produced.\nFirstly, cold water is pumped from its storage towards Geothermal zone also named as hot rocks through a 4.5 km deep part called the Injection well. Secondly, by making water hot it is then pumped up to condenser through the Production well. Until , water reaches to condenser it changes it state of liquid into steam.\nThirdly, the steam is moved to the Generator Turbine in which the turbine rotates with the movement of gas particles. Finally, due to this revolving of turbine the power is produced in generator which is then provided to us through energy cables.\nIn Conclusion, this whole process is mainly the production of electricity by the conversion of water into its gas phase.",
+  "word_count": 167,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the diagram are adequately summarized, but some key details are missing, such as the role of the condenser and the complete cycle of the process. More comparisons could also be made between the different stages. Overall, the task is appropriately addressed with minor lapses in content.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. Paragraphing is mostly well-managed. Some improvements could be made in linking the stages more effectively and ensuring smoother transitions between ideas. Overall, cohesion is used well with minimal lapses.",
+    "lexical": "There is a good range of vocabulary used to describe the process, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report. Additionally, some technical terms related to geothermal energy production could be included for better clarity and accuracy.",
+    "grammar": "A variety of sentence structures are used throughout the report, showcasing flexibility. However, there are some grammatical errors and awkward phrasings that affect the overall accuracy. Punctuation is generally used correctly, but more attention to grammatical accuracy would further improve the quality of writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5c91d9e0-f850-435a-a933-3836be198934",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #494 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates how many minutes British people spent on phone calls with various types over a 7-year period.\nOverall, the time spent by domestic fixed calls showed a downward trend, while the spending minutes of both national and international fixed line and mobiles witnessed an upward trend between 1995 and 2002.\nAlthough the minutes usage by local fixed line increased considerably at first, reaching a peak of about 90 billion minutes in 1999, it dropped significantly by around 17 billion minutes at the end of the period. Despite its fall, it was by far the most popular call type among the people in the UK, compared to the rest channels.\nBy 2002, there was a gradual incline of around 23 billion minutes by fixed line nationally and internationally, but it was still behind the domestic usage spent twice higher than that in 1995. Additionally, a significant rise can be seen in mobiles usage from above 10 billion minutes in 1995 to nearly 50 billion in 2002. However, it lagged behind the others call types and it was the least popular channel in Britain throughout the years.",
+  "word_count": 188,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the chart. However, there are some inaccuracies and omissions in the data mentioned, such as the actual numbers of minutes for each category in some years.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some issues with the flow of information and the logical progression of ideas. Additionally, some repetition of words and phrases could be avoided for better cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a strong command of lexical resources. Some more varied vocabulary and more precise word choices could further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used accurately in the report. There are only minor errors in grammar and punctuation, which do not impede understanding. To improve further, more complex structures could be incorporated."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

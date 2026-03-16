@@ -1,0 +1,21 @@
+{
+  "id": "7b0386d5-8e6f-4b99-9837-afda9e16d2cc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8608 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts illustrate the distribution of expenditures for five primary categories in the United States, Canada, the United Kingdom, and Japan in 2009.\nOverall, the shares of spending for five categories showed significant changes across all four countries throughout the period. Expenditure on Food increased significantly across all countries. Japan accounted for the highest number, at around 22.5%, while United States spent below 15% in the same category, the lowest number recorded among the four countries.\nExpenditure on Housing fluctuated across all four different countries. United States constituted the highest proportion, at over 25%, followed by the United Kingdom, at almost 25%. Conversely, spending in Transportation experienced a considerable decline among the four countries. With the exception of a sudden rise in Canada, at 20%, Japan’s expenditure accounted for half the percentage of Canada, at 10%.\nExpenditure on Health Care was more prevalent in the United States, standing at around 7%, compared to below 5% for other countries. The shares of expenditure on Clothing remained relatively stable across four countries, with Canada and Japan sharing similar expenditures over 5%.\nIn summary, while expenditure on Food increased consistently across all four countries, expenditure on Transportation dropped sharply among four countries, except in Canada. Starkingly, spending on Housing showed dramatic fluctuations throughout the period.",
+  "word_count": 213,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate or missing. The report could be improved by providing more specific data points and comparisons.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

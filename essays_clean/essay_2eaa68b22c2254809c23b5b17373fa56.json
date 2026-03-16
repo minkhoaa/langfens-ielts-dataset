@@ -1,0 +1,21 @@
+{
+  "id": "c0ae650a-c744-4200-9933-908c79b8d1dc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The provided diagram illustrates the process of producing current from geothermal energy.\nOverall, it is a complex process and mutiple steps are involved in the production of electricity using geothermal energy.\nTo begin with, the cold water is pumped down to the to the injection well that is located 4.5 kilometers under the ground. From the injection well, the water then flows through the hot rocks which is the geothermal zone where the water gets heated up. Next, the hot water moves to the production well and then gets pumped up to the condenser that is placed in the ground level.\nFurthermore, in the condenser, water is converted to into steam. The steam then moves to the a chamber containing turbine. The turbine that is powered by steam, is connected to a generator. The generator in turn is powered by the turbine, produces electricity. Lastly, the electricity generated is supplied to the transformer for usage.",
+  "word_count": 155,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are well covered, but some key details are missing, such as the transition of hot water to steam and the return of water to the cold water stage.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. However, there are some minor issues with paragraphing and linking certain steps together more smoothly.",
+    "lexical": "A good range of vocabulary is used, but there are some inaccuracies and repetitions. More precise and varied word choices could enhance the report.",
+    "grammar": "There is a variety of sentence structures used, but there are some errors in grammar and punctuation that slightly affect the overall clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

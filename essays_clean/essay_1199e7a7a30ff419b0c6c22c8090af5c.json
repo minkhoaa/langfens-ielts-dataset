@@ -1,0 +1,18 @@
+{
+  "id": "62f12d55-ad4f-4af0-9995-3c0ae8cbadc8",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "In many places women are taking jobs which are traditionally done by men. What do you think make these change happen. What's your opinion about it.",
+  "essay_text": "The bar graph shows the figure of one country`s export earnings in five sectors from 2015 to 2016 and the table shows the percentage change in each sector of exports during the same period.\r\n\r\nOverall, it is clear that the export earnings of all sectors was increased except for Gems and jewellery sector. In addition to this, the percentage change values from 2015 to 2016 in textile sector was the largest among them.\r\n\r\nLooking at the graph more closely, one can see that the petroleum products category was the highest export income more than 60 billions",
+  "word_count": 96,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "band_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** The user provided a prompt about women taking jobs traditionally done by men (Task 2).\n    *   **Essay Content:** However, the user *actually wrote* an introduction and a partial body paragraph for a *Task 1* essay (Bar graph/Table about export earnings).\n    *   **Issue:** There is a complete mismatch between the prompt provided and the essay written. The user asked for an evaluation of a Task 2 essay but submitted a Task 1 essay (an",
+  "_original_topic": "In many places women are taking jobs which are traditionally done by men. What do you think make these change happen. What's your opinion about it.\n\nThe bar graph shows the figure of one country`s export earnings in five sectors from 2015 to 2016 and the table shows the percentage change in each sector of exports during the same period.\r\n\r\nOverall, it is clear that the export earnings of all sectors was increased except for Gems and jewellery sector. In addition to this, the percentage change values from 2015 to 2016 in textile sector was the largest among them.\r\n\r\nLooking at the graph more closely, one can see that the petroleum products category was the highest export income more than 60 billions"
+}

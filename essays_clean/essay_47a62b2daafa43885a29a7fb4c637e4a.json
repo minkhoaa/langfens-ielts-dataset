@@ -1,0 +1,21 @@
+{
+  "id": "10d5dee2-38eb-4382-9719-17a637a4cae6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8507 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart depicts the changes in banana prices from 1996 to 2004 across four countries.\nOverall, it is evident that Japan and Germany experienced significant price fluctuations over this period, while banana prices in the USA remained relatively stable. In France, there were slight fluctuations in banana prices.\nAt the beginning of the period, both France and Japan had the same banana price of $2/kg. However, from 1997 to 1998, Japan’s banana prices surged to $3/kg while France’s remained constant. Over the next five years, Japan underwent significant price fluctuations, reaching a low of $1.5/kg in 2003 before jumping to $2.5/kg. Meanwhile, banana prices in France also fluctuated, eventually returning to the initial $2/kg by 2004.\nIn 1995, Germany paid $1.5/kg for bananas, higher than the USA’s price of $1/kg. By 2002, German banana prices peaked at $2/kg before dropping to $1.75/kg between 2002 and 2003. On the other hand, after a price increase to $1.25/kg in 1998, the USA maintained a stable price until 2004.",
+  "word_count": 167,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons between the countries. However, there are some inaccuracies and omissions in the data presented, such as the incorrect years mentioned and missing details about the prices in some years.",
+    "coherence": "The report is generally well-organized with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect information. Some minor issues with coherence arise from inaccuracies in data presentation.",
+    "lexical": "There is a good range of vocabulary used to describe the changes in banana prices. However, there are instances of imprecise word choices and repetition that slightly affect the lexical resource score.",
+    "grammar": "A variety of grammatical structures are used, demonstrating a good level of control. Some errors in verb tense consistency and sentence structure slightly impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

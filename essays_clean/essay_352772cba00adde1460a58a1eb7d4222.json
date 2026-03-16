@@ -1,0 +1,21 @@
+{
+  "id": "b070e603-e8e1-42b3-b3f5-ae5c9b9afafd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the percentage of water used for different purposes in six areas of the world",
+  "essay_text": "The chart showcases usage of water in percentage in industries, agriculture and households for six regions of the world.\nAccording to the chart, North America uses almost half of its water for industrial purpose which is 48% while Europe uses more than half in industries that is 53%. Both of their water usage for domestic purpose are approximately same. North America uses 13% and Europe uses 15%.\nOn the other hand, South America, Africa, Central Asia and South East Asia utilize most of its water in agriculture sector. Though Central Asia is leading in this case with 88%, South East Asia matches the number with 7% in case of domestic use. The utilization of water by South America is 19% for domestics, 10% for industries and 71% in agriculture.\nTo sum up, North America and Europe utilize more water for industrial purpose and South America, Africa, Central Asia, South East Asia use more water in agricultural sector.",
+  "word_count": 157,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the charts have been identified and compared, but some inaccuracies and omissions are present. The report could benefit from a more detailed comparison of all regions.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically presented. However, there are some minor issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of grammatical structures are used, but there are some errors in sentence structure and tense consistency. More attention to grammatical accuracy would improve the overall quality of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

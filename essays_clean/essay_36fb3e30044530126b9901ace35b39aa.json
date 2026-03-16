@@ -1,0 +1,21 @@
+{
+  "id": "c49b884d-51b4-49e9-a42f-85e248b8312f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9007 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the waste output of three companies from 2000 to 2015.\nIt is clear that there were notable changes in the amounts of waste among the three companies. Over the course of 15 years, companies A and B experienced a decline waste production, whereas the company C exhibited a substantial increase in the amount of waste generated.\nIn the year of 2000, the waste production of company A produced about 12 tonnes , whereas companies B and C generated approximately 8 tonnes and 4 tonnes of waste, respectively.Over the following 5 years, the waste generation of companies B and C increased by about 2 tonnes, whereas the waste output of company A decreased by approximately 1 tonne.\nFrom 2005 to 2015, company A declined waste production by about 3 tonnes, while company B reduced waste by approximately 7 tonnes, In contrast, company C experienced a rise in waste production of roughly 4 toones over the same decade. By 2015, company C was producing 10 toones of waste, while companies A and B were producing only 8 tonnes and 3 tonnes respectively.",
+  "word_count": 184,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the waste production of three companies over a 15-year period. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall progression. However, there are some issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but there are inaccuracies and repetitions present. Some sentences could be more precise and varied.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense, and agreement. Punctuation is also inconsistent."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

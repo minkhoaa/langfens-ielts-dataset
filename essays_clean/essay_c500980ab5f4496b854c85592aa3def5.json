@@ -1,0 +1,16 @@
+{
+  "id": "c7e2ed0e-3102-4848-98aa-029be8e6fe85",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1127 from karanzrk/ielts",
+  "essay_text": "The bar chart illustrates information on the number of injuries sustained and incidents per 100 million passenger miles travelled (PMT) by different means of transportation in 2002.\nOverall, it can be seen that, the most number of incidents occured in light rail and bus transportation, however, the commuter rail had the least result in both incidents and injuries. Also, the demand response for accidents was more than injuries.\nGoing into more details, the light rail and bus transportation type, similarly, had around 60 million PMT. Although, the number of recorded injuries in the former was more than the latter, only at around 40 and 55 million PMT respectively.\nContrastingly, in commuter rail transport type, it holds the record as the safest means of transportation, with a similar statistics on both accidents and injuries, only at about 20 million PMT.\nTurning to the demand response, there was a greater response to incidents, only at around 250 million PMT, while the response to injuries was at a low of about 170. million PMT.",
+  "word_count": 171,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

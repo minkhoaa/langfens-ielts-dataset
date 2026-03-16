@@ -1,0 +1,21 @@
+{
+  "id": "f532beb3-33f1-4907-af88-41b61c1c108a",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "There are several factors that motivate people to stay in the workforce, and money is the most important reason/factor. To what extent do you agree or disagree?",
+  "essay_text": "The picture given below demonstrates the process which converts raw yarn from sheep to woollen items.\r\n\r\nFirstly  physical product, manufacturing begins with raw materials.The sheep are sheared and the cashmere obtained from the sheep is cleaned.After ,that the mohair goes through another step of drying.Following ,this the wool is spun and strings are made from this spun fleece. a fair amount of wool is also recycled.\r\n\r\nSubsequently, the strings are stored in the tuft storage house after this balls of yarn are made by spinning lastly the balls of yarn are sold to a purchaser for knitting and either used for  industrial purposes to make jackets and carpets\r\n\r\nIn conclusion, wool is very important for folks to bear the harsh winters ,particularly for the people living in hilly areas for that sheep need to be preserved. overall the diagram shows that there are 8 stages involved in the extraction of wool.",
+  "word_count": 151,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "This is a massive failure. The prompt asks about workforce motivation/money. The essay talks about wool production. This is completely off-topic. Score: <4.5 (likely 2 or 3).",
+    "lexical": "Vocabulary is related to wool (sheared, cashmere, mohair, spun, tuft). Some words are used oddly (e.g., \"physical product\" as a starter). \"Folks\" is informal. Score: <4.5 because the vocabulary is irrelevant to the actual prompt."
+  },
+  "level": "B2",
+  "quality_tier": "essay_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"There are several factors that motivate people to stay in the workforce, and money is the most important reason/factor. To what extent do you agree or disagree?\" (This is a Task 2 prompt).\n    *   **Essay Content:** The user has written a response to a *Task 1* prompt (a process diagram about wool production) instead of the Task 2 prompt provided.\n    *   **Task 1 Content Analysis:**\n        *   The text describes a process: Sheep ->",
+  "_original_topic": "There are several factors that motivate people to stay in the workforce, and money is the most important reason/factor. To what extent do you agree or disagree?\n\nThe picture given below demonstrates the process which converts raw yarn from sheep to woollen items.\r\n\r\nFirstly  physical product, manufacturing begins with raw materials.The sheep are sheared and the cashmere obtained from the sheep is cleaned.After ,that the mohair goes through another step of drying.Following ,this the wool is spun and strings are made from this spun fleece. a fair amount of wool is also recycled.\r\n\r\nSubsequently, the strings are stored in the tuft storage house after this balls of yarn are made by spinning lastly the balls of yarn are sold to a purchaser for knitting and either used for  industrial purposes to make jackets and carpets\r\n\r\nIn conclusion, wool is very important for folks to bear the harsh winters ,particularly for the people living in hilly areas for that sheep need to be preserved. overall the diagram shows that there are 8 stages involved in the extraction of wool."
+}

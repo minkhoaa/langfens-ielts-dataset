@@ -1,0 +1,21 @@
+{
+  "id": "157d40bc-6766-4ca3-b715-f6c73fab5104",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The pie charts describe and compare different forms of electrical energy sources in France and Germany in 2009.\nOverall, both countries had three main sources of electrical energy including conventional thermal, nuclear, and renewables, in varied proportions. While conventional thermal energy was predominant in Germany, nuclear energy was mostly used in France. In addition, five main categories constituted renewables, with geothermal energy neither used by both countries.\nAs regards Germany, it is essential to highlight that conventional thermal accounted for more than half of all types of energy sources, followed by nuclear at 23% and renewables arriving last at 17.4%. On the other hand, nuclear energy which represented 76%, was mostly used by France. Conventional thermal and renewables made up 10.5% and 13.7% respectively.\nAs for renewables, biomass and wind held the greatest proportion in Germany, with 39.3% and 36.9% respectively, meanwhile hydroelectric and solar summed up to less than 25% (17.7% and 6.1% respectively). On the contrary, hydroelectric represented more than 80% of renewables in France, while biomass, solar and wind accounted for less than 20%. For instance, solar source represented roughly 1%. Finally, It is worth noting that geothermal sources were not utilized by both countries.",
+  "word_count": 198,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the main sources of electrical energy in France and Germany. However, some minor lapses in content are present, such as the repetition of information and some unclear sentence structures.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and a few sentences are a bit wordy.",
+    "lexical": "The report demonstrates a good range of vocabulary, with accurate and appropriate use of words such as 'predominant', 'constituted', and 'represented'. However, some word choices could be more precise, and there is occasional repetition of vocabulary.",
+    "grammar": "The report exhibits a good range of sentence structures, with accurate use of grammar and punctuation. However, there are some minor errors in sentence structure and verb tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

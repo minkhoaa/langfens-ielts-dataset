@@ -1,0 +1,21 @@
+{
+  "id": "cf586c37-2a0e-4925-b06f-548fd07d20f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10748 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows data about the variation of birth and death rates in New Zealand since 1901 and forecasts the trend until 2101.\nThe death rate showed a fluctuating trend,while the birth rate experienced a significant rise.\nIn 1901, the birth rate was around 20,000 and then unsteadily increased to the peak of more than 65,000 in 1961. From the following year to 2030, it went up and down between 65,000 and 50,000 and then gradually declined to reach 45,000 at the end of the period.\nOn the contrary, in early 1901, the death rate (8,000 was lower than the birth rate. However, during then and 2001, it climbed to nearly 28,000 with a little bit of rise and fall. After that, it experienced a rapid surge to around 58,000 in 2061, exceeding the birth rate in 2041 and reaching almost 55,000 at the termination of the period, which was higher than the birth rate at that time.",
+  "word_count": 159,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are adequately summarized, but there are some inaccuracies in the data reported, such as the starting values of the birth and death rates. The comparisons made are relevant, but there are some discrepancies in the details provided.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency in the data reported, which slightly affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that impact the precision and sophistication of the language.",
+    "grammar": "A variety of grammatical structures are attempted, demonstrating some flexibility. However, there are errors in sentence structures, verb tenses, and word choices that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

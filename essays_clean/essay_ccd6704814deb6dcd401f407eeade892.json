@@ -1,0 +1,21 @@
+{
+  "id": "4787faee-8e6f-4941-baf2-44adc36602d0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10383 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the data on three types of requests—by letter, by telephone, and in person—received at a tourist office in the UK from January to June, measured in thousands.\nOverall, while in-person requests started as the least common, they soared and dominated this chart over time. Similarly, telephone inquiries saw an upward trend, albeit with some fluctuations. By contrast, requests made by letter steadily fell throughout the period.\nExamining the data in more detail, the number of requests made by letter stood at 790 in January, this figure then declined to 650 in February, where it remained unchanged in March. Subsequently, it dropped to about 340 in May, and plateaued in June.\nIn stark contrast, although the number of inquiries made by telephone was the highest, at 900 in January, it dipped to 800 in February. In contrast, it increased to 1,000 in March and remained constant in April. After that, it rose sharply to 1,600 in June. Meanwhile, in-person requests started at the lowest, at just below 400 in January, and followed by a noticeable increase to 800 in March. This increase was continuous, and the number of in-person requests soared to roughly 1,900, becoming the dominant type in June.",
+  "word_count": 203,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the data and addresses all parts of the task. Minor inaccuracies in data interpretation do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor instances of less precise word choice are negligible.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report exhibits a wide range of grammatical structures with complete accuracy and control. The grammar is impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

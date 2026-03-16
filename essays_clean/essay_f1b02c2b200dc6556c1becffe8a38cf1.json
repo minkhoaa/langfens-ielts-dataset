@@ -1,0 +1,21 @@
+{
+  "id": "7829ab82-e8be-4ce2-bb22-6522ee71bedf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The illustrations depict ingredients and the production line of frozen fish pies.\nOverall, there are four main ingredients to manufacture fish pies, specifically salmon, potatoes, peas, and sauce. In addition, while potatoes are usable up to one month, salmon are supposed to be used within 12 hours or less.\nIn terms of potatoes, after being delivered to manufacturers, these potatoes are cleaned in water. Then, they are peeled one by one and sliced into small pieces. After that, these small pieces of potatoes are boiled and then chilled for storing.\nIn terms of salmon and other ingredients, fresh salmon are delivered to the manufacturers. Then, they are mixed with lemon juice and salt. Next, the mixtures are grilled in steam ovens. After that, skins and bones of salmon are removed. After being inspected, peas and sauce are added to salmon, and the last ones are added being stored potatoes. In the next step, the mixtures of peas, sauce, salmon, and potatoes are wrapped, and then freezed. Finally, they are stored or dispatched to stores or retailers.",
+  "word_count": 176,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features of the fish pie production process, including the ingredients and steps involved. However, there are some minor inaccuracies and omissions in the details provided.",
+    "coherence": "The report is generally well-organized and coherent, with a logical flow of information. Paragraphing is mostly effective. Some improvements could be made in linking ideas more smoothly.",
+    "lexical": "There is a good range of vocabulary used to describe the production process. However, some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are used, demonstrating some flexibility. There are minor errors in grammar and punctuation that slightly affect clarity. More complex structures could be incorporated for a higher score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "0011a321-8b51-455e-a215-a428690058c0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1585 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the different modes of transportation children chose to travel to and from school in a country between 1990 and 2010.\nOverall, almost every mode of travel has faced a decline from 1990 to 2010, except for the car mode, which has shown a significant increase.\nIn 1990, the walking mode was the most preferred amongst the other types of travel, with just over 12 million trips per year. Meanwhile, cycling, walking and bus marked around 6 million trips per annum, and only the bus with approximately 7 million. Interestingly, car passengers were the least amongst the rest of the modes with around 4 million annual trips, which then became the most preferred mode in 2010, with close to 12 million per annum.\nIn 2010, the trends changed: walking dropped to 6 million, cycling to 2 million, walking and bus to close to 3 million, and the bus to about 5 million per year. However, car passengers dramatically increased from just over 4 million to around 11 million per year.",
+  "word_count": 172,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the chart and makes relevant comparisons between the data in 1990 and 2010. However, there could have been a more detailed comparison of all modes of transport rather than focusing mainly on the car mode.",
+    "coherence": "The report is well-structured with clear paragraphs discussing the data for 1990 and 2010 separately. The information is presented logically, and there is good use of cohesive devices. Some minor improvements could be made to enhance the overall coherence and cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the different modes of transport and the changes over time. The language is mostly accurate and precise, contributing to a clear and coherent report. To improve further, more varied vocabulary could be incorporated.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. Sentences are mostly error-free, contributing to the overall clarity of the report. To enhance further, more complex structures could be included."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

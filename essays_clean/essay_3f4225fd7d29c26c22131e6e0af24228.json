@@ -1,0 +1,21 @@
+{
+  "id": "ce1f935c-012d-4ea8-9ea7-747af4a8f6cf",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "In some countries, more and more people are becoming interested in finding out about the history of the house or building they live in.\r\n\r\nWhat are the reasons for this?\r\n\r\nHow can people research this?",
+  "essay_text": "People want to reveal unwanted history out of curiosity in this modern era. A lot of people are making an effort to find out the history of where they reside. This essay will discuss the reasons for and method of the research.  \r\n\r\nIn my opinion, people have felt comforted in the residences where they are residing. This mentality has developed since the very beginning of civilization. For example, the ancient Americans lived in the cave. Over a long period, these caves were built by cutting hill rocks. It was a tremendous activity compared to what had happened before. This fascination was built by them and continues. The majority of the community wants to stay in their residence because they feel comfortable and safe. Another thing is that at that time, people were researching the future development of houses. Many scientists are giving their whole skills to developing housing facilities, which will be more convenient for surviving.",
+  "word_count": 156,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issues:* The essay is incomplete. It fails to address the second bullet point (\"How can people research this?\"). The reasoning for the first point is weak and tangential (ancient Americans/caves doesn't explain the *current trend* of researching house history). The word count is far too short (under length). It is arguably off-topic in its explanation.\n        *   *Score:* < 4.5. It fails to address the task requirements significantly.",
+    "lexical": "*   *Issues:* \"Unwanted history\" (wrong meaning), \"tremendous activity,\" \"surviving\" (wrong context - living vs surviving), \"giving their whole skills.\" Vocabulary is limited and sometimes inaccurate.\n        *   *Score:* 5.0. Uses a limited range of vocabulary, but this is minimally adequate for the task. Some errors cause slight difficulty (e.g., \"unwanted history\")."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A partial essay (it seems incomplete, but I must evaluate what is provided). The prompt is about why people are interested in the history of their houses and how they can research it.\n    *   **Scoring:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **O",
+  "_original_topic": "In some countries, more and more people are becoming interested in finding out about the history of the house or building they live in.\r\n\r\nWhat are the reasons for this?\r\n\r\nHow can people research this?\n\nPeople want to reveal unwanted history out of curiosity in this modern era. A lot of people are making an effort to find out the history of where they reside. This essay will discuss the reasons for and method of the research.  \r\n\r\nIn my opinion, people have felt comforted in the residences where they are residing. This mentality has developed since the very beginning of civilization. For example, the ancient Americans lived in the cave. Over a long period, these caves were built by cutting hill rocks. It was a tremendous activity compared to what had happened before. This fascination was built by them and continues. The majority of the community wants to stay in their residence because they feel comfortable and safe. Another thing is that at that time, people were researching the future development of houses. Many scientists are giving their whole skills to developing housing facilities, which will be more convenient for surviving."
+}

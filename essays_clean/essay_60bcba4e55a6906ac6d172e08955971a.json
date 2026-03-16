@@ -1,0 +1,21 @@
+{
+  "id": "ea554c85-870c-4a31-b6a4-46189df366b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11352 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how much waste was recovered and the percentage of its recycling in the US between 1960 and 2011.\nOverall, there was an increase in the amount of waste recovered and recycled, with the waste recovery experiencing a dramatic rise throughout the period. After that, waste recovered reached a peak of 86,9 million tons in 2011.\nFrom 1960 to 1985, the figure for waste retrieved started at 5,6 million tons, after which it witnessed a steady rise to 16,7 million tons. While the rate of waste reprocessed showed an upward trend, it was considerably less pronounced compared to that of recovery. To be only specific, in 1980, 9,6% waste was reprocessed out of 14,5 million tons.\nIn the last 21 years, the disparity between recovery and recycling of rubbish widened significantly with recovery rates sometimes being double or even triple that of reprocessing. The figure for waste recovery surged from 33,2 to the highest point of 86,9 over the period, surpassing the amount of waste recycled which climbed marginally and only peaked at 34,7% in 2011.",
+  "word_count": 179,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task and provides a good overview of the data. Minor inaccuracies are present but do not detract from the overall quality.",
+    "coherence": "The report is generally well-organized and easy to follow. However, a few grammatical errors and awkward phrasing affect the flow in places.",
+    "lexical": "A wide range of vocabulary is used effectively, demonstrating good control of lexical features. Minor inaccuracies are present but do not detract from the overall quality.",
+    "grammar": "While a wide range of grammatical structures is used, a few errors affect the overall accuracy and coherence. Improvements in grammar would enhance the overall quality."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

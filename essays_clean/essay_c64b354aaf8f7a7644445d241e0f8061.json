@@ -1,0 +1,21 @@
+{
+  "id": "65de2317-c38b-4d9e-823e-a78e608ee1ab",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "In many countries imprisonment is the most common solution to crimes. However, some people believe that better education will be a more effective solution . To what extent do you agree or disagree ?",
+  "essay_text": "Crime is a considerable social issue that has existed as time passes. However, most nations tend to use imprisonment to deduct criminal rates while others suggest that high-quality education will be more effective than putting all of them into  prison. From my perspective, there is no doubt that teaching them how the world operates will eventually decrease the crime rate, but the imprisonment system is still necessary for a country to manipulate and control society in a good way. \r\n\r\nTo begin with, crime",
+  "word_count": 83,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The task is not addressed fully. There is an introduction, but no body paragraphs or conclusion. The position is stated but not developed. This is a major penalty. *Score: <4.5* (likely 3.0 or 4.0 depending on interpretation of \"incomplete\").",
+    "lexical": "\"Considerable social issue\", \"deduct\" (error), \"manipulate\" (error/awkward), \"high-quality education\". Some attempts at higher vocab, but errors are noticeable. *Score: 5.0* (based on what is there, but limited range due to length)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay prompt about imprisonment vs. education as solutions to crime, and a partial essay response (it cuts off at \"To begin with, crime\").\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if clearly below basic level.\n        *   Calculate overall score by averagi",
+  "_original_topic": "In many countries imprisonment is the most common solution to crimes. However, some people believe that better education will be a more effective solution . To what extent do you agree or disagree ?\n\nCrime is a considerable social issue that has existed as time passes. However, most nations tend to use imprisonment to deduct criminal rates while others suggest that high-quality education will be more effective than putting all of them into  prison. From my perspective, there is no doubt that teaching them how the world operates will eventually decrease the crime rate, but the imprisonment system is still necessary for a country to manipulate and control society in a good way. \r\n\r\nTo begin with, crime"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "9dde66de-cb91-459b-b793-b7bdc1c4ca7b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the percentage of people aged 23-65 in different occupations in one UK town (Ashby) and in the UK as a whole in 2008.",
+  "essay_text": "The charts illustrate the distribution of individuals aged 23-65 across various occupations in Ashby, a town in the UK, compared to the national figures for the UK in 2008. The data is divided into seven main categories.\nFirst, regarding the unemployment rate, Ashby has 14% of people unemployed, which is higher than the UK average of 10%. In construction, Ashby again surpasses the national figures, with 16% employed in this sector compared to just 10% for the UK as a whole.\nIn retail, Ashby has 14% of its population working in shops, slightly higher than the UK’s 13%. However, in professional occupations, the UK outstrips Ashby significantly, with 14% compared to just 8% in Ashby.\nIn technical roles, the UK shows a stronger presence with 17%, while Ashby has only 9%. Conversely, personal services see Ashby leading with a rate of 21%, compared to the UK’s 17%.\nFinally, in office work, the UK has a slightly higher percentage at 19%, compared to Ashby’s 18%.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a comparison of employment data between Ashby and the UK. However, there are some minor inaccuracies in the data presented.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between categories.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. While the language is accurate, there is room for more sophisticated word choices in some instances.",
+    "grammar": "The grammar and punctuation are accurate and error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

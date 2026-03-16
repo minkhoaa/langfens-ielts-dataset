@@ -1,0 +1,21 @@
+{
+  "id": "530eb175-2099-4373-ad23-74ccc90aea97",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below gives information about stages of the process of producing of olive oil.",
+  "essay_text": "The diagram illustrates the process by which olive oil is produced.\nOverall, this is a step-by-step process that is comprised of seven stages, from the harvesting of the mature fruit from olive trees, to the packaging and sale of the finished product.\nInitially, ripe olives are harvested from trees by farmers and then taken to a rinsing machine where they are washed in cold water. After being rinsed, the olives are transferred via conveyor belt to another machine which grinds the olives to separate the fruit from the seeds. During this stage, the olives are ground into a paste, and the olive stones are removed.\nThe olive paste is then placed in a type of perforated bag before being put through a pressing machine, followed by another process where any excess water is separated from the oil. And finally, the olive oil is packaged and delivered to shops where it can be sold.",
+  "word_count": 153,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the process of olive oil production in seven stages, as outlined in the description. However, there are some minor inaccuracies and omissions, such as not mentioning the step of pressing the paste to extract oil and olive stones, and the separation of oil from water using a tank.",
+    "coherence": "The report is generally well-organized and coherent, with a clear progression of ideas. The use of transition words and cohesive devices helps in maintaining the flow of the description. However, there could be a more explicit connection between some of the stages to enhance cohesion further.",
+    "lexical": "There is a good range of vocabulary used throughout the report, with some precise and accurate word choices. However, there is room for improvement in terms of using more varied and sophisticated vocabulary to describe the process in more detail.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, and the majority of sentences are grammatically correct. Some minor errors in sentence structure and word choice are present, but they do not impede overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

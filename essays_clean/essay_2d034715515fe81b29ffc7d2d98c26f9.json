@@ -1,0 +1,21 @@
+{
+  "id": "9e956bb0-6d82-4a8a-97ac-eae19e9fc088",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #948 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph depicts the production quantities of 3 energy sources in the UK throughout a period 19 years.\nOverall, production levels of petroleum produced was the highest. The creation levels of natural gas and petroleum were upward trend, while the coal was declining pattern.\nIn detail, the creation of petroleum was produced 10 tons more than coal, at 80 tons, whereas the natural gas produced corresponding to half of the coal in 1981. Furthermore, the quantity of petroleum produced in 1986 increased significantly to 14 tons, which bottomed out in 1991. In comparison, the amount of coal produced dropped dramatically to 37 tons in 1984 and then marginally increased to 60 tons in 1986.\nConversely, in 1991, the amount of manufactured petroleum increased significantly to 100 tons. Additionally, the amount of natural gas increased significantly to 100 tons in 2020. Moreover, there was an increase in the quantity of petroleum, which peaked at 142 tons at that time. In contrast, the amount of coal decreased dramatically, reaching a low of 38 tons in 2000.",
+  "word_count": 175,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the production levels of petroleum, coal, and natural gas in the UK between 1981 and 2000. However, there are some inaccuracies in the specific data reported, and the comparisons are not consistently made. The report should focus on summarizing the main features and making relevant comparisons, which is partially achieved.",
+    "coherence": "The message is mostly coherent and can be followed, but there are some issues with cohesion. The organization of ideas is somewhat unclear, and the report lacks a clear introduction and conclusion. Additionally, there are some inaccuracies in the use of tenses and word choices, affecting the overall cohesion.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. Some inaccuracies and repetition of words are present, impacting the overall lexical resource. Additionally, there are issues with word form and collocations.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are noticeable errors in grammar, punctuation, and tense usage. Subject-verb agreement and verb tense consistency need improvement. Additionally, there are issues with sentence construction and punctuation."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

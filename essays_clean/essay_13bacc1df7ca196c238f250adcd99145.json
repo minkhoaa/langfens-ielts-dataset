@@ -1,0 +1,21 @@
+{
+  "id": "40b85f25-4d29-4c74-bfee-0d2b040b9603",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph shows visits to and from the UK from 1979 to 1999, and the bar graph shows the most popular countries visited by UK residents in 1999.",
+  "essay_text": "The line chart illustrates number of visits to the UK, and by UK residents abroad, during a period of 20 years, from 1979 to 1999. Additionally the bar chart presents information about the most favoured travel destinations by UK residents, in 1999.\nGenerally speaking, it is clear to see that in 1999 France and Spain were the two most popular destinations, far ahead other countries. Moreover, a glance at the line chart reveals that number of visits increased over the years both by overseas residents in the UK, and by visits abroad by UK residents.\nAs it is presented in the line chart in 1979 the number of visits in either case were around 10 million, or slightly above, however during this 20 year period, these numbers increased rapidly. By 1999 visits to the UK and from the UK were just above 25 million and almost 55 million respectively. It is interesting to note that these numbers started substantially increasing after 1986.\nIf we take a look at the bar chart it is lucid that Spain and France are the most visited countries by british tourists, in 1999 Spain had slightly below 10 million visits, whereas France had over 10 million. Other popular destinations were USA, Greece and Turkey in this order, with visits between 2 and 5 million. Compared to the first two countries these numbers are significantly lower.",
+  "word_count": 230,
+  "band_overall": 6.5,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of both the line graph and the bar graph, discussing the trends in visits to and from the UK from 1979 to 1999 and the most popular countries visited by UK residents in 1999. However, there are a few minor inaccuracies and omissions, such as not mentioning the specific numbers of visits in the line graph and inaccuracies in the description of the bar graph data.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. However, there are some issues with cohesion and coherence, such as the abrupt transition between discussing the line graph and the bar graph. Additionally, some sentences could be more smoothly connected to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some attempts at less common vocabulary. However, there are instances of repetition ('popular destinations,' 'visits,' 'countries') that could be avoided with more varied word choice. Additionally, some inaccuracies in word choice and phrasing slightly affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, including complex sentences and varied sentence structures. The majority of the grammar is accurate, with only a few minor errors in verb tense consistency and preposition usage. Punctuation is generally used correctly, contributing to the overall clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

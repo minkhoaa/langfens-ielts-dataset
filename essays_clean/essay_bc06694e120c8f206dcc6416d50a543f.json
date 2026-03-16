@@ -1,0 +1,21 @@
+{
+  "id": "71c8af11-45c1-4d68-80c8-eb1028800164",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7381 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares leisure time activities among elderly people from 1980 to 2010. Overall, all activities saw significant increases, except for watching TV and going to the theatre, which remained relatively stable. Of note, hiking showed continuous growth throughout the period.\nInitially, indoor activities such as reading, surfing the internet, and watching TV gained popularity. For instance, the percentage of people who enjoyed surfing the internet increased from 5% in the 1980s to 15% in the 2000s, with a sharp rise from the 2000s to the 2010s.\nReading showed some fluctuations between the 1980s and 2000s but ultimately increased by 60%. Watching TV, the most popular activity in the early 1980s, saw little change over the two decades.\nOn the other hand, going to the theatre was also popular, with a 50% participation rate in the 1980s. However, it declined significantly in the 1990s before stabilizing and increasing from the 1990s to the 2010s. Hiking, which attracted only 20% of people in the 1980s, experienced a sharp increase, peaking at 80% in the 2010s.",
+  "word_count": 175,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the trends, but some details are inaccurate or omitted.",
+    "coherence": "The report is well-organized and easy to follow. Paragraphing is effective.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely precise.",
+    "grammar": "The report demonstrates good grammatical control with few errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

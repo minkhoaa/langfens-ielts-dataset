@@ -1,0 +1,21 @@
+{
+  "id": "5a81bebd-f52b-4475-95a7-769fb9411e50",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The supplied diagram gives detailed information regarding the process by which geothermal energy is produced.\nOverall, it is obvious that there are five stages in the production of electricity, starting with the accumulation of water and ending with exploiting generator turbines to get geothermal energy. Moreover, it is also worth mentioning that such advanced techniques as having water flow through geothermal zone and condensing in specialized steam tanks.\nThe process of producing geothermal energy commences with collecting ample cold water in the plant’s reservoir. The accumulated water is then pumped down through the injection well to absorb heat by letting it flow across the hot rocks. Having been heated, hot water is pumped up to a condensing zone to extract steam.\nIn the final step of the process, the turbine is activated by the power of the condensed steam, which makes it to rotate. This rotating steam turbine drives the generator to produce electricity. Finally, the generated electricity becomes ready for consumption.",
+  "word_count": 162,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the geothermal energy production process, but could benefit from more precise language and clearer comparisons.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between sentences. However, some sentences could be more concise and cohesive.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'accumulation of water' instead of 'reservoir'). Additionally, there are some minor errors in word choice and collocation.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, but there are some minor errors in verb tense consistency and article usage."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

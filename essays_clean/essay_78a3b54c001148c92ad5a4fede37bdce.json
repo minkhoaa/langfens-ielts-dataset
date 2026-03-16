@@ -1,0 +1,21 @@
+{
+  "id": "b3f556e1-630d-4d0e-9e0b-916f21fcd1dd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11164 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the global turnover for four different categories of digital games, namely mobile phone, online, console and handheld games over a period of six years, measured in billions of dollars.\nOverall, it is evident that handheld games received by far the most sales among all four types. Additionally, it is also clear that there was an upward trend in three out of four categories.\nLooking at the information in more detail, in 2000 the revenue of handheld games was approximately 11 billion, which nearly doubled that of console games, with under 6 billion. In this year, there was no data for the two other types of games.\nIn the following five years, the sales for handheld games had increased dramatically and reached under 18 billion dollars. A similar trend was also witnessed regarding the turnover of mobile phones and online games. Sales figures for online games had gone up from about a billion to 9 billion within 2001 and 2006, and the number of revenue in mobile phones games rose significantly from 2002 to 2006, by 6 billion dollars. Conversely, there was a striking decrease in terms of sales for console games with 3 billion over the six year period",
+  "word_count": 203,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview and detailed analysis of the global sales of different types of digital games from 2000 to 2006. The trends and comparisons are well-presented, but there are a few minor inaccuracies and omissions.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. There is a good use of cohesive devices, but some areas could be improved for smoother transitions.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data and trends. The report demonstrates a good command of lexical resources, although some minor errors are present.",
+    "grammar": "A variety of grammatical structures are used effectively throughout the report. The majority of sentences are grammatically correct, but there are a few errors in sentence structure and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

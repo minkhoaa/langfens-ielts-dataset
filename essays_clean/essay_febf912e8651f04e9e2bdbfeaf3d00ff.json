@@ -1,0 +1,21 @@
+{
+  "id": "0966ffb4-6589-4b0c-a57b-a1f628002d13",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of producing olive oil.\nOverall, the process of olive oil production involves eight main steps: collecting olives, storing, washing, crushing, pressing and filtering, separating, bottling, and transporting. The process is a linear sequence that transforms harvested olives into bottled oil through stages of storage, cleaning, extraction, and separation.\nThe process starts with workers collecting olives from trees using a rake. Once harvested, the olives are stored in vats for two to three days before being washed with cool water. Next, the clean olives are crushed by a hammer, producing a paste. During this stage, olive stones are separated and discarded into containers.\nThe olive paste then undergoes pressing and filtering using a hydraulic press to extract the liquid. This liquid is placed in a centrifuge, where the oil is separated from the water. The purified oil is then bottled and labeled, ready for transportation to stores for distribution.",
+  "word_count": 153,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of olive oil production. Minor details are omitted, but this does not detract from the overall quality of the report.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is clear and consistent, with smooth transitions between paragraphs and stages of the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and appropriate word choices. Minor improvements in lexical sophistication could be made, but the current vocabulary is already very effective.",
+    "grammar": "The grammar is impeccable, with a wide range of structures used accurately and flexibly. There are virtually no grammatical errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

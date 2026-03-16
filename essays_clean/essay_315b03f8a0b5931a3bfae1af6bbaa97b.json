@@ -1,0 +1,21 @@
+{
+  "id": "70d25988-8ad8-4d6b-bfad-556acd1ad038",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The three pie charts presented capture data describing the amounts of possibly detrimental supplements (sodium, saturated fats, and sugar) incorporated within four standard American meals.\nBroadly speaking, American citizens ingested the majority of their sodium and fat at dinner, while sugar intake occurred mainly during snacks. Another general perspective finds that breakfast contained the lowest percentages for all three nutrients.\nA specific analysis reveals that the combined totals of sodium at lunch and breakfast equaled the 43% taken in at dinner. Similarly, the tallied percentage for saturated fat consumption for snacks and breakfast matched the 37% digested during dinner. In a like manner to the previous points, consolidated sugar ingestion percentages at dinner and lunch paralleled the 42% eaten at snack time.\nRegarding Americans absorbing sugar in the course of the day, the percentage steadily rose by 3% between breakfast and lunch, and then 4% from lunch to dinner. As opposed to the other nutrients, the citizens took in sodium at the same 14% for snacks and breakfast. On a final note, between breakfast and lunch, the saturated fat jumped 10% and then an additional 11% from lunch to dinner.",
+  "word_count": 190,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data presented in the pie charts, highlighting the trends and patterns of sodium, saturated fats, and added sugars consumption across different meals. However, there are some minor inaccuracies and omissions in the specific percentages, and the report could benefit from a more detailed analysis of the data.",
+    "coherence": "The report is well-organized and coherent, with a clear progression of ideas and a good use of cohesive devices. The paragraphs are effectively structured, and the overall message is easy to follow. However, there are a few instances where the coherence could be improved by providing more specific details and accurate data.",
+    "lexical": "The report demonstrates a wide range of vocabulary and uses language with precision. There is a good variety of lexical choices, and the report effectively conveys the intended meaning. However, there are some minor inaccuracies and repetitions that could be improved.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of the sentences are well-constructed with accurate use of punctuation and grammar. However, there are a few instances of awkward phrasing and minor errors that could be refined for greater fluency and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ab670764-8812-403f-bf1b-2fb35e7f07a2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process diagram details the steps by which liquid chocolcate is produced from cocoa beans.",
+  "essay_text": "The diagram presents the procedural method used in chocolate production. This artificial and linear process consists of 10 steps, which can be divided into two main stages, starting from the harvest and concluding with chocolate production.\nThe production process begins with the planting of cacao trees in South America, Africa, and Indonesia by employees. When the pods ripen and turn red, the next step is harvesting them by using a knife to cut and empty out the white cocoa beans. The harvested beans are then fermented among leaves before being spread out to dry under the sun. Subsequently, the beans are placed in large sacks and weighed.\nIn the next stage, following weighing, the beans are transported to factories by trains or lorries. In the factories, they are roasted in a special machine at 350 degrees Celsius. Then, the beans go through an automatic machine where the outer shells are removed and the beans are crushed into smaller pieces. The final step involves pressing this inner part of the beans with an industrial machine, turning it into the liquid chocolate product.",
+  "word_count": 181,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the 10-step process of chocolate production, covering both the harvest and production stages. The main features are accurately reported with relevant comparisons made. However, some minor details from the original description are omitted, such as the fermentation process and the step where beans are transported by train or lorry.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. However, there are a few instances where the information could be presented more concisely for improved coherence.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the chocolate production process. The report demonstrates a good command of lexical resources with precise terminology related to each step. Some more varied vocabulary could be used to enhance the lexical richness further.",
+    "grammar": "The report showcases a variety of grammatical structures with mostly accurate and appropriate use throughout. Complex sentences are effectively used to convey the information. Minor errors in punctuation and tense consistency are present but do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

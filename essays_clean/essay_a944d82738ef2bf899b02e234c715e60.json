@@ -1,0 +1,21 @@
+{
+  "id": "78e774f1-5508-4a15-ad69-2a8871671b5b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9703 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table graphs given illustrate a comparison of the proportion of workforces in three distinct segments in different nations over a period of 30 years, from 1980 onwards.\nFrom an overall perspective, it is evident that the percentage of workers in Germany, the USA and Japan was quite similar. Whereas a reverse pattern could be seen in the figure for the number of manual laborers in China.\nIn 1990, the proportion of agricultural employees in China was highest, at exactly 70%, while the figures for Germany and the USA were below 10%, compared to 11% in Japan. This was followed by the lower data on industry in Germany and the USA was more than 50%, compared to 49% in Japan. However, China accounted for the lowest value, at only 40%. The figure for service in four nations ranged from nearly 40 to 50%.\nFrom the period between 1990 and 2010, there was an increase in the percentage of industrial workers in Germany and Japan, 82% and nearly 80% in their respective order, compared to 70% in the US. there was no significant change in the figure for agriculture in three countries, Germany, the US, and Japan, under 10%. There was a decline in the services of four countries, ranging from 20% to 40%. In the same trajectory, the figures for agriculture and industry in China dropped to a low of 50% and 40%, respectively",
+  "word_count": 234,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. The student provides a general overview of the charts, but fails to provide specific comparisons between the countries and sectors.",
+    "coherence": "The report is mostly coherent, but there are some issues with cohesion. The student uses transitional phrases, but the paragraphs do not flow smoothly. There are also some unclear sentences and phrases.",
+    "lexical": "The student uses a range of vocabulary, but there are some inaccuracies and overuse of certain words. The language is not precise and sophisticated, and there are some awkward expressions.",
+    "grammar": "The student uses a range of sentence structures, but there are some grammatical errors, such as subject-verb agreement errors and incorrect use of tenses. Punctuation is mostly correct, but there are some minor errors."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

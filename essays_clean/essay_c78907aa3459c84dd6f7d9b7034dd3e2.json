@@ -1,0 +1,21 @@
+{
+  "id": "322fc18b-f79f-4a43-b9d6-dafd53b6d0cf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10406 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the enquiry cases gained by the Tourist Information Office in a particular city over a half-year period in 2011. Surprisingly, the number of enquiries by in-person and telephone tended to increase noticeably, while that used by letter/email decreased gradually.\nThe face-to-face inquiries accounted for around 400 in January. It was the lowest number among three methods. However, it experienced an upward trend, which rose moderately to 800 in March. Interestingly, the number of in-person enquiries skyrocketed from 800 in March to approximately 2000 in June. It came first. Another noticeable phenomenon is that the number of telephone enquiries ranked first, made up for almost 900 in January. It levelled off at 1000 between March and April after declining in February. It saw a rise in the number of enquiries between April and June, from 1000 to 1600.\nOn the other hand, the usage of letter/email constituted almost 800 in January. There was a slight reduction in enquiry numbers, which was around 700 during March. It stayed at approximately 400 after decreasing in March.\nIn conclusion, in-person enquiry used to have less usage between January and February. As it experienced an upward trend. It came first among three methods. Additionally, the number of using telephone grew continuously, while that of using letter/email reduced steadily.",
+  "word_count": 216,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the specific data reported, and the overview could be more concise.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. There is a good use of cohesive devices, but some sentences are overly complex, affecting overall coherence.",
+    "lexical": "There is a wide range of vocabulary used, and some less common words and phrases are employed. However, there are instances of repetition and some imprecise word choices.",
+    "grammar": "A wide range of grammatical structures is attempted, and there is evidence of complex sentences. However, there are some errors in sentence structure, tense usage, and word form."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

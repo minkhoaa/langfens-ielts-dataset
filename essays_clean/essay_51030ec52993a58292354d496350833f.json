@@ -1,0 +1,21 @@
+{
+  "id": "ac7a18e7-b4c0-4fc1-98fd-539ff4fd5952",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9499 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph below depicts patient admissions at Fortsmith, Adlin, Santon, Bradley, and Oxley hospitals in European countries between 2004 and 2018.\nOverall, it is clear that Bradley Hospital had the highest number of patient admissions by 2018.\nIn 2004, Oxley Hospital was the most popular hospital in the country, with approximately 240 patients admitted. However, it experienced fluctuations over the decade. A noticeable slope can be seen in the two years following 2004; although there was a slight rise from 2006 to 2008, its popularity could not be sustained, leading to a gradual decline to nearly 110 admissions by 2018.\nIn comparison, Bradley Hospital recorded around 200 patients in 2004. This number steadily increased to approximately 255 in 2012, but there was a significant decline until 2014. Ultimately, admissions peaked at 260 in 2018. Meanwhile, Adlin Hospital displayed fluctuations over the same period. Beginning with roughly 80 admissions, its popularity gradually increased in 2006, but it faced a slight drop in 2008 before rising again. After 2010, there was a steep rise in admissions for Adlin, and by 2012, Adlin and Oxley had equal numbers of admissions.\nFortsmith and Santon also experienced fluctuations throughout the period. Both hospitals saw significant increases in admissions; however, Fortsmith and Santon faced notable drops in 2012 and 2014, respectively. Fortunately, these declines were offset by a notable surge in admissions afterward.",
+  "word_count": 228,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by explicitly stating the overall trend for each hospital.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but some of the choices could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

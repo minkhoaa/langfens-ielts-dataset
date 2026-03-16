@@ -1,0 +1,21 @@
+{
+  "id": "8269993b-6f1f-4a25-bc1b-9475f5521a5c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The provided diagram illustrates the water cycle, which was formed throughout the years.\nThere are 5 main stages beginning with the evaporation of water from the ocean and ending with the salt water intrusion, leading to the formation of the sea.\nAt the first stage, the water in the ocean vapours as a result of the heat from the sun. In fact, ocean contributes about 80% of total water vapour in the air. After that, when it is enough to condense, the cloud is taken shape. Under the weight of water, it starts to rain with a large amount of rainfall.\nAt the next step, part of precipitation falling forms lakes, while the remains are absorbed by the soil and become groundwater.The surface water runs off through impervious layer and flows to the ocean under the salt water intrusion,whereas that on the top of the mountain turns into snow as a consequence of low temperature.",
+  "word_count": 155,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the water cycle, but it misses some key details and makes a few inaccuracies. For example, the report does not mention the role of transpiration in the water cycle. It also incorrectly states that the salt water intrusion leads to the formation of the sea.",
+    "coherence": "The report is generally coherent, but the flow of ideas could be improved. The report also contains some grammatical errors that affect the overall clarity.",
+    "lexical": "The report uses a range of vocabulary, but some of the word choices are not entirely accurate or appropriate. The report could benefit from using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

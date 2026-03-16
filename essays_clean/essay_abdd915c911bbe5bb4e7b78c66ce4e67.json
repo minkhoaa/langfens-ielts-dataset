@@ -1,0 +1,21 @@
+{
+  "id": "8d5fff17-b8d7-48a1-9753-e5a52bcbc0bf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7497 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates the number of trips, in millions, per year taken by kids, aged 5-12, using various modes of transportation to commute to and from school in 1990 and 2010.\nOverall, in 1990, the most commonly used mode to travel to school was walking while travelling by car was the least used mode of transport. However, these statistics were reversed in the year 2010. The trips made via the rest of the modes saw a decline in the year 2010 as compared to 1990.\nIn 1990, more than 12 million trips to school were by walking, although this number saw a drastic fall to 6 million in 2010. A little more than 4 million trips were made by car, in 1990, which rose to more than 11 million in 2010.\nThe second highest commutes were by bus at 7 million in 1990, whereas, this number decreased to 5 million in 2010. The number of excursions by cycling was significantly reduced from 6.1 million in 1990, to only 2 million in 2010. The number of travels by a mixed mode of walking and bus, decreased by half, from 6 million to 3 million in 1990 and 2010 respectively.",
+  "word_count": 200,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features presented in the chart for both 1990 and 2010. However, there are some minor inaccuracies in the data, such as the number of trips for cycling in 1990 and the combined trips for walking and bus in 2010.",
+    "coherence": "The report is generally well-organized with clear paragraphing. There is a logical flow of information, but some parts could be more cohesive, especially when comparing the data between the two years.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that slightly affect the overall lexical resource score.",
+    "grammar": "A wide range of grammatical structures is used effectively in the report. There are only minor errors in grammar and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

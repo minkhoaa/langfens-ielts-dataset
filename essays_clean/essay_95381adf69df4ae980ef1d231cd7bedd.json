@@ -1,0 +1,21 @@
+{
+  "id": "7a4311db-fa51-4478-b693-ef13035cc0d2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10935 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of renewable energy in the total energy supply for Australia, Germany, Norway, and Iceland in the years 2000, 2004, and 2007.\nOverall, Norway and Iceland had significantly higher proportions of renewable energy in their total supply compared to Australia and Germany over the observed period. Norway consistently had the highest percentages, while Australia had the lowest.\nIn detail, in 2000, Norway’s renewable energy supply was about 60%, which slightly decreased to around 58% in 2004, and then increased dramatically to approximately 82% in 2007. Iceland also showed high levels of renewable energy, starting at about 50% in 2000 and maintaining a similar level in 2004, before rising to around 70% in 2007.\nGermany showed a steady increase in renewable energy, starting from about 6% in 2000, increasing to around 8% in 2004, and reaching approximately 10% in 2007. Australia had the lowest proportions, starting at about 9% in 2000 and remaining relatively stable at around 10% in 2004 and 2007.\nIn summary, while all four countries saw some increase in the proportion of renewable energy over the seven-year period, Norway and Iceland were leading in terms of their renewable energy contribution to the total energy supply.",
+  "word_count": 202,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the data interpretation. The report could be improved by providing more precise data points.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

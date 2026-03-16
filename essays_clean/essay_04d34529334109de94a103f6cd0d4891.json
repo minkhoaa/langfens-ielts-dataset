@@ -1,0 +1,21 @@
+{
+  "id": "fd396931-b892-481a-8b32-dc8995f6e208",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13166 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph depicts the average amount a rainfall in Australia for the previous year by month. Whereas, the given line graph provides information for the past 40 years.\nOverall, the average rainfall for the past year and the four decades both displays a similar trend. It can be observed that, the standard rainfall is observed during the period of January and February and then experiences a decreases till the end.\nThe average rainfall for previous year initially begun at its peak of merely seventy millimeters at the start of the month. In August, the rainfall drops below 20 mm, and then rises steadily till merely above 40 millimeters in December.\nThe line graph represents the accumulation of the average rainfall for 40 years. In contrast, the average rainfall for the past decade initially begins at 80 mm, which was at its peak. It then decreased to below twenty millimeters and then increases gradually till 60 mm.",
+  "word_count": 157,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task but contains some inaccuracies and omissions. The comparison between the monthly rainfall for the past year and the last 40 years is mentioned, but there are inconsistencies in the data presented.",
+    "coherence": "The report has some coherence and cohesion issues. The overall structure is clear, but there are some abrupt transitions between paragraphs and inconsistencies in presenting the data.",
+    "lexical": "There is an adequate range of vocabulary used, but there are inaccuracies and repetitions present. Some sentences lack clarity and precision in expressing the information.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and preposition usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d681c78a-28c0-4fc9-ab82-22ea3a5332f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The pie charts illustrate the amount of three nutrients (salt, saturated fat, sugar additive), which excessive consumption of them can lead to disease, in the daily meals of an American. It is shown that the majority of the meals eaten by U.S. people are less than ideal as they contain unhealthily high levels of one or more of the nutrient components above.\nOut of the four meals which an average individual in the U.S eaten a day, the dinner is the most concerning as it contains more than one-third of both sodium and saturated triglycerides. In addition, almost a quarter of the nutritional composition of the dinner is carbohydrates. Comparatively, the snacks have relatively low amount of salt but a quarter of their nutrients is fats and almost of half of them is sugar.\nMoving on to the lunch, it has similar weightage among the different nutrients, which all of them are close to twenty-five percent. On the contrary, the breakfast is the healthiest meal of a typical American as they contain restricted amount of the three nutrient types, which all of them are lower than one-sixth of the total nutrients.",
+  "word_count": 191,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the charts and makes relevant comparisons. However, there are some inaccuracies and omissions in the specific data reported, and the focus on the American diet is not explicitly mentioned in the original visual information.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall progression. However, there are some issues with paragraphing and the organization of ideas, leading to some lack of clarity and coherence.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and imprecise word choices. Additionally, there are some issues with sentence structure and word form.",
+    "grammar": "While there is evidence of a range of grammatical structures, there are also noticeable errors in grammar, punctuation, and sentence construction throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

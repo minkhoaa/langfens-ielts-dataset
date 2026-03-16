@@ -1,0 +1,21 @@
+{
+  "id": "cae84438-254c-4772-bdc8-e386073a9289",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The pictures illustrate the process to manufacture tomato ketchup.\nOverall, there are 15 main stages, beginning with harvesting, transporting and selling to the public.\nTo commence with, the ripe tomatoes are picked and put into baskets by the farmers. These vegetables were then sorted in warehouses to eliminate unqualified tomatoes. The better ones are transported to the factory, removing tomato’s stalk, seeds and skin, by trucks. Next, they are crushed in a container. To enhance the flavor, this liquid is added with some ingredients such as sugar, vinegar and salt before being boiled.\nAfter being left for two hours to allow it to cool, this mixture is then poured into the bottles. To make it attractive, the workers label the brands. Following that, these complete ketchup bottles are controlled for their quality by professional experts to ensure their safety before packaging into the boxes which are delivered to the supermarket. Finally, customers can use tomato ketchup as sauce for eating fast food such as hamburgers and fries.",
+  "word_count": 167,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the main features of the process of making tomato ketchup. However, there are some inaccuracies and omissions in the report, such as mentioning 15 stages instead of 14 and missing details like pasteurizing and serving with fries.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is mostly well-managed. Some minor issues with cohesion and coherence are present, such as the abrupt transition between stages.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are noted. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, showcasing some flexibility. There are instances of grammatical errors and awkward phrasing that slightly affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

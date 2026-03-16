@@ -1,0 +1,21 @@
+{
+  "id": "c5f2bea5-4b8e-4422-96c7-c81c17dc2483",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The diagram illustrates the operation of a hydroelectric power station, showing how electricity is generated during the day and how water is pumped back into the system at night.\nOverall, the process is cyclical, relying on the flow of water from a high-level reservoir to generate electricity during the day, and then using power at night to pump the water back up for reuse. This efficient system ensures continuous electricity generation while conserving water for future energy production.\nDuring the day, water from the high-level reservoir, fed by a river, flows through an open intake and drives reversible turbines connected to a generator. The turbines convert the energy from the moving water into electricity, which is then sent to the national grid. After passing through the turbines, the water is collected in a low-level reservoir.\nAt night, the intake is closed, and the station switches to pumping mode. The same turbines now reverse direction, using electricity from the grid to pump water from the low-level reservoir back to the high-level reservoir, preparing for the next cycle of electricity generation during the day.",
+  "word_count": 182,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate description of the diagram, fulfilling all aspects of the task.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of sophisticated vocabulary, used accurately and appropriately throughout.",
+    "grammar": "The grammar and punctuation are flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

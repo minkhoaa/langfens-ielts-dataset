@@ -1,0 +1,21 @@
+{
+  "id": "a29ad20d-0fcd-43f9-992f-b51504f0b1da",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9777 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provides information concerning five destinations of British people between 2004 and 2007. The data can be divided into two groups, namely the number that experienced an upward trend and a downward trend.\nIt can be clearly seen that the number of British immigrants in Australia was the highest among five countries, while that of New Zealand stood last. Spain and New Zealand experienced drops, but Australia, USA, and France which mainly showed fluctuations.\nTo begin, Spain and New Zealand initially stood at 35,000 and 22,000 in 2004 before a steady fall until 2007 when it reached about 28,000 and 20,000.\nMoving on to the figures for Australia, for USA, and for France in 2004, the number remained at 42,000, 24,000, and 22,000 respectively. In 2005, the first two slightly decreased to about 39,000 and 19,000, but the latter dramatically increased to 32,000. After that, the figures experienced a noticeable rise and a marked drop between 2006 and 2007.",
+  "word_count": 161,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the chart, highlighting the destinations and trends observed. However, there are some inaccuracies in the data presented, such as incorrect numbers for Spain and New Zealand. The comparisons made are relevant, but the report could benefit from a more detailed analysis of the trends.",
+    "coherence": "The report is generally well-organized with a clear introduction and body paragraphs discussing each destination. There is a logical progression of ideas, but some sentences could be more varied in structure to enhance coherence. Additionally, smoother transitions between paragraphs would improve cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words to describe the data. However, there are instances of repetition ('stood' and 'figures') that could be avoided. More precise and varied word choices would enhance the lexical resource.",
+    "grammar": "The report shows a mix of simple and complex sentence structures, showcasing some grammatical range. However, there are errors in subject-verb agreement ('number that experienced' should be 'numbers that experienced') and prepositions ('in Australia was the highest among five countries'). More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

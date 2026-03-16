@@ -1,0 +1,21 @@
+{
+  "id": "51b14d79-2a01-4582-a427-e08ea6f9210c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1133 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The charts illustrate the percentages of men and women aged 60-64 employed in Belgium, the USA, Japan, and Australia in 1970 and 2000.\nOverall, male employment rates declined markedly in all four countries over the 30-year period, while female employment rates generally increased in the USA and Australia but showed little change in Belgium and Japan.\nIn 1970, Japan had the highest employment rates for men (85%) and women (43%). By 2000, the male employment rate in Japan remained unchanged, whereas the female rate slightly fell to 40%. Belgium experienced the most dramatic drop in male employment, from 79% to 19%, while female employment decreased marginally from 8% to 7%.\nIn the USA, the male employment rate fell from 73% to 55%, but female employment increased from 36% to 39%. Australia saw a reduction in male employment from 76% to 47%, with female employment rising slightly from 16% to 18%.",
+  "word_count": 150,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the charts, making relevant comparisons between the countries and genders.",
+    "coherence": "The report is well-structured and easy to follow. The information is presented logically and coherently, with smooth transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The language is sophisticated and natural.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. Punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

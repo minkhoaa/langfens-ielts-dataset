@@ -1,0 +1,21 @@
+{
+  "id": "63a5bec2-322e-4931-8966-a81c4cb4afea",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture diagram illustrates the phases involved producing sugar from sugar cane.\nGenerally speaking, sugar production includes seven main stages that start with growing the sugar cane on farms and culminates in drying and cooling the crystal syrup to form sugar which is ready to be consumed.\nAt the first stage, the sugar cane plants are harvested from the farmland when they are about a year to eighteen months old. The harvesting of sugar cane plants is done either manually or with the help of agricultural machinery. After that, the sugar cane stalks are crushed in a grinder, resulting in the formation of sugar cane juice. At the next step, the sugar cane stalks are crushed in a grinder, resulting in the formation of sugar cane juice. The juice is then prepared using a limestone filter. Then the juice is heated in the evaporator. During this stage, the evaporated water creates syrup, which is then poured into a centrifuge to separate the sugar from the syrup. In the final step, the resulting sugar crystals are dried and cooled to create the final sugar.",
+  "word_count": 183,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the process of sugar production from sugar cane, but there are some inaccuracies and omissions in the content. The report covers the main stages of sugar production but misses some specific details mentioned in the description, such as the use of a centrifuge to separate sugar crystals and the drying and cooling of the juice.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. However, there are some instances of repetition, such as describing the crushing of sugar cane stalks twice in consecutive sentences. Additionally, some information could be better organized to improve overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to sugar production, such as 'harvesting,' 'evaporated,' 'centrifuge,' and 'crystals.' However, there are instances of repetitive language use, such as 'sugar cane stalks are crushed in a grinder' being repeated. More varied vocabulary and expressions could enhance the lexical resource score.",
+    "grammar": "The report showcases a variety of grammatical structures, such as passive voice ('are harvested,' 'is heated'), conditional sentences ('if the juice is heated'), and complex sentences. There are minor errors in punctuation and sentence structure that slightly affect the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

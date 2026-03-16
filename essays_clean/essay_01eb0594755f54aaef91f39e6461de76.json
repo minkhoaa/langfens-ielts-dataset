@@ -1,0 +1,21 @@
+{
+  "id": "29e01738-910d-4fd0-891b-29ce3cb8365b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #215 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph depicts the comsumption of three spreads: margarine, low fat & reduced spreads and butter, between 1981 aand 2007.\nOverall, the consumption of butter accounted for the highest amount at the beginning of the period before continuously decrease. While low fat & reduced spreads consumption was greatest by the end of the period.\nWith regard to butter, it was consumed most by 140 grams in 1981, which continue to increase by 20 grams in 1986. After that, it significantly dropped reaching the second lowest consumption around 50 grams. While margarine eaten in 1981 which was approximately one-half lower than butter gradually decrease in 1986 before rose to become a plateau in 1991 and remain constant until 1996, then fall into the lowest at 40 grams in 2007.\nIn contrast, low fat & reduced spreads which were not be eaten at the beginning of the period started to be consumed in 1996 at just below 20 grams. However in the following years, their consumption significantly rose to 80 grams by 2001 before miniaturely dropped in 2007.",
+  "word_count": 178,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the graph and provides an overview of the trends. However, there are some inaccuracies and omissions in the specific details of the data, such as the quantities consumed and the timing of the changes.",
+    "coherence": "The report is mostly coherent and the progression of ideas is generally clear. However, there are some issues with cohesion, as there are instances of unclear reference and some awkward phrasing that affect the overall flow of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. Additionally, there are some errors in word choice and usage, which affect the overall quality of the lexical resource.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are noticeable errors in grammar, punctuation, and sentence construction that impact the clarity and accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

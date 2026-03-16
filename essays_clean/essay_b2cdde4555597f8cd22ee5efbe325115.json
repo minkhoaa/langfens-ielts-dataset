@@ -1,0 +1,21 @@
+{
+  "id": "785f442f-6517-45d9-a85b-05a3702c064f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10509 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart presents data on the distribution of visits to three museums in London from 2007 to 2012.\nOverall, the total rate of attendance at the three museums experienced a decline from 2007 to 2009 and then increased gradually to finish the time frame.\nThe figures for visiting the National Gallery consistently escalated, from 6 million visitors in 2007 to over 15 million 6 years later. With regard to the British Museum, the number of visitors in 2008 nosedived to roughly half of that amount in 2007, at 6 million visitors. After that year, there was a steady rise in the attendance rates to finish the period at 14 million individuals visiting the premises.\nIn contrast, the Victoria and Albert Museum followed a different pattern during the 6-year period. This place lost its popularity after 2008, with a sharp drop of virtually 8 million people interested in attending the museum in the following 2 years. The number of individuals then went up slowly from 6 million to 10 million by 2012.",
+  "word_count": 172,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but there are some minor inaccuracies in the data. The report could be improved by providing more specific data points for the British Museum and Victoria and Albert Museum.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

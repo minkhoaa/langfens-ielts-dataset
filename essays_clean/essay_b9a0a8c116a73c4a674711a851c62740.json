@@ -1,0 +1,21 @@
+{
+  "id": "19322633-1984-4f26-9914-93341f1c4d74",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1135 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts compare the percentages of employed men and women aged 60-64 in four countries: Japan, Belgium, the United States, and the United Kingdom, in 1970 and 2000.\nOverall, the charts show a significant decrease in the percentage of employed men across all four countries over the 30-year period. In contrast, the percentage of employed women remained relatively stable, with slight increases in Japan and the United States and slight decreases in Belgium and the United Kingdom.\nIn 1970, Japan had the highest percentage of employed men (84%), whereas the lowest percentage was recorded in the United States (61%). By 2000, the percentage of employed men had dropped considerably in Japan (76%) and Belgium (17%), while the United Kingdom and the United States experienced a more moderate decrease. In terms of women, Japan consistently had the highest percentage of employed women, with 43% in 1970 and 40% in 2000. Belgium had the lowest percentage in both years (7% in 1970 and 8% in 2000).\nThe charts reveal that while the percentage of employed men has decreased significantly in all four countries, the percentage of employed women has remained relatively stable. This suggests a potential shift in employment patterns for older workers, with women becoming increasingly more active in the workforce.",
+  "word_count": 211,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes relevant comparisons. However, there are some minor inaccuracies in the data, which could be improved.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and uses a variety of grammatical structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

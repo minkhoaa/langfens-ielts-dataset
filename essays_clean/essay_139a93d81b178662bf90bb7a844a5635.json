@@ -1,0 +1,21 @@
+{
+  "id": "1eece375-7914-4e40-9721-d6714a4d8109",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram illustrates the sequential steps involved in the recycling process of aluminum cans.\nIt is clear that the recycling process for aluminum cans has seven key stages, starting with the collected used cans from the waste bin and ending with the reusable cans.\nAt the beginning of the recycling process of aluminum cans, cans are gathered for the waste bins and transported to the recycling facilities via disposal trucks. Subsequently, in the recycling facility, the aluminum cans are cleaned, sorted, shredder-ed, and compressed to prepare them for further processing.\nFor the remaining stage of the recycling aluminum cans process, the compressed aluminum is subjected to heating and melting to form a liquid, which is then cooled and rolled into sheets ranging from 2.5mm to 6mm in thickness. These rolled sheets are utilized to manufacture recycled cans at a factory. Eventually, the cans are utilized for various purposes. It is noteworthy that in the UK, 74% of aluminum cans are recycled, indicating a significant contribution to the sustainable use of resources.",
+  "word_count": 172,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the main features of the recycling process for aluminum cans. However, there is a slight discrepancy in the number of stages mentioned compared to the actual diagram, which shows six main steps instead of seven. The comparison aspect could be enhanced by including more specific details.",
+    "coherence": "The report is generally well-organized and coherent, with a logical progression of ideas. The use of transition words and cohesive devices helps in maintaining the flow of the description. However, there are some minor issues with repetition and word choice that could be improved for better cohesion.",
+    "lexical": "The vocabulary used in the report is varied and demonstrates a good range of terms related to the recycling process of aluminum cans. There is an attempt to use a diverse vocabulary, although some terms could be more precise. Overall, the language is clear and mostly accurate.",
+    "grammar": "The report showcases a wide range of grammatical structures, including complex sentences and appropriate use of tenses. The majority of the sentences are grammatically correct, with only a few minor errors in punctuation and word form. Overall, the language proficiency is commendable."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

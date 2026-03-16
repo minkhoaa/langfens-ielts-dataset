@@ -1,0 +1,21 @@
+{
+  "id": "4ac9b1ca-74fd-4025-8076-66793a14050e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar charts represent the number of people that got married and divorced from 1970 to 2000 in the USA and also their family status in 1970 and in 2000.\nOverall, on the first chart the number of marriages slightly decreased with time and the quantity of divorces have experienced fluctuations but turned back to its original value. On the second graph the number of marriages in both years significantly prevail in comparison to others.\nThe number of divorces on the first graph reached its peak of nearly 1.5 millions in the 1980s and then began to fall, until reaching its initial value of 1 million in the last year. The amount of marriages was on the same level of 2.5 million in the first decade but then it began to plunge a little and in the 2000s hit rock bottom with the value of 2 millions.\nThe second bar chart shows that the percentage of people who had never married increased by roughly 5%, while the percentage of people who had married decreased by 10%. The number of widows do not change almost at all with the years, but the number of divorces sharply increased from about 3% to 10%.",
+  "word_count": 201,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the main features of the charts but lacks some key details and comparisons. The overview could be more comprehensive.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some ideas are not logically organized.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect clarity. More complex structures could be used."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c765b3ed-1dd3-4a05-a61c-f161538353c9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the various stages involved in the production of ethanol, a type of biofuel, beginning from the cultivation of plants and trees.\nOverall, the ethanol production process encompasses several key steps, including growth, harvesting, processing, fermentation, and transportation, with carbon dioxide emissions occurring at various phases.\nInitially, the process starts with the growth of plants and trees, which utilize sunlight and carbon dioxide for photosynthesis. Once matured, these biomass sources are harvested, and in this stage, carbon dioxide is released. Following harvesting, the plants undergo a pre-processing phase where they are converted into cellulose and sugars. This transformation lays the groundwork for the subsequent fermentation process, which is crucial for ethanol production.\nIn the fermentation stage, microbes are introduced to the sugars derived from the biomass. These microorganisms facilitate the conversion of sugars into ethanol through a fermentation reaction. After the production of ethanol, the final product is transported to various locations for distribution. It is noteworthy that carbon dioxide emissions occur throughout the transportation process, indicating an environmental impact associated with each stage of the ethanol production cycle.",
+  "word_count": 181,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the provided diagram. All the main features are accurately described and compared where relevant.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "667da3ac-7eb9-4016-a56e-54c5e8891067",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The table and charts below give information on the police budget for 2017 and 2018 in one area of Britain. The table shows where the money came from and the cgarts show how it was distributed.",
+  "essay_text": "The graphs show the amount of police budget and its allocation in an area of Britain from 2017 to 2018. Overall, the total police budget in 2018 was higher than in 2017, with the majority of the budget derived from the national government and the budget spent more on paying salaries.\nIn the table of the police budget source, it can be seen that there was an increase in funding for the police, from 304.7 million euros in 2017 to 318.6 million euros in the next year. In 2017, funding from the national government stood at 175.5 million euros and rose to 177.8 million euros in 2018. Interestingly, there was a significant rise in funding from local taxes, which started from 91.2 million euros in 2017 and climbed to 102.3 million euros in 2018. However, funding from other sources, especially from grants, only increased to around 0.5 million euro in 2018 which stood at 38 million euro in 2017.\nMoving to the pie charts, it is known that the majority of budget spending was allocated for salaries, even though there was a slight decrease from 75% in 2017 to only 69% in 2018. Interestingly, there was a substantial increase in the budget allocation for technology, which almost doubled from the previous year (from 8% in 2017 to 14% in 2018). However, the allocation of the budget for building and transport in 2018 was the same as in 2017, accounting for only 17%.",
+  "word_count": 242,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the main features of the police budget for 2017 and 2018, including comparisons where relevant. There are minor inaccuracies in the data, such as mentioning euros instead of pounds and some incorrect figures, but they do not significantly impact the overall response.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is mostly well-managed. However, there are some instances of repetition and awkward phrasing that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and some less common words are employed. However, there are instances of inaccuracies and awkward word choices that slightly impact the lexical resource score.",
+    "grammar": "A variety of sentence structures are used, demonstrating some flexibility. The majority of the grammar and punctuation are accurate, but there are a few errors and awkward constructions that affect the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "03d6e794-45c4-409d-9b95-f1b769c31590",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The pie charts illustrate the changes in the composition of energy production in France between 1995 and 2005. Five different sources of energy are compared: coal, gas, petro, nuclear, and other renewable sources.\nIn 1995, coal and gas were the leading sources, contributing 29.80% and 29.63% respectively. Petro followed closely at 29.27%. Nuclear energy made up a smaller portion of the mix at 6.40%, while other renewable sources accounted for the remaining 4.90%.\nBy 2005, the energy landscape had shifted significantly. Coal’s contribution slightly increased to 30.93%, making it the largest single source. Gas also saw a minor increase to 30.31%. In contrast, petro’s share decreased substantially to 19.55%. Nuclear energy production experienced a notable rise, reaching 10.10%. Similarly, other renewable sources more than doubled their share to 9.10%.\nOverall, the data reveal a trend towards diversification in France’s energy production. The reliance on traditional fossil fuels like petro has diminished, while nuclear and renewable energy sources have become more prominent. This shift indicates a potential move towards more sustainable energy practices over the decade.",
+  "word_count": 175,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task, providing a clear and comprehensive overview of the changes in France's energy production between 1995 and 2005.",
+    "coherence": "The report is extremely well-organized and easy to follow, with cohesive linking between sentences and paragraphs that creates a seamless flow of ideas.",
+    "lexical": "The report showcases a wide range of vocabulary, using precise and sophisticated language to describe the changes in energy production, with phrases like 'energy landscape', 'diversification', and 'sustainable energy practices'.",
+    "grammar": "The report demonstrates flawless grammar and punctuation, with a wide range of sentence structures and vocabulary used accurately and appropriately throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d808140a-f63d-41ba-ab32-655d340135fa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9500 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph below shows the patient’s admissions in Fortsmith, Adlin, Santon, Bradley and Oxley hospitals in European countries between 2004 and 2018.\nOverall, it can be observed that the most number of patients being admited is Bardley hospital by 2018.\nIn 2004, Oxely hospital was the most popular hospital among people in the country with approximately 240 patients admitted. However, It had flucations over a decade. Slope can be seen within the two years from 2004, although a slight rise was seen after 2006 to 2008, it’s popularity could not withstand and started having gradual decline to almost 110 in 2018.\nBradley roughly had 200 patients in the year 2004. This number steadily rose to around 255 in 2012, however there was a significant decline afterwards to 2014. It hit a high of 260 in 2018. On the other hand, Adlin had fluctuations over the period. Beginning with roughly 80 admissions, its popularity gradually climbed in 2006, however it faced a slight drop in 2008 which eventually rose. After 2010 there was a steep rise in the admissions for Adlin. It can be observed that in the year 2012, Adlin and Oxely intersected each other making an equal number of admissions.\nFortsmith and Stanton both had fluctuations throughout the period. Both had significant climb, but Fortsmith and Stanton faced a notable drop in 2012 and 2014 respectively. However the drop was covered with the soar afterwards.",
+  "word_count": 237,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes a few inaccuracies. The report should focus on the overall trends and patterns in the data, rather than just listing specific data points.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the report's logic.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or inappropriately. The report could benefit from using more precise and sophisticated language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing. The report needs to be carefully proofread and edited for grammatical accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

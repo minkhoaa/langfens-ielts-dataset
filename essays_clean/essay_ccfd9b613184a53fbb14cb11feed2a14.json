@@ -1,0 +1,21 @@
+{
+  "id": "bb73bba6-bd2b-4a07-93b1-c071f469b793",
+  "source_url": "https://huggingface.co/datasets/lijinyang0226/IELTS_dataset_5000_v2",
+  "task_type": "TASK_2",
+  "topic": "Based on the IELTS writing scoring criteria, please evaluate the following essay on four aspects:\n\n1. Task Achievement (scored on 9-point scale)\n- How well the essay addresses the task\n- Relevance and completeness of ideas\n\n2. Coherence and Cohesion (scored on 9-point scale)\n- Logical organization and flow\n- Use of linking words and transitions\n\n3. Lexical Resource (scored on 9-point scale)\n- Vocabulary range and accuracy\n- Word choice and expression\n\n4. Grammatical Range and Accuracy (scored on 9-point scale)\n- Grammar structure variety\n- Grammar accuracy and control\n\nPlease provide:\n- Detailed feedback for each criterion with specific deficiencies and suggestions\n- Individual scores for each criterion\n- Summary comments based on these four aspects of the scoring criteria\n- Calculate and display the Overall Band Score:\n* First calculate the average of the four scores\n* Then round the average to nearest 0.5\n* Display this final rounded score without showing calculation steps\n* The Overall Band Score must be in [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0]\n- Feedback and Additional Comments",
+  "essay_text": "### Task Achievement:\nThe candidate effectively addresses the given task by providing a clear stance on the issue and supporting it with relevant arguments. The essay covers all aspects of the task, discussing the importance of education for both young people and adults.\n- Suggested Band Score: 8\n\n### Coherence and Cohesion:\nThe essay is well-organized and easy to follow. There are clear transitions between sentences and paragraphs, and the ideas flow smoothly. However, a few sentences could be rephrased to enhance coherence and remove any redundancy.\n- Suggested Band Score: 7.5\n\n### Lexical Resource (Vocabulary):\nThe candidate uses a variety of vocabulary throughout the essay, demonstrating a good command of the English language. However, there are a few instances where more precise or formal vocabulary could be used.\n- Suggested Band Score: 7\n\n### Grammatical Range and Accuracy:\nThe essay is generally grammatically accurate, with only a few minor errors. The candidate demonstrates a good range of sentence structures, but some sentences could be rephrased to improve clarity and grammatical correctness.\n- Suggested Band Score: 7\n\n### Overall Band Score:\nConsidering the strengths and areas for improvement, the overall band score for this essay is 7.5.\n\n### Feedback and Additional Comments:\n\n**Strengths:**\n\n- Clear and concise thesis statement\n- Relevant arguments and examples to support the stance\n- Well-organized and coherent structure\n\n**Areas for Improvement:**\n\n- Enhance vocabulary precision and formality in certain sentences\n- Rephrase some sentences to improve clarity and grammatical accuracy\n- Consider using transition phrases to improve the flow of ideas between paragraphs",
+  "word_count": 258,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The candidate effectively addresses the given task by providing a clear stance on the issue and supporting it with relevant arguments. The essay covers all aspects of the task, discussing the importance of education for both young people and adults.\n-",
+    "coherence": "The essay is well-organized and easy to follow. There are clear transitions between sentences and paragraphs, and the ideas flow smoothly. However, a few sentences could be rephrased to enhance coherence and remove any redundancy.\n-",
+    "lexical": "The candidate uses a variety of vocabulary throughout the essay, demonstrating a good command of the English language. However, there are a few instances where more precise or formal vocabulary could be used.\n-",
+    "grammar": "The essay is generally grammatically accurate, with only a few minor errors. The candidate demonstrates a good range of sentence structures, but some sentences could be rephrased to improve clarity and grammatical correctness.\n-"
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

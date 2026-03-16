@@ -1,0 +1,21 @@
+{
+  "id": "d4b8002f-0abb-4532-9fa3-551daaf91584",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #538 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of males and females engaged in further education in Britain. It shows whether they were studying full-time or part-time and is divided into three periods.\nOverall, the number of men and women studying part-time outnumbered those studying full-time by a significant margin. While both modes were relatively similar between the sexes, there was some variance, especially in the 1990s when the number of women studying part-time increased substantially.\nWith regard to full-time education, the number of male students approximately doubled from around 100,000 in 1970 to well over 200,000 by the end of 1991. For women, the trajectory was less consistent, rising sharply in the first decade and then tapering off to an almost identical level to that of men in the 1990s.\nThe number of males engaged in part-time study over the three periods fluctuated, dropping from approximately 1 million to 900,000 over the three periods; meanwhile, the number of women studying part-time steadily increased from nearly 800,000 in 1970-71 to well above 1 million in 1990-91.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data, which could be improved.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

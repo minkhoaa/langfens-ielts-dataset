@@ -1,0 +1,21 @@
+{
+  "id": "12b3eb67-295f-4727-aa80-c2247c4768d1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2477 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts display percentages related to water usage across different regions of the world, comparing six countries.\nOverall, the graphs indicate that North America, South America, and Europe have a high water usage primarily for agricultural and domestic purposes, which is not sustainable. In contrast, Africa, Central Asia, and Southeast Asia primarily use water for agricultural purposes, while industrial and domestic uses are less prevalent.\nFocusing on the details, in North America, South America, and Europe, agricultural use accounts for the largest portion of water usage at approximately 50%, whereas domestic use accounts for the smallest portion at around 15%. The percentages for industrial use are fairly similar in North America and Europe, at 48% and 53%, respectively.\nInterestingly, in Africa, Central Asia, and Southeast Asia, around 80% of water usage is attributed to agricultural purposes. The percentages for industrial and domestic uses are nearly equal, each constituting about 9%.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes relevant comparisons. It could be improved by including more specific data points to support the general observations.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. The language is clear and concise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with excellent control. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

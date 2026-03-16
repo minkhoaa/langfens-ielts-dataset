@@ -1,0 +1,21 @@
+{
+  "id": "5b2e75ca-bc9e-479f-bfc9-a3a32d12c120",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think that  art is an essential subject for children at school while others think it is a waste of time. Discuss both views and give your opinion.",
+  "essay_text": "Dear vijay,\r\n\r\nI hope this letter finds you well. It's been a long time we met. Recently, I started my work visa process in Canda. You know, it is very hard to survive here in this pandemic, I lost my job and the opportunities here are very less. One of my friends suggested Canda will be the best place in my field so, I started looking for job opportunities in Canda. I realised you are working there, and I want to get a few suggestions.\r\n\r\nAfter our Bachelors degree in communications, I did masters in networking. After that I did CISCO certifications to improve my skills and opportunities. I worked as a tutor at the same university I studied for a couple of years and because of the pandemic, there are very less students in university and we lost our jobs because of that. It is very hard now to get employment in the related field.\r\n\r\nCanda has a lot of opportunities for networking engineers even in this pandemic time, so I applied for a few jobs and I got positive responses from two of them. Before coming there I want to know few things about the country. How will be the climate there? What are the pay scales?",
+  "word_count": 209,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay does not address the prompt at all. It is completely off-topic. According to the guidelines: \"If a criterion falls clearly below an acceptable basic level (e.g., off-topic...), label that criterion as '<4.5'\". In fact, a completely off-topic essay usually gets a Band 1 or 2 in TR. I will mark it as <4.5 and explain *why* (it's a letter, not an essay on art).",
+    "lexical": "The vocabulary is decent for a letter (\"work visa process\", \"survive\", \"opportunities\", \"CISCO certifications\", \"pay scales\"). There are spelling errors (\"Canda\"). It's around Band 5.5 - 6.0 level vocabulary."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think that art is an essential subject for children at school while others think it is a waste of time. Discuss both views and give your opinion.\"\n    *   **Essay Content:** The user has written a *letter* to a friend named Vijay about moving to Canada (misspelled as \"Canda\") for a work visa, job hunting, and asking about climate and pay scales.\n    *   **Mismatch:** The essay content is completely unrelated to the prompt",
+  "_original_topic": "Some people think that  art is an essential subject for children at school while others think it is a waste of time. Discuss both views and give your opinion.\n\nDear vijay,\r\n\r\nI hope this letter finds you well. It's been a long time we met. Recently, I started my work visa process in Canda. You know, it is very hard to survive here in this pandemic, I lost my job and the opportunities here are very less. One of my friends suggested Canda will be the best place in my field so, I started looking for job opportunities in Canda. I realised you are working there, and I want to get a few suggestions.\r\n\r\nAfter our Bachelors degree in communications, I did masters in networking. After that I did CISCO certifications to improve my skills and opportunities. I worked as a tutor at the same university I studied for a couple of years and because of the pandemic, there are very less students in university and we lost our jobs because of that. It is very hard now to get employment in the related field.\r\n\r\nCanda has a lot of opportunities for networking engineers even in this pandemic time, so I applied for a few jobs and I got positive responses from two of them. Before coming there I want to know few things about the country. How will be the climate there? What are the pay scales?"
+}

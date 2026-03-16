@@ -1,0 +1,21 @@
+{
+  "id": "b93c371e-3bbd-4533-a86c-4824bd7889a5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #936 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates the production levels of petroleum, coal, and natural gas in the UK from 1981 to 2000.\nOverall, the production levels of the three main fuels in the UK experienced fluctuations over the two decades. Petroleum was consistently the highest produced fuel, followed by coal and then natural gas. Petroleum production peaked at 160 million tonnes in 1999, coal production decreased from 80 to 20 million tonnes, while natural gas production increased from 20 to 100 million tonnes.\nPetroleum production in the UK started at around 90 million tonnes in 1981, saw a significant increase to 140 million tonnes in 1984, remained stable for three years, then gradually declined to 100 million tonnes by 1990. However, it showed a continuous upward trend thereafter, reaching a peak of 160 million tonnes in 1999.\nIn contrast, coal production began at 80 million tonnes in 1981, with natural gas contributing nearly half of that amount. By 1983, coal production dropped to just below 40 million tonnes, while natural gas production steadily increased to slightly above 100 million tonnes. Coal production recovered to 60 million tonnes in 1986 but experienced a downward trend over the rest of the period.",
+  "word_count": 199,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are appropriately summarized, and relevant comparisons are made. However, there are some minor lapses in content as some specific data points are missing.",
+    "coherence": "The report is well-structured with clear paragraphing. The information is presented logically, and there is a good use of cohesive devices. Some minor lapses in coherence and cohesion are present.",
+    "lexical": "There is a wide range of vocabulary used accurately and appropriately. The report demonstrates good control of lexical features, although some more sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are mostly correct throughout the report, with only minor errors present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

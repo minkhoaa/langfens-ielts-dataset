@@ -1,0 +1,16 @@
+{
+  "id": "dc591666-74fd-4b58-913d-8c829be5d21a",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "(Bar chart) The graphs below show the total percentage of films released and the total percentage of ticket sales in 1996 and 2006 in a country. Summarize the information by selecting and reporting the main features and make comparisons where relevant + Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar charts illustrate the proportion of films of four genres released and their corresponding ticket sales in 1996 and 2000 in a particular country. Overall, an increase in popularity in drama, comedy, and fantasy films was seen, both in terms of releases and ticket sales. The romance genre, however, experienced a decline in both categories over the timeframe.\n\nA dominating 27% of movies released in 1996 were of the drama genre, which substantially rose to 35% in 2000. Comedy movies' production followed a similar upward trajectory, climbing from 20% to 25% after 4 years. Regarding their cinema ticket sales, comedy films performed significantly better than their drama counterparts. The percentage of cinema ticket sales for comedy movies jumped to nearly 25% in 2000, while that of drama movies saw minimal changes, remaining stable at around 16% in both years. \n\n Regarding the fantasy genre, it experienced a noticeable increase of approximately 5% in both categories. Conversely, romance movies were seemingly losing popularity with their ticket box performance decreasing from 5% to 3%. Their production, though, remained unchanged after 4 years, contributing merely 5% of the movies released.",
+  "word_count": 187,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.5,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

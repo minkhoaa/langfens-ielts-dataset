@@ -1,0 +1,21 @@
+{
+  "id": "389595f9-0f1f-4d0c-ab5d-fba41beafe6f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #517 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the distribution of household incomes in the US for the years 2007, 2011, and 2015. Overall, there is a gradual increase in the proportion of households with higher annual incomes over this period.\nIn 2007, the number of households earning less than $25,000 stood at approximately 25 million, which saw a slight increase to nearly 30 million by 2015. Similarly, households earning between $25,000 and $49,000 also experienced a gradual rise from around 25 million in 2007 to just over 30 million by 2015.\nConversely, households with higher incomes demonstrated more significant growth. Those earning between $50,000 and $74,999 remained relatively stable at around 20 million throughout the period. The same trend is observed for households with incomes between $75,000 and $99,999, hovering just under 15 million for all three years.\nNotably, households earning $100,000 or more exhibited marked growth, increasing from just under 30 million in 2007 to approximately 35 million in 2015. Particularly striking is the surge in households earning $200,000 and above, which saw a significant rise in numbers by 2015.\nIn summary, while lower income brackets experienced modest increases, the higher income categories, especially those earning $100,000 or more annually, demonstrated substantial growth over the period from 2007 to 2015.",
+  "word_count": 207,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed overview of the main features of the household income distribution in the US for the years 2007, 2011, and 2015. The comparisons are well-structured and relevant. However, there is a minor lapse in content as the report does not explicitly mention the specific number of households in millions as indicated in the task description.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs for each income category, and a concise summary. The progression of ideas is logical, and the use of cohesive devices, such as 'similarly,' 'conversely,' and 'notably,' enhances the coherence. Paragraphing is skillfully managed, contributing to the overall coherence and cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including precise and accurate use of terms related to income distribution ('proportion,' 'experienced,' 'demonstrated,' 'modest,' 'substantial,' 'surge'). The language used is natural and sophisticated, contributing to a precise and flexible lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits accurate and appropriate use of punctuation and grammar throughout, contributing to the overall clarity and coherence of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

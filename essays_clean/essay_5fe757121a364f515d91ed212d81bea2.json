@@ -1,0 +1,21 @@
+{
+  "id": "19c7a0f8-e222-4ba3-b083-61075f35287b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The provided diagram elucidates the process of electricity generation in a hydroelectric power station.\nThe electricity generation process in the hydroelectric power station involves two primary stages: the water flow from the high-level reservoir through the dam during the day to the power station for electricity production, and the return of water to the high-level reservoir at night.\nInitially, water from the river is directed to the high-level reservoir, passing through the dam which is opened during the day and closed at night. Subsequently, the water travels to the power station where it facilitates electricity generation during daylight hours, contrasting with the night when water is pumped back to the dam.\nDuring the daytime, the water descends to the power station where it drives the generator and reversible turbines to produce electricity. The generated electricity then flows through power lines to the national grid. Conversely, at night, the turbines reverse their role by pumping water back into the high-level reservoir for storage and future use.",
+  "word_count": 165,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by describing the process of electricity generation in a hydroelectric power station as shown in the diagram.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Transition words are effectively used to connect sentences and ideas, enhancing coherence.",
+    "lexical": "The vocabulary used is precise and varied, demonstrating a wide range of vocabulary. The terminology related to electricity generation and hydroelectric power stations is accurately employed.",
+    "grammar": "The report showcases a wide range of grammatical structures used accurately. There are no errors in punctuation or grammar, and the sentences are well-constructed."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

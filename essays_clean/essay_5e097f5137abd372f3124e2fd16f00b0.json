@@ -1,0 +1,21 @@
+{
+  "id": "e4ed9c7e-38e5-4eae-b009-48ce7a6135dc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagrams illustrate the process involved in the manufacturing of instant noodles.\nOverall, the production of instant noodles involves several stages such as mixing water and flour, shaping dough, cooking and drying, adding vegetables and spices, packaging in cups, labeling, and sealing.\nThe initial stage of the manufacturing process begins with the storage silos, where the raw materials are kept before processing. The next step involves mixing water and flour in a mixer to form a dough. This dough is then rolled out into sheets and cut into strips to create noodle discs. Subsequently, the noodle discs pass through a cooking and drying machine which prepares them for consumption.\nIn the final stages of production, the noodles are enriched with vegetables and spices to enhance flavor. The finished product is then packaged in cups, labeled with necessary information, and sealed for distribution. The labeling process includes adding essential details and instructions for consumers. Overall, the manufacturing process encompasses various stages that ensure the quality and packaging of instant noodles.",
+  "word_count": 169,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by providing a detailed overview of the manufacturing process of instant noodles as described in the diagrams.",
+    "coherence": "The report is well-organized with clear progression of ideas. The information is presented logically, and there is a smooth flow between sentences and paragraphs. Transition words are effectively used to enhance coherence.",
+    "lexical": "The vocabulary used is precise and varied, demonstrating a wide range of vocabulary related to the manufacturing process. The language is sophisticated and appropriate for the task.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are no errors in punctuation or grammar, showcasing full control of language."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

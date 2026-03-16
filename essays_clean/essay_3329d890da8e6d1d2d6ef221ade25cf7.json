@@ -1,0 +1,21 @@
+{
+  "id": "c2131e89-f27f-4523-ad73-67acfea56a65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1127 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the proportions of people watching TV and listening to the radio during a typical day in the UK in 1992.\nDespite some noticeable fluctuations in both mediums, in terms of overall view time, it is clear that radio has a larger audience in the morning, while TV’s viewership in the afternoon and evening time is significantly higher.\nTurning to specifics, although the radio listening span stayed relatively unchanged between nighttime and early morning, it then recovered, reaching its highest level of use at 25% at roughly 8:00. However, TV’s view time in the afternoon gradually decreased, reaching a peak of decline at around below 5%.\nLater in the day, after 13:00, there was a shift in preferences as TV’s audience was markedly larger on a consistent basis, reaching roughly 45% at around 21:00. In the meantime, radio’s saw an overall downward trend, decreasing from 15% at 13:00 to under 5% at 23:00.",
+  "word_count": 156,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the graph, highlighting the differences in TV and radio audience percentages throughout the day. However, there are some inaccuracies in the specific details mentioned, and the report could have included a more detailed analysis of the data.",
+    "coherence": "The report is generally well-organized and coherent, with a clear progression of ideas. However, there are some instances of repetition and awkward phrasing that affect the overall cohesion. Additionally, the paragraphing could be improved for better structure and coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of words and phrases to describe the data. However, there are some inaccuracies in word choice and usage, and a few expressions could be more precisely used to convey the intended meaning.",
+    "grammar": "The report exhibits a wide range of grammatical structures and generally accurate use of grammar. However, there are instances of awkward phrasing, repetition, and some errors in sentence structure that affect the overall fluency and accuracy of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

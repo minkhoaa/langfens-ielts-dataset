@@ -1,0 +1,21 @@
+{
+  "id": "2722829a-abf4-49f5-be7c-722362ffd737",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graphic shows a breakdown of crime statistics in the UK for last year. The line graph shows the interrelation between criminal activity and age while the pie chart illustrates the proportion of four different crime types.\nWhen looking at the line graph it is immediately clear that young people accounted for a disproportionately high level of crime last year and that the age at which people are involved in criminal activity peaks at twenty with nearly a million crimes being committed by people of this age. The number of crimes then plummeted before levelling off at 28. the likelihood of being involved in criminal activity continued to decline with age.\nOf the crimes identified in the bar chart, violent crime was the most common at nearly half of the total, and there were twice as many crimes involving violence as there were property or drug crime. Less serious anti social behaviour related crime was relatively low.\nOverall, it is clear that young people were much more likely to be the perpetrators of crime and that the majority of this crime was violence related.",
+  "word_count": 184,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graphs are adequately summarized, but there are some minor inaccuracies and omissions. The comparisons are made where relevant, but could be more detailed.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized. However, there are some issues with paragraphing and some repetition of information.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a fairly natural control of language. Some inaccuracies and awkward phrasings are present.",
+    "grammar": "A variety of sentence structures are used, and the report generally shows good control of grammar. However, there are some errors in punctuation and sentence construction."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

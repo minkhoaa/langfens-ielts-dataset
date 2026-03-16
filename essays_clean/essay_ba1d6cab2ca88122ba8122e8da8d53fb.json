@@ -1,0 +1,21 @@
+{
+  "id": "77612a05-3da8-4541-8f54-15a32438d01f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "These three pie charts give information about the level of sodium, fat, and additional sugar in daily meals consumed in the USA. Broadly, it can be seen that sodium and saturated fat are the most common in dinner, whereas the highest amount of added sugar is taken during snack time.\nTo begin with, Americans consume the highest amounts of sodium and saturated fat during their evening meals, accounting for 43% and 37%, respectively. Both sodium and saturated fat consumption at lunch are almost the same proportion at approximately 29% and 26%, respectively. This trend is equivalent to breakfast, which makes up 14% and 16%, respectively.\nIt is clear that snacks, which have the least proportion of sodium and saturated fat compared to other meals, have the highest amount of added sugar, comprising 42%. Dinner is ranked second for additional sugar consumption at 23%, followed by lunch at 19% and breakfast at 16%, which has the lowest quantity.",
+  "word_count": 157,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the charts. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. Paragraphing is well-managed. Some improvements could be made in linking ideas more effectively.",
+    "lexical": "There is a good range of vocabulary used accurately throughout the report. Some more sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used with good control. Minor errors are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

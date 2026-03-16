@@ -1,0 +1,21 @@
+{
+  "id": "8af887c5-889f-466c-93e7-b576e5187e1b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the design for a wind turbine and its location",
+  "essay_text": "The diagrams depict the design of wind turbines and their optimal location. Large industrial turbines are placed on hillside where the wind is strongest, and each turbine can produce 1.5 megawatts of power.\nIn the first stage of the process, when the wind turbine and the wind sensor pick up information about the speed and direction of the wind this information is then sent to the computer to make adjustments to the blades,direction and angle. At the same time, the blades rotate with the wind and increase the power.\nThe wind turbines should be installed near a water source.There should be a maximum wind strength,and the landscape should not be spoiled.Conversely, smaller turbines for domestic use are installed on rooftops.\nIn conclusion, wind turbines should be installed in areas with the maximum wind strengths rather than in areas with less wind strength. A wind turbine has a domestic turbine output of 100 kilowatts.The installation area should have a landscape that is not spoiled.",
+  "word_count": 163,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the information presented in the diagrams, but it lacks specific details and misses some key points. The report also includes some inaccuracies and irrelevant information.",
+    "coherence": "The report is generally coherent, but the paragraphs are not well-organized and the flow of ideas is sometimes disjointed. The report also includes some irrelevant information that disrupts the overall coherence.",
+    "lexical": "The report uses a range of vocabulary, but some of the words are not used accurately or appropriately. The report also includes some repetition of vocabulary.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, subject-verb agreement errors, and incorrect use of articles. The report also includes some punctuation errors."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

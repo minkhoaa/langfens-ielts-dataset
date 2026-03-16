@@ -1,0 +1,21 @@
+{
+  "id": "58a1d92a-e193-4055-9025-3a36edb5ad10",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6454 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided table illustrates the shifts in global population from 1950 to anticipated figures in 2050, alongside the distribution of population by region.\nOverall, Africa is projected to experience a significant increase in its share of the global population, while Europe is expected to witness a marked decline. In addition, Asia’s population contribution demonstrates a noteworthy fluctuation over the decades.\nCommencing with Africa, this region’s percentage of the worldwide population is predicted to soar from a modest 9% in 1950 to an estimated 20% by 2050, reflecting a dramatic demographic shift. In stark contrast, Europe, which accounted for 22% of the global population in 1950, is forecasted to diminish to merely 7% by 2050, indicating a continued trend of population decline. Asia’s contribution, starting at 56% in 1950, exhibited a rise to 60% by 2000, but projections suggest a slight revert to 59% by 2050, marking it as the only region with such variances.\nThe remaining regions—North America, Latin America, and Oceania—together represent a marginal proportion of less than 10% of the global population throughout this timeframe. Specifically, North America’s share is anticipated to decrease from 7% in 1950 to about 4% in 2050, while Latin America’s figures are projected to maintain stability at 9% across the timeline. Oceania, consistently contributing less than 1%, is predicted to remain unchanged at 1% by 2050, underscoring its minimal impact on global population distribution.",
+  "word_count": 231,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate analysis of the data presented in the table.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with precision and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

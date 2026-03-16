@@ -1,0 +1,21 @@
+{
+  "id": "e5b71e3a-43ef-4c3b-a7e7-276a89f59c69",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8793 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate the comparisons on the predicted outputs by six different sectors across the globe between 2040 and 2060. The measurements were made as percentages. Overall, it is evident from the charts that there were slight increasing and decreasing trends in each sector over the time frame.\nIn detail, Service sector percentage far exceeded those of the other five sectors, at 40% of the total chart proportion in 2040. This figure only slightly rose to 41% in the following twenty years. Similarly, the Manufacturing sector only experienced a small rise by 2%, from 31% in 2040 to 33% in 2060. Followed by the Info-Com Tech sector, which represented only 15% in 2040, before increasing to 16% in the next twenty years.\nThe remaining sectors, such as Agriculture, Energy, and Materials accounted for 4%, 7%, and 3% respectively in 2040. With the exception of an upward trend by the Materials sector at 4% in 2060, there was a drop of 1% for Agriculture and 5% for Energy in the next two decades.\nIt can be understood that over the time frame, the Service, Info-Com Tech, and Manufacturing sectors remained the major representation of the global outputs. However, the other sectors experienced a corresponding fall, although the proportion for the Materials sector proved the opposite.",
+  "word_count": 215,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some details. It would be better to mention the specific percentage changes for each sector, rather than just saying 'slight increasing and decreasing trends'.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.",
+    "grammar": "There are a few grammatical errors in the report, which could be improved with careful proofreading."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

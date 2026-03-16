@@ -1,0 +1,21 @@
+{
+  "id": "7a5831e3-4857-423d-a956-f0adb0112e89",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9648 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line chart illustrates the number of inquiries received by the Tourist Information Office in a particular city over a six-month period in 2011.\nOverall, the graph demonstrates fluctuations in the methods used by individuals to contact the tourist office. In-person inquiries showed a consistent increase over the period, telephone inquiries varied but generally remained high, while letter/email inquiries experienced a decline.\nInitially, telephone inquiries were the most popular method, peaking at around 1000 in March. In contrast, in-person inquiries steadily rose and became the primary method by June, reaching nearly 1900. Meanwhile, the number of letter/email inquiries decreased steadily from around 800 to below 400 by June.\nDuring the first quarter of the year, telephone inquiries were predominant, only surpassed by in-person inquiries in June. Subsequently, the preference shifted towards in-person inquiries in the latter half of the period. In conclusion, in-person and telephone inquiries emerged as the prominent methods, while the use of letter/email exhibited a declining trend.",
+  "word_count": 161,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the fluctuations in the methods used to contact the Tourist Information Office over the six-month period in 2011. The overview provided is clear and covers the main trends shown in the graph. However, there could have been more specific details mentioned about the actual numbers in each month.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas and maintain the flow of the report. There are minor instances where the report could have been more cohesive by linking sentences within paragraphs more explicitly.",
+    "lexical": "The report demonstrates a good range of vocabulary related to describing trends and fluctuations. There is evidence of precise word choice and varied expressions used throughout the report. To enhance the lexical resource further, more specific vocabulary related to data description could have been included.",
+    "grammar": "A wide range of grammatical structures is used accurately in the report. The sentences are mostly error-free, and punctuation is appropriately applied. To improve grammatical range and accuracy, more complex sentence structures could have been incorporated."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

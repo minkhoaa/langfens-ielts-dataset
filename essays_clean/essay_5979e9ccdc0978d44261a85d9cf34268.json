@@ -1,0 +1,21 @@
+{
+  "id": "cc780596-ec0a-4362-9606-86423d8f3779",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots.",
+  "essay_text": "Some individuals think that artificially intelligent robots will take over the occupations that currently require a human workforce in the future. Although it’s possible that all menial jobs will eventually be replaced by robots, I believe that it’s unlikely to replace jobs where human judgements and talents are necessary.\r\n\r\nRobots may eventually replace every profession that does not require specific and complex human skills. Artificial Intelligence is quicker in getting a job done than takes a human to complete the same task in  time.",
+  "word_count": 84,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Addressing all parts:* The essay is incomplete. It stops abruptly after the first body paragraph. It does not discuss the \"human judgment\" side mentioned in the thesis. It lacks a conclusion.\n        *   *Position:* The position is clear (unlikely to replace all jobs).\n        *   *Development:* Very limited. Only one point is partially developed (speed of AI).\n        *   *Score:* This is a major issue. It's under-length (approx 60 words). The prompt asks for a response, and this is a fragment. Usually, under-length essays are penalized heavily. However, looking at the *quality* of what is there, it's okay, but the *quantity* is the killer.\n        *   *Estimation:* Band 4.0 or 4.5. It's significantly under length. Let's go with 4.5 because the ideas present are relevant, but it's just not a full essay.",
+    "lexical": "*   *Range:* \"Artificially intelligent robots\", \"occupations\", \"menial jobs\", \"human judgements\", \"talents\". This is actually decent vocabulary.\n        *   *Accuracy:* No obvious spelling errors.\n        *   *Score:* Band 6.0. The vocabulary used is precise enough for the topic, even if the essay is short."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay (2 paragraphs, 3 sentences total).\n    *   **Scoring Guidelines:** 0.5 increments, strict adherence to criteria, specific output format (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonyms, Next Steps).\n\n2.  **Analyze the Input Essay:**\n    *   *",
+  "_original_topic": "Some people believe that eventually all jobs will be done by artificially intelligent robots.\n\nSome individuals think that artificially intelligent robots will take over the occupations that currently require a human workforce in the future. Although it’s possible that all menial jobs will eventually be replaced by robots, I believe that it’s unlikely to replace jobs where human judgements and talents are necessary.\r\n\r\nRobots may eventually replace every profession that does not require specific and complex human skills. Artificial Intelligence is quicker in getting a job done than takes a human to complete the same task in  time."
+}

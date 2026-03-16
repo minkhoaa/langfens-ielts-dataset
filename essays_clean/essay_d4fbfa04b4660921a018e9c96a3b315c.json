@@ -1,0 +1,21 @@
+{
+  "id": "84471f93-6a6a-41c1-8494-cf313b52c090",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The provided diagram illustrates the process of harnessing geothermal energy to generate electricity.\nThe diagram depicts a geothermal power plant consisting of five key components. Cold water is injected 4.5 kilometers underground through the injection well, where it absorbs heat from hot rocks. The heated water is then brought back to the surface as hot water through the production well. This hot water drives a turbine connected to a generator to produce electricity. The resulting steam is condensed back into water in the condenser to complete the cycle.\nThe initial step in generating electricity from geothermal energy involves cold water being sent deep underground through the injection well. This water is heated by the hot rocks in the geothermal zone and resurfaces as hot water through the production well. Subsequently, the hot water is utilized to power a turbine, which in turn drives a generator to produce electricity.\nThe generated electricity is a crucial commodity for modern society. The hot water used to drive the turbine is then pumped to the condenser, where it is cooled back into water, forming a continuous cycle. This sustainable process emphasizes the efficiency of geothermal energy as a power source.",
+  "word_count": 196,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the diagram and making relevant comparisons where necessary. The key components of the geothermal power plant and the process of generating electricity from geothermal energy are clearly explained.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are effectively used to maintain the flow of information. The ideas are presented in a coherent manner, making it easy to follow the process described.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to geothermal energy and electricity generation. The language used is precise and accurate, enhancing the overall clarity of the report. Complex terms are appropriately used to describe the components and processes involved.",
+    "grammar": "A variety of grammatical structures are employed effectively throughout the report. The sentences are grammatically correct, and punctuation is used accurately. The overall language proficiency is at a high level with no notable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

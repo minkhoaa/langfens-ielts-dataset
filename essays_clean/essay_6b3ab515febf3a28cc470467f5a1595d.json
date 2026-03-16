@@ -1,0 +1,21 @@
+{
+  "id": "653838dc-cf86-411e-b3c4-d4b9c8596e65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The provided diagram illustrates a method utilized in the manufacture of ceramic pots.\nThe manufacturing process of ceramic pots, as depicted, comprises a series of 11 steps. These steps involve the extraction of raw materials followed by various stages of processing and heating.\nInitially, raw materials used in the production of ceramic pots are unearthed using a digging machine and then transported to a factory via a truck. Subsequently, at the factory, these materials are crushed into a fine powder. The powder is then mixed with water and poured into moulds to shape it into a pot. After molding, the pots are dried for a period ranging from 4 to 6 hours to create assembled clay pots.\nFollowing the drying process, the clay pots undergo heating in an oven at a scorching temperature of 1000 degrees Celsius. Once heated, the pots undergo coloring and are fired in a different oven. This coloring and firing process gives rise to the final products, which are the completed ceramic pots.",
+  "word_count": 167,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details from the diagram, such as the specific types of raw materials used and the fact that the pots are assembled after being shaped in molds.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

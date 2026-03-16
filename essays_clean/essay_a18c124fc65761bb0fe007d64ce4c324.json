@@ -1,0 +1,21 @@
+{
+  "id": "1d48d63f-66ba-4efb-b4cc-5b59cc1c0235",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4522 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph below demonstrates the percentage of audiences over the age of 4 that were using television or radios in the United Kingdom during December 1992.\nIn general, the television audience remains high through the day, except during the start of the day, with the radio audience rate being at a much higher rate than the television audience. On the other hand, both television and radio both saw a decrease in their audience by midnight and early morning.\nFocusing on the television, During the start of the day, it saw a slight fluctuation from its audience from 6 AM to 12 PM until it saw a rapid increase in rate, with almost 50% of the UK population using the television from 6 PM to 10 PM. However, by 11 PM, it saw a dramatic decrease in its audience until 2 am, with only 1-2% of the population watching television.\nOn the other hand, the radio saw a sudden increase from 6 AM to 9 AM., with almost 30% of the United Kingdom’s population listening to radio. Following this, it saw a gradual decrease starting from 10 am until the end of the day, with roughly only 1-2% of the population listening to the radio.",
+  "word_count": 204,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the data. Minor inaccuracies in data interpretation do not significantly detract from the overall response.",
+    "coherence": "The report is generally coherent, but some transitions could be smoother. Minor grammatical errors affect the flow in a few places.",
+    "lexical": "The report uses a range of vocabulary accurately, although some more sophisticated choices could enhance the description.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, some errors affect the overall accuracy and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

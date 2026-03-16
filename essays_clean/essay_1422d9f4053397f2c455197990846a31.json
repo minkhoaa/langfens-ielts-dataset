@@ -1,0 +1,21 @@
+{
+  "id": "8653f667-40d0-4d2c-aebf-08944311f291",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11358 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about the recycling rates of waste in the United States between 1960 and 2011.\nOverall, it is clear that there was an increasing trend depicted in total garbage recycling and recycling percent. The lowest variation was seen in 1965, and the largest difference was noted in 2011.\nIn 1960, total waste recovery was 5.6 million tons, while recycling percent was 6.4, which was higher than the total garbage recovery. Recycling percent declined to 6.2, yet total waste recovery surpassed it by 0.3%. There was a gradual increase in both, from 1965. However, in 1985, there was a sudden surge in total garbage recovery. This doubled in 1990, with 33.2% of total waste recovery, whereas recycling percent was only 16. In 1995, the total waste recovery was 55.8 %, but only with 25.7% of recycling. Nearly 2% rise was seen in recycled waste from 1995 to 2005. Despite having 86.9% of total waste recovery in 2011, only 34.7% were recycled.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could benefit from a more detailed analysis of the trends and relationships between the two lines.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and sophisticated language.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

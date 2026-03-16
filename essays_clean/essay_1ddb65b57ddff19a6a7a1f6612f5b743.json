@@ -1,0 +1,21 @@
+{
+  "id": "72ad33d5-2750-4715-afe2-1826a2a0aeb5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process shows how recycled paper is made. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the process of making recycled paper. It is clearly seen that this process, which comprises four stages, is complex and requires a range of equipment and machinery at all stages.\nAt the initial step in which pulp is made, used papers are put in containers and are transferred on a conveyor belt to be poured into water chemicals containers that are turned into unfiltered pulp. In the next step they are filtered by pouring into a basket and pieces of paper are separated from liquid. The filtered pulp is poured into another container then in the cleaning step it is cleaned by water and soup and by using air the ink is extracted and again poured into a water and chemicals container.\nIn the last step when paper is made, cleaned pulp is poured on the conveyor belt, and by heated rollers, it is heated and flatted while its water is removed and finally, the recycled paper is made and rolled.",
+  "word_count": 164,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate. The report could be improved by focusing on the key features of the process and making more explicit comparisons between the stages.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and unclear sentence structures. The use of pronouns and conjunctions could be improved to enhance cohesion.",
+    "lexical": "The report uses a range of vocabulary, but some words are used incorrectly or inappropriately. The report could be improved by using more precise and varied vocabulary.",
+    "grammar": "The report contains numerous grammatical errors, which affect the clarity and fluency of the writing. The report could be improved by focusing on subject-verb agreement, tense consistency, and correct use of articles and prepositions."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

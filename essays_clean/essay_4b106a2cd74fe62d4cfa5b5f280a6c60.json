@@ -1,0 +1,21 @@
+{
+  "id": "aada3fcd-b708-4099-a1e3-57812354913d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12731 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table demonstrates the number of international travelers in 5 distinct regions in 4 different years.\nOverall, the total number of overseas travelers increased consistently over the period. In addition, Europe was the most popular destination compared to the other four areas.\nAccording to the data, initially, there were roughly 449 million international tourists, gradually growing to around 690 million after 15 years. During the same time frame, Europe dominated with the highest figure throughout all recorded years, comprising more than half the total number of international travelers worldwide. Specifically, in 1990, Europe’s number was 280.2 million, and it kept rising to over 400 million in 2005.\nRegarding the other regions, the numbers of America, Asia, and the Pacific were relatively similar, around 80 and 60 million, respectively. However, these two regions had different trends; while America peaked in 2000 (118.2 million) before declining, Asia and the Pacific consistently went up and overtook America in 2015 at around 136 million. Finally, Africa and the Middle East were the least popular destinations, starting with just 18.2 and 8.2 million, respectively. These two regions had the same trends, gradually increasing by almost 1.5 times.",
+  "word_count": 193,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. The report could be improved by providing more specific details about the trends in each region.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains some minor grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

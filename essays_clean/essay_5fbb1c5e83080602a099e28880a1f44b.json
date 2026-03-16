@@ -1,0 +1,21 @@
+{
+  "id": "eca5d858-fdbf-4cb0-8af0-562b6ed2e57a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The flow chart shows the manufacturing process of tomato ketchup for supermarkets.\nOverall, there 15 stages in whole tomato producing process. Beginning with picking tomatoes and ending with hamburger and fries.\nTo begin, tomatoes are picked and put in basket, and they are sorted good ones and bad ones. Then, they are sent to the factory. The skin and stalks are removed in the factory. At the fifth stage, tomatoes are put in the container and crushed. In addition, some spices included such as sugar, salt and vinegar. Then, they are boiled and leave for two hours.\nAfter that, the mixture is poured onto the bottle. In the subsequent stage, they are labeled. Then, they are passed from quality control. After that, they are packed to the boxes and delivered to supermarkets. In the last process, people buy them for eating. People consume them with junk foods such as hamburgers and fries.",
+  "word_count": 152,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are identified and reported, but some details are missing or inaccurately presented. The summary could be more concise and focused on the key stages of the process.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences could be better connected to improve the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structures and verb tenses. More accurate use of grammar would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

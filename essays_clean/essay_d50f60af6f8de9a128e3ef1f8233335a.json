@@ -1,0 +1,16 @@
+{
+  "id": "0dfa9813-281a-439e-9e97-9b07051de8c3",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #1117 from karanzrk/ielts",
+  "essay_text": "The given chart displays the average level of precipitation and heat that Kolkata could have in a month.\nOverall, we can conclude that the temperature for every month is ranked at least above 20 degrees and the rate of the rainfall, which is graduated in millimetres, is higher in summer than the other seasons.\nIt seems thanks to the climograph that the rainfall might mostly depend on the temperature and the season. When the temperature of Kolkata is not above 25 degrees, which it is during November to February, the precipitation appears to be under 50 millimetres whereas when it may seem to be between 27 and 30 degrees, the rainfall has a significant growth, namely more than 200 millimetres.\nHowever, it is not when there are the highest temperatures that the precipitation seems to have the same level as well, for instance, the highest heat may be depicted at 32 degrees whereas the rainfall appears only to be at 100 millimetres. Contrary to the highest temperatures, the lowest heats have the same level than the rainfall, namely the minimum.",
+  "word_count": 180,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

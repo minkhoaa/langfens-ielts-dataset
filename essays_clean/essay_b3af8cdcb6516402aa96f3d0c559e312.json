@@ -1,0 +1,21 @@
+{
+  "id": "8aff7b4c-abec-466b-b963-9343d4b8d01a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The pie chart illustrates the energy produced in Germany and France from different sources and renewables in 2009.\nOverall, in Germany, conventional thermal has the highest generation of electricity, and nuclear in France.\nIn Germany, conventional thermal has the highest generation of electricity at 59.6 percent, and nuclear has the second highest production of electricity at 23 percent. Finally, renewables are in third place at 17.4 percent. In France, nuclear has the highest generation of electricity at 76 percent, whereas renewables and conventional thermal are in second and third place with 13.7 and 10.3 percent, respectively.\nRenewables in Germany, at first biomass energy at 39.3 percent, followed by wind energy at 36.9 percent, and hydroelectricity at 17.7 percent. Finally, solar energy is at 6.1 percent. Whereas, in France, hydroelectricity has dominated at 80.5 percent. Then, wind and biomass were at 10.5 and 8.1 percent, respectively. Solar energy has the least contribution at 0.9 percent. Geothermal was 0.0 percent in both countries.",
+  "word_count": 161,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by explicitly stating the total electricity generation for each country.",
+    "coherence": "The report is well-organized and easy to follow. The use of transitions and paragraphing is effective.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

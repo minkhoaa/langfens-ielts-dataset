@@ -1,0 +1,21 @@
+{
+  "id": "06493682-5004-47a5-84c4-6ad4c4d89a9a",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Money should be spent on creating new public buildings such as museums or town halls rather than renovating the existing ones.\nTo what extent do you agree or disagree?",
+  "essay_text": "Infrastructure developments are a major investment in every country.  A segment of society claims that the capital from the construction industry should be spent in building new structures rather than renovating the existing ones. I entirely disagree with this idea.\n\nFirstly, traditional buildings have an irreplaceable historical value. In addition to the unique materials, techniques, and design implemented, most old constructions have several political and social facts related with it. Consequently, having these constructions preserved assist new generations to acknowledge the history and culture of peoples. Moreover, the value of historical sites can reflect on an increase in tourism rates. To illustrate in numbers, research conducted with tourists in Paris showed that the city's architecture was the main motivation of visits for seventy percent of them. Therefore, replacing old constructions instead of renovating them results in clear financial and historical losts.",
+  "word_count": 141,
+  "band_overall": 5.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The essay is incomplete. It lacks a conclusion and likely a second body paragraph (addressing the other side or extending the argument). It is under length (approx 130 words).\n        *   The position is clear.\n        *   The main idea (historical value) is developed.\n        *   *Score:* Because it is incomplete and under length, the score is capped. Usually, under length = penalty. Incomplete = penalty. I'll give it a **4.5**. It addresses the prompt partially but fails to complete the task requirements (length, conclusion).",
+    "lexical": "*   \"Infrastructure developments\", \"capital\", \"irreplaceable historical value\", \"unique materials\", \"tourism rates\".\n        *   Errors: \"losts\" (spelling/word formation).\n        *   Range is decent for a short text.\n        *   *Score:* **6.5**. Good attempts at less common vocabulary, though \"peoples\" is slightly awkward in this context and \"losts\" is a basic error."
+  },
+  "level": "B2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A partial essay (2 paragraphs: Intro + 1 Body Paragraph). The prompt is: \"Money should be spent on creating new public buildings such as museums or town halls rather than renovating the existing ones. To what extent do you agree or disagree?\"\n    *   **Constraints:**\n        *   Use 0.5 increments.\n       ",
+  "_original_topic": "Money should be spent on creating new public buildings such as museums or town halls rather than renovating the existing ones.\nTo what extent do you agree or disagree?\n\nInfrastructure developments are a major investment in every country.  A segment of society claims that the capital from the construction industry should be spent in building new structures rather than renovating the existing ones. I entirely disagree with this idea.\n\nFirstly, traditional buildings have an irreplaceable historical value. In addition to the unique materials, techniques, and design implemented, most old constructions have several political and social facts related with it. Consequently, having these constructions preserved assist new generations to acknowledge the history and culture of peoples. Moreover, the value of historical sites can reflect on an increase in tourism rates. To illustrate in numbers, research conducted with tourists in Paris showed that the city's architecture was the main motivation of visits for seventy percent of them. Therefore, replacing old constructions instead of renovating them results in clear financial and historical losts."
+}

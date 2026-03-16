@@ -1,0 +1,21 @@
+{
+  "id": "12dcc14a-85ed-4503-a376-049f72ff1d11",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "It is important for all towns and cities to have large public spaces such as parks and squares, Do you agree or disagree with this statement?",
+  "essay_text": "The given bar chart contains information about the percentage of people born in and outside Australia residing in different areas in 1995 and 2010. Overall, the main shifts happened in the amount of people living in smaller settlements.\r\n\r\nIn 1995, around half of the Australians preferred megapolises, while approximately 30% lived in the countryside, and one fifth – in small urban communities. The situation outside the country was fairly similar: 60% of the world population was located in metropolises, two fifths – in rustic regions, and only about 10% in towns.\r\n\r\nIn 2010, some drastic changes can be noted. The percentage of people living in big cities climbed to about two thirds in Australia, and to 80% in other countries. At the same time, the population of smaller communities dropped. Only about 35% of Australians lived outside megapolises. For the population outside Australia the number was even lower – only 20% of town and village residents combined. \r\n\r\nTaking everything mentioned into consideration, there was a clear tendency of moving from little urban and rustic communities to metropolises all over the world.",
+  "word_count": 181,
+  "band_overall": 5.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 1.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "(Completely irrelevant content. Does not address the prompt about parks and squares).",
+    "lexical": "** \"megapolises\", \"rustic regions\", \"drastic changes\", \"tendency\". Good range. 7.0.\n        *   **Grammar:** \"The situation outside the country was fairly similar\", \"some drastic changes can be noted\". Good mix of passive and active. 7.0.\n\n    *   *Calculation:* (1 + 7 + 7 + 7) / 4 = 5.5.\n    *   *Wait, is a 1.0 too harsh?* Band 1 descriptor: \"Answer is completely unrelated to the"
+  },
+  "level": "B2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"It is important for all towns and cities to have large public spaces such as parks and squares, Do you agree or disagree with this statement?\"\n    *   **Essay Content:** The user has provided a response to a *completely different* prompt. The essay describes a bar chart about the percentage of people born in and outside Australia residing in different areas in 1995 and 2010.\n    *   **Task:** Evaluate the essay as an IELTS Writing Ta",
+  "_original_topic": "It is important for all towns and cities to have large public spaces such as parks and squares, Do you agree or disagree with this statement?\n\nThe given bar chart contains information about the percentage of people born in and outside Australia residing in different areas in 1995 and 2010. Overall, the main shifts happened in the amount of people living in smaller settlements.\r\n\r\nIn 1995, around half of the Australians preferred megapolises, while approximately 30% lived in the countryside, and one fifth – in small urban communities. The situation outside the country was fairly similar: 60% of the world population was located in metropolises, two fifths – in rustic regions, and only about 10% in towns.\r\n\r\nIn 2010, some drastic changes can be noted. The percentage of people living in big cities climbed to about two thirds in Australia, and to 80% in other countries. At the same time, the population of smaller communities dropped. Only about 35% of Australians lived outside megapolises. For the population outside Australia the number was even lower – only 20% of town and village residents combined. \r\n\r\nTaking everything mentioned into consideration, there was a clear tendency of moving from little urban and rustic communities to metropolises all over the world."
+}

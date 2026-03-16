@@ -1,0 +1,21 @@
+{
+  "id": "1e3e93af-2b73-4b9b-9213-e55303e66f20",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9682 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents data on the underground railway systems in six different cities, including the years they were opened, the length of their routes, and the annual number of passengers.\nOverall, London was the first city to establish an underground railway system in 1863, with the longest route of 394 km but not the highest number of passengers at 775 million. Tokyo, opened in 1927, had the highest annual passenger numbers of 1,927 million. Kyoto, the fifth city to establish its underground system before Los Angeles, had the shortest route and lowest number of passengers at 11 km and 45 million, respectively.\nIn terms of route length, London had the longest with 394 km, followed by Paris with 199 km and Tokyo with 155 km. In contrast, Kyoto and Los Angeles had the shortest route lengths at 11 km and 28 km, respectively. Regarding annual passenger numbers, Tokyo had the highest at 1,927 million, followed by Paris with 1,191 million, and London with 775 million. On the other hand, Washington DC had the lowest annual passenger numbers at 144 million.\nWhile Paris and Washington DC had similar route lengths, Paris recorded a significantly higher number of passengers at 1,191 million compared to Washington DC’s 144 million. Moreover, Paris was the second city with the highest number of passengers after Tokyo, indicating its popularity as an underground transportation mode. It is worth noting that despite being the fifth city to establish its system, Kyoto had the lowest route length and annual passenger numbers among all the cities in the table.",
+  "word_count": 259,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the main features of the underground railway systems in the six cities, including opening dates, route lengths, and annual passenger numbers. The comparisons are made effectively, and the main trends and differences are well highlighted. However, there are a few minor lapses in accurately representing the data, such as the order of cities in the opening dates.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs for comparisons, and a conclusion. The information is presented logically, and there is effective use of cohesive devices to connect ideas. Paragraphing is skillfully managed, contributing to the overall coherence and cohesion. However, there are a few instances where the use of cohesive devices could be more varied and sophisticated.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of flexibility in word choice and a good control of lexical features. However, there is room for even more sophisticated and natural vocabulary use in some parts of the report.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits correct and appropriate use of punctuation and grammar throughout. However, there are a few minor errors in sentence structure and word form that slightly affect the overall fluency and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b88144be-825c-4d3b-b771-b8ac302a877f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2620 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the consumer spending of France and the UK in 2010, with amounts measured in pounds sterling.\nOverall, the UK spent more on most consumer goods compared to France, except computers and perfume. Cars were the most expensive category for both countries, followed by books in the UK and computers in France. Cameras and perfume saw the lowest spending in both nations.\nLooking closer, the UK spent roughly £450,000 on cars, nearly three times the amount spent on perfume, which was around £150,000. Books followed closely at approximately £400,000, while both cameras and computers saw similar spending of about £350,000 each.\nFrance, on the other hand, spent significantly less on cameras, at approximately £150,000. Similar to the UK, cars were the most expensive category at £400,000, followed closely by computers at around £350,000. Interestingly, France spent slightly more on perfume compared to the UK, at roughly £200,000.",
+  "word_count": 150,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the bar chart and provides a clear overview of the expenditure on consumer goods in France and the UK in 2010. However, there are a few minor inaccuracies in the specific expenditure amounts, and the comparison could be more precise.",
+    "coherence": "The report is well-organized with a clear introduction, overview, and detailed comparisons. The information is presented logically, and there is effective use of cohesive devices. However, some improvements could be made in linking sentences more cohesively.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the consumer spending, and the report demonstrates a good command of lexical resources. However, there is room for more varied and sophisticated vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report generally demonstrates accurate and appropriate use of punctuation and grammar, although there are a few minor errors."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

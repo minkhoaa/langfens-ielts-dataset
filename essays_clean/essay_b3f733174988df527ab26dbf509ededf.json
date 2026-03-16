@@ -1,0 +1,21 @@
+{
+  "id": "921141c6-bb4a-401a-8963-b24a3f76b9f3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The two diagrams demonstrates a structure, which produces electricity from the power, which is produced by sea waves.\nOverall, the structure is located on a cliff or sea wall and consists of a chamber and a column, where is installed a turbine. The chamber is built diagonally, which becomes smaller to a sea.\nLooking at the details, when a large wave approaches the mechanism, it brings the air into the column. That air makes the turbine work and generate electricity. After going through the air escapes into the atmosphere, since the column is opened at the top due to the fact it does not have a roof.\nHowever, when water retreats, the air from the atmosphere gets into the column and goes through the turbine, which keeps producing electricity without any breaks. As despite the entering and retreating of water, it does not change the direction of air flow. Hence, it does not depend on only incoming waves.",
+  "word_count": 158,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the diagrams, but it misses some key details and comparisons. For example, it does not mention the difference in air flow direction between the two diagrams.",
+    "coherence": "The report is generally coherent, but the flow of ideas is sometimes disrupted by grammatical errors and awkward phrasing. The use of pronouns is also inconsistent, which makes it difficult to follow the message.",
+    "lexical": "The report uses a range of vocabulary, but some of the choices are not precise or appropriate. There are also some instances of repetition and redundancy.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, subject-verb agreement, and preposition usage. These errors affect the clarity and fluency of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

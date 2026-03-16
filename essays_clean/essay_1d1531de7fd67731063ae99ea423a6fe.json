@@ -1,0 +1,21 @@
+{
+  "id": "2c3ffd36-ec78-436d-8228-6154f6cec4b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "This process introduces the modern landfill for the disposal of household waste.\nIn general, the process consists of three main stages, starting with construction and ending with the final step of closure.\nThe beginning of the process is marked by a giant hole being dug into the earth, above the natural rock surface. The next step is that the man-made landfill will be lined with a substance layer on the clay surface to prevent impurities from seeping into the ground. Following this step, drainage tanks and drainage pipes will be installed to collect and manage any waste liquid. The next term of the process is the filling of the hole. Then, the waste liquids will be held in the drainage tank and the extracted gases will be pumped through the pipes. In the final step, the landfill will be capped with another thick layer of clay on top of the waste to emit the gases from the landfill.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the landfill process, but it misses some details from the diagram, such as the specific purpose of the synthetic substance and the fact that the landfill is covered with soil in the final stage, not just clay.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

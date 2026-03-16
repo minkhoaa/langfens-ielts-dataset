@@ -1,0 +1,21 @@
+{
+  "id": "f5c2f475-3ac3-44aa-ba9e-f393ac6859e6",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people say in order to prevent illness and disease, governments should focus on reducing environmental pollution and housing problem. To what extent do you agree or disagree?",
+  "essay_text": "While a faction of people holds the notion that authorities should invest on controlling pollution and providing houses to protect public health, others argue that more measures are necessary to prevent illness. I totally agree with the latter view as ample reasons are present to substantiate it. This essay wiill explain my view points with relevant illustrations.\r\n\r\nFirst and foremost,  lifestyle diseases such as diabetic mellitus and hypertension are the most prevalant dieseases in the present world. Expert claimed that pollution and infrastructure issues have no relation with lifestyle diseases. For example, poor diet and lack of exercise are the major reasons for lifestyle diseases. Besides,  microorganisms are the primary causes of communicable illness. To illustrate, COVID 19 diesease is spread by virus which is transmitted through air by contacting with infected patients. This is no role for poor housing or pollution to spred this disease",
+  "word_count": 146,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The position is clear (disagree with the prompt's specific focus).\n        *   However, the essay is severely under-length. It doesn't develop ideas fully.\n        *   The arguments are somewhat simplistic and factually questionable (claiming pollution has *no* relation to lifestyle diseases is a weak argument).\n        *   It feels incomplete.\n        *   *Score:* 5.0 (Ideas are limited, under-length, development is weak).",
+    "lexical": "*   Some attempts at higher-level vocab (\"faction\", \"substantiate\", \"prevalant\", \"communicable\").\n        *   Spelling errors: \"wiill\", \"view points\", \"diabetic mellitus\" (should be diabetes mellitus), \"dieseases\", \"prevalant\", \"spred\".\n        *   \"invest on\" (should be invest in).\n        *   *Score:* 5.0 (Range is okay, but errors are frequent and noticeable)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay responding to the prompt: \"Some people say in order to prevent illness and disease, governments should focus on reducing environmental pollution and housing problem. To what extent do you agree or disagree?\"\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detai",
+  "_original_topic": "Some people say in order to prevent illness and disease, governments should focus on reducing environmental pollution and housing problem. To what extent do you agree or disagree?\n\nWhile a faction of people holds the notion that authorities should invest on controlling pollution and providing houses to protect public health, others argue that more measures are necessary to prevent illness. I totally agree with the latter view as ample reasons are present to substantiate it. This essay wiill explain my view points with relevant illustrations.\r\n\r\nFirst and foremost,  lifestyle diseases such as diabetic mellitus and hypertension are the most prevalant dieseases in the present world. Expert claimed that pollution and infrastructure issues have no relation with lifestyle diseases. For example, poor diet and lack of exercise are the major reasons for lifestyle diseases. Besides,  microorganisms are the primary causes of communicable illness. To illustrate, COVID 19 diesease is spread by virus which is transmitted through air by contacting with infected patients. This is no role for poor housing or pollution to spred this disease"
+}

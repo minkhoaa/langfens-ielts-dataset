@@ -1,0 +1,21 @@
+{
+  "id": "91d35585-2fa7-4998-b063-23b85cf7e358",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10453 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table chart illustrates the costs of cup of coffee in 6 distinct metropolises in Australia over two separate years.\nOverall, people must spend for a single cup of coffee with the highest price in Sydney while Canberra charges the lowest. Additionally, Melbourne has the most substantial growth during the 4-year interval starting in 2010.\nLooking for more detail, people in Sydney enjoyed a cup of coffee at $2,8 in 2010 and increasing by 13,2% for 4 years later. However, Melbourne had the second most expensive cup of coffee in both years, and also had the most significant change of 20,8%, costing $2,9 in 2014. Furthermore, the figure for Brisbane did not change over 4 years at $2,25.\nFor instance, Adelaide and Perth both increased around 7% from 2010 to 2014. While people in Adelaide paid $2,25 in 2014, those in Perth paid $0.25 less. Meanwhile, the cheapest place to get a coffee in both years in Canberra, at only $1,6 in 2010 and $1.7 in 2014.",
+  "word_count": 168,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and highlighting key features of the data. However, some minor inaccuracies and omissions are present, such as the incorrect price for Sydney in 2010 and the lack of mention of the exact percentage change for Adelaide.",
+    "coherence": "The report is generally well-organized and easy to follow, but some cohesion issues arise from the use of transitional phrases and sentence connections. Additionally, some paragraphs could be more clearly divided to enhance coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, but some word choices are not entirely accurate or precise. For instance, 'metropolises' could be replaced with 'cities', and 'interval' could be replaced with 'period'.",
+    "grammar": "The report exhibits a good range of sentence structures, but some grammatical errors are present, such as subject-verb agreement issues and incorrect use of commas. Additionally, some sentences could be rephrased for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

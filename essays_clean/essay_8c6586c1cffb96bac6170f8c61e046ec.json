@@ -1,0 +1,21 @@
+{
+  "id": "efb191ec-92aa-43e1-814b-b8c3bbf9f568",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show agricultural production in two different regions of the country",
+  "essay_text": "The provided pie charts elucidate the distribution of agricultural production within the Eastern and Western regions of the country.\nIn summary, meat production predominates in the Eastern region, whereas the Western region exhibits a substantial emphasis on grain cultivation.\nFocusing on the Eastern region, meat production constitutes the most significant portion, accounting for 35% of total agricultural output. This is followed by dairy production, which represents 30%. Vegetables contribute to 20% of the overall production, while grain is the least produced at merely 15%. The dominance of meat and dairy in the Eastern region underscores a diversified agricultural approach, albeit with a notable lower emphasis on grain cultivation compared to its Western counterpart.\nIn contrast, the Western region displays a markedly different agricultural profile. Here, grain production engulfs a substantial 46% of the total output, making it the most significant agricultural sector. Meat production in this region mirrors the Eastern region, accounting for 35%. However, dairy and vegetables hold much smaller shares, with dairy at 15% and vegetables at a minimal 5%. This stark difference in the emphasis on grain production highlights the regional specializations that characterize the agricultural landscape of the country.",
+  "word_count": 193,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All aspects of the visual information are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "Minor grammatical inaccuracies are present, but they do not detract significantly from the overall quality of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

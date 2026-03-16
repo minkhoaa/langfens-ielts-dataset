@@ -1,0 +1,21 @@
+{
+  "id": "f402376b-995b-4956-af45-f6a13a8b5351",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the process of producing a biofuel named ethanol.Overall, there are seven main steps in the ethanol manufacture, beginning with the phenomenon that plants and trees use biological supplements to grow and ending with vehicles which consume ethanol then release carbon dioxide into the atmosphere.\nAt the first stage of the diagram, the sunlight and carbon dioxide are absorbed by vegetation to develop what is called photosynthesis. As they are enough to harvest, people collect them by machines then harvested products undergo a pre-processing process that cuts them into stands of cellulose.\nNext step, cellulose stands transferred to the laboratory is in processing to manufacture sugars which after that are added with microbes to convert them into ethanol which in turn is used as a fuel to power transports with combustion engines such as planes, trucks or private car,… . These vehicles will burn up the ethanol and release carbon dioxide into the atmosphere. To reiterate this process, emissions continue to circulate in the air and The trees and plants, in turn, consume this as their food, and the cycle restarts.",
+  "word_count": 184,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing or the transportation of ethanol.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. The use of commas and sentence structure needs improvement.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not entirely accurate or appropriate. The use of more precise and technical language would enhance the report.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The use of punctuation, verb tenses, and sentence structure needs improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

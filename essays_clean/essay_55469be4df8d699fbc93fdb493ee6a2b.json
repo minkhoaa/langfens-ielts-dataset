@@ -1,0 +1,21 @@
+{
+  "id": "94ee644e-3e46-4490-94a0-8cae7905cdba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pictures below show how tomato ketchup is made. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The provided diagrams illustrate the process of producing tomato ketchup from the initial stage of picking tomatoes to the final stage of serving it with fries. The process comprises a total of fifteen distinct stages as depicted in the diagrams.\nOverall, the process of manufacturing tomato ketchup involves picking, sorting, cooking, mashing, adding ingredients, boiling, puree refinement, quality control, bottling, pasteurizing, labeling, packaging, and distribution before ultimately being served with fries.\nThe initial phases involve the picking and sorting of tomatoes by farmers and subsequent removal of stalks, seeds, and skin before the tomatoes are placed into a large container. Following this, the tomatoes are crushed and essential ingredients such as salt, vinegar, and sugar are added to impart flavor. After boiling, the mixture is then left to rest for two hours.\nThe process continues with the pouring of ketchup into glass bottles, labeling, and subjecting the product to rigorous quality control measures before it is packed into carton boxes and delivered to supermarkets. Finally, the ketchup is ready for consumption and can be served with hamburgers and fries.",
+  "word_count": 179,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the process of making tomato ketchup. However, there is a discrepancy in the number of stages mentioned in the report (fifteen) compared to the actual number of stages in the diagram (fourteen). Additionally, the report could have included more specific details about each stage of the process.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and paragraphing is effectively managed. However, there could be a smoother transition between some of the stages of the process.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the process of making ketchup. There is evidence of precise vocabulary use, and the language is generally sophisticated. However, there are a few instances where more specific and technical vocabulary could have been used to describe certain stages of the process.",
+    "grammar": "A wide range of grammatical structures is used with good control. The report exhibits correct and appropriate use of punctuation and grammar throughout. However, there are a few minor errors in sentence structure and word choice that slightly affect the overall fluency and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

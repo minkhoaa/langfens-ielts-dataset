@@ -1,0 +1,21 @@
+{
+  "id": "d647b830-dc61-4e51-833c-bc9165b8e662",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The hydroelectric power station diagram illustrates the process of generating electricity through a series of interconnected components, including a dam, turbines, and a generator.\nThe diagram depicts the operation of a hydroelectric power station, where water from a high-level reservoir flows through turbines during the day, generating electricity that is then transmitted through power lines. At night, water is pumped back into the high-level reservoir.\nDuring the day, water is released from the high-level reservoir through the dam to the turbines, driving the generator to produce electricity. This electricity is then conveyed through power lines to the national grid for distribution to various regions. The excess water not used for electricity generation is stored in the low-level reservoir.\nConversely, at night, the reversible turbines facilitate the transfer of water from the low-level reservoir back to the high-level reservoir by pumping it against gravity. This process is enabled by the dam, which regulates the flow of water continuously, ensuring the operation and efficiency of the power station round the clock.",
+  "word_count": 169,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive overview of how electricity is generated in a hydroelectric power station, addressing all key components and processes described in the image.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are effectively used to connect sentences and ideas, making the report easy to follow.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the components and processes of a hydroelectric power station. The language is precise and demonstrates a sophisticated control of lexical features.",
+    "grammar": "The report showcases a variety of grammatical structures used accurately. Punctuation and grammar are consistently correct, contributing to the overall clarity and coherence of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

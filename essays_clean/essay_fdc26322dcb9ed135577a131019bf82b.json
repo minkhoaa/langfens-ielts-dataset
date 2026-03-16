@@ -1,0 +1,21 @@
+{
+  "id": "82551753-0c84-4024-8f27-2830a0a13c18",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6384 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given chart illustrates the ratio of unemployment in two nations, namely the US and Japan from March 1993 to March 1999.\nOverall, it is noticeable that the rate of unemployment in the US witnessed a downward trend throughout the period while the opposite was true for Japan and their interaction was in early 1999.\nIn detail, the ratio of unemployment in the US showed a remarkable drop throughout the 6 years. The rate of American unemployed started at 7.0 % at the beginning, then it consistently decreased to nearly 5.5% in March of 1995 and slightly fluctuated till March of 1996. Followingly, this statistic continued to decrease gradually and ended at 4.1% in March of 1999.\nRegarding the unemployment rate in Japan, this data increased gradually whole the period, from 2.4% and ended with more than 4.5%. This number nearly remained stable and marginally versatile during the period of March 1996 to that month in 1997, then it increased steadily till the end.",
+  "word_count": 164,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview and detailed descriptions of the trends in the graph. However, there are some minor inaccuracies in the data, such as the US unemployment rate starting at 7.0% instead of 7.5%, and some minor omissions, like not mentioning the convergence of the two rates in 1999.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and there are minor errors in sentence structure.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise, such as 'ratio of unemployment' instead of 'unemployment rate'. Additionally, there are some minor errors in word form and collocation.",
+    "grammar": "The report demonstrates a range of sentence structures, but there are some errors in grammar, such as subject-verb agreement and tense consistency. Additionally, some sentences are wordy or awkwardly phrased."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

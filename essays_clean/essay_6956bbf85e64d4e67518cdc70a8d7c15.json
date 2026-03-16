@@ -1,0 +1,21 @@
+{
+  "id": "b33649e8-751b-44d1-9e0b-a50a9ac45818",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2068 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph depicts the population trends of four Asian countries, namely Thailand, Malaysia, the Philippines, and Indonesia, from 1970 to 2020, along with the projected figures for the years 2030 to 2040.\nIt is evident from the graph that the populations of Thailand, Malaysia, and Indonesia have been on the rise until 2020, while the Philippines experienced a decline from 1990 to 2010, followed by an increase. In 1970, Thailand and Indonesia had lower populations than Malaysia and the Philippines, with their percentages being 32% and 30%, respectively.\nHowever, Malaysia’s population surged significantly from 1990 onwards, leading to a higher population percentage of 75% in 2020, which is expected to reach 85% in 2040. On the other hand, the predicted population percentages for the Philippines, Thailand, and Indonesia are lower, at 50%, 60%, and 45%, respectively.\nIn conclusion, the graph clearly illustrates the varying population trends of the four Asian countries over the years, with Malaysia having the highest population percentage, followed by Thailand, Indonesia, and the Philippines.",
+  "word_count": 169,
+  "band_overall": 7.5,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the population trends in the four Asian countries but lacks specific details mentioned in the task description, such as the actual percentages and trends over the years. The report also incorrectly states that the Philippines experienced a decline from 1990 to 2010, which is not supported by the data.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of ideas. However, there are some coherence issues, such as the inaccurate statement about the Philippines' population decline and the lack of specific data comparison between the countries as outlined in the task description.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a mix of simple and complex structures. However, there are some inaccuracies and imprecise word choices that affect the overall lexical resource score.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing a good range of grammar. However, there are some errors in subject-verb agreement and tense consistency that impact the overall grammatical accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

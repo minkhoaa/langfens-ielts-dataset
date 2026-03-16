@@ -1,0 +1,16 @@
+{
+  "id": "0c610e4d-97a7-44cb-bc2a-483b4a64ba47",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below shows the three different kinds of emission sources (oil/coal/gas) of greenhouse gas in the UK.",
+  "essay_text": "The bar chart compares the amount of carbon emissions from three fossil fuels, oil, coal, and gas, in the UK from 1990 to 2010.\n\nOverall, the period witnessed a dramatic shift in emission sources dominance. Gas saw the most significant growth and overtook coal’s position as the highest figure, while coal and oil both showed a marked fall.\n\nLooking at the graph in more detail, coal emitted the most greenhouse gas at over 300 million tons, considerably exceeding the other sources in 1990. However, it soon lost its dominance and steadily declined to nearly 200 million tons by the end of the period. In stark contrast, gas accounted for the smallest figure at just above 200 million in 1990. Subsequently, this figure consistently surged, surpassing oil and coal by a substantial margin of roughly 100 million in 2010.\n\nMeanwhile, oil was responsible for approximately 260 million tons of greenhouse gas emitted in 1990. After a brief dip in 1995, it soon reclaimed its initial position as the second highest in 2000, although the figure continued to fall gradually to around 200 million towards the end.",
+  "word_count": 185,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

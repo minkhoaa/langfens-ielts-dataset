@@ -1,0 +1,21 @@
+{
+  "id": "e37c6c05-a35b-48a2-ab95-16399223435f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6342 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie graphs depict what proportion of their daily intakes of different nutrients the mean individual in the USA consumes in each meal and in snacks. These minerals may be dangerous for health if eaten too much.\nOverall, breakfast has the least number of sodium, saturated fat, and added sugar. Dinner has the highest number of sodium and saturated fat.\nCommencing with sodium, dinner contains 43% of sodium while lunch has 29% of sodium. The percentage of sodium in breakfast and snacks is the same, which is 14%. The consumption of saturated fat in breakfast, lunch, and snacks is 16%, 26%, and 21% respectively. Dinner has the maximum saturated fat, which is 31%.\nHowever, the percentage of added sugar in snacks (42%) is followed by the proportion of added sugar in dinner, which is 23%. The number of added sugar in breakfast is 3% less than the percentage of added sugar in lunch, which is 19%.",
+  "word_count": 156,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by explicitly stating the overall trend of increasing nutrient intake throughout the day.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and logical flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and sophisticated language choices.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

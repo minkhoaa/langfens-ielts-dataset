@@ -1,0 +1,21 @@
+{
+  "id": "e5a3abc5-4184-4664-a192-748df872f530",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The four pie charts compare the electricity generated between Germany and France during 2009, and it is measured in billions kWh. Overall, it can be seen that conventional thermal was the main source of electricity in Germany, whereas nuclear was the main source in France.\nThe bulk of electricity in Germany, whose total output was 560 billion kWh, came from conventional thermal, at 59.6%. In France, the total output was lower, at 510 billion kWh, and in contrast to Germany, conventional thermal accounted for just 10.3%, with most electricity coming from nuclear power (76%). In Germany, the proportion of nuclear power generated electricity was only one fifth of the total.\nMoving on to renewables, this accounted for quite similar proportions for both countries, ranging from around 14% to 17% of the total electricity generated. In detail, in Germany, most of the renewables consisted of wind and biomass, totaling around 75%, which was far higher than for hydroelectric (17.7%) and solar (6.1%). The situation was very different in France, where hydroelectric made up 80.5% of the renewable electricity, with biomass, wind and solar making up the remaining 20%. Neither country used geothermal energy.",
+  "word_count": 192,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the chart, making relevant comparisons between Germany and France. However, the task asks for a summary of the components of GDP in the UK, but the report is based on a different chart showing electricity generation in Germany and France.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some sentences are a bit long and could be broken up for better clarity.",
+    "lexical": "The report uses a good range of vocabulary accurately, including some sophisticated terms like 'conventional thermal' and 'renewables'. However, there is some repetition of vocabulary, and more precise words could be used in some cases.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors. However, some sentences are a bit wordy and could be simplified for better clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

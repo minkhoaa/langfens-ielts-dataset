@@ -1,0 +1,21 @@
+{
+  "id": "f2eb71b5-bc76-4ea2-ac57-0591a863b908",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The diagrams illustrate the manufacturing process of frozen fish pies, showing the preparation stages for each ingredient and how they are combined before storage and distribution.\nOverall, the production of frozen fish pies involves multiple steps that begin with the delivery and preparation of potatoes and fresh salmon. The process continues with the combination of ingredients—potatoes, fish, peas, and sauce—before the final product is wrapped, frozen, and dispatched.\nIn the first stage, potatoes are delivered to the factory, where they are washed, peeled, and any resulting waste is discarded. The peeled potatoes are then sliced, boiled, and subsequently chilled. Once cooled, they are stored for later use.\nSimultaneously, fresh salmon is delivered and seasoned with lemon juice and salt. The fish is then steamed in an oven. After cooking, skin and bones are removed and disposed of. The deboned fish is then inspected manually before it is combined with peas, sauce, and the previously prepared potatoes.\nIn the final stages, all ingredients are assembled into a microwavable container. These containers are then wrapped and frozen. The frozen pies are finally sent to storage or dispatched for distribution",
+  "word_count": 187,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary that fully addresses all aspects of the provided visual information. All key stages are accurately described.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless, and the use of cohesive devices is highly effective.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and natural.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

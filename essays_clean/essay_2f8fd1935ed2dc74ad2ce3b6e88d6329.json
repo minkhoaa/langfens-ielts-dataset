@@ -1,0 +1,21 @@
+{
+  "id": "79f5506f-c98c-457b-813b-ef0211781ca9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The provided diagram illustrates the various stages of the water cycle, depicting the movement of water from the ocean to the air and then back to the land through natural processes.\nOverall, the water cycle consists of four main stages: evaporation of surface water, condensation to form clouds, precipitation in the form of rain or snow, and the return of water to the oceans via surface runoff and groundwater.\nDuring the initial stages, approximately 80% of the water vapor is derived from the oceans through evaporation, while the condensed vapor forms clouds, leading to precipitation in the form of rain or snow, contributing to the formation of lakes and snow caps on mountains.\nFollowing precipitation, water either infiltrates the impervious layer of the ground or runs off the surface, with some of it eventually making its way back to the oceans, while the surface runoff mixes with saltwater and reintroduces it to the ocean.",
+  "word_count": 154,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the water cycle and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the description of the stages, such as the mention of lakes and snow caps without clear connections to the diagram.",
+    "coherence": "The report is well-organized and coherent, with clear progression of ideas. The use of cohesive devices is effective, although there are a few instances where the connections between stages could be more explicit.",
+    "lexical": "The vocabulary used is varied and generally accurate, demonstrating a good command of lexical resources. However, there is room for improvement in the use of more precise scientific terminology related to the water cycle.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of sentences are error-free. However, there are a few instances of awkward phrasing and minor grammatical errors that slightly affect the overall fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

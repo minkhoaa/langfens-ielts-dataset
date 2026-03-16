@@ -1,0 +1,21 @@
+{
+  "id": "d91948c2-c36c-4254-9952-2ae216eaafae",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The figure illustrates the procedure of extracting sugar from sugar cane in details.\nThis process consists of seven stages beginning from growing sugar canes and ending with drying and cooling the created product.\nThe first step to create sugar is to grow the necessary plant which is sugar canes and takes 12 to 18 months. The second step is harvesting these plants and can be done either by hand or mechanical machines. then the juice of these sugar canes is drawn by going through a crushing machine. In the fourth stage, the juice is purified by lime stone filter.\nIn the next stage, the purified juice is heated by an evaporator. This causes the juice to become syrup and ready for the next step. Then a centrifuge is used to separate the sugar crystals from the syrup by fast rotation. In the last stage, the sugar needs to get cold and dry in containers.",
+  "word_count": 154,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the sugar production process from sugar cane, covering the main stages. However, some key features such as the evaporation of juice to syrup and the drying and cooling of sugar crystals are not clearly highlighted. Additionally, more comparisons between the stages could have been made to enhance the summary.",
+    "coherence": "The report is generally well-organized with a clear introduction and logical progression of ideas. Paragraphing is appropriately used to separate different stages of the process. Cohesive devices are employed effectively to connect the stages. However, there are some minor issues with sentence structures and transitions that slightly affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the sugar production process. Some technical terms such as 'evaporator' and 'centrifuge' are accurately used. However, there are instances of repetition ('sugar canes') and some imprecise word choices that could be improved for a more sophisticated lexical resource.",
+    "grammar": "A variety of grammatical structures are employed throughout the report, showcasing a good range of sentence types. The majority of the sentences are grammatically correct, but there are some errors in verb tense consistency and word form ('drawn' instead of 'extracted'). Punctuation is generally accurate, but there are a few instances where it could be improved for better clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

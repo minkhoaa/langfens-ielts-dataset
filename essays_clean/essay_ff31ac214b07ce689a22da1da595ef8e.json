@@ -1,0 +1,21 @@
+{
+  "id": "9250683b-e5a0-4f59-8c78-0b9e46f37c0d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The bar charts illustrate the difference in electricity production using Non-renewable and Renewable energy sources, respectively, in the United States between the years 2009 and 2019, with an observed increase in the use of Renewable Energy; the most popular from of it being Wind Energy.\nIn the first chart, it is clear that the increased use of Renewables and Natural Gas as energy sources has contributed to a steady rise in electricity production, from 437 billion kwh in 2009 to 720 billion kwh in 2019, and from 921 billion kwh in 2009 to 1582 billion kwh in 2019, respectively, whereas Coal has seen a dramatic decrease from 1756 billion kwh in 2009 to 966 billion kwh in 2019.\nOn further observations, in the second chart, one can notice that Wind Power has gained popularity as an accessible form of renewable energy, generating electricity from 94 billion kwh in 2009 to 300 billion kwh in 2019. With Solar Power following suit, it is generating 73 times more electricity in 2019 than it did in 2009, while Hydroelectric energy has remained constant in the last decade.\nTo summarize, the United States has experienced an increase in the use of sustainable energy sources for the production of electricity, to a considerable degree, over the span of 10 years.",
+  "word_count": 215,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes comparisons between the years 2009 and 2019. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and logical progression of ideas. Some improvements could be made in linking ideas more effectively.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the language is mostly precise. Some minor inaccuracies and repetitions are present.",
+    "grammar": "A variety of grammatical structures are used, and the report demonstrates good control of grammar and punctuation. Some errors in verb tense consistency and word choice are noted."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

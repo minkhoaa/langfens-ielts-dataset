@@ -1,0 +1,21 @@
+{
+  "id": "15b274bb-1c9e-4c3b-94c3-b305bffa01f7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows the process of making a violin by hand summarise the information by selecting and reporting the main features, and make comparisons where relevent.",
+  "essay_text": "The diagram shows, in detail, the various steps involved in the construction of a violin by hand.\nStarting with a thin piece of wood, the front and back parts of the violin (having identical shapes) are carved out separately using a saw, followed by constructing the f-holes on the front part using a cutting tool. Then, a bass bar is glued to the front part of the violin. The unshaped rib strips are heated using a heating tool to give them the desired shapes, which are then glued together with the front and back parts of the violin. Next, the structure containing the scroll and neck of the violin is constructed and attached to the main body of the violin. Subsequently, some additional parts are also attached to it, followed by adding finishing touches using a varnish. The violin is thus completed and ready to use.\nIn summary, the diagram provides a detailed procedure of constructing a violin manually and the various methods used to ultimately achieve the requisite shape and functionality of the same. It portrays the procedure of transforming a thin piece of wood into a fully-working musical instrument and the various smaller elements that a violin is made out of.",
+  "word_count": 203,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the entire violin-making process. All key steps are accurately described.",
+    "coherence": "The report flows smoothly and logically. The use of cohesive devices is seamless and sophisticated.",
+    "lexical": "A wide range of precise and sophisticated vocabulary is used effectively throughout the report.",
+    "grammar": "The grammar is impeccable. A wide range of complex grammatical structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a5919949-b07a-49cc-98a1-920cb3adbdc9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12625 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of students in 4 regions around the world from 2004 to 2008\nOverall, the number of Japanese, USA and Russian students increased, while China witnessed an opposite trend. In addition, the statistics for Chinese applicants in 2004 and USA applicants in 2008 were the highest, compared to the lowest by Russia in 2005.\nWith regards to American students, the figure for Americans in 2004 was around 14000 students, and then it grew gradually to around 28000 international applicants in 2008. Roughly 6000 Japanese students applied to European universities in 2004, and this statistics subsequently increased to around 10500 students in 2008. Russian witnessed an insignificant decrease in applicants from around 2500 students in 2004 to around 2000 students in 2005. In the next 2 years 2006 and 2007, these statistics remained unchanged, after which it experienced a marginal grew to around 2600 students in 2008.\nTurning to the number of Chinese students, students from China started at around 28000 in 2004, which was equivalent with the Americans in 2008, then this figure dropped significantly to roughly 18000 students. The number of applicants from China remained stable for one year until slightly fell to around 15000 students.",
+  "word_count": 202,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it misses some important details and comparisons. For example, it doesn't mention the peak year for Japanese applicants or the overall trend for Russian applicants.",
+    "coherence": "The report is generally well-organized, but the flow of information could be improved. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately. The language is not always precise or sophisticated.",
+    "grammar": "The report contains several grammatical errors, which affect the overall clarity and fluency. The use of tenses and articles is inconsistent."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

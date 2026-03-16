@@ -1,0 +1,21 @@
+{
+  "id": "a00fd945-a95c-4b4b-85ca-85047747d21c",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "In some cities and towns all over the world, the high volume of traffic is a problem.",
+  "essay_text": "What are the causes of this and what actions can be taken to solve this problem?\n\nTo begin, large number of private cars may have contributed to the traffic congestion. In many developed and developing countries, majority of urban residents are consist of people with a middle class background. In fact, it is not uncommon for a middle class family to possess more than one vehicle. Driving private cars is not surprisingly the preferred way to commute, because of the sense of privacy and autonomy that it offers. As a result, this may lead to high volume of traffic during peek hours.",
+  "word_count": 102,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "* The prompt asks for causes *and* solutions. The text only provides causes. It is significantly under length (IELTS requires 250 words). This is a major penalty. Usually, under-length essays get a penalty in TR. Since it's incomplete, I must score it based on what is there but penalize heavily for the missing parts and length.\n    *",
+    "lexical": "* \"autonomy,\" \"commute,\" \"congestion\" are good. \"Peek hours\" is a spelling error (should be \"peak\"). \"Majority... are consist of\" is"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A partial essay (only the first body paragraph and part of the introduction/conclusion structure, though it looks like just the start of the essay).\n    *   **Scoring:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Markdown structur",
+  "_original_topic": "In some cities and towns all over the world, the high volume of traffic is a problem.\n\nWhat are the causes of this and what actions can be taken to solve this problem?\n\nTo begin, large number of private cars may have contributed to the traffic congestion. In many developed and developing countries, majority of urban residents are consist of people with a middle class background. In fact, it is not uncommon for a middle class family to possess more than one vehicle. Driving private cars is not surprisingly the preferred way to commute, because of the sense of privacy and autonomy that it offers. As a result, this may lead to high volume of traffic during peek hours."
+}

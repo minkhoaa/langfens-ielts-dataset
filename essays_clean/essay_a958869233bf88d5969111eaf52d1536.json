@@ -1,0 +1,21 @@
+{
+  "id": "d66d70f0-1718-4c51-9701-cf1b61377992",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show the development of the horse over a period of 40 million years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the evolutionary development of the horse over 40 million years, emphasizing physical transformations, particularly in limb and foot structure.\nOverall, the horse evolved through distinct stages, becoming progressively larger and more adapted for speed, with a significant change in its foot—from multiple toes to a single hoof.\nThe earliest form, Eohippus, was a small creature with short limbs, a hairless back, and four toes. After 10 million years, Mesohippus appeared, displaying increased size, longer legs, and the initial formation of a mane. Merychippus followed, with a more upright posture, a well-developed mane, and enhanced musculature. The modern horse has inherited and refined these features, resulting in a powerful and agile animal.\nFoot structure evolved concurrently. While Eohippus had four toes, later species had three, with the central toe enlarging over time. Today’s horse possesses a single, robust hoof, offering superior support and efficiency for fast mov\nement.",
+  "word_count": 150,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the main features and comparisons across different stages of horse evolution.",
+    "coherence": "The report is exceptionally well-structured and easy to follow, with clear transitions between stages.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately.",
+    "grammar": "The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "387a0a63-8dad-4bed-b16c-9099702367b2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_2",
+  "topic": "Essay #1608 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided illustration presents data on the number of trips undertaken by children in a particular country in 1990 and 2010 to commute to and from school using various modes of transportation.\nOverall, it is evident that in both 1990 and 2010, the highest number of trips was made by car passengers, while walking and cycling were also popular modes of transport. However, there were fluctuations in the usage of walking, cycling, bus, and walking and bus between the two years.\nIn 1990, the most prevalent mode of transport was walking, with approximately 6 million trips, followed by car passengers at around 4.25 million trips. The number of trips made by children using cycling, walking and bus, and bus were relatively similar, ranging from 5.5 to 6.5 million trips per year.\nContrastingly, by 2010, the mode of transport witnessing the highest usage had shifted to cars, with about 12 million trips. On the other hand, cycling experienced a slight decrease to approximately 3 million trips. The number of trips made by bus and walking remained consistent at 4 million each, while the combined trips involving walking and bus saw a slight decline to 2 million. Consequently, the noticeable shift from walking to car usage portrays a significant change over this 20-year period.",
+  "word_count": 212,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response appropriately addresses the task by summarizing the main features and making relevant comparisons. However, there are some minor inaccuracies in the data, such as the number of trips for car passengers in 1990 and 2010, and the range of trips for walking, cycling, and bus in 1990. These inaccuracies slightly affect the overall task response.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and connected. The information is presented in a clear and structured manner, and there is effective use of paragraphing. However, there are a few instances where the comparison between 1990 and 2010 could be more explicit to enhance coherence.",
+    "lexical": "There is a wide range of vocabulary used accurately and appropriately to describe the visual information. The report demonstrates a good command of lexical resources, with precise and natural use of language. However, there is room for further enhancement by incorporating more varied and sophisticated vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The report exhibits a good level of grammatical accuracy, with correct and appropriate use of punctuation and grammar throughout. However, there are a few instances where sentence structures could be further varied to enhance the overall grammatical range."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

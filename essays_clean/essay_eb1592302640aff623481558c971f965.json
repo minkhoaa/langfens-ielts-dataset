@@ -1,0 +1,21 @@
+{
+  "id": "0e87291b-094b-4cb5-8904-d80fbcf1b12e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #786 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart demonstrates the average tonnage of carbon dioxide discharged by each person from 1967 to 2007 in 4 different countries around Europe.\nOverall, the United Kingdom produced more tonnes of carbon dioxide compared to others. Whereas Portugal emitted the least.\nFocusing firstly on Sweden, CO2 emissions were around 8.7 tonnes per person in 1967, before rocketing to just above 10 in 1977, then dropping significantly from there on. Moreover, in Portugal, they started out at 1.7 tonnes in 1967 and in 2007 the emissions increased dramatically. As 30 years passed by, they had both reached an identical point of 5.6 tonnes per person.\nRegarding the tonnage of CO2 made per person in Italy, we see that the pattern kept growing incredibly, going above the previous countries. However, in the United Kingdom, carbon dioxide emissions decreased steadily, but still remained the highest CO2 producing country out of all four.",
+  "word_count": 150,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the carbon dioxide emissions per person in the four countries over the given period. However, there are some inaccuracies and omissions in the specific data mentioned, such as incorrect values for some years and missing details for others.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Transition words could be used more effectively to improve coherence and cohesion further.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. Some grammatical errors are noticeable, and there is room for improvement in sentence variety and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

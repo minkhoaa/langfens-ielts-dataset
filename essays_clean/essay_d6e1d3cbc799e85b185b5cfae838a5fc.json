@@ -1,0 +1,21 @@
+{
+  "id": "70e51758-7f8f-406e-bf05-febe806058e7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9032 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts illustrate the alteration in the percentage of energy production in five distinct resources of a country in 1850 and 2003.\nOverall, it is noticeable that oil retained its prominence which produced the most significant energy in both years. Additionally, while there was a minor decrease in the energy production of oil, the remaining observed an increase except for Hydro remained unchanged.\nThe three primary energy sources in 1985 were oil, nuclear, and natural gas with 52%, 22%, and 23%, respectively. However, whilst oil dropped its share to 39%, natural gas saw a remarkable increase to just under a quarter and became the second-highest energy source. Meanwhile, from the second position, nuclear power became less significant with a decrease from 22% to 8% in 2003.\nIn terms of the remaining, coal saw a sharp increase, rising to 22% in 2003, marking a considerable elevation from its 1983 proportion of 8%. While other renewables accounted for the smallest fraction at 1% in 1983, this category rose slightly to 4% reaching parity with Hydroelectric power.",
+  "word_count": 175,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the changes in the proportion of energy produced from different resources in a country in 1985 and 2003. However, there are some inaccuracies in the data mentioned, such as stating 1850 instead of 1985. The overview could be more concise and focused on key trends.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor issues with the flow of information and the use of linking words could be improved to enhance coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of terms to describe the changes in energy production. There is evidence of precise vocabulary use, but some inaccuracies and repetitions are present. More sophisticated vocabulary could be used to enhance lexical resource.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The majority of sentences are grammatically correct, but there are a few instances of awkward phrasing and punctuation errors that slightly affect clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

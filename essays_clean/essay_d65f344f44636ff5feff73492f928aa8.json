@@ -1,0 +1,21 @@
+{
+  "id": "52061188-4722-4b63-aeb2-61324ee9ec72",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11098 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the percentages of paper and cardboard, glass containers, aluminum cans, and plastics that were recycled in a specific country between 1982 and 2010.\nOverall, paper and cardboard observed the highest recycling rates throughout the timeline, while plastics showed the lowest figures. Notably, aluminum cans demonstrated significant growth over the 28 years.\nIn 1982, about 65% of paper and cardboard was recycled. This figure fluctuated before climbing steeply to peak at 80% in 1994. However, from then on, it dropped steadily to 70% in 2010. In 1982, half of all glass containers were recycled; after falling below 40% in 1990, the glass recycling rate gradually increased to 60% by 2010.\nAluminum cans were first recycled in 1986, starting at about 5%, but this figure increased rapidly over 25 years, and by 2010, it had reached 45%. In contrast, plastic recycling was not introduced until 1990, and although the growth in this category was also steady, it was very slow, rising from about 2% to around 8% over the period.",
+  "word_count": 172,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and addresses the task appropriately. However, there are some minor inaccuracies in the data interpretation that prevent a higher score. The overall summary is good, but some specific details could be more precise.",
+    "coherence": "The report is very well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. The use of cohesive devices is effective.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While the language is generally accurate, there is room for more precise and sophisticated word choices in places.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

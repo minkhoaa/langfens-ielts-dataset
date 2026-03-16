@@ -1,0 +1,21 @@
+{
+  "id": "cfbefbf7-0a39-4426-9447-c28f6e65c122",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10247 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates data about the number of foreign visitors who came to the UK for various destinations between 1989 and 2009.\nOverall, what stands out from the graph is that there was a considerable upward trend in number of visitors who came for the holidays, while the number of people who came to visit their friends or relatives experienced a fall among other indicators during the considered period.\nAccording to the graph, it is obvious that holiday visitors reached the highest point among other visits. In 1989, it was more than 6 million visitors. Then closer to 1994, it began to increase and reached about 10 million visitors in 1997. It decreased to less than 8 million visitors in 2004 and finally soared 9 million visitors in 2009.\nWith respect to the business visitors, it can be seen some significant fluctuations. At the beginning of 1989, figure was about 6 million visitors. However, it sharply decreased to 4 million visitors in 1992. Then it began to slowly rise up to about 7 million visitors, then the fluctuations began and eventually the figure showed about 7 million visitors in 2009. As for the number of visitors of friends and relatives, it was 4 million visitors in 1989, until it slowly began to rise up to 7 million visitors. However, by 2009, the number of visitors had decreased by 1 million visitors.",
+  "word_count": 233,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the data presented in the graph about overseas visitors to the UK for different purposes between 1989 and 2009. There are minor inaccuracies and omissions, such as not mentioning the specific purposes (holidays, business, visits to friends or relatives) in the introduction and missing some key details in the trends.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and the flow of information. Some sentences could be better connected to improve the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words. However, there are instances of repetition ('visitors' is repeated frequently) and some inaccuracies in word choice ('destinations' instead of 'purposes'). More sophisticated vocabulary and better word choice could enhance the lexical resource.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are several grammatical errors, such as subject-verb agreement ('number of visitors who came') and tense consistency issues ('it is obvious that holiday visitors reached'). More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

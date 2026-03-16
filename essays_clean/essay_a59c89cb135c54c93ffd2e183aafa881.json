@@ -1,0 +1,21 @@
+{
+  "id": "5abaefa7-8bea-4226-a772-97abc9b9abad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram illustrates the linear process of producing fresh and concentrated orange juice for sale in supermarkets. There are a total of 17 steps organized into three main stages: delivering fresh orange juice to supermarkets, processing the fresh juice into concentrated juice for storage, and producing reconstituted orange juice for sale.\nThe process begins with delivering fresh oranges to a factory, where the raw product is washed and the juice is extracted. Any excess solid waste is utilized as animal feed. The fresh juice is then either transported in refrigerated trucks for evaporation or packaged and sent to supermarkets for sale. The evaporation process, carried out at a separate facility, removes water from the juice to create concentrated orange juice, which is canned and stored in a warehouse.\nThe concentrated orange juice is further processed in a final plant where it is mixed with water to produce reconstituted orange juice. The final product is packaged and delivered to supermarkets for sale to the public.",
+  "word_count": 164,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed summary of the main features of the orange juice production process as shown in the diagram. It covers the stages of delivering fresh oranges, processing fresh juice into concentrated juice, and producing reconstituted orange juice. The comparisons are made effectively where relevant.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to guide the reader through the process. There are minor lapses in coherence and cohesion, but they do not significantly affect the overall understanding.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to orange juice production. The language used is precise and accurate, with sophisticated control of lexical features. Some minor improvements can be made to enhance the lexical resource further.",
+    "grammar": "A variety of grammatical structures are used appropriately throughout the report. The punctuation and grammar are mostly correct, contributing to the overall clarity of the writing. Some minor errors are present but do not hinder comprehension."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

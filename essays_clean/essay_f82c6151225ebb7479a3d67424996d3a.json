@@ -1,0 +1,21 @@
+{
+  "id": "826dec5e-025a-4dcb-82d2-c620beecd902",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The pictures depicts the making of ready-to-cook noodles produced.\nIn general, the noodles making process going through 8 steps where it can divided into 4 main stages, beginning with storage of raw ingredients, mixing, cooking, and packaging.\nFirst of all, based from flour ingredient that is taken from storage silos, the noodles transported for mixing process along with water and oil. Secondly, the mixed noodles done by 2 steps of doughing which is doughed into sheets first and then continued to strips the noodles. Next, the striped noodles needed to molded to disc shapes before moved to cooking step whose used the oil.\nFurthermore, the process after that is the cooked noodles readily to be dried, then it puts into cups whose added the seasonings such as vegetables and spices. Lastly, the packaging steps where all of the noodles in cups where it arranged orderly, is labelled and sealed by machine.",
+  "word_count": 151,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the manufacturing process of instant noodles. However, there are some inaccuracies and omissions in the report, such as not mentioning the drying machine and not making relevant comparisons as instructed.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are some issues with paragraphing and the flow of ideas. Additionally, there are some language usage and transition problems that affect the overall coherence and cohesion.",
+    "lexical": "The vocabulary used is somewhat limited and lacks precision. There are also some inaccuracies in word choice and usage, which affect the overall lexical resource.",
+    "grammar": "There is an attempt to use a range of grammatical structures, but there are noticeable errors in sentence structure, verb tense, and prepositions. Additionally, there are issues with punctuation and word form."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

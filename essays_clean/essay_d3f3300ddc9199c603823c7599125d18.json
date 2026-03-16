@@ -1,0 +1,21 @@
+{
+  "id": "4c369bd0-02bd-4c55-ac2e-250bfceaf62b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The diagram shows one of the possible ways to produce ceramic pots. Overall, there are a total of 11 steps in the process of ceramic pots production.\nFirst, raw materials to make ceramic pots are dug out of the ground by a digging machine before being transported by a truck to a factory where the next 8 steps pots are followed to manufacture ceramic spots.\nAt the factory, the raw materials are crushed into powder by a machine. In the next step, the powder is mixed with water, and then this mixture is poured into moulds that form the mixture in the shape of a pot. Then, these moulds are dried from 4 to 6 hours to create assembled clay pots. Next, the clay pots are placed into an oven and heated at a temperature of 1000 degrees Celsius. Once they are ready, they are coloured and heated in another oven for colour firing. The outcome of this step is the final products which are finished ceramic pots.",
+  "word_count": 168,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details from the diagram.",
+    "coherence": "The report is generally well-organized, but some sentences are not logically connected.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "There are some grammatical errors that affect the clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

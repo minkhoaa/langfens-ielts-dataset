@@ -1,0 +1,21 @@
+{
+  "id": "7a5ab8d3-150e-46b3-bc43-61764f3bc241",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12549 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the production level of petroleum, coal and natural gas in the UK from 1981 to 2000.\nOverall, the biggest production level was reached by petroleum in that period of time, however, natural gas also had a steady increase in production. On the other hand, coal production showed a down trend.\nIn 1981, the production of natural gas was below 40 million tonnes. It experienced an up-trend to 100 million tonnes of oil in 2000, becoming the second most used oil in the UK. Although, production level of petroleum was 90 million tonnes in 1981, then it increased to 140 million tonnes and remained unchanged from 1984 to 1987. The level of production decreased to the lowest point of 100 million tonnes, after achieving the same energy units as in 1984.\nThe rate of production of coal in the UK, in 1981 was 80 million tonnes, but it declined to below 40 million tonnes, before showing a plateau from 1981 to 1983. The line level slowly decreased from 60 to 30 million tonnes, from 1986 to 2000, respectively. Thus, coal production level won the third place in the graph.",
+  "word_count": 191,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in fuel production, but it could be more detailed and specific in its analysis. For example, it could mention the peak production of petroleum in 1985 and the slight fluctuations in natural gas production.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of commas and conjunctions could be improved to create a smoother reading experience.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used. For example, the phrase 'remained unchanged' could be replaced with a more specific term like 'stabilized' or 'plateaued'.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency. These errors could be corrected by paying more attention to subject-verb agreement, tense consistency, and the use of articles."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

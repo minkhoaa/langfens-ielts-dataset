@@ -1,0 +1,21 @@
+{
+  "id": "1204b93a-45ff-4ce0-a694-9e13c5919d32",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The report shows the information of two separate bar charts about the number of marriages, divorces and the martial status of adults in American. As they both ranged from 1970 to 2000.\nIn the first look at the first chart about marriages and divorces, the marriage stats stayed the same from 1970 until 1990, where it dropped down a little. In the second chart, married people kept the highest stats than others in 1970 and went down a bit in 2000.\nThe first chart bar showed that successful marriages keep the highest stats than the divorces every 10 years. The divorce number stayed the same as years passed except for 1980, where it increased by a few million.\nMoving to the Martial status, the married one still kept the highest (around 70% to 60%) as others are much lower than it in the bar chart. Divorces once again held the lowest percentage, only 1% to 9% in 1970 and 2000.",
+  "word_count": 160,
+  "band_overall": 4.5,
+  "band_task_response": 4.5,
+  "band_coherence": 3.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a basic overview of the information presented in the charts, but there are several inaccuracies and omissions. The main features are not consistently and accurately reported. The comparisons are attempted but lack clarity and precision. The word count is below the minimum requirement.",
+    "coherence": "The report lacks coherence and cohesion. The organization of ideas is unclear, and the progression of information is difficult to follow. There is an attempt at paragraphing, but it is not effectively managed. The use of cohesive devices is limited, leading to a disjointed presentation.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. The report lacks the necessary flexibility and control of lexical features. There are also instances of inappropriate word choices and awkward phrasing.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are noticeable errors in grammar and punctuation. The lack of sentence variety and the presence of errors affect the overall clarity and accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

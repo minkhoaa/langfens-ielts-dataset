@@ -1,0 +1,21 @@
+{
+  "id": "63f4590a-9d14-4b3f-9ad1-4e3b97907e35",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #327 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates how many foreign tourists to three destinations in one European country from 1987 to 2007.\nOverall, there was an increase in the number of travelers across all 3 areas throughout the period. It is evident that while the coast and the lakes tended to appeal to more and more visitors, the mountains’ attraction nearly remained the same from 1992 onwards.\nFrom 1987 to 1992, the count of overseas tourists to the coast was the highest among the three, at precisely 40 thousand, after which it experienced a slight decrease to 35 thousand. Conversely, opposite trends were seen in the figures for the mountains and the lakes, starting at 20 and 10 thousand respectively, then increasing to the same number at about 25 thousand for both in the next five years.\nConcerning the remaining 15 years of the period, tourist numbers to the mountain areas in this European country slightly rise by 10 thousand. Similarly, the figure for the coastal area saw the same change, but to a greater extent, growing considerably to more than double that of 1992, reaching approximately 75 thousand visitors in 2007. In addition, the number of foreign visitors to the lakes rose significantly to reach its peak at approximately 75 thousand in 2002 before dramatically dropping by about 25 thousand in the final year.",
+  "word_count": 221,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the number of overseas visitors to three different areas in a European country between 1987 and 2007. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. Paragraphing is well-managed. Some minor lapses in coherence and cohesion are present, such as inconsistencies in the comparison of numbers and trends.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and the language is mostly precise. Some sophisticated vocabulary is used effectively. However, there are a few instances where more varied vocabulary could enhance the report further.",
+    "grammar": "A wide range of grammatical structures is used with good control. The report demonstrates accurate and appropriate use of punctuation and grammar, contributing to clarity and coherence."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

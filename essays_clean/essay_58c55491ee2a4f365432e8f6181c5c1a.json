@@ -1,0 +1,21 @@
+{
+  "id": "320377e1-78d7-4679-9f8d-2e3312b544a5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2483 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The six pie charts illustrate the various use of water in different regions of the world.\nOverall, the data shows that in most countries the majority of water is used for agriculture, while the least amount of it is allocated to domestic use, with the exceptions of North America and Europe.\nIn North America, 48% of water is used by industries and 39% by the agriculture sector; similarly, Europe uses 53% and 32% for the two sectors. Conversely, in South America the number is 71% for agricultural use, but instead of industrial use, it is domestic at 19% that is using the second highest amount in the country.\nMoreover, in Africa, agricultural use takes up the majority of the water resource at 84%, and the same is true for Central and South East Asia, with 88% and 81%, respectively. For this tow of these three regions (Africa and Central Asia), the smallest portion of the resource is utilized for industrial use, accounting for 5% and 7%. However, for South East Asia domestic use is lower than industrial.",
+  "word_count": 177,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data and makes relevant comparisons. It could be improved by including more specific details about the differences in water use between the regions.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is some repetition of words and phrases, but this does not detract from the overall clarity of the report.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

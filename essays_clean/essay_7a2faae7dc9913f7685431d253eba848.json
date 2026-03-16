@@ -1,0 +1,21 @@
+{
+  "id": "057fd9d4-8c61-4bb7-8239-940c0712919d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the percentage of water used for different purposes in six areas of the world",
+  "essay_text": "The six pie charts provide information on the proportion of water used at homes, industries and for agricultural purposes in different parts of the world.\nThe domestic utilization of water seems to be the lowest in all six regions of the world varying from 7 per cent in Central and South East Asia to 19 per cent in South America. Europe and Africa consume 15 per cent and 9 per cent of water resources for household activities.\nOn the other hand, industries and agriculture use different amounts of water depending on the area. Roughly three quarters of the water in South America, Africa, Central Asia and South East Asia is used for agriculture. Similarly, North America and Europe utilize about half of the water available for the functioning of industries. Overall, the majority of regions consume the least amount of water for domestic activities and the most amount of water for agricultural purposes.",
+  "word_count": 153,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some details about the industrial water usage in North America and Europe.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise.",
+    "grammar": "There are a few grammatical errors that detract from the overall clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

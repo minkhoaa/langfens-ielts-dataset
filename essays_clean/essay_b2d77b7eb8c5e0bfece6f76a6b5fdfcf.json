@@ -1,0 +1,21 @@
+{
+  "id": "03790ce5-bc2f-4779-bb0f-3f7c9796b968",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1729 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This is a line graph that introduce recycling percentage of different materials between 1982 and 2010.\nWhile The recycling rate of glass containers, aluminium cans and plastics are on rise, Papers and Cardboards rate is following a downward trend throughout the period.\nGlass containers recycle initially experience a decrease from 1982 to 1990, then reproach its initial percentage 50%, and experience a consistent increase after that point to 60% until the end of the period. Aluminium Cans are also experiencing an upward trend. It shows the most significant increase by almost 40% thought this period. Plastics’ recycle percentage experience a slight increase starting in 1990 with about 3% to around 9% until 2010.\nMeanwhile, Paper and Cardboards’ recycle rate is generally illustrate a decrease throughout these years. Its initial value is around 65% and experience a slight increase to 70% until 1986, then reproach to around 65% in 1990. After this point, It illustrate a signifiant rise to 80% in 1994. However later, it starts to follow a downward trend to 70% until 2010.",
+  "word_count": 174,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, but there are some inaccuracies and omissions in the reporting of specific data points. The comparisons between the different materials are attempted, but there are some lapses in content and inaccuracies.",
+    "coherence": "The report is mostly coherent and cohesive, with some attempts to organize the information into paragraphs. However, there are instances of unclear progression of ideas and some repetition, affecting the overall coherence and cohesion.",
+    "lexical": "There is a range of vocabulary attempted, but there are inaccuracies and imprecise word choices throughout the report. Additionally, there are some grammatical errors that affect the overall lexical resource.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are noticeable grammatical errors and inaccuracies in the use of punctuation, which impact the overall grammatical range and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f471df1a-f07c-4ba9-9051-ea29fba799e3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The diagram illustrates the process of electricity generation at a geothermal power plant. Overall, the production cycle consists of five key stages. These include the cold water tank, the injection and production wells, the condenser, and the turbine and generator.\nThe process begins with cold water being in a tank. This water is then pumped down through a 4.5 kilometer underground pipe towards the injection well. Upon reaching the injection well, the water is directed into the geothermal zone, where it is heated by the hot rocks. The heated water then moves into the production well, from where it is pumped back up to the surface.\nOnce on the surface, the hot water enters a condenser, which converts it into steam. The steam is then directed towards the turbine and generator, where it powers the turbine. The turbine, in turn, activates the connected generator, which generates electricity. This electricity is then supplied to the power grid for distribution.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of geothermal energy production. Minor inaccuracies in the description of the process do not detract significantly from the overall understanding.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is clear and well-structured.",
+    "lexical": "The report uses a range of appropriate vocabulary. While the vocabulary is accurate, there is room for more sophisticated word choices to enhance the overall impact.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

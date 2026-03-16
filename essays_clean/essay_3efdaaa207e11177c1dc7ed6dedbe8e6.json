@@ -1,0 +1,21 @@
+{
+  "id": "46c3c375-da36-4a4c-9770-ff89d231f932",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process introduces the modern landfill for the disposal of the household waste.\nIn general, the process consists of three main stages, starting from the construction and ending with the final step of the closure.\nThe beginning of the process is marked by a giant hole is dug into the earth, above the nature rock surface. The next step is that the man-made landfill will be lined with the substance layer on the clay surface to prevent the impurity from seeping into the ground. Following this step, the drainage tank and drainage pipes will be installed to collect and manage any waste liquid. The next term of the process is the household waste fills into the hole. Then, the waste liquids will be held in the drainage tank and the extracted gases will pump through the pipes. In the final step, the landfill will be capped with another thick layer of clay on top of the waste to emmit the gases from the landfill.",
+  "word_count": 164,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the stages, but misses some details and the order of events is not entirely accurate.",
+    "coherence": "The report is generally coherent, but there are some grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately.",
+    "grammar": "There are a number of grammatical errors throughout the report, which affect the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "75a9a6a2-f4dd-47b8-b219-b4e6d1cb3c76",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the average percentages in typical meals of three types of nutrients, all of which may be unhealthy if eaten too much.",
+  "essay_text": "The three pie charts present the average distribution of three different nutrients including sodium, saturated fat and added sugar in the four daily meals (breakfast, lunch, dinner, snacks). These nutrients can cause health problems if eaten with big quantities.\nOverall, sodium and saturated fat are highly present in dinner than in other meals, whereas added sugar is more in snacks. The three nutrients are less present in breakfast.\nBreakfast has the lowest average percentages of the three nutrients (sodium, saturated fat and added sugar) with 14%, 16% and 16%, respectively. However, in lunch, the proportion of these nutrients increased significantly, as the percentages of sodium, saturated fat and added sugar are 29%, 26% and 19%, respectively.\nIn dinner, sodium is more present than the other nutrients with an average percentage of 43%, compared to 37% for saturated fat and 23% for added sugar. Snacks are low in sodium and saturated fat (14% and 21%, respectively). However, added sugar is highly present in this meal with a percentage of 42%.",
+  "word_count": 169,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by describing the average percentages of sodium, saturated fat, and added sugar in the four daily meals. However, there are a few minor lapses in content, such as not mentioning the percentage of saturated fat in snacks and not explicitly stating that these nutrients may be unhealthy if eaten in large quantities.",
+    "coherence": "The report is generally coherent and cohesive, with the information presented in a logical order. The overall message can be followed effortlessly, and paragraphing is well managed. However, there are a few instances where the cohesion could be improved for smoother transitions between ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the use of precise and accurate language is evident. There is a good control of lexical features, although some repetition of vocabulary could be avoided for greater lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally correct and appropriate throughout the report. However, there are a few minor errors in sentence structure and word choice that could be improved."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

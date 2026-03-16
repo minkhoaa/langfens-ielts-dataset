@@ -1,0 +1,21 @@
+{
+  "id": "9a68eae8-f039-4514-b6fc-c141ccd2b789",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The illustration depicts the flow of water, which as also known as the water cycle. Overall, the steps in the process can be categorised into movement from earth to sky, from sky to earth, and below earth.\nFirstly, the water on the earth is absorbed to the sky. 80% of the water being absorbed is from the oceans even though water can be evaporated from different repositories. Once the water is moved above, it is then condensed to water vapurs. Afterwards, the water vapours are formed as coulds.\nSecondly, the water that is stored on clouds will be sent back to the earth as either liquid or snow. The liquid form of the water that was flown from the clouds is stored in lakes. The two different formations of water reaches below the earth through a process called surface runoff and becomes groundwater. The ground water then reaches the ocean through a salt water intrusion.",
+  "word_count": 155,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the water cycle and its components. However, there are some inaccuracies and omissions in the content, such as not mentioning the impervious layer, and inaccurately stating that water is absorbed to the sky.",
+    "coherence": "The report is somewhat coherent and cohesive, with an attempt to organize the information into categories. However, there are issues with paragraphing and some abrupt transitions between ideas.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, subject-verb agreement, and preposition usage that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

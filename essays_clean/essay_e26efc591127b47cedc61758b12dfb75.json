@@ -1,0 +1,21 @@
+{
+  "id": "fc234b63-b669-4669-a233-72914ebf0c6d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of making olive oil. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture illustrates how olive oil is made.\nLooking at the diagram, it is clear that there are four main places in the process of making olive oil. It begins with collecting the olives and finally with transporting them to store.\nAt the beginning of the process, olives are collected with rake by farmers. Next, these are stored in a huge vat for 2 to 3 days. Afterward, olives are washed by cool water in order to remove dirt remaining on the surface of them, followed by crushing olives with hammer equipment so as to categorize olive stones and olive paste. While olive stones are contained in a container to take away, olive paste is transferred to the next stage.\nIn the process of pressing and filtering, olive paste is pressed by a hydraulic press, followed by filtering through a filter to get the essence of olives and also oil. After that, oil is moved to a centrifuge which is spinning and separating water from the oil mixture. The oil which is retained then is moved into bottles in order to preserve quality. Subsequently, these olive oil products are transported to stores where customers will come to purchase them.",
+  "word_count": 199,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and comparisons. For example, it doesn't mention the separation of olive stones and paste, or the use of a centrifuge to separate oil and water.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information less smooth.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or natural.",
+    "grammar": "The report contains several grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

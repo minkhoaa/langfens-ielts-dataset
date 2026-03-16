@@ -1,0 +1,21 @@
+{
+  "id": "cfbeaf4e-23e2-4eba-b602-b3d6ca311706",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "A glance at the two figures provided reveals the generation of non repleshible power and green energy in the United States in 2009 and 2019.\nFirstly, examining the year 2009. Shows that the production of coal was the highest compared to all of the other energy sources. Surprisingly the amount of solar energy was least of all(only 1 billion kilowatt hours). The production of Nuclear energy, Geothermal power and Plantbased fuels steadily increasing.\nAs we can see, the generation of natural gas increased by almost 50%. All energy producers have increased except for coal in 2019. In fact, the production of solar power sharply rise compared to the past decade. And, more energy has been produced in 2019 than in 2009 at all levels.\nIt is interesting to note that the generation of Hydroelectric is exactly the same in both years, and the production of wind power is dramatically higher than compared with the privious year.",
+  "word_count": 156,
+  "band_overall": 5.5,
+  "band_task_response": 5.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the electricity generation from renewable and non-renewable sources in the United States in 2009 and 2019. However, there are some inaccuracies and omissions in the comparison of specific data points, such as the figures for solar energy and the increase in natural gas production. The comparison of the data is not consistently maintained throughout the report.",
+    "coherence": "The report is generally coherent and the progression of ideas is mostly clear. However, there are some issues with paragraphing and the organization of information, leading to a lack of clear structure in some parts of the report. Additionally, there are some repetitive expressions and a lack of cohesive devices to link ideas more effectively.",
+    "lexical": "The vocabulary used is somewhat limited and lacks precision in some instances. There is a need for a wider range of vocabulary to describe the data more accurately. Additionally, there are some errors in word choice and usage, which affect the overall lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are several grammatical errors, including subject-verb agreement, tense consistency, and preposition usage. Punctuation is also inconsistently applied, impacting the overall accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

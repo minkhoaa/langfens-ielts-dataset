@@ -1,0 +1,21 @@
+{
+  "id": "d0443218-9374-49d0-8462-7770c208d8ef",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5551 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the variations in the electricity productions in USA by using 5 different sources during 1980 and 1990. Units are measured in percentage.\nOverall, it can be considered that the rate of electricity production from oil, which was the most significant component of the chart in 1980, experienced a considerable decline over the period; however, it remained as the major source of energy in 1990 as well.\nInitially, the three main sources of energy in 1980 were oil, natural gas and coal, with 42%, 26% and 22% respectively. While the electricity output from oil and natural gas decreased by 11% and 1% in 1990, the rate of electricity production by coal experienced a 5% increase over the decade.\nOn the other hand, the proportions of electricity produced from hydroelectric power and nuclear power were both at 5% in 1980. In 1990, nuclear power manufactured one-tenth of the total proportion, whereas hydroelectric power remained as the least useful source of energy over the ten-year period.",
+  "word_count": 166,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main sources of electricity for the USA in 1980 and 1990 as shown in the pie charts. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent. There is a logical progression of ideas, and paragraphing is effectively used. Some minor cohesion issues are present, affecting the overall flow slightly.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of expressions. However, there are instances of inaccuracies and awkward phrasing that hinder the lexical resource score.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. While most of the grammar is accurate, there are some errors and awkward constructions that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

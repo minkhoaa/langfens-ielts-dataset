@@ -1,0 +1,21 @@
+{
+  "id": "cce93399-1035-48a2-8d65-e29cc4c21a3e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6040 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two tables give information about the weekend hours of sunrise and sunset with the temperatures in the two cities from the UK and Australia in the same date in the year 2018. Overall, the temperature degrees were considerably lower in London than in Sydney. Also, total sunlight times were significantly smaller in London.\nIn London, maximum and minimum temperature values fluctuated sligthly during the weekend. The highest one was 13 celcius on saturday, and then dropped to 10 celcius next day which was almost the same degree was on Friday 28th. On the other hand, minimum temperatures were averagely 4 celcius, and waved 1-2 degrees throughout the days.\nHowever, Sydney’s figures were completely different than the UK. Starting of the weekend, maximum temperatures gradually increased from 26 to 31 celcius, while the minimum figures also went up by a celcius every day of the weekend.\nThe total daytime was about 8 hours a day in London, whereas it was roughly 14 hours in Sydney.",
+  "word_count": 165,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the tables are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between London and Sydney are made, but could be more detailed.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and organization. Some sentences are unclear or repetitive.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and awkward phrasings throughout the report. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency, subject-verb agreement, and word form. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

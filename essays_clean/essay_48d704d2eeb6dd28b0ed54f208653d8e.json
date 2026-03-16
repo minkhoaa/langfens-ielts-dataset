@@ -1,0 +1,21 @@
+{
+  "id": "bf13ced1-2e84-4b11-9a01-19285d2a8599",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The two pie charts below show the marital status of the populations of Canada and Australia. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The two pie charts illustrate the marital status of the populations in Canada and Australia. The categories include married, separated but not divorced, never married, widowed, divorced, and same-sex marriage.\nOverall, the majority of people in both countries are married, but Canada has a higher proportion in this category compared to Australia. Meanwhile, the remaining marital statuses represent smaller portions of the populations, with some notable differences between the two countries.\nIn Canada, 53% of the population is married, making it the largest group. Similarly, married individuals account for the largest share in Australia, though at a slightly lower percentage of 46%. The second-largest group in Canada is “never married,” representing 29% of the population, whereas in Australia, this group comprises only 41%.\nOther marital statuses show differences in representation. For instance, 7% of the population in Canada is widowed, compared to 5% in Australia. Additionally, 7% of Canadians are divorced, slightly higher than the 6% in Australia. Notably, Canada includes 3% of individuals in same-sex marriages, a category absent from the Australian data.\nIn summary, both countries have similarities in their marital status distributions, with marriage being the dominant category. However, Canada has slightly higher proportions in most other categories, including widowed and divorced individuals, as well as the inclusion of same-sex marriage.",
+  "word_count": 214,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

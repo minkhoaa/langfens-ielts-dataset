@@ -1,0 +1,21 @@
+{
+  "id": "c3cd8cc5-91fa-4e80-8b1a-709b7393e6b8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #925 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows changes in the amount of petroleum, coal and natural gas produced in the UK from 1981 to 2000, measured in million tonnes (mt).\nOverall, petroleum, the leading type of fuel, saw an increasing trend over the period, solidifying its dominance. Natural gas also registered a substantial upward change, but the reverse was true for coal.\nInitially, petroleum production was the highest at approximately 90mt. After a surge to nearly 140mt in 1984, it experienced a marked decline in the late 1980s, returning to near original levels. However, from the early 1990s onwards, production levels grew almost continually and reached the chart-high of around 150mt towards the end of the period.\nAlthough coal production was on par with petroleum at 80mt in 1981, it fell over time. It first more than halved to around 35mt until 1984. Despite a brief resurgence that followed, the production of this fuel decreased again, returning to below the 40mt mark by 2000.\nIn stark contrast, natural gas started the period as the least significant fuel in the country’s energy market, with less than 40mt of this fuel produced annually. Nevertheless, its production rose consistently, surpassing coal in the early 1990s and reaching 100mt in 2000.",
+  "word_count": 204,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task, providing a clear and comprehensive overview of the graph. The writer successfully identifies and describes the main trends and features of the graph, with minimal lapses in content.",
+    "coherence": "The report is extremely well-organized and easy to follow, with cohesive linking between sentences and paragraphs. The writer skillfully uses transitional phrases and connectors to guide the reader through the report.",
+    "lexical": "The writer demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the graph. The use of synonyms (e.g., 'solidifying its dominance', 'substantial upward change', 'chart-high') adds variety and interest to the report.",
+    "grammar": "The report exhibits a high level of grammatical accuracy, with a wide range of sentence structures and clauses used correctly and appropriately. Punctuation is also used correctly throughout the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

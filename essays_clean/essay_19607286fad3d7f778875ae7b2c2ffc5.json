@@ -1,0 +1,21 @@
+{
+  "id": "2d5672aa-2fa5-49ec-bd70-c365317f97b9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12548 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the production levels of petroleum, coal, and natural gas in the UK from 1981 to 2000.\nOverall, the highest production level was recorded by petroleum during this period; however, natural gas also showed a consistent increase in production. In contrast, coal production exhibited a declining trend.\nIn 1981, natural gas production was below 40 million tonnes. It then witnessed a rising trend, reaching 100 million tonnes in 2000, making it the second most utilized fuel in the UK. Although petroleum production was at 90 million tonnes in 1981, it rose to 140 million tonnes and remained stable from 1984 to 1987. The production level declined to a minimum of 100 million tonnes after matching the energy units of 1984.\nCoal production in the UK was at 80 million tonnes in 1981, but it dropped to below 40 million tonnes before reaching a plateau from 1981 to 1983. The production gradually decreased from 60 to 30 million tonnes between 1986 and 2000, respectively. As a result, coal production ranked third on the graph.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. It is well-organized and easy to follow. The report could be improved by providing more specific details about the fluctuations in production levels, such as the peak year for petroleum production and the year when natural gas production surpassed coal production.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and flow smoothly from one to the next. The use of cohesive devices is effective and helps to create a clear and coherent message.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is accurate and appropriate for the task. The report could be further enhanced by using more specific and varied vocabulary to describe the trends in production levels.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. The grammar and punctuation are error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

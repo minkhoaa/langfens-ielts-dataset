@@ -1,0 +1,16 @@
+{
+  "id": "22781d75-25ef-45e8-ae37-90b952b0a86b",
+  "source_url": "https://huggingface.co/datasets/karanzrk/ielts",
+  "task_type": "TASK_1",
+  "topic": "Essay #843 from karanzrk/ielts",
+  "essay_text": "The flow chart illustrates the production of circuit-boards. The process can be devided into three stages, each consisting of three tasks.\nAt first the materials need to be gathered and prepared by cutting them and applying fire retardant. Afterwards everything will get cleaned and is now ready for the upcoming processing stage.\nThis part of the production is organiced in a loop allowing for different outcomes depending on functionality. But before that, the IC is automaticly attached and soldered. The finished board is then visually inspected and tested, in order to determine its quality. If the product fulfills all requierments it proceeds to the final testing stage. Otherwise the board will be rejected and the chips gets thrown away.\nThe final testing is the last step before the circuit-boards get packeged and delivered to factories. A board can, however, fail the test. Failiure will result in a return to to stage two, where the IC will be attached again.",
+  "word_count": 159,
+  "band_overall": 1.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": null,
+  "level": "A1",
+  "quality_tier": "band_only"
+}

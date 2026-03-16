@@ -1,0 +1,21 @@
+{
+  "id": "fa32ee19-f6d5-4353-83ab-dcb4493b5291",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information about USA marriage and divorce rates between 1970 and 2000, and the marital status of adult Americans in two of the years.Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The first bar chart shows changes in the number of marriages and divorces in the USA, and the second chart shows figures for the marital status of American adults in 1970 and 2000.\nIt is clear that there was a fall in the number of marriages in the USA between 1970 and 2000. The majority of adult Americans were married in both years, but the proportion of single adults was higher in 2000.\nIn 1970, there were 2.5 million marriages in the USA and 1 million divorces. The marriage rate remained stable in 1980, but fell to 2 million by the year 2000. In contrast, the divorce rate peaked in 1980, at nearly 1.5 million divorces, before falling back to 1 million at the end of the period.\nAround 70% of American adults were married in 1970, but this figure dropped to just under 60% by 2000. At the same time, the proportion of unmarried people and divorcees rose by about 10% in total. The proportion of widowed Americans was slightly lower in 2000.",
+  "word_count": 174,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately summarizes the main features of the visual information, including the changes in the number of marriages and divorces in the USA between 1970 and 2000, and the marital status of American adults in those years. However, the report could have provided more specific data from the charts, such as the actual numbers of marriages and divorces in 2000, and the exact percentages of unmarried, divorced, and widowed adults in 1970 and 2000.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is good use of cohesive devices to link ideas. The paragraphs are well-structured, and the overall message is easy to follow. However, there could have been a smoother transition between the two charts, and the comparison between the marital status of adults in 1970 and 2000 could have been more explicit.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is evidence of precise word choice. The language used is generally accurate and appropriate, with some sophisticated expressions. However, there is room for improvement in using more varied and complex vocabulary to describe the trends and make comparisons.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and there is a good level of accuracy in grammar and punctuation. Complex sentences are used effectively to convey information. However, there are a few instances where sentence structures could be more varied for added fluency and complexity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

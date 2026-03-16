@@ -1,0 +1,21 @@
+{
+  "id": "56999e7e-d031-4984-a3dd-320a7c73d2bc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9437 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table shows cinema viewing figures in millions for four countries—India, Ireland, New Zealand, and Japan—across four film genres: Action, Romance, Comedy, and Horror. India leads with the highest total viewership at 24.5 million, followed closely by Ireland with 23.3 million. New Zealand and Japan have lower totals, with 20.3 million and 17.8 million viewers, respectively.\nAction is the most popular genre across all countries, with a total of 29.9 million viewers, while Horror is the least popular, attracting only 15.8 million viewers. India has the highest number of viewers for Action films at 8 million, while Ireland shows a strong preference for Horror, with 6.4 million viewers, the highest among all countries for this genre. New Zealand and Japan have relatively even distribution across genres, with both countries having the highest viewership in Action films.\nIn summary, while Action is the most popular genre overall, there are distinct preferences in different countries, with India and Ireland leading in total viewership but favoring different genres. New Zealand and Japan have lower total figures but show a balanced interest across genres.",
+  "word_count": 180,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.0,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared effectively.",
+    "coherence": "The report is very well-structured and easy to follow. The information flows smoothly and logically.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

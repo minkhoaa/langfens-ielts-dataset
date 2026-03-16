@@ -1,0 +1,21 @@
+{
+  "id": "6ef180b4-eb98-4f8c-9b4a-25a3c2540fb7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The first given chart provides information regarding consumed energy, and the second pie chart illustrate relative emissions of green gas resulted from energy usage.\nOverall, it is clearly evident that gas emissions in almost all categories is higher than the used energy.\nRegarding consumed energy, we can see that ‘heating’ is the greatest group, with 42% of total. Next is ‘water heating’, the second on the chart, devoting 30% of all energy in Australian household, on average. ‘Other appliances’ and ‘refrigeration’ are the next categories which use energy, with 15% and 7% respectively.\nTurning to greenhouse gas emissions, which nearly in most groups their statics are higher than the last group. For instance, emissions from ‘water heating’ increased by 2%, and also gas emissions from ‘refrigeration’ and ‘other appliances’ raised by 7% and 13% respectively.\nThere is just one group which its gas emission is lower than the consumption of energy, which is worth mentioning. ‘heating’ category consume 42% of the energies in households, which unlike other categories, just has 15% of the gas emissions.",
+  "word_count": 175,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by summarizing the information presented in the charts. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some awkward phrasing that affect the flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect clarity. More attention to accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

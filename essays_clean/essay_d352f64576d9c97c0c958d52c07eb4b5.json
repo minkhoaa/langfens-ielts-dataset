@@ -1,0 +1,21 @@
+{
+  "id": "92b02b82-095e-47bc-860c-a7d5f76447f3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12484 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart given illustrates birth and death rates data in New Zealand. Overall, since 1901, the birth rates have always exceeded the death rates, but it is expected that the death rate will surpass the birth rate in approximately 2040. This trend will continue until 2101, that the death rates will be much higher than the birth rates.\nIn 1901, total new births started at 20.000 and started to show a significant increase in 1940 until 1961, increasing almost 150% in total, reaching around 65000 of the total new births. After reaching its peak, the birth rates experienced a major decline since 1961 and were expected to reach its lowest point in 2101, in just roughly 45000 of the total births.\nOn the other hand, the number of deaths started at around 10000 in 1901 and continued to grow with almost 200% growth from the total death rates, reaching approximately 30000 in total. After 2001, the death rates experienced an exponential increase and the trend is estimated to last for 100 years until 2101.",
+  "word_count": 174,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main trends in birth and death rates in New Zealand from 1901 to 2101. However, there are some inaccuracies in the data presented, such as the specific numbers mentioned for birth and death rates. The comparison between birth and death rates is well-addressed.",
+    "coherence": "The report is generally well-organized with clear paragraphing. The information is presented logically, but there are some instances where the flow could be improved for better coherence. Transition words could be used more effectively to enhance cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present. To improve lexical resource, aim for more precise and varied word choices.",
+    "grammar": "The report demonstrates a variety of sentence structures and generally accurate grammar. However, there are some errors in sentence construction and tense consistency that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

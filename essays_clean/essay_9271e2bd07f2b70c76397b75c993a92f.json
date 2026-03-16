@@ -1,0 +1,21 @@
+{
+  "id": "daf11dd6-dc5a-4aa8-a648-c6a0f0d538ac",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that the main purpose of school is to turn children into good citizens and workers, rather than to benefit them as individuals. To what extent do you agree or disagree?",
+  "essay_text": "According to some people vital aim of schools is turning  pupils into good citizens or workers apparently from getting their individual benefits. Personally, I agree to this term and reason why I am going to describe it now. \nTo begin with, schools are places where the most of our children's life was spent, so there would be created basics of pupils and it depicts their future.",
+  "word_count": 66,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "* States a position (agree), but the paraphrasing of the prompt is weak and slightly confusing.\n    *   **Paragraph 2 (Body):** \"To begin with, schools are places where the most of our children's life was spent, so there would be created basics of pupils and it depicts their future.\"\n        *   *Grammar:* \"the most of\" (incorrect), \"was spent\" (tense mismatch with general truth), \"there would be created basics\" (passive voice error/awkward), \"depicts their future\" (wrong word choice).\n        *   *Task Response:* Starts an argument but stops immediately. No development, no examples.\n    *   **Overall Impression:** This is a severe underlength response. In a real exam, this would be heavily penalized. The user likely just pasted a draft or a partial attempt. I need to treat it as a \"sample\" but acknowledge the length issue. If I grade it strictly as a full essay, it would be a Band 3 or 4 due to length. However, usually, when users submit short texts in these prompts, they want feedback on the *quality* of the writing provided, not just a \"Fail\" for length. I will balance this: I will mark it down significantly for Task Response (incomplete) and",
+    "lexical": "* 5.0. (Attempts some words like 'vital', 'depicts', but usage is often incorrect).\n        *"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay (only two paragraphs) on the topic of the purpose of school (citizens/workers vs. individual benefit).\n    *   **Scoring Rules:** 0.5 increments, strict adherence to criteria, average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall ",
+  "_original_topic": "Some people think that the main purpose of school is to turn children into good citizens and workers, rather than to benefit them as individuals. To what extent do you agree or disagree?\n\nAccording to some people vital aim of schools is turning  pupils into good citizens or workers apparently from getting their individual benefits. Personally, I agree to this term and reason why I am going to describe it now. \nTo begin with, schools are places where the most of our children's life was spent, so there would be created basics of pupils and it depicts their future."
+}

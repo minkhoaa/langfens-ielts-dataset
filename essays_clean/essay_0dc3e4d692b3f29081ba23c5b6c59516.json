@@ -1,0 +1,21 @@
+{
+  "id": "e414fe0d-ce30-4f7b-b1b8-b680043882ec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates Australia’s export rates to four different destination countries – Japan, the US, China, and India – from 1990 to 2012.\nIn 1990, Australia exported the most to Japan (26%). However, export to Japan saw a significant decline until the early 2000s. From 2000 to 2012, the numbers continued to slowly decline, staying between 15% and below the 20% range.\nThe US had the second-highest rate at 11% in 1990. Nevertheless, there was a downward trend as the rate never exceeded 11%, reaching its lowest point in 2010 with a mere 5% contribution to Australia’s exports. Despite hitting rock bottom, the rate started to recover from 2010 onwards.\nChina experienced the most significant increase as an export destination, despite starting with only 3% in 1990. Surpassing both Japan and the US, China became Australia’s leading export destination country in 2010 with a rate exceeding 28%.\nIndia, initially in fourth place in 1990 with a 2% share, maintained its last-place position in 2012, contributing only 5% to Australia’s exports. Export numbers to India began to rise from 2000 onwards, briefly surpassing the US between 2005 and 2010. However, the US reclaimed the third position between 2010 and 2012.",
+  "word_count": 199,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well by summarizing the trends in Australian exports to Japan, the US, China, and India from 1990 to 2012. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor issues with the flow of information and the accuracy of details.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and there is room for improvement in the precision of vocabulary.",
+    "grammar": "A wide range of grammatical structures is used with overall accuracy. Some minor errors in sentence structure and tense consistency can be noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

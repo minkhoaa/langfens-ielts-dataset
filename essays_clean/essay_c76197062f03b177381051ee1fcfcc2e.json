@@ -1,0 +1,16 @@
+{
+  "id": "5423f93b-db20-411e-8eba-20ba1cf8a156",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The graph below shows average carbon dioxide (CO2) emissions per person in the United Kingdom, Sweden, Italy and Portugal between 1967 and 2007. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the average amount of greenhouse emissions per individuals in four different regions: the UK, Sweden, Italy, and Portugal from 1967 to 2007.\nOverall, United Kingdom and Sweden both witnessed a considerable dip, whereas Italy and Portugal showed a substantial growth. Additionally, British individuals constantly responsibled for the highest average amount, while Sweden matched Portugal to host the lowest figure towards the end.\nLooking at the graph in more detail, the UK consistently held the highest number although it saw a steady decline from nearly 11 to roughly 9 metric tonnes towards the end. Sweden followed closely at above 8 metric tonnes in 1967. After experiencing a sharp surge to just over 10, this figure then dramatically plunged to around 7 metric tonnes in 1987. Subsequently, it continued to fall gradually and finished at the last place with nearly 6 metric tonnes.\nOn the other hand, Italy climbed nearly two times from just over 4 to almost 8 metric tonnes, surpassing Sweden by the end of the period. Similarly, Portugal represented the most significant increase from approximately 1 in 1967 to almost 6, reaching the same level as Sweden in 2007. Therefore, it continuously responsibled for the smallest figure throughout the period.",
+  "word_count": 205,
+  "band_overall": 4.0,
+  "band_task_response": 4.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

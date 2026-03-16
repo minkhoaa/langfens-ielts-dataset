@@ -1,0 +1,21 @@
+{
+  "id": "d519add3-3399-40b3-adbc-7363972c0243",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7698 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph gives information about the changing trends in fast food consumption in Britain over the two-decade period from 1970 to 1990. Overall, pizza was the most consumed fast food at the beginning of the period, but its popularity declined dramatically over time. Meanwhile, hamburgers and fish and chips saw a significant increase, although they were initially the least preferred items.\nLooking more closely at the data, pizza was initially the most popular fast food, at around 300 grams in 1970, before it dropped sharply to 210 grams by 1980. After that, its consumption remained constant, with no further rise or decline. In contrast, hamburgers started at approximately 20 grams in 1970 and increased gradually to 100 grams in 1985. Over the next five years, they saw a sharp jump from 100 to 300 grams, reaching that figure by the end of the period.\nFinally, although fish and chips was the least consumed item at the start, it rose steadily throughout the period and became the most favored choice in 1990, at around 500 grams.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well, providing a good overview of the trends. However, there are some inaccuracies in the data interpretation, which affect the overall score.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured, and the information flows logically.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. However, some of the word choices could be more precise and sophisticated.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

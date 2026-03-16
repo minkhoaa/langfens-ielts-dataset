@@ -1,0 +1,21 @@
+{
+  "id": "06abcced-476b-4eb5-aef4-3f3e34b04444",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2231 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given display illustrates the data about the ten countries that produced and consumed the largest electricity in 2014.\nOverall, China and the United States led in both electricity use and output. Generation exceeded in all the countries except Germany.\nIt is obvious that China has the strongest point about generation and consumption with 5398 and 5322 from other countries. The United States is the second largest consumer about 4099 generated, 3866 billion kwh consumed.\nIn the other eight countries Russia was the only one whose produced more than 1000 kWh, 1057 produced, 1038 consumed respectively. In comparison, the corresponding figures for Korea were the smallest which is 485.1, 449.5 kWh\nIn terms of Japan, Canada, France and Brazil consumption and generation ranged roughly from 455 to 857 and from 526 to 936. It is also noteworthy to say that Germany was only country which used more power than it generated at 582.5 and 526 billion kWh respectively.",
+  "word_count": 158,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the bar chart, highlighting the top countries for electricity production and consumption. However, there are some inaccuracies and the comparisons are not consistently made.",
+    "coherence": "The report is generally coherent and the message is understandable. However, there are some issues with paragraphing and the organization of ideas. The use of cohesive devices could be improved for better flow.",
+    "lexical": "There is a range of vocabulary used, but some inaccuracies and repetition are present. More precise and varied vocabulary could be used to better describe the data.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are issues with grammatical accuracy, especially with verb tenses and word choice. Punctuation and sentence structure could also be improved for clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

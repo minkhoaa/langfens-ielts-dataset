@@ -1,0 +1,21 @@
+{
+  "id": "2a19e411-980c-4a07-824d-409029ec6add",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows one method of manufacturing ceramic pots.",
+  "essay_text": "The picture describes the process of manufacturing clay pots.\nOverall, the process comprises a number of stages, beginning with the collection of raw materials, going through different mixing and forming stages, and ending with the final products being displayed.\nAt the beginning of the process, the raw materials are dug up by excavators, after which they are transported to factories, where they undergo two rounds of crushing. Subsequently, the crushed clay is mixed with water and poured into molds, where it is left to dry for four to six hours in order to solidify into its final pot shapes. Once the separate parts are dry, they are assembled to create functional pots.\nThe process continues with the pots being heated to 1000 degrees Celsius in a large oven, which removes any remaining moisture and simultaneously hardens them. The pots are then dipped into a color mixture, at which point they undergo the process of color firing. This helps enhance their visual appeal, as well as increase their resistance to stains and damage. Finally, the finished pots are brought to display, ready for further distribution.",
+  "word_count": 184,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the visual information. There is a minor omission in the description of the color firing process, which is not fully explained.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, which are generally used accurately and appropriately. There are a few instances where more precise vocabulary could be used.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are varied and complex, and the grammar is consistently correct."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

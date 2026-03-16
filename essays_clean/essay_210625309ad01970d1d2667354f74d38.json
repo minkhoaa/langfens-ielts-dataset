@@ -1,0 +1,21 @@
+{
+  "id": "e4ef24e6-63f7-4a34-93f9-6c940e03eacf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5800 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables display the temperature ranges, sunrise, and sunset times for London, UK, and Sydney, Australia, over the weekend of December 28th to 30th, 2018.\nOverall, Sydney experienced much higher temperatures and more daylight compared to London during this period. Sydney’s daily maximum temperatures ranged from 26°C to 31°C, while in London, the maximum temperatures were considerably lower, varying between 9°C and 13°C. Similarly, the minimum temperatures in Sydney ranged from 17°C to 19°C, whereas London experienced much cooler nights, with minimum temperatures between 3°C and 5°C.\nIn terms of daylight, Sydney had significantly more daylight hours than London. Sunrise occurred at around 05:45 each day in Sydney, while in London, the sun rose much later, between 08:05 and 08:06. Sunset times also varied considerably, with Sydney experiencing sunsets around 20:06 to 20:07, giving it about 14 hours of daylight each day. In contrast, London had sunset times between 15:57 and 15:59, resulting in approximately 8 hours of daylight.\nIn summary, Sydney had much warmer temperatures and longer daylight hours compared to the colder and shorter days in London during the weekend in December 2018.",
+  "word_count": 185,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the key features and comparisons between the two cities.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately.",
+    "grammar": "The grammar is accurate and the range of structures used is impressive."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

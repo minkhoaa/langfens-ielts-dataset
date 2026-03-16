@@ -1,0 +1,21 @@
+{
+  "id": "08a2b2da-d49d-47c5-acbb-37bb54eb0ce0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The pie charts display how different kinds of fuels compared with each other in terms of energy production of France in 1995 and 2005.\nOverall, except for Petro the percentages of gas, coal, nuclear, and other types of energy sources increased over a decade. In both time periods, coal had the highest percentages for generating energy, while other types of energy produced the least amount of energy.\nFirst of all, coal constituted 29.8% of the total energy production of France in 1995 and rose slightly to 30.93% over a decade. Gas experienced a similar growth from 29.63% to 30.31% (in 1995 and 2005, respectively). In the same time period, petroleum underwent a significant fall of around 10% from 29.27% to 19.55%.\nOn the other hand, the proportions of nuclear and other types of energy climbed significantly. As compared to 6.4% in 1995, the atomic energy amounted to 10.1% of France’s total energy production in 2005. Other types of energy reached 9.1% in 2005 after being at 4.9% in 1995.",
+  "word_count": 169,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the information presented in the pie charts. It effectively compares the energy production trends between 1995 and 2005, highlighting the key changes and providing specific data points.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the transitions between them are smooth and natural. The use of cohesive devices enhances the flow of information.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate terms to describe the data. The language is sophisticated and natural, with no signs of repetition or redundancy.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are varied and complex, demonstrating a high level of control over grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

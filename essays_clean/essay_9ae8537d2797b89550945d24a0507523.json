@@ -1,0 +1,21 @@
+{
+  "id": "02d6d469-4041-4102-b13b-40d3020009e1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The given bar chart illustrates the electricity produced in united states by reusable and non-reusable power in 2009 and 2019. There are two main power sources is renewable and non-renewable such as petroleum, renewables, nuclear, natural gas, coal, solar, wind, geothermal, plant/animal matter, and hydroelectric. The data is calibrated in billion kilowatt-hours.\nTo start with, Non-renewable energy sources, in 2019 petroleum was produced to low as compare to 2009. Renewables was produced less but after a decade it’s uplifted. Nuclear was produced almost same amount. But the natural gas production was too towering in 2019. In coal it was inverse, in 2009 it’s too tall. It’s the sky-scraping in non-renewable energy source.\nMoreover, renewable energy sources, solar wasn’t use as much in 2009. After, a decade it’s quite improve. Wind was use little bit in 2009 but the number of wind energy was extreme changed. Geothermal energy and plant/animal matter were not much used in both the years. But the maximum used of hydroelectric was done in both the years.\nTo conclude, the maximum amount of energy produced by non-renewable energy sources. But gradually the use of non-renewable energy is pumped in future.",
+  "word_count": 193,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report has some coherence and cohesion issues, making it slightly challenging to follow. The organization of ideas and paragraphing could be improved for better clarity and flow.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report's quality.",
+    "grammar": "While a variety of sentence structures are attempted, there are grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence construction is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

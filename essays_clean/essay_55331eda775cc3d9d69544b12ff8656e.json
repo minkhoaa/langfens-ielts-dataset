@@ -1,0 +1,21 @@
+{
+  "id": "ecdb75c6-3e44-424f-bdd7-e59df962a7b4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram displays how sugar is manufactured from sugar cane.\nOverall, it is a linear process consisting of four main stages: farming, crushing, separating and drying.\nThe first step is to grow sugar cane and it takes about 12 to 18 months for it to mature. After it has fully grown, it is harvested either manually or mechanically. The manual method involves farmers removing the leaves first and then chopping the canes, while the mechanized method uses machines to cut the canes directly.\nThe harvested canes are then crushed in a mill to extract the juice, which later on is purified using a limestone filter. Next, the purified juice is boiled in an evaporator to remove water, which concentrates it into a syrup. The syrup is then poured into a centrifuge where it is spun at high speed to separate the sugar crystals. Finally, the crystals are dried and cooled and the end product is sugar.",
+  "word_count": 156,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately by describing the sugar making process from sugar cane. The report covers the main stages of farming, crushing, separating, and drying. However, it could have included more specific details about the 7 steps mentioned in the description.",
+    "coherence": "The report is generally well-organized and coherent, with clear progression from one stage of the process to the next. The use of cohesive devices helps to link ideas together. However, there are a few instances where more explicit linking words could have been used for smoother transitions.",
+    "lexical": "The vocabulary used is varied and generally accurate. There is a good range of terminology related to the sugar making process, and the report demonstrates a precise use of vocabulary. Some more sophisticated or specific technical terms could have been included to enhance the lexical resource further.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of sentences are error-free. The punctuation and grammar are used correctly for the most part, contributing to the overall clarity of the report. However, a few minor errors in sentence structure and punctuation are present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

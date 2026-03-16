@@ -1,0 +1,21 @@
+{
+  "id": "95013330-e43a-4516-a6e9-7fcbbb5d1e23",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10385 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart details the frequency of requests in person, by letter/email, and by telephone at a UK tourist office in the first 6 months of a given year.\nLooking from an overall perspective, it is readily apparent that n-person requests increased from the least to most common over the period, overtaking telephone, which also rose. Information requests by email and letter declined and were by far the least frequent by the end of the time surveyed.\nIn January, in-person information requests were the lowest of all 3 categories at approximately 420. In contrast, written requests and telephone calls stood at 770 and 900 in turn. By mid-March, in-person questions (1,000) had surpassed other queries, an upwards trend that persisted and culminated at 1,900 to finish the period.\nIn comparison, telephone requests fluctuated between 800 and 1,000 until the beginning of April prior to growing sharply to end just behind in-person requests at 1,600. Letter and email requests fell marginally until March (to 700), before a steep drop, and a leveling off at 400 from May to June",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task and provides a good overview of the information. Minor inaccuracies in data points do not detract from the overall quality.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly from one point to the next.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. There is some minor repetition, but this does not significantly impact the overall quality.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, there are a few minor grammatical errors that could be improved."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3d3f6df5-8452-4cff-bd73-21b877a04a8e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10565 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the changes in the three various sectors of Manchester city center over 9 years, from 2003 to 2012.\nOverall, starting with burglary, it has drastically decreased and remained in a certain position over the years while car theft seems to have a slight increase, as for robbery, after having small ups and lows, it got to the same point it started at.\nFirstly, burglary took the highest ranking spot, starting at approximately 3,400 percent in 2003, after a slight increase of 300 percent over a year. It then dramatically fell to nearly 1,000 percent in 2008, however, picked itself up to 1,500 percent in 2009 and stayed around that level for 3 years. whereas, car theft showed a slight drop at 2,000 percent in 2006 and gradually started to increase its pace up to around 2,500 and 2,800 percent in 2010, and 2012.\nLastly, robbery did not show much difference over the 9 years. It ranked the lowest, starting at around 500 percent in 2003. It stayed inside the 500 to 1,000 percent range after some minimum increases and decreases. In 2012, it fell to where it started.",
+  "word_count": 191,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends, but some details are inaccurate and the analysis could be more precise.",
+    "coherence": "The report is generally well-organized, but some sentences are a bit awkward and could be improved for clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "There are a few grammatical errors that affect the clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

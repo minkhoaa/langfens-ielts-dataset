@@ -1,0 +1,21 @@
+{
+  "id": "2b9f62ec-d787-4cea-a42c-022c17e2893e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1662 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts illustrate the amount of film released per genre and the total revenues from the sale of cinema tickets, both expressed in percentage, in 1996 and 2006.\nOverall, from 1996 to 2006, the production of movies increased for every genre, except for romance. In the same way, the sales of tickets rose, without, however, considering the one for romance which declined.\nIn particular, while the realese of drama grew by 10%, the one of comedy by 5% and the one of fantasy a little bit less than 5%, the number of romance on the market did not changed and remained constant at approximately 7%.\nEven though drama movies are the most released ones, the audience preferred comedy films, whose ticket sales surged from 20% to 23%. Drama are the second most watched films, with a marginal increase in their ticket sale, followed by fantasy ones, which on the contary saw a considerable increase in revenues. On the other hand, popularity of romances declined and its sales plummed drammatically, dimishing by an half.",
+  "word_count": 174,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graphs and makes relevant comparisons. However, there are some inaccuracies in the data presented, such as the percentage changes and the total percentage of romance films in 2006.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure. However, there are some issues with clarity and accuracy, particularly in the comparison of data between the two years.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement and preposition usage that impact the grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

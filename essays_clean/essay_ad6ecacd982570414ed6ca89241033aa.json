@@ -1,0 +1,21 @@
+{
+  "id": "b26e03a1-7997-4908-b352-c4d5418bc1c6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3019 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie chart illustrates the percentage of the capacity in terms of energy, categorized into five categories: fossil fuels, wind, nuclear, solar, and other renewable resources, in 2015 and the projection for 2040. The figures are given in gigawatts (GW).\nOverall, it is apparent that the majority of the demographics in the past, compared to the expected future energy use, were based on fossil fuels, followed by renewables, while other proportions of energy types show disparity between the given periods.\nTo begin with, in the past (2015), the capacity that relied noticeably on fossil fuels is predicted to be 20 percent lower by 2040. However, throughout these 25 years, other renewables are ranked the same compared to fossil fuels, with a third being seen in renewables. Additionally, the minority capacity is obviously shown in both years in nuclear. Interestingly, with the provision of solar energy, it will be nine times higher, accounting for 18%. Lastly, wind resources will be higher by seven percent by the end of the given period.",
+  "word_count": 170,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by comparing the energy capacity in gigawatts (GW) in 2015 with the predictions for 2040. There are minor inaccuracies in the data representation, such as stating that other renewables are ranked the same compared to fossil fuels, which is not accurate according to the description provided.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically presented. However, there are some instances of awkward phrasing and minor disruptions in cohesion. The overall structure is clear, but some improvements in linking ideas could enhance coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a precise choice of words. The student shows a strong command of vocabulary related to energy capacity and percentages. Some minor inaccuracies and repetitions are present, but they do not significantly impact the overall lexical resource.",
+    "grammar": "The student displays a wide range of grammatical structures with mostly accurate and appropriate use of punctuation and grammar. Some errors in sentence structure and tense consistency are noted, but they do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

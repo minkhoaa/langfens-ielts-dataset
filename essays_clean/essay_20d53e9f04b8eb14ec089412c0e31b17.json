@@ -1,0 +1,21 @@
+{
+  "id": "8d6a348c-cc69-46ee-ba80-1267baff1c22",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below give information on the ages of the populations of Yemen and Italy in 2000 and projections for 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided pie charts illustrate the age distribution of the populations of Yemen and Italy in the year 2000, and the expected changes in percentages for the year 2050.\nOverall, the largest proportions in both countries in 2000 and the projected 2050 are individuals aged 15 to 59 years.\nIn 2000, Yemen’s population was predominantly comprised of individuals aged 0-14 years, accounting for approximately half of the total population. This percentage is anticipated to decrease to 37% by 2050. The age group of 15-59 years constituted the second largest segment at a little over 45% in 2000, but it is expected to rise significantly to 57.3% in 2050. The smallest proportion in both years was for individuals aged 60 and above, at almost 4% in 2000 and around 6% in 2050.\nRegarding Italy, the percentage of individuals aged 60 and above, was the highest in 2000 at 61.6% and is estimated to decrease to 46.2% by 2050. The age group of 15-59 years had the middle percentage in both 2000 and the projected 2050, increasing from 24.1% to 42.3%. In contrast, the population aged 15-59 years accounted for 14.3% in 2000 and is predicted to decline to 11.5% in 2050.",
+  "word_count": 200,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by comparing the age distribution of Yemen and Italy in 2000 and 2050. However, there are some inaccuracies in the percentages mentioned.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas within and between paragraphs. However, some improvements can be made in linking the information more effectively.",
+    "lexical": "There is a good range of vocabulary used to describe the age groups and percentages. However, some inaccuracies and repetitions are present. Try to vary the vocabulary more for a higher score.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are minor errors in sentence structures and word forms, but they do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

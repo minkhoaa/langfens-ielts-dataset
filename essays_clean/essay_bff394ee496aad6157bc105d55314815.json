@@ -1,0 +1,21 @@
+{
+  "id": "28f57557-e0e3-46e4-bf40-6520f4491e6d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4653 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the average price of monthly plans from four cell phone contractors in a European nation in the first three quarters of 2002.\nOverall, there was an increase in the figures for all companies, except for Sim TX whose price remained unchanged over the period shown. In addition, the monthly cost of Alpha’s contract experienced the most remarkable growth.\nAlpha originally oﬀered the lowest price in the beginning of 2002 at only 5 euros per month. The price remained relatively stable during the next 5 months before a surge to 25 euros in September, which made Alpha the most expensive contractor examined. Meanwhile, Domo’s users had to pay the highest price for the majority of 2002 as the price rose gradually from January to July, followed by a slight decrease to about 23 euros by September. Similarly, there was gradual growth in the price of Lex’s contract, from approximately 12 euros in January to 17 euros in September.\nOn the other hand, after peaking at 14 euros in June, the average cost of Sim TX decreased and returned to its original price of 8 euros.",
+  "word_count": 187,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the chart, highlighting the trends and changes in the average monthly cost of mobile phone contracts for four companies over the specified period. However, there are minor inaccuracies in the details mentioned, such as the price of Domo in September and the peak price of Lex in July.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. The use of cohesive devices helps in connecting ideas within and between sentences. However, there are some instances where the flow could be improved for better coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to describing trends and changes in prices over time. There is also an attempt to use varied vocabulary to avoid repetition. Some minor errors in word choice and collocations are present.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The majority of sentences are grammatically correct, with only a few minor errors in sentence structure and verb tense."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

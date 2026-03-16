@@ -1,0 +1,21 @@
+{
+  "id": "801717e0-517d-452a-a90e-cf9e5fa0ea4e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5618 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph compares the America’s expenditure on Health, Space, Energy, General Science and other unnamed categories from 1980 to 2008.\nOverall, it can be seen that the majority of the US’ spending was allocated to research for health, while General Science received the least funding throughout the period.\nStarting at above $7 billions in 1980, the government expenditure on research into Health slightly dropped in the next 4 years before shooting up to the all-time high of around $21 billions in 2004. Despite a significant decline until 2008, spending on Health was still by far the highest. In contrast, the money allocated for General Science was the lowest of the five research categories, beginning at below $5 million in the first year, steadily climb up to $5 millions in 2008.\nRegarding the remaining research fields, there was also a boost in the money that was spent on Energy and Space research, from just over $5 millions and $6millions in 1980 to around $7 billions and $8 billions in 2008. Meanwhile, other unknown research field suffer a decrease for the majority of the time frame, from about $7 millions in 1980 fell down to just slightly higher than $5 million in 2008.",
+  "word_count": 203,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the graph and provides an overview of the trends in government spending on research from 1980 to 2008. However, there are some inaccuracies in the specific figures mentioned, and the description of the trends is not always precise.",
+    "coherence": "The report is generally coherent and the ideas are logically organized. However, there are some issues with cohesion, as the use of linking words and phrases could be improved for smoother connections between sentences and paragraphs.",
+    "lexical": "There is a good range of vocabulary used, but there are instances of inaccuracies and imprecise word choices. Additionally, some sentences could be phrased more naturally and effectively.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are noticeable errors in sentence structure, verb tenses, and prepositions. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

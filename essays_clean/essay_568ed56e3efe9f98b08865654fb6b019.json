@@ -1,0 +1,21 @@
+{
+  "id": "4971f029-be27-490f-98db-76364c93d78a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8860 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart provides information about the average weekly consumption of fish and three types of meat in a European country from 1979 to 2004.\nOverall, chicken consumption increased steadily over the period, while beef, lamb, and fish all saw declines. Notably, beef, which was the most popular meat in 1979, was surpassed by chicken in the latter half of the period.\nIn 1979, an average person consumed over 200 grams of beef weekly, compared to around 150 grams of lamb or chicken. Fish was the least favored, with only about 60 grams consumed per week.\nIn the following decades, beef consumption fell sharply to just over 100 grams on average, while chicken rose significantly, peaking at around 250 grams per week. In contrast, lamb consumption decreased steadily from 150 grams to around 60 grams consumed weekly, and fish consumption also declined, falling to just below 50 grams per week by the end of the period.",
+  "word_count": 156,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the graph and making relevant comparisons. Minor inaccuracies in data points are insignificant.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and the use of cohesive devices are seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could enhance the sophistication of the language.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is virtually error-free, demonstrating a wide range of grammatical structures with complete accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b37e847b-5f46-4c63-86b9-56e77f86d32e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2810 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the data of underground railway systems in six major cities, including their opening dates, kilometers of track, and the number of passengers per year in millions.\nOverall, a significant number of people travel on the Tokyo underground railway, while Kyoto has the lowest number of passengers using its underground system.\nAccording to the table, the underground railway in London was established in 1863, with a total track length of 394 kilometers. Each year, it serves 775 million passengers. Similarly, the underground track in Paris was constructed in 1990, spanning 199 kilometers.\nNext, the railway system in Tokyo opened in 1927 and has a route length of 155 kilometers. It has the highest number of passengers, with 1,928 million traveling annually.\nMoreover, the opening date of the Washington, D.C. railway was in 1976, carrying 144 million passengers each year with a route length of 126 kilometers. Additionally, the underground railway system in Kyoto was established in 1981, where only a very low number of passengers, about 45 million, use the service each year.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by including more specific comparisons between the cities.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow smoothly and the information is presented logically.",
+    "lexical": "The report uses a good range of vocabulary, but could be more sophisticated in places.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

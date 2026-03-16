@@ -1,0 +1,21 @@
+{
+  "id": "3531b190-e04b-4ce9-9989-9cd9cdabc3a1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12544 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the production rates of three primary fuel types in the UK from 1981 to 2000. Overall, petroleum consistently remained the most prominent fuel choice throughout the period.\nIn 1981, natural gas was the least used, with production at 40 units, compared to coal and petroleum, which had higher production levels of 80 and nearly 100 units, respectively. By 1986, petroleum usage had significantly increased to 140 units, while natural gas remained relatively stable at around 40 units. In contrast, coal production saw a notable decrease to 40 units in 1986 but stabilized at approximately 60 units in 1991.\nFrom 1991 onwards, coal production continued to decline, reaching its lowest point of 35 units by 2000. Meanwhile, petroleum production experienced a minor dip in 1991 but then resumed its upward trend, maintaining a leading position with 140 units by 2000. Natural gas production gradually increased from 1992, reaching 100 units by the end of the period, making it the second most produced fuel.\nIn summary, while petroleum maintained the highest production levels throughout the period, natural gas saw gradual growth, and coal production declined significantly.",
+  "word_count": 187,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared appropriately.",
+    "coherence": "The report is very well-organized and easy to follow. The paragraphs flow smoothly and logically.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

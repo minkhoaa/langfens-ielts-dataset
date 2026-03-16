@@ -1,0 +1,21 @@
+{
+  "id": "ceed2f87-cf89-4435-b7bd-ded0c69dcd0d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram compares the water cycle in forested and urban environments, highlighting the differences in water movement.\nOverall, the water cycle is a continuous process that repeats over time. In both environments, the process starts with precipitation (rainfall) and ends with runoff.\nIn the forested area, rainwater infiltrates the permeable topsoil and moves downward through the less permeable subsoil and rock layers. Some of the water is stored in the water table and flows into rivers through baseflow. Additionally, trees release moisture through transpiration, and evaporation also occurs, helping to maintain the natural cycle.\nIn contrast, the urban water cycle is different and less eco-friendly. Due to paved surfaces, water infiltration is reduced, leading to weaker baseflow. Instead, water runs off more quickly, carrying pollutants into rivers. Erosion increases, while evaporation and transpiration are lower due to the lack of trees. As a result, urban environments experience more polluted runoff and water management challenges.",
+  "word_count": 154,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The comparisons are smoothly integrated.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally.",
+    "grammar": "The grammar is flawless and a wide range of structures are used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

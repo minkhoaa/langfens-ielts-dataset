@@ -1,0 +1,21 @@
+{
+  "id": "096c98df-fe87-4865-90d6-9c1a7cefcfb5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram depicts the linear procedure of creating fresh and concentrated orange juice, intended for retail sale in supermarkets.\nOverall, the process consists of 17 steps that can be grouped into three primary phases. These phases involve the production and transportation of fresh orange juice to supermarkets, the processing of fresh juice to produce concentrated juice for storage, and the creation of reconstituted orange juice for sale.\nThe procedure begins with the delivery of fresh oranges to a factory, where the fruit is washed, and the juice is extracted. Any remaining solid waste is repurposed for animal feed. Subsequently, the fresh juice is either transported in refrigerated vehicles for evaporation or packaged and shipped to supermarkets for direct sale to consumers.\nA distinct facility is responsible for evaporating the juice, removing water and resulting in the creation of concentrated orange juice, which is then packaged into cans and stored in a warehouse. When necessary, the orange concentrate is transported to a processing plant where it is mixed with water, packaged, and ultimately shipped to supermarkets for retail sale.",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the process, highlighting the main features and making relevant comparisons. The report is well-organized and easy to follow.",
+    "coherence": "The report is well-structured and cohesive, with clear transitions between paragraphs and ideas. The information flows smoothly and logically.",
+    "lexical": "The report demonstrates a good range of vocabulary, using precise and appropriate terms to describe the process. The language is clear and concise.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is correct and contributes to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

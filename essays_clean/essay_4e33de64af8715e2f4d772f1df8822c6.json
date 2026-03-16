@@ -1,0 +1,21 @@
+{
+  "id": "98e2d857-f27b-4bbb-a6dd-b2493e7dc484",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10929 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the percentage of renewable energy in the total supply across four different countries, with measurements given in percent.\nOverall, all of these countries began to increase their use of renewable energy sources for generating electricity during this period.\nTo begin with, Norway was the country that utilized the most renewable energy for electricity generation, starting at 61% at the beginning of the period. It maintained this lead throughout, rising to almost 80% by the end. Additionally, Iceland showed a slight improvement in its energy usage, with its percentage increasing from 51% to 56% over three years.\nIn contrast, Australia had the lowest percentage of renewable energy use at the start of the 21st century, initially at 8%. This figure only increased by one percent, reaching 9% in seven years. Similarly, Germany experienced a modest increase of nearly 6%, growing from 12% to 18% during the same period.\nTo sum up, all four countries have decided that utilizing renewable resources, such as solar and wind energy, is more advantageous for generating electricity.",
+  "word_count": 175,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task but contains some inaccuracies in the data. The overall analysis is good, but minor improvements in data accuracy would elevate the response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly.",
+    "lexical": "The vocabulary is adequate, but some more sophisticated language could be used to enhance the report. The range of vocabulary is sufficient, but there is room for improvement in precision and variety.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

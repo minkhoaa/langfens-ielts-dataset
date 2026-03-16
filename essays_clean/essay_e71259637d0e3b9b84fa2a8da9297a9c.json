@@ -1,0 +1,21 @@
+{
+  "id": "97ff57d8-3704-45fe-ae84-e8cfb5f37e41",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The diagram delineates the process of electricity generation through geothermal energy.\nOverall, the process comprises five sequential stages, commencing with the injection of cold water and culminating in the generation of electricity via a generator.\nIn the initial phase, cold water is introduced into an injection well, descending through a pipe that extends 4.5 kilometers into the geothermal zone, where it encounters heated geological formations. As it traverses this region, the water experiences a significant temperature elevation due to the thermal energy emanating from the hot rocks surrounding it.\nSubsequently, the heated water is channeled into the production well, where it undergoes a further transformation into steam. This steam ascends to a turbine, which harnesses its kinetic energy to drive a generator, thus facilitating the conversion of thermal energy into electrical energy. The produced electricity is then conveyed to a condenser, where the steam is transformed back into water, completing the cycle as it returns to the reservoir for re-injection.",
+  "word_count": 160,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes all the stages of the process and provides a clear and concise overview of how geothermal energy is used to generate electricity.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences. The information flows smoothly and effortlessly.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the process. The vocabulary is used accurately and appropriately throughout.",
+    "grammar": "The report exhibits a wide range of grammatical structures, including complex sentences and varied sentence lengths. The grammar is accurate and error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

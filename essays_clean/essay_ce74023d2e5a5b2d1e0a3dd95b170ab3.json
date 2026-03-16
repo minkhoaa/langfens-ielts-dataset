@@ -1,0 +1,21 @@
+{
+  "id": "3adf47fe-2fff-48d8-b113-d449b8e069ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6382 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of unemployment in the United States and Japan between March 1993 and March 1999.\nOverall, the unemployment rates in both countries showed significant changes over the six-year period. Unemployment in the United States signified a significant decrease. It dropped considerably from 1993 to 1995, reaching 5.5%, and then declined sharply towards 1998, constituting 4.5%. By 1999, the unemployment rates plunged to over 4%.\nConversely, Japan’s unemployment rate depicted a consistent increase. It started at below 2.5% in 1993, increasing steadily to 3% in 1995, before continuing to grow moderately until 1998, accounting for 3.5%. In 1999, a rapid rise occurred, peaking at over 4.5%, which was higher than the employment of the United States in the same period.\nIn summary, unemployment rates in both countries exhibited a contrasting trend throughout the period, with the United States decreasing consistently, plummeting in March 1999, while Japan marked a notable increase, culminating by March 1999.",
+  "word_count": 158,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the data interpretation. The report could be improved by providing more specific details about the fluctuations in the unemployment rates.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a wide range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

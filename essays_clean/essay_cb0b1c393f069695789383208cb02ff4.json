@@ -1,0 +1,21 @@
+{
+  "id": "b59eae9e-ceee-4cc8-827d-1fc656ee0bcb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The provided maps show the difference of underground tunnel system for vehicles between two different Australian regions.\nOverall, in the first city the underground tunnel built earlier than the second city but cost a lot cheaper compared to the second city. The first city tunnels are smaller and designed only with two tunnel that can hold two cars on each tunnel, whereas in second city tunnels are larger that can hold more cars. Additionally, they have differences in their construction and length.\nIn the first city, the underground tunnel system had been built under the bridge that connected between two areas. Built in 1986-1998 that cost approximately $555 million with two tunnel that can take up to two cars on each tunnel. This tunnel has been built 1,5 meters under the sea-level surrounded by sand and have length of 2,2 kilometers.\nOn the other hand, the second city built their underground tunnel under the highway in central city. Built in 2002-2006 that cost around $1,1 billion with two tunnel that can take up to three vehicles on each tunnel. The tunnel built 2,5 meters under the sea-level surrounded by stone and clay and have length of 3,6 kilometers.",
+  "word_count": 198,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the two tunnel systems. However, it could be improved by providing more specific comparisons between the two systems.",
+    "coherence": "The report is generally well-organized, but there are some grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains a number of grammatical errors, particularly in the use of articles and prepositions."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

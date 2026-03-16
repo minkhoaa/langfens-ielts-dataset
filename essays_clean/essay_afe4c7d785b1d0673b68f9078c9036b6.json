@@ -1,0 +1,21 @@
+{
+  "id": "2070e5c7-6a41-42b3-afa9-26825b0ba39f",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "A lot of old people are suffering from loneliness these days. They also lack physical fitness.\nWhat do you think are the reasons for this problem?\nCan you think of possible solutions?",
+  "essay_text": "Although some people argue that the today's youth doesn't pay attention to the valuable advice of their parents. Nowadays, education system plays a prominent role in making and teaching students the importance of independence. I will illustrate my reasons for disagreement for this statement in the following paragraphs.\n\nFirstly, in today's globalized world,",
+  "word_count": 53,
+  "band_overall": null,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is completely off-topic. The writer seems to have used a template or memorized response for a different question (likely about youth listening to parents or education). It does not address loneliness, physical fitness, or solutions for the elderly. It is also incomplete.\n        *   *Score:* <4.5 (Specifically, Band 3 or 4). Band 3 is \"Does not adequately address any part of the task.\" Band 4 is \"Attempts to address the task but does not cover all parts.\" Since it addresses *none* of the actual prompt, Band 3 is appropriate. Let's stick to the prompt's instruction: \"If a criterion falls clearly below an acceptable basic level... label that criterion as '<4.5'\". I will label it as **3.0** to be precise but acknowledge the \"<4.5\" rule in spirit.",
+    "lexical": "\"prominent role,\" \"globalized world,\" \"valuable advice.\" The vocabulary is actually decent, but it's used in the wrong context.\n        *   *Score:* 5.0 (Uses a limited range of vocabulary, but this is not the main issue; the issue is relevance. However, strictly looking at the words used, they are okay. But because the essay is off-topic, the vocabulary doesn't communicate the required meaning. I'll give a 5.0 because the words themselves aren't bad, just misused)."
+  },
+  "level": "B2",
+  "quality_tier": "essay_only",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An incomplete essay (it cuts off after \"Firstly, in today's globalized world,\").\n    *   **Prompt:** \"A lot of old people are suffering from loneliness these days. They also lack physical fitness. What do you think are the reasons for this problem? Can you think of possible solutions?\"\n    *   **Constraint",
+  "_original_topic": "A lot of old people are suffering from loneliness these days. They also lack physical fitness.\nWhat do you think are the reasons for this problem?\nCan you think of possible solutions?\n\nAlthough some people argue that the today's youth doesn't pay attention to the valuable advice of their parents. Nowadays, education system plays a prominent role in making and teaching students the importance of independence. I will illustrate my reasons for disagreement for this statement in the following paragraphs.\n\nFirstly, in today's globalized world,"
+}

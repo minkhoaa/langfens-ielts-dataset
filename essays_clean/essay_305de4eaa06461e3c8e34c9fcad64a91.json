@@ -1,0 +1,21 @@
+{
+  "id": "7fe0e3b5-e961-4660-b875-23b3c1f6b280",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think news has no connection to people’s lives, so it is a waste of time to read news in the newspaper and watch news programs in television. To what extent do you agree or disagree?",
+  "essay_text": "The table compares percentages of consumer expenditure for three categories in five different countries in 2002.\r\n\r\nOverall, It is clearly seen that food, drinks and tobacco have the largest proportion by far for each country. Moreover, consumer spending for the leisure and education has the lowest percentages.\r\n\r\nInitially, in Turkey and Ireland, consumer spending on food, drinks and tobacco was significantly higher than the other countries, at %32,14 and %28.91 respectively. Secondly, expenditure on the leisure and education was also the highest in Turkey, at %4.35, whereas Italian consumers spent their money mostly on clothing and footwear with %9.\r\n\r\nIt is apparent that Sweden had the lowest proportion of expenditure for both food/drinks/tobacco and clothing/footwear categories, at roughly %16 and %5 respectively. For leisure and education, Spain had the lowest percentage, at nearly %2, while for the other categories it had almost average.",
+  "word_count": 143,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 1.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "Since the essay does not address the prompt at all, the score must be very low. The official band descriptors state that a Band 1 answer \"does not address the task\" or \"presents a wholly irrelevant response.\" A Band 2 answer \"addresses the task only partially.\" Since this is a full essay written for a different task, it is wholly irrelevant to the specific prompt given. Score: **1.0**.",
+    "lexical": "The vocabulary is appropriate for describing data (proportion, expenditure, categories, respectively, significantly higher). There are some minor errors (e.g., \"the leisure and education\" - unnecessary article, \"%32,14\" - comma instead of dot, though some locales use commas, IELTS usually prefers dots or standard formatting). Score: **6.5**."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think news has no connection to people’s lives, so it is a waste of time to read news in the newspaper and watch news programs in television. To what extent do you agree or disagree?\"\n    *   **Essay Content:** The user provided a response to a *completely different* prompt. The essay is about a table comparing consumer expenditure in five countries (Ireland, Italy, Spain, Sweden, Turkey) in 2002. This is a classic Task 1",
+  "_original_topic": "Some people think news has no connection to people’s lives, so it is a waste of time to read news in the newspaper and watch news programs in television. To what extent do you agree or disagree?\n\nThe table compares percentages of consumer expenditure for three categories in five different countries in 2002.\r\n\r\nOverall, It is clearly seen that food, drinks and tobacco have the largest proportion by far for each country. Moreover, consumer spending for the leisure and education has the lowest percentages.\r\n\r\nInitially, in Turkey and Ireland, consumer spending on food, drinks and tobacco was significantly higher than the other countries, at %32,14 and %28.91 respectively. Secondly, expenditure on the leisure and education was also the highest in Turkey, at %4.35, whereas Italian consumers spent their money mostly on clothing and footwear with %9.\r\n\r\nIt is apparent that Sweden had the lowest proportion of expenditure for both food/drinks/tobacco and clothing/footwear categories, at roughly %16 and %5 respectively. For leisure and education, Spain had the lowest percentage, at nearly %2, while for the other categories it had almost average."
+}

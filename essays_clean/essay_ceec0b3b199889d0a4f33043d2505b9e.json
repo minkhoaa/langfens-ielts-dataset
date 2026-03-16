@@ -1,0 +1,21 @@
+{
+  "id": "ea764fda-b042-416d-a231-9a232228049a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5547 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This pie chart illustrates the five major energy sources in USA, during the years 1980 and 1990.\nOverall, the major source of energy was oil, followed by natural gas, in the year 1980. Comparatively, in the year 1990, coal emerged as the second major energy source for USA, while oil remained the major source.\nIn terms of percentages, the highest contribution to energy was from oil, in both 1980 and 1990. In the year 1990 however, the percentage contributed by oil decreased by 9%. The second largest source of energy in the year 1980 was natural gas (exactly 26%), as compared to coal in 1990 (exactly 27%). The energy derived from natural gas and coal switched roles for the second and third major energy sources, from natural gas being second in 1980, to being third in 1990.\nOther sources which contribute to the energy include hydroelectric and nuclear power. In 1980, both the sources were contributing to only 10% (5% each) of the total energy generation. However, the contribution of nuclear power significantly rose to 10% over the period of 10 years.",
+  "word_count": 182,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing the main energy sources for the USA in 1980 and 1990. The key features of the charts are covered, but there could be more specific data mentioned.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some minor issues with paragraphing and the flow of ideas in a few places.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the data. The report demonstrates a variety of vocabulary related to energy sources and percentages.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are only minor errors in grammar and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

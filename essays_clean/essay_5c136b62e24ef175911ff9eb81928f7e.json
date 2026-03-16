@@ -1,0 +1,21 @@
+{
+  "id": "7faadbaa-e7e2-44c5-825b-59b7ecec9779",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1582 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart provides information on the number of trips to and from school using various modes of transport in 1990 and 2010.\nOverall, the data reveal significant declines in the use of most transport types, except for traveling to school as a car passenger, which saw a substantial increase over the period.\nIn detail, physical methods of traveling to school were more prevalent in 1990 compared to vehicle usage. Walking was the most popular method among students in 1990, but it experienced a significant drop over two decades, falling to 6 million trips per year and becoming the second most common mode in 2010. Cycling and walking combined with bus usage started at similar levels, but both saw declines of about threefold and twofold, reaching 2 million and 3 million trips per year, respectively, in 2010.\nConversely, the use of vehicles to reach school saw a dramatic rise. The number of trips as a car passenger surged by approximately 7 million, from just over 4 million to 11 million trips per year in 2010, even though it was less popular than walking in 1990. Meanwhile, bus usage also followed the trend of decline, dropping to 5 million trips in 2010.",
+  "word_count": 200,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are identified and compared effectively.",
+    "coherence": "The report is very well-organized and easy to follow. The information is presented logically and coherently.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

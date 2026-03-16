@@ -1,0 +1,21 @@
+{
+  "id": "a9362d99-93e3-426f-ac4a-fd0009b19786",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4897 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the fluctuation in the number of tourists visiting a specific Caribbean island from 2010 to 2017.\nOverall, the graph demonstrates an increasing trend in the total number of tourists over the period, with variations in the counts of visitors staying on cruise ships and on the island.\nThe total number of tourists started at 1 million in 2010 and experienced significant growth to reach 3.5 million in 2017. The visitors opting for cruise ships varied between 0.3 million to 0.5 million from 2010 to 2013 and then steadily increased to 1.5 million by the end of the period, surpassing the number of island stayers.\nIn contrast, the number of tourists choosing to stay on the island began at around 0.1 million in 2010 and remained constant at 1.5 million from 2013 to 2015 before decreasing to approximately 1.2 million in 2016. Subsequently, by 2017, it rebounded to the initial level.",
+  "word_count": 154,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective.",
+    "lexical": "The report uses a wide range of vocabulary, and the language is generally accurate and appropriate. There are a few instances where more precise vocabulary could be used.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. The sentences are varied and complex, and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4ae07c69-81b6-4c5b-b437-a77dc0cb09d8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7775 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the variations in production (measured in million tonnes) of timber, pulp, and paper in the forest industry of a European nation over the period from 1980 to 2000.\nOverall, the data shows significant fluctuations in the production levels of timber, pulp, and paper over the two-decade span. Paper production experienced a remarkable surge, while timber and pulp production demonstrated erratic patterns with notable peaks and declines.\nInitially in 1980, paper production stood at just over 2 million tonnes, soaring to around 8 million tonnes by 1995 and approaching 10 million tonnes by 2000. In contrast, timber production started at approximately 4 million tonnes in 1980, dropped to 3 million tonnes by 1985, surged to 6 million tonnes by 1990, decreased to 5 million tonnes by 1995, and stabilized at 5 million tonnes in 2000. Pulp production began at 2 million tonnes in 1980, increased to 4 million tonnes by 1985, dropped to 3 million tonnes in 1990, rose to 6 million tonnes by 1995, and peaked at 8 million tonnes by 2000.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph have been appropriately summarized, and relevant comparisons have been made. However, there are some minor inaccuracies in the data presented.",
+    "coherence": "The report is well-structured and coherent. Ideas are logically presented, and there is a good use of cohesive devices. Paragraphing is effectively managed.",
+    "lexical": "There is a wide range of vocabulary used accurately and effectively. The report demonstrates a good control of lexical features and precise vocabulary.",
+    "grammar": "A wide range of grammatical structures is used accurately. There are minor punctuation and grammatical errors, but they do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

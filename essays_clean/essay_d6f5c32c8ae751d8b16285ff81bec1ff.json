@@ -1,0 +1,21 @@
+{
+  "id": "60d0175b-978b-4983-9f18-bfa37ec589c6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13157 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart illustrates how much rain Australia had monthly last year and the graph depicts the average of last 40 years rainfall in this country.\nOverall, as can be clearly seen, while January had the highest amount of rainfall in both mentioned times, the lowest share allocated to August.\nAccording to the bar chart there was a significant difference between the figure for Jan and Aug by a margin 65mm. Ranking first the former had 70mm whereas the latter experienced 5mm. Oct and Aug were equal almost equal at both 5mm. Although the first three months of the year saw more than 69mm, that of for third season was the smallest proportion under 20mm.\nTurning to the graph, Jan had the greatest amount of rain throughout the period(80mm) followed by a sharp drop until Apr, then decreased steadily until Jul. Having a maintained level for two months it rose significantly and reached 60mm which was two-third of its initial amount of raining.",
+  "word_count": 164,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data, but it misses some key details and makes some inaccuracies. It would be helpful to include more specific data points and comparisons between the two datasets.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by some grammatical errors and unclear phrasing. The paragraphs are not always well-structured, and the transitions between ideas could be smoother.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way. The language is not always precise or sophisticated.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing. The errors include incorrect verb tenses, subject-verb agreement issues, and misuse of prepositions."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

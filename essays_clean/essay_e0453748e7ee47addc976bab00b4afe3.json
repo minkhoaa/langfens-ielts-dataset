@@ -1,0 +1,21 @@
+{
+  "id": "b42b7c43-98a3-4f7c-a1e0-9273dda12fae",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the design of a modern landﬁll for household waste. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram delineates the process of how an advanced landfill for household waste are made.\nOverall, there are 3 main stages in this process: construction, use and closure, starting with a man-made hole and ending with closing the landfill.\nIn the first step, a hole made by humans is placed between the road and natural rocks. Then, an orange layer of clay is put over the hole, which is followed by a dark grey layer of synthetic substance with a black draining tack at the bottom of the hole. After that, 5 draining pipes are used to hold the waste.\nContinuing with the remaining steps, the solid garbage from the household is kept on the pipes, while the liquid is extracted to the tank. Moreover, those liquids still be placed above an orange layer of clay. Lastly, the waste then be formed into a block, which is covered by a thick layer of clay on top of the land hole, with gasses running under it and eliminated thanks to the white pipes. This step also marks the conclusions of the process.",
+  "word_count": 181,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the landfill design. However, there are some minor inaccuracies and omissions in the description of the stages.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of information could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy of the writing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

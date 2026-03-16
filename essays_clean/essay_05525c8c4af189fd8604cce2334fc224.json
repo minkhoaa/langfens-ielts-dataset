@@ -1,0 +1,21 @@
+{
+  "id": "c3045490-7857-49da-9f37-12a7eac54bb6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1106 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph displays the percentage of people in the UK who watched TV and listened to the radio over 24 hours from October to December 1992.\nOverall, a significantly greater proportion of people watched TV in the evening while the radio had the most listeners in the morning. Over the course of each day and night, more people watched TV than listened to the radio.\nFor television viewers, the figure fluctuates by less than 20% of people watching TV between 1 am and 2 pm but at 4 pm this figure skyrockted, reaching a peak of almost half the population at 8 pm. After this, the graph records a sharp decline in viewers, reaching a low of only a tiny proportion by 3 am.\nRadio, on the other hand, shows a very different trend. Beginning from a rapid ascent of around 27% of the population listening radio from 6 am to 8 am high, the numbers dropped steeply to barely 2%, apart from fluctuations at around 4 pm and 10:30 pm.",
+  "word_count": 172,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the peak times for TV and radio audiences. However, there are some inaccuracies and omissions in the comparison between TV and radio audiences throughout the day.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but there are some issues with the organization of information within paragraphs and the overall structure of the report.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in the graph. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some errors in grammar, punctuation, and sentence construction that impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "82e8c4d3-7f55-469e-8a0d-a996b576281c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The diagram present data about the production of frozen fish pies and steps which need to be done.\nOverall, process of manufacturing frozen fish pies consists of 17 stages. Whereas, deliveries demand the biggest amount of time.\nAs it can be seen from the diagram, fish pie consists of peas, sauce, fish and potato. Potatoes and fresh salmon need to be delivered, delivery takes around one month and 12 hours, respectively. For potatoes, firstly, they need to be cleaned, and peeled. Secondly, sliced potato are boiled and left to chill.\nFresh salmon not only need to be salted, but also covered with lemon juice. Having done that, slices will be put in stem oven. When skins and bones had been removed inspector check them, and send a command to preparing peas, sauce, and already chilled potato. Consequently, all this are wrapped and sent to freezer, when this stage are completed product are delivered to stores.",
+  "word_count": 155,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main stages of the fish pie production process and mentions the deliveries, but the comparison of the stages and the deliveries is not clearly presented. Some key details are missing, such as the specific steps involved in preparing the salmon and the potatoes. The overview could be more detailed and specific.",
+    "coherence": "The report is somewhat difficult to follow due to the lack of clear organization and the use of run-on sentences. There are some coherence and cohesion issues, such as the abrupt shift from discussing deliveries to the process of preparing the ingredients. Additionally, the use of linking words and cohesive devices is limited.",
+    "lexical": "The vocabulary used is somewhat limited and lacks precision. There are inaccuracies in word choice and some awkward expressions, which affect the overall clarity of the report. A wider range of vocabulary and more accurate word choices would enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures, but there are issues with punctuation, verb tense consistency, and subject-verb agreement. Additionally, there are errors in article and preposition usage. More attention to grammatical accuracy and sentence structure is needed for improvement."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

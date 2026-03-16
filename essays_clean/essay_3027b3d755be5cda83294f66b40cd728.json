@@ -1,0 +1,21 @@
+{
+  "id": "791d8960-4a63-453e-a2cd-d4882a8920de",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The process delineates how bricks are manufactured for building purposes\nOverall, it is a capital-intensive process and has seven steps, commencing with the extraction of raw material, followed by various treatment stages, and culminating with the delivery of the final product\nIn the first stage of the process, clay is extracted from the ground by a digger, after which it is sifted on a metal grid before falling on a roller. Not until the sifted clay is mixed with sand and water to allow for the next stage of being shaped into bricks using either a wire cutter or a mold do they proceed to be dried in an oven for 1-2 days.\nThe fifth stage continues with the bricks being placed into a kiln, at a first moderate temperature (200C-980C) and then a high temperature up to 1300C. After being roughly treated with heat, they are cooled down in a chamber for between 2 and 3 days. Following a 2-3 day process of cooling, the cooled bricks are packaged before being transported by a truck, ready for distribution and sales",
+  "word_count": 181,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the brick production process as described in the chart. However, some specific details from the chart, such as the use of a wire cutter, are not explicitly mentioned in the report.",
+    "coherence": "The report is generally well-organized and coherent, with a logical flow of information. However, there are a few instances where the connection between sentences could be smoother for improved cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and precise use of terminology related to brick production. Some minor improvements could be made by incorporating more varied vocabulary.",
+    "grammar": "There is a wide range of grammatical structures used effectively throughout the report. Some minor errors in sentence structure and punctuation are present but do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

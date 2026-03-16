@@ -1,0 +1,21 @@
+{
+  "id": "5282103b-2988-4e93-81df-be1854c37e9a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10476 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates the weekly food consumption per person in an undefined European country in three years 1992, 2002, and 2012. Looking at the table from an overall perspective, the most common trend is increasing of number which includes vegetables, wheat, bean, cheese. In addition, vegetables stayed on top of the ranking for 3 specific years.\nUpon observation, a weekly meal included 2140 gram vegetables for a person meal plan in 1992, which was followed by a slow rise to 2220 grams in 2012. In regard to meat, which ranked second in the highest food, start at 1148 grams. This amount latter grew to 1211 grams then dropped 1132 grams per week.\nWheat, beans, and Cheese were consumed under 1000 grams per week. In 1992, 837 and 532 grams of wheat and beans were digested every week respectively. In the next 20 years, this figure went up to 977 and 590 grams. Cheese, which was this lowest figure, with only 113 grams in 1992 and 125 grams in 2012.",
+  "word_count": 169,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by summarizing the data presented in the table. However, there are some inaccuracies and omissions in the data interpretation. For instance, the report mentions an increasing trend for cheese consumption, which is not accurate according to the data provided.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information, which could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in word choice, and some sentences could be phrased more accurately and precisely.",
+    "grammar": "The report demonstrates a variety of sentence structures, but there are some grammatical errors and awkward phrasings that affect the overall accuracy. Punctuation could also be improved for better clarity."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

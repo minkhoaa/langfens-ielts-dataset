@@ -1,0 +1,21 @@
+{
+  "id": "a376fa04-99fd-4a75-8479-e9527c2609fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided pie charts illustrate the distribution of energy usage and greenhouse gas emissions in an average Australian household.\nOverall, the data reveals that heating consumes the highest proportion of energy, while water heating results in the highest percentage of greenhouse gas emissions. Conversely, cooling accounts for the lowest energy consumption and greenhouse gas emissions.\nTurning to the specifics of the energy use chart, heating accounts for the largest share at 42%, which is notably higher than any other energy end-use. Following this, water heating represents 30% of energy use, making it the second most significant contributor. Refrigeration and other appliances contribute 7% and 15% respectively, whereas lighting and cooling make up 4% and 2% of the energy usage. In contrast, the greenhouse gas emissions chart depicts water heating as the leading source, constituting 32% of the total emissions. Other appliances follow closely behind at 28%, while heating and refrigeration contribute 15% and 14% respectively. Lastly, lighting and cooling represent 8% and 3% of the greenhouse gas emissions.\nFurthermore, the disparities between energy consumption and greenhouse gas emissions are noteworthy. Despite water heating accounting for 30% of energy use, its corresponding greenhouse gas emissions stand at 32%, slightly surpassing the energy consumption. Similarly, other appliances contribute to 15% of energy use but result in 28% of greenhouse gas emissions, indicating a significant environmental impact. Conversely, cooling, with only a 2% share of energy usage, contributes to just 3% of the greenhouse gas emissions, illustrating a relatively lower environmental impact. Notably, heating, which makes up 42% of energy consumption, contributes to 15% of greenhouse gas emissions, representing a considerable variance between energy usage and emissions.",
+  "word_count": 274,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by providing a detailed overview of the information presented in the charts. The key features are thoroughly described, and the comparisons between energy use and greenhouse gas emissions are effectively presented.",
+    "coherence": "The report is exceptionally well-organized and coherent. The information is logically sequenced, and there is effective use of cohesive devices to link ideas and information throughout the report. Paragraphing is skillfully managed, contributing to the overall coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and precisely. The language used is sophisticated and natural, contributing to a clear and precise description of the data. There is also evidence of full flexibility and control in the use of lexical features.",
+    "grammar": "A wide range of grammatical structures is used with full flexibility and control. The report exhibits a high level of grammatical accuracy, with correct and appropriate use of punctuation and grammar throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

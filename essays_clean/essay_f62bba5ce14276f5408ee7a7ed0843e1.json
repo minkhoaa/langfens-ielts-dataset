@@ -1,0 +1,21 @@
+{
+  "id": "7b7c0a4d-3032-43b3-abb8-125e84a50b5d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "In the chart shown, math graduates and other graduates are being compared to from the years 2004 till 2012 by their salaries.\nIn the year 2004, math and other graduates were tied with the same number of salary, but the math graduates were higher than the other graduates, math being around 80 students, and other graduates reaching to 65. In 2004, they were still tied but the salaries went about to 43,000 dollars and the number of graduates for math still remained 80 but other graduates went up to about 85 students. In contrast to 2008, which had a major increase for math students going up to 50,000 dollars and salaries going up by 7000 dollars, but for other graduates it only got up by 2000 dollars. Whereas 2010, math graduates had a slight rise of 1000 dollars and other graduates going up by 2000 dollars again, but in 2012, there was a noticeable surge of salaries that was 5000 dollars for math graduates and four thousand for other graduates.\nIn conclusion, the other graduates had a more continuous overall increase comparing to the math graduates throughout the year, even though math graduates had higher salaries. In addition to math students remaining the same number but other graduates slightly decreasing.",
+  "word_count": 210,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report does not accurately summarise the information provided in the visual. There are some inaccuracies in the data reported, and the report does not make clear comparisons between the two types of graduates.",
+    "coherence": "The report is difficult to follow due to grammatical errors and unclear sentence structure. The report lacks a clear structure and does not flow smoothly.",
+    "lexical": "The report uses a limited range of vocabulary and some words are used incorrectly.",
+    "grammar": "The report contains numerous grammatical errors, which affect the clarity and coherence of the message."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

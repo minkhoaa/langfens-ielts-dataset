@@ -1,0 +1,21 @@
+{
+  "id": "80fa7d6d-1572-48c3-a407-8b612414c82f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line chart illustrates the proportion of students who were graduated (divided to math graduates and other graduates) and got full-time jobs from one university in Australia between 2004 and 2012. The table gives information about the typical annual salaries for both categories in the same period.\nOverall, math graduates recruitment were more stable than other graduates over the years. The highest salary was for math graduates in 2012 as oppose to the least in 2004 for both types.\nIn terms of percentage of employment, more than 75% were graduates of the math field at the beginning of the duration, and this proportion was nearly the same over the period except in 2008, when it increases to around 80% to be intersected with other graduates percentage. Meanwhile, the other graduates started with nearly 60% and reached the peak of about 85% in 2006, then it decreased linearly less than 75%.\nIn terms of salary, both categories had the same amount of money that paid annually, with $41,000 and $43,000 in 2004 and 2006, respectively. A noticeable difference was existed between both of them afterwards ($5000, $4000, and $5000 in 2008, 2010, and 2012, respectively) with math graduates had the higher salaries reaching $56,000 at the end of the period.",
+  "word_count": 209,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more detailed in its analysis.",
+    "coherence": "The report is generally well-organized, but there are some grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

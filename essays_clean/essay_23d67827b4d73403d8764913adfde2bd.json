@@ -1,0 +1,21 @@
+{
+  "id": "996a79e0-fb4c-4fe3-a692-5c0a7191f913",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chart below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.",
+  "essay_text": "The first graph illustrates the percentage of households that use electrical appliances. Whereas, the second line chart depicts the number of hours consumed by family. It shows that both data were plotted every 20 years during 1920-2019.\nIn general, households that used home appliances rose every 2 decades in all types, namely washing machines, refrigerators, and vacuum cleaners. In contrast, the weekly consumption of housework in each household continuously decreased in all periods.\nIn 1920, the majority of electrical house used in this country is washing machines (around 40%), followed by vacuum cleaner with 30%, and no household used refrigerator during this year. However, the trend became shift in 1940. Many households started used refrigerator and touch the same point with refrigerator at 50%. The same case occurred at 1960, between washing machine and vacuum cleaner which vacuum cleaner started to over take washing machine position. In the end of 2019, the most favourite housework used to support their cleaning are refrigerator and washing machine. Meanwhile, washing machine was in the last tool.\nThe trend of time consumed to do house work remaining decrease year by year. Between 1920-1960, the gradient of trend was steeply decrease, around 30%. However, starting 1960 to 2019, the decreased started steady. In the end of period, only 10% households doing housewhork.",
+  "word_count": 217,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts, but it misses some key details and comparisons. For example, it doesn't mention the specific percentage of households using each appliance in 2019, or the exact number of hours spent on housework in 1920.",
+    "coherence": "The report is generally coherent, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which makes it difficult to follow the argument.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the message."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

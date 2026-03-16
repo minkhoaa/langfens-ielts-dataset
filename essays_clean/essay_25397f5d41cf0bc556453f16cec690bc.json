@@ -1,0 +1,21 @@
+{
+  "id": "ce45c151-f7c6-4335-9ef0-0e3739ea188c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram shows how to produce clean drinking water using a simple water filter system. This equipment has two storage drums used as filters and clean-water storage. Overall, this scheme consists of four main steps. Start with pouring dirty water, followed by filtering and keeping clean water, and finally by opening the tap to use the drinking water.\nIn the first stage, open the plastic lid then pour the unclean water into the elevated plastic barrel. In the second, water penetrates down through three filtering layers. The water goes into a sand filtration process to reduce sedimentary, the next filtration step involves charcoal and purification through the application of gravel. After this stage is complete, a pipe from the bottom of this drum then leads the purified water and flows into the second drum below.\nIn the final stages, the filtered water is saved in the lower drum with a closed lid. With a tap at the bottom of this drum, users allowed to drink this clean water.",
+  "word_count": 168,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the water filtration process, but it could be more detailed in explaining the specific functions of each layer.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some terms could be more precise and sophisticated.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

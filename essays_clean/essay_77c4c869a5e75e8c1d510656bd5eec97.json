@@ -1,0 +1,16 @@
+{
+  "id": "0e2c69c0-43d6-4208-b230-92ed200792d0",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The bar chart below shows the percentage of Australian men and women in different age groups who did regular physical activity in 2010. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar chart illustrates the percentage of Australian men and women in various age groups who participated in regular physical activity in 2010.\nOverall, women were more active than men across all age groups, and participation decreased with age for both genders. The largest gender gap was seen among the youngest group, while older groups showed smaller differences.\nThe highest participation for women was in the 15 to 24 age group at 52.8%, whereas men had their peak in the same group at 47.7%. Both genders showed a decline in activity levels as age increased, with men dropping to 39.5% in the 35 to 44 age group, the lowest among men.\nWomen maintained relatively high participation rates across all age groups, with the lowest being 47.1% in the 65 and over group. In contrast, men's participation decreased more sharply with age, indicating a significant decline in physical activity among older men.",
+  "word_count": 151,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

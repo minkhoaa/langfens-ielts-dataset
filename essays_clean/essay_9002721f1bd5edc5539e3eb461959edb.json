@@ -1,0 +1,21 @@
+{
+  "id": "6882bc79-7a51-48cb-9607-7a0db36eb487",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1152 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts compare four different nations in terms of the proportion of employed men and women aged from 60 to 64 years old in 1970 and in 2000.\nOverall, there was a decrease in the percentage of men aged 60–64 having jobs in all four countries examined, with the most dramatic decline being seen in the figures for Belgium. By contrast, a portion of women witnessed negligible changes in all countries over the period given.\nIn 1970, the proportion of men aged 60–64 undertaking a job in Japan was the highest figure, accounting for 79% of the total Japanese labour force, after which it saw a significant fall to just 19% in the year 2000. Similar changes, but to lesser extents, can be seen in the figures for the USA, Japan, and Australia, which also dropped considerably, ending at 55%, 74%, and 47%, respectively.\n8% of employed Belgium citizens were women aged ranging from 60 to 64 in 1970, with a subsequent fall to 7% in the next 30 years. Similarly, the figures for Japan also decreased negligibly, from 43% to 40% in 2000. By contrast, the proportion of women aged 60–64 assuming a job in the USA in 1970 was 36%, followed by a small rise to 39% 30 years later. The figures for Australia saw a similar trend, growing from 16% to 18% at the end of the period.",
+  "word_count": 232,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features presented in the charts, comparing the percentages of employed men and women aged 60-64 in four countries in 1970 and 2000. The trends and changes over time are appropriately summarized. However, there are some inaccuracies in the data presented, such as the figures for Belgium and the USA in 1970 and 2000.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body paragraphs, and conclusion. The information is presented logically, but there are some issues with cohesion, such as the inconsistent use of data and the lack of smooth transitions between sentences and paragraphs.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some attempts at less common words and phrases. However, there are instances of inaccuracies and repetition in word choice. More varied and precise vocabulary could enhance the overall quality of the report.",
+    "grammar": "There is a wide range of sentence structures used throughout the report, showcasing grammatical flexibility. The majority of the sentences are grammatically correct, but there are some errors in subject-verb agreement and word form. More attention to detail could improve the accuracy of the language used."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

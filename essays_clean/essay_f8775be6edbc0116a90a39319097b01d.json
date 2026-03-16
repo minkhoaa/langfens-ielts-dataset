@@ -1,0 +1,21 @@
+{
+  "id": "3426d01a-bd41-45e4-ac4d-70c16a27b332",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given pie charts provide a comparison of the yearly expenditure on 5 different categories by an educational institution in the UK over a course of 20 years.\nFrom an overall perspective, it is evident that the majority of the school’s budget was allocated for teachers’ salaries. By contrast, insurance required the least amount of money from 1981 to 2001.\nRegarding teachers salaries, 40% of the school’s budget was spent on this category in 1981. It was then followed by an increase of another 10%, reaching its peak at 50%, before dropping to 45% in the final year. Other workers’ salaries also received a considerable amount of money; however, there was a steady decline in its figures. In 1981, the proportion of spending on this group started at 28%, followed by 22% in 1991 before falling to 15% in the final year.\nIn terms of the remaining three categories, despite having the same percentage of budget spent in 1981, at 15%, resources and furniture and equipment underwent opposite trends. While the figure for the former decreased to 9%, that of the latter increased by 8%, reaching 23% at the end of the period. Although starting at a negligible number, taking up only 2% of the total annual spending in the first year, the figure for insurance experienced a four-fold increase to 8% in 2001.",
+  "word_count": 224,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the pie charts.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with precision and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5262ae3d-b0fa-4456-926c-39b398f8d877",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7089 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows the consumption of margarine, low-fat and reduced spreads, and butter between 1981 and 2007. The units are measured in grams per person per week.\nOverall, while spreads such as butter and margarine saw a decrease in consumption over the period, there was a significant rise in the popularity of low-fat and reduced spreads.\nRegarding butter and margarine, initially in 1981, the former was the most consumed spread with approximately 140 grams per person per week. After its consumption reached a peak of nearly 160 grams in 1986, it then showed a sharp decline to under 60 grams in 2007. The consumption of margarine started lower than that of butter at around 90 grams. In 1991, it overtook butter’s figure at 100 grams, but then followed a similar downward trend to it, finishing slightly lower at around 50 grams in 2007.\nAs for low-fat and reduced spreads, they were introduced in 1996 with the amount of merely 10 grams eaten. Their consumption then experienced a rapid growth to peak at about 90 grams in 2001, surpassing butter consumption in the 2000s and becoming the most consumed spread by 2007 despite a slight decrease to roughly 70 grams.",
+  "word_count": 200,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the trends.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

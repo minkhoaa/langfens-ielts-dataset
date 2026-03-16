@@ -1,0 +1,21 @@
+{
+  "id": "f7c4670c-1950-48bb-8dfc-0dbf1e83c331",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The three pie charts below show the changes in annual spending by a particular UK school in 1981, 1991 and 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The charts compare the expenditure of a school in the UK between 1981 and 2001.\nOverall, the largest portion of expenses went to teachers’ salaries in the time period given. However, insurance remained the smallest sector among them.\nFrom these pie charts, we can deduce that teachers’ salaries was the most significant percentage throughout the years. Starting from 50% in 1981, then increasing by 10% in 1991, then falling again to settle on 45% in 2001. Other workers’ salaries plunged from its peak of 28% in 1981 continuing to the decline, reaching its’ lowest point by 15% in 2001.\nInsurance was the only category that witnessed a steady growth from 2% to 8%. A striking contrast is evident in resources, where it markedly dropped from 20% in 1991 to only 9% in 2001. Moreover, furniture and equipment had dramatic fluctuations starting from 15 % in 1981, then it rapidly fell to 5% in 1991, after that it significantly rose to 23% in 2001.",
+  "word_count": 163,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview and comparison of the school's spending over the years. However, there are some inaccuracies and omissions in the specific data presented, such as the incorrect percentages for some categories.",
+    "coherence": "The report is generally coherent and organized, with a clear structure. However, there are some issues with the flow of ideas and the use of cohesive devices, which slightly affect the overall coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the data. However, some inaccuracies and repetitions are present, and there is room for improvement in using more precise and varied vocabulary.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency, word choice, and punctuation that impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

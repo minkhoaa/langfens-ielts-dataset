@@ -1,0 +1,21 @@
+{
+  "id": "84245c11-ac2a-4ea2-a36f-e33614edbad8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6895 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This line graph illustrates the ratio of Internet users in three countries over a period of 11 years, starting from 1999.\nOverall, while all figures exhibited fluctuations, there was a significant upward trend across the board. Notably, Canada experienced the largest growth in Internet usage among the three countries during this period.\nInitially, in 1999, the percentage of American Internet users was the highest, at approximately 23%. Canada followed with around 10% of its population using the Internet, while Mexico had less than 5%, which was the lowest rate. By 2005, the numbers for both the USA and Canada rapidly climbed to nearly 70%. During the same time, Mexico saw a slight increase, rising to just above 25%.\nBy the end of the survey in 2009, Canada emerged as the leader in Internet usage, with nearly 90% of its population online. In contrast, the percentages of Americans and Mexicans using the Internet also saw significant increases, reaching about 70% and 30%, respectively.",
+  "word_count": 162,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the figures. The report also misses the fact that the USA had the highest percentage of internet users in 2009.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

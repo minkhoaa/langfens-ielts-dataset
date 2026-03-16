@@ -1,0 +1,21 @@
+{
+  "id": "8f93cf19-5025-4f5b-a5b0-726965c3231f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "The pie chart illustrated below differentiates between the various kinds of energy production in France in 1995 and 2005. Overall, in 1995, gas, coal and petrol were the major sources of energy. However, in 2005, the use of petroleum decreases while nuclear and other sources of energy also have increased use.\nTo explain in detail, in both 1995 and 2005, gas and coal are significantly used. Moreover, in 2005, the use of gas(30.31%) and coal(30.93%) increased as compared to 29.63% of gas and 29.8% coal in 1995. Though petroleum(29.27%) remained in high demand in 1995, its use dropped to 19.25% in 2005.\nAs the use of petroleum declined by 2005, nuclear(10.10%) and others(9.10%) were in more use. This is different from 1995 when other sources of energy were less in use as they were at 4.90% and nuclear energy use was only at 6.40%.\nTherefore, coal and gas are seen to be prominently used in both 1995 and 2005. But other sources of energy use are also on the rise in 2005.",
+  "word_count": 172,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by comparing France's energy production in 1995 and 2005 through pie charts. The key features of the data are covered, but there are some minor inaccuracies and omissions.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically presented. Paragraphing is mostly effective. However, there are some instances where the flow could be improved for better clarity.",
+    "lexical": "There is a good range of vocabulary used to describe the energy production trends. Some inaccuracies and repetitions are present, but overall, the vocabulary is varied and mostly appropriate.",
+    "grammar": "A variety of sentence structures are used, showcasing some complexity. There are minor errors in grammar and punctuation throughout the report that slightly affect clarity."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

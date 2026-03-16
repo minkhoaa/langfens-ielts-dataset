@@ -1,0 +1,21 @@
+{
+  "id": "bb66f13c-3187-4910-923c-6fffdb4086b6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11665 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the data of exports from Australian to other counties, including Japan, US, China and India, between 1990 and 2012.\nIn general, there was a downward trend in exporting to Japan and America, while China and India experienced an upward trend over the period given.\nAccording to the graph, it can be seen that Japan was responsible for the highest proportion of exports in each country at the beginning, starting from over 25%, and increased significantly to around 20% in 2012. Additionally, there was a slight drop in US from approximately 11% to 6%, although it experienced a mild climb in 2000.\nIn terms of China and India, the proportion of China skyrocket from only under 5% to almost 30%, which became a higher portion than the others at the end. Obviously, India was only one country experiencing a little change in their proportion throughout the years, starting roughly 2.5 % to only 5%.",
+  "word_count": 158,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the main trends in Australian exports to the four countries but lacks specific data comparisons and details from the graph. The trends of each country are mentioned, but the report could benefit from more precise data and comparisons.",
+    "coherence": "The report is mostly coherent and follows a logical structure. However, there are some issues with cohesion as the connections between sentences could be clearer. Additionally, there are some inaccuracies in the data presented.",
+    "lexical": "The report demonstrates an attempt at using a range of vocabulary, but there are inaccuracies and imprecise word choices throughout. More sophisticated and accurate vocabulary could be used to improve the lexical resource score.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report. However, there are errors in sentence construction, verb tense consistency, and subject-verb agreement that impact the overall grammatical range and accuracy score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

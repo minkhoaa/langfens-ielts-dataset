@@ -1,0 +1,21 @@
+{
+  "id": "9636e63b-b9d8-4430-8b9e-035af6ebc4ca",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10556 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presents information about how crime rates in Manchester city center changed over nearly a decade, from 2003 to 2012.\nOverall, the trend for burglary declined, while car theft rates increased. Despite some fluctuations during this period, the rate of robbery remained constant. It is also evident that burglary dominated the chart until 2006, after which car theft became the leading crime.\nExamining the details, the burglary rate began just below 3,500. Although it rose to about 3,700 in 2004, which was the highest point on the chart, it subsequently dropped significantly to around 1,000. Following this decline, the burglary rate marginally improved and remained stable.\nIn terms of car theft, the figure in 2003 stood at 2,300. Over the next five years, the trend fluctuated and eventually surpassed the burglary rate, though it did experience a decline to just over 2,000. Following this dip, the trend saw substantial growth, reaching 2,700, the highest figure recorded in 2012.\nRegarding robbery, the number was 500 in 2003, the lowest on the diagram. This figure doubled in 2005, marking its peak. Afterward, the robbery rate experienced slight fluctuations before returning to its previous level by 2012.",
+  "word_count": 196,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and addresses all parts of the task. Minor inaccuracies in data interpretation do not detract significantly from the overall quality.",
+    "coherence": "The report flows logically, with clear transitions between paragraphs and ideas. The overall structure is easy to follow.",
+    "lexical": "A good range of vocabulary is used, although some choices could be more precise and sophisticated. The language is generally accurate and appropriate.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

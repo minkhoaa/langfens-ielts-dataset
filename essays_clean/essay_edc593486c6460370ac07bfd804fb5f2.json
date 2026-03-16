@@ -1,0 +1,21 @@
+{
+  "id": "1015b8cd-d5f4-4b88-82c5-864d6557b969",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram explains the way of how recycled paper is made.\nOverall, the process consists of 4 stages, beginning from making pulp and ending up with production of paper.\nFirst of all, in the first stage used paper had put on the conveyor belt, so called filtered pulp which had been transported in water chemicals through containers where the process of making pulp had done. Then in the second stage, filtering process had started where unfiltered pulp has taken into bowl of chemical, from where it had converted into filtered pulp. After that in the third stage the filtered pulp had moved in sink filled with water and soap, where ink had drained into sink with air pressure to cleaning the paper. Then the mixture of water and chemicals had transferred on to conveyor belt again.\nSubsequently, in the final stage the water and paper had rolled through heated rolled where cleaned pulp had made and transform into packages of rolls of recycled paper.",
+  "word_count": 164,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of making recycled paper in four stages. However, there are some inaccuracies and omissions in the description.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some disruptions in the flow of information.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies, repetitions, and awkward phrasings throughout the report.",
+    "grammar": "While a range of grammatical structures is attempted, there are several errors in sentence structure, verb tense, and prepositions."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

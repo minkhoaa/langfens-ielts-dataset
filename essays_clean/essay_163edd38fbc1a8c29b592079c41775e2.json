@@ -1,0 +1,21 @@
+{
+  "id": "6fc1e8b8-44ea-428f-a40c-3eecc4860844",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8377 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The map depicts two proposed sites for a supermarket that will be constructed in the town of Garlsdon.\nThe main difference between these sites is that the first location is on the outskirts of the city, while the other is located in the town center.\nThe first possible location (S1) is located in the countryside, which is relatively far from the town center. This site is adjacent to the industrial zone and in close proximity to the northern housing area. Notably, it is between the railway and road leading to Hindon with a population of 10000 people.\nIn contrast, the second intended site (S2) lies in the downtown, which is far away from the rural area. It is surrounded by the industrial zone and between the two housing areas. Similarly, this area is next to the train track, and in the vicinity two major roads leading to Bransdon and Cransdon with a total population of around 45000 residents.",
+  "word_count": 158,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the two sites and their relative locations. However, it could be improved by mentioning the population of Garlsdon and the distances to other towns.",
+    "coherence": "The report is well-organized and easy to follow. The use of contrasting phrases like 'in contrast' and 'similarly' helps to create a clear comparison between the two sites.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise. For example, 'downtown' could be replaced with 'town center' for greater clarity.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder comprehension."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

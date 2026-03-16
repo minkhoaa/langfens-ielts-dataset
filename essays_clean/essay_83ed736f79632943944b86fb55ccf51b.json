@@ -1,0 +1,21 @@
+{
+  "id": "93659477-0325-45d1-a9df-ec5788ff525b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3031 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts provide a comparison of the energy capacity in gigawatts (GW) for the year 2015 and the projected predictions for the year 2040. The main features and relevant comparisons are as follows:\nOverall, in 2015, fossil fuels accounted for the largest proportion of energy capacity, making up 60% of the total capacity. Nuclear energy followed, contributing to 22% of the capacity. Renewable sources held a significantly smaller share, with hydroelectric power at 10%, wind power at 5%, and solar power at 3%.\nHowever, in the projected predictions for 2040, a significant shift in the energy landscape is evident. The proportion of fossil fuels is expected to decrease to 45%, indicating a global transition towards cleaner energy alternatives. Notably, renewable energy sources show a remarkable increase in their share, with hydroelectric power rising to 18%, wind power to 15%, and solar power to 10%. This signifies a positive trend towards sustainable energy solutions.\nDespite this shift, nuclear energy is predicted to remain relatively stable, with a minor decrease of only 2%, maintaining a 20% share in 2040.\nIn conclusion, the pie charts demonstrate a clear transition in the global energy sector from fossil fuels towards renewable energy sources. By 2040, it is expected that renewable energy will play a more substantial role in meeting the world’s energy demands, paving the way for a greener and more sustainable future.",
+  "word_count": 229,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by comparing the energy capacity in gigawatts (GW) for 2015 and the predictions for 2040. The key features and comparisons are well-analyzed and presented.",
+    "coherence": "The report is coherent and cohesive, with ideas logically organized and connected. Paragraphing is effectively managed, enhancing the overall structure of the response.",
+    "lexical": "There is a wide range of vocabulary used accurately and effectively to describe the data. The language is precise, demonstrating a good control of lexical resources.",
+    "grammar": "A variety of grammatical structures is used accurately throughout the report. There are minor errors, but they do not impede understanding. Punctuation and grammar are generally used correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

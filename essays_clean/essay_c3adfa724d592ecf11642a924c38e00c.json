@@ -1,0 +1,21 @@
+{
+  "id": "6573616f-fb4b-4269-a106-070fd8ce7d2f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the sequential stages involved in the production of sugar from sugar cane. Overall, the process encompasses seven distinct steps, beginning with the cultivation of the sugar cane and culminating in the drying and cooling of the sugar crystals.\nFirstly, sugar cane is cultivated over a period of 12 to 18 months until it reaches maturity. Once mature, the cane is harvested, either manually using traditional tools or mechanically with specialized machinery. Following the harvest, the sugar cane undergoes a crushing process where it is mechanically pressed to extract the juice.\nThe extracted juice is then purified by passing it through a limestone filter, which removes any impurities. Subsequently, the purified juice is heated in an evaporator to transform it into a syrup. This syrup undergoes further processing in a centrifuge, which separates the sugar crystals from the remaining liquid.\nThe final step involves drying and cooling the sugar crystals. This process ensures that the sugar is in a suitable condition for packaging and consumption.\nIn summary, the production of sugar from sugar cane involves a series of methodical steps that include cultivation, harvesting, crushing, purification, evaporation, centrifugation, and finally, drying and cooling. Each stage is essential in transforming raw sugar cane into refined sugar ready for use.",
+  "word_count": 210,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the sugar manufacturing process. Minor inaccuracies in the number of steps and the inclusion of unnecessary details about the cultivation period do not detract significantly from the overall quality.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The logical flow of information and the use of cohesive devices create a seamless reading experience.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor instances of slightly less precise word choices do not significantly impact the overall lexical quality.",
+    "grammar": "While the report displays a good command of grammar, minor errors are present. These errors are infrequent and do not impede understanding, but they prevent a higher score in this category."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

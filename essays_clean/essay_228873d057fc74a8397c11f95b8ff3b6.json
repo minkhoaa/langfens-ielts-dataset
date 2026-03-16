@@ -1,0 +1,21 @@
+{
+  "id": "99ef2776-7044-4f2a-bba9-b7416c17453f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The diagram illustrates the electricity production process with the help of a hydroelectric power station.\nOverall, reversible turbines and generators are the main equipment for electricity production. However, all steps are necessary, and the omission of any step can halt the whole process.\nAfter analyzing the diagram, firstly, a dam is constructed to store the river water. A high-level reservoir is built on the higher side. A small opening is left on the lower side of the dam for intake purposes. Intake of water is only opened during the day and closed at night. Afterward, the flow of water to produce electricity is downward during the day. Then, reversible turbines are used to operate the generator by the speed of the flow of water. In this way, the generator generates the electricity and circulates it through power lines to the National grid. The water utilized to rotate the turbines is stored in a low-level reservoir.\nConversely, at night, the reverse process takes place. In other words, the water flows from a low-level to a high-level reservoir, with the help of a pumping system.",
+  "word_count": 183,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the information presented in the diagram. There is a minor omission in the description of the pumping system, which could be elaborated upon.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, with clear transitions between paragraphs and sentences. The use of cohesive devices is effective and contributes to the overall clarity of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and accurate terms related to the topic. There is some repetition of words and phrases, which could be improved by using synonyms or alternative expressions.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. There are no significant errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

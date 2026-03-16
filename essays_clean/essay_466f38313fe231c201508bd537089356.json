@@ -1,0 +1,21 @@
+{
+  "id": "b48aaf2b-8747-4f69-8b67-1c1999cdca65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6273 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the different ages of people living in Iceland between 1990 and 2020.\nAll in all, the size of the 25-54 age group increased the most over the period while the size of the two younger age groups decreased a little bit. The number of people in the two older age groups stayed about the same.\nThe 25-54 age group grew from approximately a third of the population in 1990 to nearly half of the population in 2020.\nThe older two age groups did not increase or decrease much. The size of the 65 and over age group remained at about 13%, whereas the size of the 55-64 age group only fell from about 14% to about 10% of the population.\nBy contrast, the 0-14 age group fell from just over 25% in 1990 to just under 20% in 2020. Similarly, the 15-24 age group dropped from just over 20% of the population in 1990 to just under 10% of the population in 2020.",
+  "word_count": 167,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the age distribution over the years are adequately summarized. However, there are some inaccuracies and omissions in the report, such as not mentioning the 55-64 age group's increase and the 65 and over age group's rise accurately.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. However, there are some minor issues with linking ideas and maintaining consistency in presenting the data.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates an attempt at using varied expressions. However, there are instances of imprecise language and inaccuracies that affect the overall lexical resource score.",
+    "grammar": "A variety of sentence structures are attempted, and the report shows a good level of grammatical control. However, there are some errors in sentence construction and word choice that impact the accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

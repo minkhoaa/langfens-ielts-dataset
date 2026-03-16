@@ -1,0 +1,21 @@
+{
+  "id": "d391e73a-b69b-47d8-b895-aab01209f42b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram below represents how orange juice is made and packaged into fresh and concentrated juice. There are seventeen steps which could be easily divided into three main sections, such as production of fresh orange juice and transportation to supermarkets, delevering fresh juice to factories in order to make concentrate and finally packaging and delivering concentrated orange juice to markets.\nProcesses first section starts with fresh oranges being delivered to factory where they were properly washed and carefully prepared for juice extraction, excess wastes of solid are used as an animal feed. Last step of first section is juice being packaged and delivered to supermarkets for selling.\nIn the second stage fresh orange juice is conveyed in refrigerator trucks for water evaporation. Afterwards concentrated juice is being caned and delivered to factories in warehouses. Special facilities mix concentrated juice with water in order to produce concentrated orange juice, here processes second stage ends.\nFinally process reach its last stage, packaging and being delivered, mixed juice is packaged and finally delivered to general customers.",
+  "word_count": 173,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and the order of some steps is not entirely accurate.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and unclear sentence structures.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

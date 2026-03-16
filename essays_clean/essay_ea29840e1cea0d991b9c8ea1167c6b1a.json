@@ -1,0 +1,21 @@
+{
+  "id": "36b31ff5-d4cf-4c84-9515-4bb6d386d052",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9807 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph displays the information of spending money on books in four countries, Germany, France, Italy and Austria, from 1995 to 2005.\nOverall, there is an increase trend of buying books in all countries from 1995 to 2005. Germany spend the most money over the whole period compared with other three countries. Austria spend the least amount of money between 1995 and 2001.\nThe spending money trend in Germany increased moderately from 80 US millions in 1995 to 90 in 1999, and the trend dropped steady to around 85 US millions for the next 4 years. There was a significant increase from 2003 to 2005, which reached to around 95 US millions. The trend in France increased steadily from just under 60 US millions to just over 75 US millions at the final peroid.\nThe trend in Italy fluctuated between just under 50 US millions and just over 55 US millions between 1995 and 2001. There was a steady rise from just over 55 US millions in 2001 to just over 60 in 2005. The trend in Austria grew from just under 30 US millions in 1995 to 40 US millions for the next 4 years, the trend remain steady until 2001. There was a significant growth, which increased from 40 US millions in 2001 to just over 70 US millions at the final period.",
+  "word_count": 226,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between the countries are not consistently made.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of information. Some sentences are overly long and complex.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency and subject-verb agreement. More complex structures could be used for better accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

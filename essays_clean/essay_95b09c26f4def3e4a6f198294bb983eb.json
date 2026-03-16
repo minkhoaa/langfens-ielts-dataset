@@ -1,0 +1,21 @@
+{
+  "id": "fcebccac-1cc6-4150-947e-af280b9d50eb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The graph illustrates the main stages of the paper recycling process.\nOverall, the process starts with collecting used paper and ends with producing new paper.\nFirstly, used paper is gathered from various sources and transported to specific recycling factories. Once at the factories, the paper undergoes several processes to clean it. The collected paper is placed in baskets and then conveyed via conveyor belts into water mixed with chemicals. After a thorough filtering process, the paper is transformed into filtered pulp.\nBefore the paper-making process begins, the filtered pulp undergoes an additional cleaning stage. During this stage, ink is removed from the paper using a mixture of air, water, and soap. Following this, the pulp is further purified with water and chemicals, concluding the cleaning process.Next, the cleaned pulp is prepared for paper production. It is spread on a conveyor belt and rolled by heated rollers, which evaporate the water from the pulp. By the end of the entire process, the recycled paper is ready for use.",
+  "word_count": 167,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the recycling process, demonstrating a good understanding of the visual information. There is a minor omission in the description of the initial stage, where the report mentions 'collecting used paper' but does not explicitly mention the role of the conveyor belt in transporting the paper to the factory.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the use of cohesive devices is effective in connecting ideas and ensuring smooth flow.",
+    "lexical": "The report demonstrates a good range of vocabulary, using appropriate and precise terms to describe the recycling process. The language is clear and concise, with no significant errors in word choice.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are well-constructed and varied, demonstrating a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

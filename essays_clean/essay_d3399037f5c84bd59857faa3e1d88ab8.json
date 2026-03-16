@@ -1,0 +1,21 @@
+{
+  "id": "68d2a926-d72d-408d-9009-665a1517f08b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The given diagram illustrates the production process of instant noodles in a factory.\nWe can see that it goes through eight stages to be finally ready for consumption. The raw material for producing noodles is flour.\nFirstly, the flour bought is stored in storage silos, which is mixed in a mixer together with water and oil. Then, the outcome is rolled by rollers to be formed into thin dough strips to further ensure the cooking process. The strips are formed into noodle discs, making them circular.\nAfterwards, the discs are fried in high-temperature cooking oil; then, while the excess oil is separated, the noodles are further dried. After they are transported into the cups, the dried vegetables and spices are added to improve the flavor. Finally, the cups are labeled properly with the ingredients used to produce the noodles, and the expiration and manufacturing dates are printed to ensure the noodles’ quality. The cups are then sealed, and they are ready to be sold to the consumers.",
+  "word_count": 167,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report covers the main features of the process and presents a clear overview. Minor details could be added for a more comprehensive description.",
+    "coherence": "The report is well-organized and easy to follow, with a logical flow of information and effective use of cohesive devices.",
+    "lexical": "The vocabulary used is appropriate and demonstrates a good range of terms related to the process. Some synonyms could enhance lexical variety.",
+    "grammar": "While the grammar is generally accurate, there are a few minor errors that could be addressed for greater precision."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

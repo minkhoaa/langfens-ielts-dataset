@@ -1,0 +1,21 @@
+{
+  "id": "05080a2c-b676-409a-8966-bc1918f96798",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10468 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table depicts the weekly food consumption per individual in a European country in three different years from 1992 onwards.\nOverall, there was an upward trend in the weekly consumption per person of vegetables, fruit and fish, while the figures for the three remaining types of food slightly declined. Furthermore, vegetables and cheese were the greatest and the least favored kinds of food by people in a European country in the final year.\nEvidently, the consumption of vegetables took the lead at 2235 grams in 1992, after which it slowly decreased, and a final rise to 2340 grams in 2012. Meanwhile, a similar pattern could be seen in the figures for cereals & bread and cheese, which went down from 1551 grams to 1544 grams, and from 127 grams to 125 grams for 20 years respectively.\n1069 grams of meat was consumed in 1992, with a fall to 890 grams in 2012. The weekly consumption per person of fruit gradually rose from 890 grams in 1992 to 1195 grams at the end of the period. This figure for fish climbed by nearly 50 grams, from 134 grams in 1992 to 183 grams in the final surveyed year.",
+  "word_count": 197,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies and omissions. The report does not mention the consumption of beans, which is a significant omission. The report also incorrectly states that the consumption of vegetables decreased, when in fact it increased. The report also incorrectly states that the consumption of cereals & bread decreased, when in fact it increased. The report also incorrectly states that the consumption of cheese decreased, when in fact it rem",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information is presented in a logical order. However, there are some minor issues with cohesion, such as the use of the phrase \"for 20 years respectively\" which is not entirely clear.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language. The report could benefit from using more specific and varied vocabulary.",
+    "grammar": "The report contains a few grammatical errors, such as incorrect use of tenses and articles. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

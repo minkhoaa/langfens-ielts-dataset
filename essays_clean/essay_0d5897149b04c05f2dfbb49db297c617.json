@@ -1,0 +1,21 @@
+{
+  "id": "68168295-8c24-4760-a59e-e7f7bb14dd9a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4535 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information about the daily usage of radio and television in UK for the time period 1992.\nOverall, the number of television viewers reached its peak just before 8:00 p.m., before falling to its nadir at around 3:00 a.m. when the listeners of radio was the lowest as well. The radio audiences had the highest percentage just after 8:00 a.m.\nIn October – December 1992, the daily usage of television showed a significant fluctuation with less then a tenth before 4:00 a.m., a massive jump to nearly a half after 7:00 p.m., before falling again to the origin at around 3:00 a.m.\nThe number of radio audiences also had a quite significant fluctuations throughout the time. It started at the same point with the number of television viewers, between 2:00 a.m. and 4:00 p.m. and reached its peak before 9:00 a.m., accounting approximately nearly a third. After that, the listeners began decreasing steadily to the starting point.",
+  "word_count": 160,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the graph, highlighting the peak times for both radio and television audiences. However, there are some inaccuracies in the data interpretation, such as stating that television audiences peak just before 8:00 p.m. when the graph shows the peak is at 8:00 p.m. Additionally, the report could benefit from more comparisons between radio and television audiences throughout the day.",
+    "coherence": "The report is mostly coherent and easy to follow. There is a logical progression of ideas within and between paragraphs. However, there are some instances of awkward phrasing and repetition that slightly affect the overall cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some inaccuracies and awkward word choices that hinder the lexical resource score. More precise and accurate vocabulary could be used to enhance the overall quality of the report.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are several grammatical errors, especially in subject-verb agreement and verb tense consistency. More attention to grammatical accuracy would improve the score in this criterion."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f192e76a-b6d0-4b69-99a2-b6e3207b0671",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the sequential stages involved in the production of sugar from sugarcane. Overall, the process encompasses seven distinct steps, beginning with the cultivation of the sugar cane and culminating in the drying and cooling of the sugar crystals.\nFirstly, sugar cane is cultivated over a period of 12 to 18 months until it reaches maturity. Once mature, the cane is harvested, either manually using traditional tools or mechanically with specialized machinery. Following the harvest, the sugar cane undergoes a crushing process where it is mechanically pressed to extract the juice.\nThe extracted juice is then purified by passing it through a limestone filter, which removes any impurities. Subsequently, the purified juice is heated in an evaporator to transform it into a syrup. This syrup undergoes further processing in a centrifuge, which separates the sugar crystals from the remaining liquid.\nThe final step involves drying and cooling the sugar crystals. This process ensures that the sugar is in a suitable condition for packaging and consumption.",
+  "word_count": 166,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good summary of the main features of the sugar manufacturing process. The description of the steps is clear and accurate. Minor inaccuracies in the number of steps and the inclusion of an extra step on cultivation do not detract significantly from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is excellent, and the use of cohesive devices ensures a smooth and coherent presentation.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The language is precise and sophisticated, enhancing the overall clarity and impact of the report.",
+    "grammar": "The grammar is impeccable throughout the report. A wide range of grammatical structures is used accurately and flexibly, contributing to the overall fluency and sophistication of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

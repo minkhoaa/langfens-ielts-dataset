@@ -1,0 +1,21 @@
+{
+  "id": "7ee8d3c8-20b1-4bea-afbd-ba4a291d8b9c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The provided charts illustrate the global pineapple exports from the leading three pineapple-producing nations in both 2009 and 2019, alongside a detailed breakdown of the consumer cost per pineapple in 2019.\nOverall, it is evident that the export volumes of pineapples varied significantly among the countries, with Country A experiencing a substantial increase, while Country B saw a notable decline. The consumer cost analysis reveals various components contributing to the final price.\nIn 2009, Country B dominated pineapple exports with 10 million tons, significantly outpacing its competitors. However, by 2019, this country’s export figure dwindled to approximately 6 million tons, marking a reduction of 4 million tons. Conversely, Country A demonstrated remarkable growth, exporting around 2 million tons in 2009 and escalating to about 3.5 million tons a decade later. Country C maintained a consistent export volume, with around 1 million tons recorded in both years, indicating stability but minimal growth compared to its counterparts.\nRegarding the consumer cost of pineapples in 2019, the data highlights that the producer’s share constituted the largest portion at 35%. This was followed by export costs at 18% and international transport taking up 16%. The remaining components included import licenses, which accounted for 10%, profit margins at 12%, taxes at 4%, and distribution and retail costs at 5%. This breakdown illustrates the complexity of pineapple pricing and the various stakeholders involved in the distribution chain.",
+  "word_count": 231,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the information presented in the charts. It effectively highlights the key trends and comparisons, demonstrating a strong understanding of the data.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly, with clear transitions between paragraphs and ideas. The use of cohesive devices enhances the overall clarity and readability.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The choice of words is accurate and appropriate, contributing to the overall clarity and fluency of the report.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. The use of a variety of grammatical structures is accurate and appropriate, demonstrating a strong command of English grammar."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

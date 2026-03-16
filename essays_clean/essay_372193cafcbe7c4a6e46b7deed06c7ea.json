@@ -1,0 +1,21 @@
+{
+  "id": "4688d52b-6b2f-4c02-924a-6d5dc97437f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2235 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts depicts the amount of electricity generated and used by 10 countries in 2014. Overall, China, United States and Russia stood the highest three positions in terms of electricity production and consumption, while all countries but Germany are self-sufficient in power generation.\nAmong the ten countries, China and U.S. are capable to generate significantly greater amount of electrical power, at 5398kWh and 4099kWh, respectively. Similarly, their electricity consumption also ranked the highest at 5322kWh and 3866kWh, respectively. The third position was stood by Russia where both electricity generation and usage are four times lower than the U.S. Japan ranked fourth among the countries but was decidedly the top among Asian nations, with generation at 936.2kWh and consumption at 856.7kWh.\nThe fifth country was also an Asian country, India, which generated 871kWh and consumed 698.8kWh in 2014. The next three countries, Canada, France and Brazil, had almost similar capacity in electricity production, generating within the range of 530 to 620kWh electricity in 2014. Their consumption were also similar at 450kWh to 500kWh. Germany was the only country where consumption (582.5kWh) exceeded production (526.6kWh). Lastly, Korean Republic generated only 485.1kWh electricity and used 448.5kWh in 2014.\nInterestingly, United States, India, Canada, and France were the only four countries that produced considerably higher electricity than needed, each with a surplus of more than 100kWh.",
+  "word_count": 223,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the bar chart and makes relevant comparisons. However, there are a few inaccuracies in the data, such as the consumption value for the United States (3866kWh) not being mentioned in the description. Additionally, the report could have included more specific data from the chart, such as the values for Russia's consumption and Germany's production and consumption.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence, and there is effective use of paragraphing. Cohesive devices are used appropriately to link ideas. However, there are a few instances of awkward phrasing and repetition that slightly affect the overall cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is an attempt to use a variety of structures. The language used is generally precise and accurate, with some sophisticated expressions. However, there are a few grammatical errors and inaccuracies that slightly impact the lexical resource score.",
+    "grammar": "The report exhibits a good range of grammatical structures and demonstrates some flexibility in language use. However, there are several grammatical errors, including tense inconsistencies and awkward phrasing, which affect the overall accuracy and fluency of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

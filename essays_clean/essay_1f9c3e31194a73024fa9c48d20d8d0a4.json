@@ -1,0 +1,21 @@
+{
+  "id": "af02675b-1b84-406a-87c1-282737a90123",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8775 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two pie charts give information about the proportion of oil, natural gas, coal, hydroelectric power and nuclear power as a main source of energy for the USA in 1980 and 1990.\nOverall, the use of oil and natural gas comparatively decreased, whereas coal and nuclear power slightly increased. Besides this, hydroelectric power remained the same. Moreover, oil, natural gas and coal are significant energy producers.\nTo begin with, the biggest two fossil fuels, oil and natural gas depicted a reduction in energy production for the United States of America in 1980 and 1990 with 42% to 33% and 26% to 25% accordingly. In contrast, there is not any notable change in power generation via hydroelectric power.\nOn the other hand, remaining two fuels, coal and nuclear power showed high trend out of five main supply of energy for America in both the years (from 22 % to 27% and 5% to 10%, respectively). Additionally, coal surpassed the natural gas and nuclear,ear power has been replacing oil",
+  "word_count": 167,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main task of comparing the main sources of energy for the USA in 1980 and 1990. However, there are some inaccuracies in the data presented, such as the statement that coal surpassed natural gas, which is not true according to the description.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure. However, there are some instances of unclear or inaccurate information that affect the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of structures. However, there are some inaccuracies and awkward phrasings that impact the lexical resource score.",
+    "grammar": "There is a mix of complex and simple sentence structures used in the report. While there are some grammatical errors and awkward constructions, overall, the report shows an attempt at a wide range of grammar."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

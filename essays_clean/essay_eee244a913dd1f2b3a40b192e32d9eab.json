@@ -1,0 +1,21 @@
+{
+  "id": "fed42390-c9c0-49de-a437-cf75913970ae",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4770 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts give information about the proportions of car owners in a European country from 1971 to 2001. Overall, while more households own one or two cars, there is a decrease in the number of people who did not have car over a period of 30 years.\nIn 1971, those who bought no car had a disproportion compared to two other groups, at 50%. The figure markedly decreased to over 40% in the next 10 years and continues to decline by 11% to 30% in 1991. It stayed unchanged until 2001.\nAmong three groups, the one of households with one car experienced the biggest increase over the given period of time. The figure was just 35% in 1971 and saw a slight decline of about 3% in 1981. However, it gained a peak of 50% in 1991 and then decreased to over 40% in the next 10 years, higher than the percentage of owners without cars.\nThose who purchased two cars in 1971 made the most modest contribution with only 18%, but it achieved a considerable growth to stand at proximately 29% in 1981. The percentage then contracted by roughly 7% in 1991 and regained the highest point of 30% which was equal to the group of non-car owners at the end of the period.",
+  "word_count": 216,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, identifying the main features of the chart and making some relevant comparisons. However, some details are not accurately reported, and the writer could have provided more insightful comparisons and summaries.",
+    "coherence": "The report is generally well-organized and easy to follow, with clear paragraphing. However, some sentences are wordy and awkwardly phrased, disrupting the cohesion. Additionally, the writer could have used more cohesive devices to link ideas between sentences.",
+    "lexical": "The writer demonstrates a good range of vocabulary, but there are some inaccuracies and awkward uses of words (e.g., 'disproportion', 'proximately'). Additionally, the language is not always precise and natural, which affects the overall lexical resource.",
+    "grammar": "The writer demonstrates a good range of sentence structures, but there are some errors in grammar and punctuation (e.g., missing articles, incorrect verb tenses). While the writer generally controls grammar and punctuation, there is room for improvement in accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

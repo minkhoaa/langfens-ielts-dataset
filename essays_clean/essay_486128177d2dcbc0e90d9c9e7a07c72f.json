@@ -1,0 +1,21 @@
+{
+  "id": "57a45e40-18c1-48d2-bcb2-cd745d59f69b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph illustrates the trends in music purchasing from 2011 to 2018. Overall, there has been a gradual decline in both digital downloads and physical music sales. Physical purchases have been decreasing since 2011, while the decline in music downloads started in 2014. However, there has been a significant increase in the number of people opting for music streaming.\nIn 2011, CD sales accounted for more than half of all music purchases, whereas streaming was relatively unpopular, constituting only 5% of the market. Music downloads, on the other hand, only made up 35% of the total revenue that year. Over the span of 2011 to 2018, the popularity of music streaming surged, reaching a peak of 40% of total sales. Conversely, CD sales witnessed a substantial decline, dropping to just a quarter of the market share over the entire 7-year period.\nThe percentage of music sales from downloads gradually increased to 42% in 2014 but then decreased to 30% by 2018.",
+  "word_count": 162,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the trends in music purchasing from 2011 to 2018, covering the changes in digital downloads, physical sales, and the rise of music streaming. However, there are some inaccuracies in the data presented, such as the mention of CD sales accounting for more than half of all music purchases in 2011, which contradicts the information provided in the description.",
+    "coherence": "The report is well-structured with clear paragraphs discussing different aspects of the graph. Transition words and cohesive devices are used effectively to guide the reader through the trends. However, there are a few instances where the information presented does not align perfectly with the data in the description, affecting overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to music purchasing trends. There is effective use of terminology such as 'digital downloads,' 'music streaming,' and 'market share.' Additionally, the report shows a variety of sentence structures and precise vocabulary choices.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. The sentences are mostly error-free, and punctuation is used correctly. Some minor errors are present, but they do not impede overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

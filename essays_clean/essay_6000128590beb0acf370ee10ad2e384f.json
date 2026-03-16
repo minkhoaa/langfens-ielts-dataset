@@ -1,0 +1,21 @@
+{
+  "id": "b210be11-4eff-49e7-aea1-4712c3d48055",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1657 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar charts depicts the number of movies in various genres being premiered and ticket sold for them in a specific country in the year 1996 and 2006.\nOverall, data clearly shows that film released had been increased in all genres except the Romance category throughout the decade., same noted for ticket selling as well where selling in all categories were increased except romance genre, where it recorded significant decline in 2006.\nDuring 1996, major films were released in Drama and Comedy categories around 25% and 20% and that was inline by 10% and 5% respectively in 2006. On the other hand, in the same year 1996 ticket sold for comedy movies were at peak at around 20% and later in 1996 it was surged to 24%. Furthermore, fantasy movies were numbered in between 10 to 20 percentages in terms of production and 3 to 10% in terms of ticket sells throughout this 10 year time-period.\nConversely, film premiered that contains romance scenes were remain same in 1996 and 2006 at around 7%. But ticket selling for this kind of genre was more in 1996 then later it declined towards 3%.",
+  "word_count": 191,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graphs and makes relevant comparisons between the years 1996 and 2006. However, there are some inaccuracies in the data presented, such as the mention of a decline in ticket sales for Romance in 2006, which is not supported by the information given.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but there are instances of inaccuracies and repetition. Some terms could be more precisely chosen to enhance the clarity and accuracy of the report.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are errors in sentence structure, verb tense consistency, and subject-verb agreement. Punctuation errors also occur, impacting the overall accuracy of the language used."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

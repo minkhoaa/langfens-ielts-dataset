@@ -1,0 +1,21 @@
+{
+  "id": "0eae2a02-aa66-47eb-91d4-9187a7937eaa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9684 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The set of data, presented in the table, illustrate the information about Date opened, length, and number of passengers of subways in London, Paris, Tokyo, Washington DC, Kyoto, and Los Angeles.\nOverall, underground railway systems in London, Paris, and Tokyo older, longer and attend more people than in the other three cities. The youngest subway is in Los Angeles and the oldest one is in London, which is the longest one too. The busiest underground is located in Tokyo.\nThe tube in London has opened in 1863, and it is the longest one among the others given in the table (394 km). Every year this kind of public transportation use 775 million people that is approximately 2.5 less than in Tokyo. When, in Tokyo, its length is 155 km than is half of one in London. The subway in Paris has built in 1900 and attracts 1191 million passengers annually.\nThe youngest subway in the table was opened in 2001 in Los Angeles, it takes just 28 km, and 50 million people use it every year. While the shortest one is in Kyoto – just 11 km in length. However, it is attracted 45 million passengers. 144 million users choose Washington’s underground railway system that has opened in 1976.",
+  "word_count": 209,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the underground railway systems in the six cities and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the data, and the information could be presented in a more organized manner.",
+    "coherence": "The report is generally coherent and cohesive, but there are some issues with paragraphing and the organization of ideas. The message is mostly clear, but there are some instances where the progression of ideas could be improved.",
+    "lexical": "There is a good range of vocabulary used, but there are some inaccuracies and awkward phrasings. Additionally, there is a need for more precise and sophisticated lexical choices to enhance the overall quality of the report.",
+    "grammar": "The report demonstrates a relatively wide range of grammatical structures, but there are noticeable errors in punctuation, tense usage, and sentence structures. More attention to grammatical accuracy is needed for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

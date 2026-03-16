@@ -1,0 +1,21 @@
+{
+  "id": "9f849453-1111-4bf4-a6fc-c1a27734fb30",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The two graphs provide information about four different countries who subscriptions to mobile and fixed phones line over the 10-year period. Overall, UK and Uruguay exhibit noticeable differences from two other countries on both mobile phone and fixed telephone subscriptions.\nA quick glance at the line graphs reveals that UK has the highest number of subscribers for fixed telephone starting from just under 60 per hundred people in 2005 and slightly decreased to just over 50 per hundred people at the end of the period. In addition, UK also had the most mobile phone subscriptions in 2005 and remained stable thereafter. Meanwhile Uruguay also remained stable on fixed telephone subscription at just over 30 per hundred people. On the other hand, Uruguay had experienced a significant surge from just under 50 in 2005 to 150 per hundred people in 2015.\nIt is interesting to note that mobile phone subscriptions in India also saw a rise from just over 0 to around 100 in 2005. In contrast, the country remained the same on fixed telephone subscriptions. Finally, Eritrea neither experienced a decrease nor increase throughout the period.",
+  "word_count": 186,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the line graphs are well summarized, and relevant comparisons are made. However, there are a few minor inaccuracies and omissions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, with clear paragraphing. Some improvements can be made in linking ideas more smoothly.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar. Some errors are present but do not impede understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

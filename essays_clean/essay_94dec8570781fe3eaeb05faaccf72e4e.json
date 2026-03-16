@@ -1,0 +1,21 @@
+{
+  "id": "92a707b8-10fb-4b35-8e81-d8c5882dd7ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10390 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph presents data on inquiries received by the Tourist Information Office in one city over a six-month period in 2011. Overall, it is clear that in-person inquiries increased dramatically, while inquiries made by letter or email decreased sharply, and telephone inquiries fluctuated slightly before trending upward.\nIn January, telephone inquiries were the highest at around 850, followed by inquiries made in person at approximately 390, and those made by letter or email at about 790. From January to March, in-person inquiries rose moderately from 390 to 800. In contrast, inquiries made by letter or email saw a slight decline, decreasing from 790 to 700. Meanwhile, the number of telephone inquiries fluctuated significantly, ranging from 900 to 1000.\nFrom March onward, in-person inquiries continued to rise significantly, reaching a peak of around 1900, surpassing the other two categories. Telephone inquiries remained steady for a month before experiencing a substantial increase from 1000 to 1600. In contrast, the number of inquiries made by letter or email fell sharply throughout the period, dropping from 790 to 390, making it the lowest among the three categories.",
+  "word_count": 184,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph. It effectively highlights the main trends and makes relevant comparisons between the different categories of inquiries.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices ensures smooth transitions between sentences and paragraphs.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the trends and comparisons. The language is sophisticated and natural.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are varied and complex, and the punctuation is used correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

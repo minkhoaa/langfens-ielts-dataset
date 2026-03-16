@@ -1,0 +1,21 @@
+{
+  "id": "d90c03d7-ce33-4257-9dab-fcb5d516a7fe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1050 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The first map illustrates the City Hospital in 2003, and the underneath one shows the changes in three years.\nFirstly, the hospital provided more opportunities to park here during the three years’ construction. To be more specific , there was a new public car park built on the east side of the City Hospital ,and the original one remained only for staffs .\nWhat’s more , the transportation system has also been improved significantly. For instance, the two intersections, one connecting Ring road and Hospital road and the other connecting the Hospital road and city road, have been updated to two roundabouts that both connected to the same sizeable bus station on the west side of Hospital road’s middle point. Therefore , the original bus stops on both sides of Hospital road were no longer needed and were subsequently canceled.\nOverall, the car park was divided for two purposes while bus stops was integrated into one prodigious bus station . Moreover, the roundabout substituted both intersections.",
+  "word_count": 166,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the changes, but there are some inaccuracies in the details. The report also mentions a 3-year construction period, which is not mentioned in the task description.",
+    "coherence": "The report is generally well-organized, but the flow of ideas could be improved. The use of conjunctions and sentence structure could be more sophisticated.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

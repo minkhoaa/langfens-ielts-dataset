@@ -1,0 +1,21 @@
+{
+  "id": "fa523d9f-0c14-4999-8178-a2867140e5f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10459 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table gives information about food consumption per person in a European country for the years 1992, 2002, and 2012.\nOverall, what stands out from the graph a notable increase in vegetable and wheat consumption is observed over the specified years, while meat consumption exhibited fluctuations before experiencing a decline. Additionally, cheese consumption remained relatively stable at a low level compared to other food categories.\nIn 1992, the consumption of vegetables was recorded at 2140 grams, which gradually rose to 2190 grams in 2002 and further increased to 2220 grams by 2012, indicating a consistent upward trend. Meanwhile, Wheat consumption displayed a similar pattern, commencing at 837 grams, then advancing to 920 grams in 2002, and culminating at 977 grams in 2012. While, bean consumption began at 532 grams in 1992, experienced a modest increase to 546 grams in 2002, and reached 590 grams in 2012.\nOn the other hand, meat consumption exhibited variability, beginning at 1148 grams in 1992, climbing to 1211 grams in 2002, before declining to 1132 grams by 2012. Cheese consumption remained stable at 113 grams in 1992 and slightly increased to 125 grams in both subsequent years. This trend suggests that while certain food categories experienced growth, meat and cheese demonstrated more static patterns over the years.",
+  "word_count": 212,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses all parts of the task and provides a clear and comprehensive overview of the data.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and use of cohesive devices are seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices are precise and enhance the overall quality of the writing.",
+    "grammar": "The grammar is largely accurate and demonstrates a wide range of structures. Minor inaccuracies are present but do not detract significantly from the overall clarity and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

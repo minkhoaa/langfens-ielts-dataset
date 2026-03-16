@@ -1,0 +1,21 @@
+{
+  "id": "2c7d0c24-5a39-4329-84f8-797c2f1b348b",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Nowadays people have cosmetic surgery to improve life. Why do many more people choose these operations? Do you think this is a positive or negative development?",
+  "essay_text": "The three illustrations show the solar panels's mechanism to provide electricity for domestic use.\r\n\r\nOverall, the first diagram show the parts of the solar panel, and the other two demonstrate the two types of solar panels, namely, solar panels to heat air and solar panels to heat water.\r\n\r\nBasically, to differentiate between the two types, the solar panel tofor heatingwater contains a water pipe built in it,  whereas the other does not. Both of the solar panels consist of a box, inlet, outlet and transparent top. For the solar panel to heat air, the cool air enter through the inlet,  is heated, and is then discharged as warm air.\r\n\r\nOn the other hand, the solar panel tofor heating water works similar way except that pipe connects the inlet and the outlet. When cool water goes in, it is heated while it flows in the water pipe toand finally comes out as warm water.",
+  "word_count": 153,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is completely off-topic. It addresses a different task entirely. According to the guidelines, \"If a criterion falls clearly below an acceptable basic level (e.g., off-topic...), label that criterion as '<4.5'\". In this case, it's a Band 0 or 1 for Task Response because it doesn't address the prompt at all. However, looking at the text provided, it's actually a decent description of a process (Task 1). But since the prompt is Task 2, I must evaluate it against the Task 2 criteria.",
+    "lexical": "The vocabulary is actually quite good for a Task 1 essay (\"mechanism\", \"domestic use\", \"demonstrate\", \"transparent top\", \"discharged\"). It fits the \"Solar Panel\" topic perfectly."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Nowadays people have cosmetic surgery to improve life. Why do many more people choose these operations? Do you think this is a positive or negative development?\"\n    *   **Essay Content:** The user has provided a response that describes *three illustrations showing the solar panels's mechanism to provide electricity for domestic use.*\n    *   **Mismatch:** The essay content is completely unrelated to the prompt. The prompt is about c",
+  "_original_topic": "Nowadays people have cosmetic surgery to improve life. Why do many more people choose these operations? Do you think this is a positive or negative development?\n\nThe three illustrations show the solar panels's mechanism to provide electricity for domestic use.\r\n\r\nOverall, the first diagram show the parts of the solar panel, and the other two demonstrate the two types of solar panels, namely, solar panels to heat air and solar panels to heat water.\r\n\r\nBasically, to differentiate between the two types, the solar panel tofor heatingwater contains a water pipe built in it,  whereas the other does not. Both of the solar panels consist of a box, inlet, outlet and transparent top. For the solar panel to heat air, the cool air enter through the inlet,  is heated, and is then discharged as warm air.\r\n\r\nOn the other hand, the solar panel tofor heating water works similar way except that pipe connects the inlet and the outlet. When cool water goes in, it is heated while it flows in the water pipe toand finally comes out as warm water."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a492c59b-b946-4d16-98e7-312b05973fef",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #725 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the volume of goods moved across the United Kingdom using different transport means (roads, railways, pipeline, and water) between 1974 and 2002.\nOverall, the highest amount of products was moved through the roads, while the lowest utilized the pipeline system. Additionally, most of the transport infrastructure experienced an upward growth of tonnes moved, apart from the railway corridor that had a drop.\nOver the period, road transport was the most popular starting at approximately 70 million tonnes in 1974, before experiencing a steady rise to a maximum of slightly below 100 million tonnes in 2002. From 1974 to 2002, the pipeline had the lowest utilization, commencing at roughly 5 million tonnes in 1974, followed by a short rise to an estimated 22 million tonnes post 1974 before flat-lining the rest of the way.\nFurthermore, the road, water, and pipeline systems experienced sustained growth starting at roughly 70, 40, and 5 million tonnes in 1974 and peaking at approximately 98, 65, and 22 million tonnes in 2002, respectively. On the other hand, rail transport experienced fluctuations across the same duration, with its lowest volume recorded slightly after 1994 at an estimated 25 million tonnes.",
+  "word_count": 197,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the data presented in the graph, addressing the different modes of transportation and their trends over the specified period. However, there are some minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical flow of information. Some improvements could be made in linking ideas more effectively throughout the report.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in transportation, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the overall lexical resource.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. Some minor errors in sentence structure and word choice are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

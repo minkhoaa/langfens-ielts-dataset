@@ -1,0 +1,21 @@
+{
+  "id": "69c49439-0467-45a1-b3a8-362663ab0f84",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #32 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph above illustrates the percentages of Australian international transport of goods to four external countries from 1990 to 2012.\nThe four nations represented are Japan, the United States of America, the People’s Republic of China, and the Republic of India. At the start of 1990, Japan was at the pinnacle of trade with Australia until it plummeted in percentage until 1995 and continued to steadily decline. The United States slightly fell but then corrected itself until it gradually dropped back down again. On the other hand, India had the lowest start out of the four countries. It firstly remained stable until it moderately climbed up to its record of approximately 7.5% then slightly fell off. The same could not be said for the trades between the Oceania nation and the trade powerhouse, China. Their trade started off slightly above India and subsequently grew exponentially, exceeding even Japan at the start of 1990.\nWhile China had grown dramatically, the other empires’ percentages followed the same trend of falling off in trade with Australia.",
+  "word_count": 174,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The task is mostly addressed, but there are some inaccuracies and deviations from the provided data. The overview of the trends for each country is clear, but some details are incorrect.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and a few instances of unclear pronoun references.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings are present. More precise and accurate vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation that affect the overall clarity of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

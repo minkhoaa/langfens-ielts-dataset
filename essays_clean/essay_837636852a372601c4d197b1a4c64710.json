@@ -1,0 +1,21 @@
+{
+  "id": "e1bb93f9-6bd1-46b9-b351-37fe28e46db0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The picture illustrates how tomato ketchup is produced and packaged to be sold to customers.\nOverall, the process consists of 15 main steps, divided into three distinct parts: collecting tomatoes and delivering them to a factory, producing the ketchup, and bottling and packaging the ketchup.\nIn the first part, tomatoes are picked and put into baskets. They are then sorted into two groups to ensure high quality by separating good tomatoes from bad ones. The good tomatoes are sent to the factory, where unnecessary parts such as stalks, skin, and seeds are removed.\nIn the second part, the tomatoes are crushed into a liquid and mixed with sugar, salt, and vinegar. The mixture is boiled, and then it is to left 2 hours untill it reaches the desired temperature.\nIn the final part, the finished ketchup is poured into bottles and labeled. The bottles undergo quality control before being packed into boxes and delivered to supermarkets by trucks. Finally, customers can buy a bottle of ketchup and enjoy it with hamburgers and fries.",
+  "word_count": 173,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes all the key stages of the process, demonstrating a thorough understanding of the visual information.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report uses a wide range of vocabulary, including precise and sophisticated terms, to describe the process effectively.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures, with no errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

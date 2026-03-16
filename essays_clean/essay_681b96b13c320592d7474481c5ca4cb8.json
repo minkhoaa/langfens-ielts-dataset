@@ -1,0 +1,21 @@
+{
+  "id": "1dc2872b-b326-4177-a516-f1c01f671731",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13182 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph describes how many people visited three different museums every month during summer time in 2013.\nOverall,the number of visitors at British Museum and Science Museum generally grew,though to a varying degree.In contrast,there was gradual drop in quantity of guests at Natural History Museum.\nFocusing on British Museum and Science Museum first which saw their number of visitors increased in 2013.In June the total of people who went to British Museum stood at 600 thousand,month later it grew dramatically,reaching a high of more than 700 thousand.This figure then experienced a significant decline to 500 thousand in August 2013,but after which there was noticeable growth to more than 600 thousand visitors.The figure for Science Museum was at 400 thousand in the first month and it decreased slightly by 100 thousand in 2 months,subsequently this Museum enjoyed gradual rise to about 450 thousand people.\nIn contrast,the number of people who visited Natural History Museum went down substantially.Standing at more than 500 thousand initially,the quantity of visitors here dropped by 100 thousand.This figure for Natural History Museum was relatively stable at less than 400 thousand between July and August.In September it increased to less than 500 thousand of people visited this exhibition.",
+  "word_count": 201,
+  "band_overall": 5.5,
+  "band_task_response": 7.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the line graph, describing the number of visitors to three London museums between June and September 2013. The key trends and comparisons are well-covered, but there are a few minor inaccuracies and omissions.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. However, there are some instances of repetition and awkward phrasing that slightly affect coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in the line graph. However, there are some inaccuracies in word choice and a few awkward expressions that impact the overall lexical resource.",
+    "grammar": "A variety of sentence structures are used throughout the report, showcasing a good range of grammar. However, there are some errors in verb tense consistency and subject-verb agreement that affect the accuracy of the language."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

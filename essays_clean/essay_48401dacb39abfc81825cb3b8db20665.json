@@ -1,0 +1,21 @@
+{
+  "id": "ef6712c0-8c60-4142-9cba-d4632d718e91",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Solving enviromental problems should be the responsibility of one inernational organization rather than each national government. Do you agree or disagree?",
+  "essay_text": "It is believed that to find an answer to environmental issues we need a worldwide institution Instead of each country imposing their politics on this problem .I strongly regard it as a fact that we need a national organization to solve our problems .\r\n\r\nas far as I know, when there is a unique organization it can impose its plans and regulations on governments throughout the world otherwise they might apply nothing or at least minor protocols to preserve habitats, Which is depended on their budget and financial resources. for example, the world health organization coerce nations to obey particular plans for vaccinations for even poor or developing countries and also help them to achieve their goals .thus, we can observe that many viruses and disease have been wiped out and no one is infected by them anymore.\r\n\r\nTo sum up, all nations demand  prompt and beneficial action to survive our only planet and deter environmental issues such as global warming Which has an irreversible effect on humankind and all species.",
+  "word_count": 171,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issue 1:* Under length. It is significantly under 250 words. This usually caps the score at Band 5 or lower.\n        *   *Issue 2:* Position confusion. Intro says \"national organization,\" body argues for \"unique organization\" (international). This is confusing.\n        *   *Issue 3:* Development. Only one main idea (enforcement) and one example (WHO). It's very underdeveloped.\n        *   *Score:* 4.0 or 4.5. Let's go with 4.5 because there is a position (albeit confused) and a relevant example, but the length is a severe penalty.",
+    "lexical": "*   *Strengths:* \"irreversible effect\", \"financial resources\", \"protocols\".\n        *   *Weaknesses:* \"politics\" (wrong word), \"coerce\" (slightly wrong nuance), \"deter\" (okay, but maybe 'mitigate' is better), \"habitats\" (okay).\n        *   *Score:* 5.0. Limited range, some errors in word choice (\"politics\" vs \"policies\")."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay responding to the prompt: \"Solving enviromental problems should be the responsibility of one inernational organization rather than each national government. Do you agree or disagree?\"\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, C",
+  "_original_topic": "Solving enviromental problems should be the responsibility of one inernational organization rather than each national government. Do you agree or disagree?\n\nIt is believed that to find an answer to environmental issues we need a worldwide institution Instead of each country imposing their politics on this problem .I strongly regard it as a fact that we need a national organization to solve our problems .\r\n\r\nas far as I know, when there is a unique organization it can impose its plans and regulations on governments throughout the world otherwise they might apply nothing or at least minor protocols to preserve habitats, Which is depended on their budget and financial resources. for example, the world health organization coerce nations to obey particular plans for vaccinations for even poor or developing countries and also help them to achieve their goals .thus, we can observe that many viruses and disease have been wiped out and no one is infected by them anymore.\r\n\r\nTo sum up, all nations demand  prompt and beneficial action to survive our only planet and deter environmental issues such as global warming Which has an irreversible effect on humankind and all species."
+}

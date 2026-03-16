@@ -1,0 +1,21 @@
+{
+  "id": "101863e8-6abb-4739-87d3-bbc5d5827739",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The pictures depict the process of producing electricity with helping by geothermal power plant .\nOverall, there are 5 stages for producing energy, from pumping down cold water to producing energy.\nThe first stage is that cold water is stored in the injection well, which had 4.5km depth, then this water pumped down. Then cold water moved through geothermal zone which contributed hot rocks to the production well, and water was stored in this place. Initial cold water changed to hot water during this stage.\nThe next stage is that this heated water pumped up into condenser. In condenser, the water was converted to steam which was ready for next stage. This steam included into generator turbine, in there turbine was powered by steam, and the turbine powered generator. Then generator produced energy, and produced energy was transported by cable for separating. As a result, energy was ready for consumption of various purposes.",
+  "word_count": 153,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the process of producing electricity using geothermal energy, covering the main stages. However, some key details from the description are missing or inaccurately presented, such as the specific components involved in the process.",
+    "coherence": "The report is generally coherent and easy to follow, with a logical progression of ideas. However, there are some issues with cohesion and linking of information between sentences and paragraphs, affecting the overall flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. More precise and varied vocabulary related to the process of geothermal energy production could enhance the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in grammar, punctuation, and sentence construction that impact the overall clarity and accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d0dbd849-5b55-4254-a11c-7b59e0616762",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Increases in the production of consumer goods results in damage to the\nnatural environment. Why is this the case? What can be done to solve this\nproblem?",
+  "essay_text": "Now a day there are many type of product use by people. People are need new product day by day and compney geve to them. Compneys are make very large prodction and they need space of environment. So that they damage natural environment day to day.\n\nI thing that man can not seticfy what you have. They need lost of more every thing. Like I have cycle and after some year i need buy new car. So that man exceptaction not limit. This is because they aurn many and there salary incress and that way they though buy new item. One reson also that population in the world.",
+  "word_count": 108,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Address all parts?* It touches on \"Why\" (consumer demand, space for production, population). It completely misses \"What can be done to solve this problem?\".\n        *   *Clear position?* Vague. It seems to blame human nature and companies.\n        *   *Development?* Very superficial. \"Compneys are make very large prodction and they need space of environment.\" - simplistic reasoning. The example of the cycle to car is personal but not well explained.\n        *   *Score estimate:* 4.0 or 4.5. It addresses one part but not the second. The ideas are undeveloped.",
+    "lexical": "*   *Range?* Very limited. \"product\", \"compney\", \"damage\", \"space\", \"man\".\n        *   *Precision?* Low. \"space of environment\" (land/natural resources), \"exceptaction\" (expectation), \"seticfy\" (satisfy).\n        *   *Errors?* Frequent spelling errors (\"Now a day\", \"compney\", \"prodction\", \"seticfy\", \"lost\", \"aurn\", \"incress\", \"though\", \"reson\"). Some impede meaning (\"lost of more\").\n        *   *Score estimate:* 4.0. Limited range, frequent errors cause some difficulty for the reader."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria.\n    *   **Input Essay:** A short, error-ridden essay about the environmental impact of consumer goods.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Replacement, Next Steps).\n    *   **Tone:** Pr",
+  "_original_topic": "Increases in the production of consumer goods results in damage to the\nnatural environment. Why is this the case? What can be done to solve this\nproblem?\n\nNow a day there are many type of product use by people. People are need new product day by day and compney geve to them. Compneys are make very large prodction and they need space of environment. So that they damage natural environment day to day.\n\nI thing that man can not seticfy what you have. They need lost of more every thing. Like I have cycle and after some year i need buy new car. So that man exceptaction not limit. This is because they aurn many and there salary incress and that way they though buy new item. One reson also that population in the world."
+}

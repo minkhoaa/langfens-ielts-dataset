@@ -1,0 +1,21 @@
+{
+  "id": "0ad95ff4-c764-4dd9-807a-1a1a82321600",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Young people are often influenced in their behaviours and situations by others in the same age. This is called peer pressure. Do the disadvantages of this issue outweigh advanages of it.",
+  "essay_text": "Humans are constantly changing depending on the environment. This is especially the case for the young minds, who are mostly affected by the people of their age. This essay will discuss both advantages and disadvantages of this phenomenon.\r\n\r\nFirst, it is important for teenagers to develop by seeing good examples provided by older individuals. Young people tend to absorb the behavioral patterns and start reproducing them. The majority of older individuals have a lot of life experience and it is crucial to pass this knowledge to youngsters. For instance a recent research conducted by the Family Analytics Association reports, that 65% of young people seek for an example in their families.\r\n\r\nAlthough this phenomenon unites younger people,",
+  "word_count": 117,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Prompt:* Do disadvantages outweigh advantages?\n        *   *Essay:* Discusses \"advantages\" (learning from older individuals - wait, the prompt says \"others in the same age\", but the essay talks about \"older individuals\" and \"families\"). This is a major misunderstanding of \"peer pressure.\" Peer pressure is about *peers* (same age), not parents/elders.\n        *   *Position:* The intro says it will discuss both, but doesn't state a clear opinion on which outweighs which.\n        *   *Development:* Very limited. The example is about family influence, not peer pressure.\n        *   *Completion:* The essay is unfinished. This is a severe penalty in IELTS.",
+    "lexical": "*   *Range:* \"constantly changing\", \"young minds\", \"behavioral patterns\", \"reproducing them\". Some decent attempts, but the core vocabulary is misapplied to the topic (confusing peer pressure with parental influence).\n        *   *Errors:* \"seek for an example\" (awkward), \"reports, that\" (punctuation)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short, incomplete essay about peer pressure.\n    *   **Guidelines:** Use 0.5 increments, label <4.5 if necessary, calculate overall score, follow specific output structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Replacement, Next Steps).\n    *   **Tone:** Pr",
+  "_original_topic": "Young people are often influenced in their behaviours and situations by others in the same age. This is called peer pressure. Do the disadvantages of this issue outweigh advanages of it.\n\nHumans are constantly changing depending on the environment. This is especially the case for the young minds, who are mostly affected by the people of their age. This essay will discuss both advantages and disadvantages of this phenomenon.\r\n\r\nFirst, it is important for teenagers to develop by seeing good examples provided by older individuals. Young people tend to absorb the behavioral patterns and start reproducing them. The majority of older individuals have a lot of life experience and it is crucial to pass this knowledge to youngsters. For instance a recent research conducted by the Family Analytics Association reports, that 65% of young people seek for an example in their families.\r\n\r\nAlthough this phenomenon unites younger people,"
+}

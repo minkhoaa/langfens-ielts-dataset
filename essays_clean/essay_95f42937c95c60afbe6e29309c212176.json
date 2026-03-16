@@ -1,0 +1,21 @@
+{
+  "id": "0cae61bb-6be6-4e63-878a-094ed221120e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9816 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the contributions of agriculture, industry and services to India gross domestic product from 1960 to 2000.\nOverall, the industry contribution was the lowest compared to other sectors during those years, except for the year 2000. Additionally, while the contribution made by agriculture gradually decreased over time, an opposite trend was true for the services sector.\nIn 1960, agriculture contributed 62% to the India GPD which was nearly tripled the percentage made by other sector. Since then, the agriculture contribution gradually dropped about 10% every decade before reaching its bottom at 13% in 2000. Whereas, the services sector contributed only 16% in 1960 but its slowly rising progress happened over the next 30 years before becoming the top contributor in 2000 with 62%, which was the same as the starting point of agriculture.\nBesides, industry contributed the least to the country’s GDP with only 15% in 1960. In the next 2 decades, that sector’s contribution increased by 5% before remained unchanged in the last 30 years. In 2000, it became the country’s second contributor with 25%, leaving agriculture behind by 10%.",
+  "word_count": 184,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "There are a few grammatical errors in the report, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

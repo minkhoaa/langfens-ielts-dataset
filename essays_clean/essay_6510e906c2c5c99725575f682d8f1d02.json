@@ -1,0 +1,21 @@
+{
+  "id": "506a1e3a-02f9-4fbc-a0de-9d3d10d04224",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram provides an illustration of the process involved in generating electricity using geothermal energy.\nOverall, the process begins with cold water being pumped into the underground injection well, where it travels through the geothermal zone containing hot rocks. The hot water is then brought up to the surface and used to power a turbine connected to a generator, before being condensed and returned underground to complete the cycle.\nInitially, cold water is sent down a 4.5-kilometer injection well to the geothermal zone, where it is heated by the hot rocks and emerges as hot water through the production well. Subsequently, the hot water is channeled into a condenser, where it is converted into steam. This steam is then directed into a turbine, which sets the generator in motion to produce electricity.\nFollowing this, the generated electricity is then made available for consumer use through the power grid. Additionally, the condensed water is circulated back into the underground system to initiate the cycle again, highlighting the sustainable nature of geothermal energy production.",
+  "word_count": 172,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the main features of the geothermal energy production process as shown in the diagram. The key stages are accurately described, and comparisons are made where relevant. However, there could have been a more concise overview of the process to better meet the task requirements.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are effectively used to connect sentences and ideas. The information is presented in a coherent manner, making it easy to follow the process of geothermal energy production.",
+    "lexical": "A wide range of vocabulary is used appropriately to describe the geothermal energy production process. Technical terms related to geothermal energy are accurately used. There is a good variety of vocabulary, enhancing the overall quality of the report.",
+    "grammar": "The report demonstrates a good command of grammar and a variety of sentence structures. Complex sentences are used effectively to convey the information. Minor errors are present but do not impede overall understanding. Punctuation is generally accurate."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3c6a32ac-8046-4cff-a66d-943c1e27f537",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6042 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The figures compare the temperatures and daylight hours between London and Sydney during the same weekend in December 2018. In general, the Sydney temperature was far higher, tripled in maximum and minimum of that in London. Additionally, Sydney’s daylight hours were longer two times than that of London.\nRegarding the temperature of those two cities, Sydney’s temperature rose slightly each day from a minimum of 17 to 19 and a maximum of 26 to 31. London temperature, on the contrary, fluctuated from a maximum of 9 degrees to 10 degrees Celsius. The peak hottest day was on Saturday 29th at 13’C. Meanwhile, the minimum temperature ranged from 4 to 5 degrees.\nMoving into the daylight hours, the sun rose at approximately 5:45 in Sydney and set at around 8:07 p.m. This signified that Sydney’s daylight hours are around 15 hours, twice that in London. In London, the sun rose at around 8:07 and set at around 16:00, accounting for 8 hours only.\nOverall, Sydney’s temperature was higher than London and its daylight hours are longer than London’s.",
+  "word_count": 177,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the temperatures and daylight hours in London and Sydney during the same weekend in December 2018 are adequately summarized. However, there are some inaccuracies and omissions in the comparison, such as the specific temperature ranges and the exact daylight hours.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with clarity and accuracy in the comparisons made.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions that affect the overall lexical resource score.",
+    "grammar": "A variety of grammatical structures are used, and the report demonstrates a good command of grammar overall. Some errors in sentence structure and tense consistency slightly impact the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

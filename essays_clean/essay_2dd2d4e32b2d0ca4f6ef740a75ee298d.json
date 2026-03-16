@@ -1,0 +1,21 @@
+{
+  "id": "668f7be9-0bde-4c45-b6f2-0ebf943fb8bc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10451 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table chart compares the cost of a cup of coffee in six different cities in Australia between 2010 and 2014.\nIt is clear that the majority of the cities followed an increasing pattern in the price of coffee throughout the 4-year period, except for Brisbane. Moreover, Melbourne experienced the highest boost in the percentage change in the surveyed chart.\nThe two cities with the most expensive coffee were Melbourne and Sydney in 2010, at $2.40 and $2.25, respectively. In 2010, Sydney’s citizens had to pay $2.90 for a drink, which was twice the price in Canberra and $0.50 higher than Melbourne. After 4 years, the former still ranked the top position at $3.17, while the latter underwent an increase to $2.90. Although Melbourne’s coffee price ranked second in the researched timescale, it experienced the most significant change in the proportion growth, at 20.8%.\nSwitching to the remaining cities, one noticeable figure about Brisbane is that the cost of coffee remained the same at $2.25 per cup over the 4-year period. The least change in coffee price after Brisbane was Canberra, with a 6.25% increase, jumping from $1.50 to $1.70. Furthermore, in 2010, Adelaide and Perth had a less pronounced gap, with $1.87 and $2.10, respectively, before the latter’s coffee price boomed to $2.25, equal to Brisbane in 2014.",
+  "word_count": 219,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by focusing more on the overall trends and comparisons rather than individual city details.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a wide range of vocabulary, but some choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

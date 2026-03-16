@@ -1,0 +1,21 @@
+{
+  "id": "69446e49-d5a9-43d9-9358-28f5bab39006",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7022 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart gives information about UK immigration, emigration and net migration between 1999 and 2008. Units are measured in thousands.\nOverall, both immigration and emigration rates rose over the period given however the figure of immigration was significantly higher. There is an upward trend in net migration and it peaked in 2004 and 2007. The rise in immigration from 1999 to 2004 was stark compared to the modest increase in emigration.\nIn 1999, around 450,000 people came to live in the UK, while the number of people who emigrated stood at just over 300,000. The figure for net migration was around 160,000. From 1999 to 2008, the level of immigration rose by nearly 150,000 people, but there was a slight rise in emigration, around 20,000 people. Net migration reached a peak at just about 250,000 people in 2004.\nAfter 2004, although the number of people emigrating fluctuated, the number of immigration remained high. Emigration fell down dramatically in 2007, before peaking up significantly at about 420,000 people in 2008. Furthermore, the net migration decreased slightly until 2007, and reached around 150,000 people in 2008.",
+  "word_count": 184,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the information presented in the chart, covering immigration, emigration, and net migration trends over the specified period. The key trends and comparisons are accurately described, with some minor inaccuracies in specific data points.",
+    "coherence": "The report is well-structured with clear paragraphs discussing different aspects of the data. There is a good use of cohesive devices to link ideas within and between sentences. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "A wide range of vocabulary is used effectively to describe the trends and make comparisons. The language is mostly precise and accurate, enhancing the overall clarity of the report. Some more sophisticated vocabulary could be included for a higher score.",
+    "grammar": "The report demonstrates a good range of grammatical structures, including complex sentences that are used accurately. The majority of the grammar is correct, but there are a few instances of errors in tense consistency and word choice."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "f2803f5e-7a46-4edc-8e61-3cdf09503836",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1939 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph shows data from 1980 with forecasts up to 2030 on the US population’s energy consumption.\nGenerally, in 1980, petrol and oil were the dominant energy sources, while nuclear, solar, wind and hydropower were the least utilized fuels. Additionally, in 2030, gasoline and oil are forecasted to remain the leading sources of energy, whereas hydropower is predicted to take the bottom-most position.\nOver a 28-year period, starting at 1980, petrol and oil rose in consumption from 35 quadrillion units to about 40 quadrillion units. Coal and natural gas performed similarly, as both increased from around 17 quadrillion units and 20 quadrillion units, respectively, to about 23 quadrillion units. During the same period, nuclear energy gradually climbed from nearly three quadrillion units to seven quadrillion units, while solar, wind and hydropower fuels remained static at approximately three quadrillion units.\nOver the duration of the forecasts, ranging from 2008 to 2030, petrol and oil consumption are expected to elevate up to nearly 48 quadrillion units. Coal and natural gas are estimated to increase up to about 32 quadrillion units and 25 quadrillion units, respectively. Finally, nuclear, solar, wind, and hydropower energy will stay nearly constant throughout the projected period.",
+  "word_count": 198,
+  "band_overall": 6.5,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the graph, but there are some inaccuracies and omissions in the details. The report should focus more on the specific data points and trends shown in the graph, rather than general observations.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some minor issues with paragraphing and a few instances of repetition.",
+    "lexical": "The report demonstrates a good range of vocabulary, and there is an attempt to use a variety of energy-related terms. However, there are some inaccuracies in the use of specific terminology, and a few expressions could be more precise.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of sentences are well-constructed. However, there are some errors in verb tense consistency and word choice, which affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

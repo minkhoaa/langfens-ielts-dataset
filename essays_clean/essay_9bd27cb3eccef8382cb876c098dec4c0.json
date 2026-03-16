@@ -1,0 +1,21 @@
+{
+  "id": "cbfe2655-e3c3-4149-9a6d-eb7c02759671",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The chats below present information about electricity generated using renewable and non-renewable energy in the United States in 2009 and 2019. Summarise the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The provided bar graphs illustrate the electricity generation in the United States from various energy sources, comparing data from the years 2009 and 2019.\nOverall, the data indicates a notable decline in the production of electricity from non-renewable sources, particularly coal and petroleum, while renewable energy sources, especially wind and solar, have experienced substantial growth.\nIn the first graph representing non-renewable energy sources, it is evident that natural gas has emerged as the dominant energy source, with its output soaring from 921 billion kilowatt-hours in 2009 to an impressive 1582 billion kilowatt-hours in 2019. In stark contrast, coal, which was the leading source in 2009 with 1756 billion kilowatt-hours, saw a significant reduction in its production, plummeting to 966 billion kilowatt-hours by 2019. Additionally, nuclear energy demonstrated slight growth, increasing from 799 billion kilowatt-hours to 809 billion kilowatt-hours. Petroleum continues to lag, being the least utilized non-renewable resource in both years, decreasing from 57 billion kilowatt-hours to 40 billion kilowatt-hours.\nThe second graph details the breakdown of renewable energy sources. Notably, wind energy has surged dramatically, producing 300 billion kilowatt-hours in 2019, up from just 94 billion kilowatt-hours in 2009. Solar energy has also made significant gains, rising from a mere 1 billion kilowatt-hour to 73 billion kilowatt-hours. Plant and animal matter contributed between 54 and 58 billion kilowatt-hours across both years, while geothermal production saw a marginal increase, rising from 15 billion kilowatt-hours to 16 billion kilowatt-hours. Interestingly, hydroelectric power maintained a stable output of 273 billion kilowatt-hours in both 2009 and 2019, illustrating its consistency as a renewable energy source.",
+  "word_count": 262,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts. It effectively addresses all aspects of the task, demonstrating a clear understanding of the information.",
+    "coherence": "The report is exceptionally well-organized and cohesive. The information is presented in a logical and clear manner, with smooth transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The choice of words is accurate and appropriate, enhancing the clarity and impact of the report.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. The use of complex sentence structures and a variety of grammatical features is impressive, contributing to the overall quality of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

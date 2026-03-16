@@ -1,0 +1,21 @@
+{
+  "id": "ba0c7cff-c07a-4556-b5d6-f735e0fff5ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9638 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the quantity of questions received by the Tourist Information Office in a particular city between January and June 2011.\nOverall, it is clear that the quantity of queries sent by person and by telephone witnessed an upward trend, while the opposite was true for this figure for problems distributed by mail or email. Furthermore, the lowest figure can be seen in the number of questions sent by letters and emails, except from January to February.\nHaving increased slightly from merely around 400 queries to 800 between January and March, the volume of inquiries given out by people reached the highest point of 1900. Likewise, the statistics for inquiries provided by telephone witnessed a slight decrease of about 800 in February, while there was a sharp growth of about 800 in the next 5 months.\nOn the other hand, the figure for queries sent by handwriting or email decreased continuously from approximately 800 problems in January to around 620 in March, before reaching the bottom at below 400 in June.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the graph, describing the trends in the number of enquiries received through different methods over the six-month period. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with the logical progression of ideas and the accuracy of information presented.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score.",
+    "grammar": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward constructions that impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

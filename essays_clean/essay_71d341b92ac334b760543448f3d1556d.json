@@ -1,0 +1,21 @@
+{
+  "id": "befc29d4-0732-4b61-b942-f3091451c47b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5798 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables illustrate a comparison of temperatures and daylight hours in London and Sydney during the same weekend in December 2018. The data is presented in two separate tables, one for each city.\nOverall, Sydney experienced significantly warmer temperatures and considerably longer daylight hours than London throughout the weekend. While temperatures in both cities fluctuated slightly, Sydney consistently remained much hotter. London’s daylight hours were also substantially shorter.\nIn Sydney, temperatures ranged from a low of 17°C to a high of 31°C across the three days. Friday saw temperatures between 26°C and 17°C, with approximately 14 hours of daylight, starting at 4:45 am and ending around 8:06 pm. This pattern of long daylight hours and warm temperatures continued on Saturday and Sunday, with temperatures fluctuating between 18°C and 31°C, and sunrise consistently around 5:45 am and sunset around 8:07 pm.\nIn contrast, London experienced much cooler temperatures, ranging from a low of 4°C on Friday to a high of 13°C on Saturday. Sunrise remained relatively constant at approximately 8:05 am across the three days, with only minor variations of a minute or less. Similarly, sunset occurred around 15:57 each day. The significantly shorter daylight hours in London are evident when compared to Sydney’s extended periods of sunlight.",
+  "word_count": 207,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an excellent summary of the key features of the data and makes relevant comparisons between London and Sydney. All aspects of the task are successfully addressed.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. The use of cohesive devices is seamless and enhances the overall clarity.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The lexical choices are precise and contribute to the overall quality of the writing.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is error-free and displays a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

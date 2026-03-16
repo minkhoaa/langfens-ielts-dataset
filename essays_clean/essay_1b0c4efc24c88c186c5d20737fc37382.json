@@ -1,0 +1,21 @@
+{
+  "id": "7a7f696f-30e1-4e02-8064-db5c118511f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7481 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the modes of transportation employed by children aged 5 to 12 for commuting to and from school in the years 1990 and 2010.\nOverall, there is a notable shift in transportation preferences over the two decades, particularly with a marked increase in car usage and a decline in walking.\nIn 1990, walking was the predominant mode of transport, accounting for 12 million trips. This figure diminished significantly by 2010, where walking fell to 6 million trips. Conversely, car passenger trips experienced substantial growth; rising from 7 million in 1990, it became the most prevalent transport choice in 2010, with 10 million trips recorded. Furthermore, bus trips remained relatively stable, recording 7 million in 1990 but declining to approximately 5 million by 2010. Cycling, while initially less favored with only 2 million trips in 1990, saw a modest increase to 3 million trips in 2010, indicating a slight resurgence in this mode of transport.\nAdditionally, the combined trips made by walking and bus remained unchanged at 1 million across both years. This stable figure suggests that the advantages of combining these transport methods were maintained despite changing transportation trends. Overall, the-transition from reliance on walking toward a preference for car travel reflects broader societal changes, including possibly increased vehicle ownership and changing perceptions regarding safety and convenience in commuting.",
+  "word_count": 222,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the data presented in the chart. Minor inaccuracies in the data are acceptable.",
+    "coherence": "The report is well-structured and easy to follow. The ideas are logically sequenced, and the transitions between paragraphs are smooth and natural.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. Minor improvements in word choice could enhance the sophistication of the language.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is virtually error-free, demonstrating a wide range of grammatical structures used with precision and accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

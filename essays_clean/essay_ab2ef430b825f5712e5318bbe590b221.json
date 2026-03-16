@@ -1,0 +1,21 @@
+{
+  "id": "653aaff9-f2f6-41db-a5e9-ec36f22599dd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of plastics. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram illustrates how plastics are recycled.\nThere are 8 stages in the process of plastics recycling, beginning with people buying and using different kinds of plastics from stores, and ending with trash being processed in factories or being thrown as trash in landfill.\nIn the first stage, used bottles are collected and delivered to a sorting house for categorization. After that, those plastics are taken by a truck to a processing factory for cleaning and sterilizing. In the next step, when the process is completed, new bottles and other plastic products will be transported to many shops, convenient stores for reuse.\nThe process continues with the water bottles and plastics consumption of people when they purchase them in the stores. various plastics which are no longer in use are thrown to places. They are stacked as bulks with many other kinds of rubbish and delivered to landfill for a new recycling process.",
+  "word_count": 154,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the recycling process, but it could be more concise and focused on the key stages.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with the flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise word choices.",
+    "grammar": "The report contains a few grammatical errors, which could be improved with more careful proofreading."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

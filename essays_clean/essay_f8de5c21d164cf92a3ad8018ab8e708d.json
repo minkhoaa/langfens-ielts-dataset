@@ -1,0 +1,21 @@
+{
+  "id": "d14d83ea-431f-47ef-9bad-6f137d145af3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram in question provides interesting insights into the water cycle in two different areas, the forested area on the right, and the urban area on the left.\nAs the graph shows, the water cycle has the same path in both areas, and it commences from the precipitation. The water falls over the permeable topsoil, and the first step called infiltration starts. In this phase, water is absorbed into the soil, it passes the less permeable subsoil on rock, and it reaches water table where the baseflow drains water to the runoff. Meanwhile, water returns in the sky due to the evaporation and transpiration phases, and the cycle re-starts.\nHowever, forested and urban lands have a different results during the water cycle. The buildings presence changes the permeability of soil, reducing infiltration, and the baseflow. Moreover, the soil difference increases the erosion risk of the soil, and the result is a polluted runoff. Lastly, the last two phases (transpiration and evaporation) decrease their efficiency.",
+  "word_count": 164,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the water cycle in forested and urban areas are well summarized, and relevant comparisons are made. However, there are some minor inaccuracies and omissions in the report.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically presented. Paragraphing is appropriately done. Some improvements can be made to enhance the overall flow.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a solid control of lexical resources. Some more sophisticated vocabulary could be incorporated for a higher score.",
+    "grammar": "A wide range of grammatical structures is used with mostly accurate punctuation and grammar. Some minor errors are present, but they do not impede understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

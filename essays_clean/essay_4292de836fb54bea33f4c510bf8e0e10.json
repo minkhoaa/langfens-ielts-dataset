@@ -1,0 +1,21 @@
+{
+  "id": "8ca17973-7518-4c57-b4f3-68cc11d9413a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The diagram illustrates the process way which is used to manufacture bricks for the building industry. Overall, here is seven step to make a bricks.\nAt first, we collect raw materials such as clay by using large digger. We put all the clay into a roller and a metal grid that is used for break down from large clay to small pieces of clay. After that, we mixed all the raw materials (for example, small pieces of clay, water and sand) then it will provide bricks using mould or wire cutter. Before heating process, the brick must be dry that’s why here use a dry oven for 24 to 48 hours.\nFollowing this, the brick are passes through the kin which have moderate temperature to high temperature (200c to 1300c). After complete the heating process those bricks are going through in cooling chamber.\nFinally completing all the process the brick made process is done then it will go for packaging and delivered their destination.",
+  "word_count": 164,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task but there are some inaccuracies and omissions in the content. The overall process is described, but there are some details missing and the sequencing is not always clear.",
+    "coherence": "The report is generally coherent and the message can be followed, but there are some issues with cohesion and paragraphing. The sequencing of the steps is not always clear, and there are some abrupt transitions between the stages of the process.",
+    "lexical": "There is a range of vocabulary used, but it is not always precise or accurate. Some technical terms related to the brick manufacturing process are used, but there are also instances of inaccurate word choices and awkward phrasing.",
+    "grammar": "There is an attempt to use a range of structures, but there are noticeable errors in grammar and punctuation. The report would benefit from more accurate and varied use of grammar and better punctuation."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

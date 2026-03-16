@@ -1,0 +1,21 @@
+{
+  "id": "55b9c86c-0bc2-4db6-aad2-f3fd5717619d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11684 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the average daily number of British commuters using cars, buses, and trains from 1970 to 2030.\nOverall, the data indicates a substantial increase in car and train commuters over the years, while the number of bus passengers has shown a consistent decline.\nIn the initial period from 1970 to 2000, cars were the most favored mode of transport, with nearly 6 million individuals opting for them initially, rising to 7 million by the year 2000. Buses, the second most popular choice, had around 4 million commuters in 1970 but experienced a gradual decrease over the following three decades. Trains, with approximately 3 million passengers in 1970, witnessed a significant surge to 3.7 million by 2000.\nLooking ahead to 2030, cars are projected to maintain their dominance, reaching a peak of 9 million commuters. Conversely, buses, after a decline to around 3 million passengers in 2000, are expected to continue dropping to 2.2 million by 2030. An unexpected rise in bus passengers is seen towards 2030, where numbers surge to 5 million, indicating a shift in commuter preferences over the 60-year period.",
+  "word_count": 185,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the trends of UK commuters using cars, buses, and trains from 1970 to 2030. However, there are some inaccuracies in the data interpretation, such as the unexpected rise in bus passengers towards 2030, which is not supported by the description.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances where the information provided does not align with the description, leading to minor lapses in coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses it accurately to describe the trends in UK commuters. Some phrases could be more precise, and there is room for improvement in lexical sophistication.",
+    "grammar": "A wide range of grammatical structures is used with good control. There are minor errors in sentence structures and word choices, but they do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

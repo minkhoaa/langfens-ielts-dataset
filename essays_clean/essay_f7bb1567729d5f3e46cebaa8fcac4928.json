@@ -1,0 +1,21 @@
+{
+  "id": "d2fe55fd-b7d7-4e6f-84fe-a402642d6c8a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the comparison of two tunnels.\nOverall, it can be seen that they are different about the measurements, surrounding area, building-time, expenditure and capacity.\nSpecifically, with 3.6 kilometers long, the second tunnel, which was built 2.5 meters deep underground, was longer and deeper than the first, which was 2.2 kilometers long and 1.5 meters deep. The first tunnel was constituted underneath the river-spanning bridge, while the overground of the second was an urban area with modern buildings and vehicular traffic. The tunnel above terrain is composed of sand, compared to sand and clay, which make the tunnel below stronger.\nThe year 1986 recorded the construction of the river-spanning tunnel, after 12 years, it was completed, in comparison with only 4 years for building the second tunnel. In addition, the first tunnel accommodated 4 lanes of road, which was 6 for the second. On the other hand, the below was spent 1.1 billion on architecturing, meanwhile, the above was expended less than a half.",
+  "word_count": 165,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key features of the tunnels and makes relevant comparisons. However, some details are missing, such as the specific location of the tunnels and the types of vehicles that use them.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are some grammatical errors that affect the flow of the text.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors affect the overall clarity and accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

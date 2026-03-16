@@ -1,0 +1,21 @@
+{
+  "id": "319b3575-258a-480d-8b58-1327c874e9e0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram illustrates the process of recycling used papers. Overall, the manufacturing of recycled papers involves several stages. The process begins with the preparation of pulps, cleaning, and ends with the production of papers.\nIn a recycling factory, used papers are first transferred by a conveyor belt and mixed in a container with water and chemicals to form unfiltered pulps. These pulps are then filtered using a specially designed filter to produce filtered pulps. The cleaning process starts with putting the filtered pulps in a sink with water and soap, equipped with an airflow system and a pipe for draining excess ink. Next, the pulps are again mixed with water and chemicals before moving to the final stage of paper production.\nThe process concludes with the cleaned pulps being flattened by special rollers with a heating system to remove excess water. Finally, recycled papers are produced and ready for use.",
+  "word_count": 150,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and concise summary of the main features of the process of how recycled paper is made. The comparison is not explicitly mentioned, but the main stages are well-described.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs describing each stage of the process, and a conclusion. The progression of ideas is logical, and transitions are used effectively.",
+    "lexical": "There is a good range of vocabulary used to describe the process of making recycled paper. The terminology is appropriate and effectively conveys the information. Some more specific technical vocabulary related to the paper-making process could have been included.",
+    "grammar": "The report demonstrates a variety of grammatical structures used accurately. Sentences are mostly well-structured with minor errors. Punctuation and grammar are used correctly throughout."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

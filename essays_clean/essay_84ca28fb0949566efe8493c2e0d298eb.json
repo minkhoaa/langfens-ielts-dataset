@@ -1,0 +1,21 @@
+{
+  "id": "9788ca9a-f796-4d37-ad76-7dfb60f7b140",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3937 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the proportions of temporary and permanent housing ownership by families in the United Kingdom and Wales from 1918 to 2011.\nBroadly, it can be seen the chart shows opposing trends, with the percentage of households in permanently-owned housing consistently surpassing the proportions of those renting a house until 1971, where they intersected. The peak of housing owned is also higher in comparison to those rented, however, both graphs showed similarly shaped fluctuations.\nIn terms of the amount of families living in settlements they own, the proportions began at the lower 20% in 1918 before leveling off at around 30% up to 1953. This is followed by a steady increase with a relatively constant slope until it reaches the peak ratio of approximately 69% in the year 2001 before finishing off by decreasing to the mid-60%.\nIn contrast, the proportion of families residing in rented accommodations started at its highest value, nearly 80%, and then dipped slightly to just over 60% during the period 1939-1953. Subsequently, the proportion dropped significantly by around 30% over approximately 40 years to its lowest recorded level before experiencing a modest increase in 2011.",
+  "word_count": 192,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but could be improved by mentioning the specific years when the trends changed, rather than just saying 'over approximately 40 years'.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be improved by using more specific and precise language.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

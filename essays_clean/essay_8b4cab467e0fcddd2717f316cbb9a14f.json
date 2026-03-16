@@ -1,0 +1,21 @@
+{
+  "id": "4f32aff5-8ab5-4a5d-8a35-df9f4567c18d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11682 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the number of transit commuters by car, bus, and train in the UK over a 60-year period.\nOverall, while the figure for passengers travelling by car and train increased noticeably, the reverse was true for bus. Moreover, travelling by car stood out among other transports with steadily higher figures in each year.\nCommuting by car and train showed increases in figures. In 1970, 5.6 million commuters traveled by car, considerably more than those by train, at 2,5 million. Between 1980 and 2010, using both of car and train are fluctuated. The difference became even more pronounced in the final year, as the figure for car saw a rise to a staggering 8.9 million and that for train increased to 5.5 million.\nCommuting by bus, on the other hand, bucked the trend. In 1970, were 4 million, a figure that then fluctuated between 1980 and 2020, and in the end of the year, the number of passengers travelling by bus significantly fell to 2.9 million.",
+  "word_count": 168,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview and comparison of the data presented in the graph. However, there are some inaccuracies and omissions in the specific data mentioned, such as incorrect numbers and missing details for certain years.",
+    "coherence": "The report is generally well-organized with clear paragraphing. However, there are some issues with coherence and cohesion, such as inconsistencies in verb tenses and unclear comparisons between the modes of transport.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are errors in subject-verb agreement, verb tense consistency, and word form. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "8da06be2-862a-47e2-9d53-f3c0e4df9499",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1974 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The presented trend graph illustrates the proportion of women employees and individuals aged 50 and above who were in the workforce from 1971 to 2009 in the United Kingdom.\nOverall, it is clear that women were significantly more engaged in the workforce compared to those over the age of 50, who showed much lower levels of employment.\nFrom 1971 to 1990, the percentage of female workers in the labor force started at 37% in 1971 and rose substantially to about 45% by 2000. In contrast, the number of employees aged 50 and above remained relatively stable during this time, beginning at 21% in 1990 and growing gradually to nearly 25% by 2000.\nIn the following years, from 2000 onwards, the proportion of women workers continued to rise steadily, reaching 47% in 2019. Meanwhile, the percentage of individuals aged 50 and older saw a notable increase, jumping from around 25% to approximately 32% during the same period.",
+  "word_count": 156,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately reflects the main trends shown in the graph. Minor inaccuracies in the data are present, but do not detract significantly from the overall understanding. The report could benefit from a more concise summary of the overall trends before delving into specific time periods.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and sections. The flow of information is smooth and natural.",
+    "lexical": "The report demonstrates a good range of vocabulary, although some words could be more precise or sophisticated. The language is generally accurate and appropriate for the task.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "15b4df4a-7b1d-4288-9c93-83d864adbad9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9635 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The figure illustrates how many inquiries are obtained by different delivery systems, such as in person, by letter or email, and by telephone, by the Tourist Information Office in a particular city over the course of a half year (2011).\nOverall, it is clear that visitors to the city are more likely to make inquiries in person and by telephone, while written letters became the least common choice.\nTo begin with, the Tourism Information Office received almost 900 inquiries by telephone and 800 by email or letter in January. The former and the latter dropped the numbers by 100 each in February, and then the quantities of telephone inquiries rose to 1000 and remained stable for the next two months, followed by a significant increase of 1600 inquiries at the end of the period. By contrast, the letter or email inquiries gradually fell and even reached nearly 400 over the following three months, leveling off at that point throughout.\nMeanwhile, the least popular option was in-person inquiries, with 400 in January. The numbers rose and surpassed the letter or email between February and March and the telephone over the following month, at 700 and 1000, respectively.Subsequently, the quantities went up sharply and hit a peak of over 1800 inquiries, becoming the highest throughout the period.",
+  "word_count": 215,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends in the data, but there are some minor inaccuracies in the numbers. The report also misses some key details about the data, such as the fact that the number of in-person inquiries peaked in June.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the transitions between them are smooth.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where the language could be more precise.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

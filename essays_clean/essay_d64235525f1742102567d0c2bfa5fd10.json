@@ -1,0 +1,21 @@
+{
+  "id": "48f6e855-b160-4eb8-8bd1-70a22bcbf811",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4845 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table compares the figures for population in Argentina, Indonesia, Italy, and Republic of Korea over a period of 47 years.\nOverall, apart from Italy, all nations are inclined to experience population growth, with Indonesia being by far the most populous country over the period examined.\nIn 2003, Indonesia had the biggest number of people, reaching 238 million. Argentina, conversely, accounted for the lowest figures, with a population of only 34 million. In the same year, the number of citizens in Italy was comparatively higher than that in the Republic of Korea, with 54 million and 48 million, respectively.\nFrom 2025 onwards, the quantity of residents in Indonesia is estimated to witness a dramatic growth, peaking at 312 million people in 2050. The figure for Argentina is expected to increase by 14 million, from 48 million in 2025 to 62 million at the end of the examined period. In contrast, the Italian population",
+  "word_count": 153,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it could be more comprehensive. For example, it could mention the projected population decline in Italy and the stable population in the Republic of Korea.",
+    "coherence": "The report is well-organized and easy to follow. However, there are a few minor issues with cohesion, such as the abrupt ending of the last sentence.",
+    "lexical": "The report uses a good range of vocabulary, but it could be more precise and varied. For example, the word \"quantity\" could be replaced with a more specific term like \"population size\".",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

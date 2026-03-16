@@ -1,0 +1,21 @@
+{
+  "id": "bcfafaa7-67f3-45eb-909e-bebc29ae12f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7716 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the amount of fast food eaten by the people of UK between 1970 and 1990.\nOverall, the consumption of hamburger, fish and chips were increased, whereas the intake of pizza was reduced over the years.\nPizza, which was the most preferred food by the UK people in 1970, saw a gradual decrease from 1970 to 1980. In 1980, it almost reached a plateau of 200 grams till 1990.\nOn the other hand, both hamburger and fish and chips were started as the least consumed food in 1970 with hamburger was the lowest among them. Both the food intake increased gradually from 1970 until 1980. However, from 1980 onwards, fish and chips consumption rose steadily to reach a peak of 500 grams in 1990. On the other hand, hamburger consumption surged from the year 1985 to reach a level of 300 grams in 1990 which was the consumption level of pizza in 1970.",
+  "word_count": 157,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are identified, but there are some inaccuracies and omissions in the report. The comparisons between the different types of fast food could be more detailed.",
+    "coherence": "The report is mostly coherent and cohesive, but there are some issues with paragraphing and the flow of ideas. Some sentences are repetitive.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise vocabulary related to the data could be utilized.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in sentence construction and tense consistency. More complex structures could be incorporated for better accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

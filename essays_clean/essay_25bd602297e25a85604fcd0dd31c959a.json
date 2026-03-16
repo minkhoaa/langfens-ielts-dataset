@@ -1,0 +1,21 @@
+{
+  "id": "3b9f598c-0889-4c5d-895e-5d1deb8a31f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13168 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the mean rainfall that Australia experiences for the past year and the line describes the average rainfall in Australia for the past 40 years, by month.\nOverall, In the past year, Australia experiences a sharp decline in its average rainfall from January to Oct before having a significant rise. Likewise, for the past 40 years, Australia has seen a downward trend in its average rainfall between January and September before having a trend reversal in September.\nLast year, Average Rainfall in January was around 70 mm before declining to just below 20 mm in July. It remained around that level till October before seeing a sharp increase in November. The highest in the past year was in January which was challenged by rainfall in March.\nIn the past 40 years, the average rainfall of January was around 80 mm which was the highest among all the other month’s average. It then sees a sharp decline in its mean rainfall till September before experiencing a significant growth and reaching an average of around 40 mm in December. The last year and 40 years average both have highest rainfall in January.",
+  "word_count": 192,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the bar chart and line graph are adequately summarized, but there are some inaccuracies and omissions in the report. The comparisons between the past year and the last 40 years are somewhat clear but could be more detailed.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are some issues with paragraphing and the flow of information. The organization of ideas could be improved for better clarity and structure.",
+    "lexical": "There is a reasonable range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the report's quality.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in sentence construction, verb tense consistency, and preposition usage that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2093d9a5-dce1-409e-bfee-b3af1661f49a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11541 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart illustrates the proportion of individuals across various age brackets in the UK who adhere to the World Health Organization’s recommendation of consuming five or more servings of fruits and vegetables daily in 2006.\nOverall, the data indicates a higher prevalence of females meeting the dietary guideline compared to males. Consumption rates generally increase with age, peaking in the 45-54 age group for both genders. The 75+ age group lacks specific numerical data in the chart.\nIn the 19-24 age group, only 15% of males consume the recommended portions, with females marginally higher at 17%. The consumption percentage rises steadily with age, reaching 20% for males and 24% for females in the 35-44 age group. Notably, the 55-64 age bracket records the highest consumption rates, with females consuming over one-third of the portions compared to males’ one-third.\nSubsequently, a decline in consumption is observed post the peak age group, with males dropping below one-third and females maintaining around one-third consumption. At 75+, both genders exhibit similar consumption rates of approximately 25%.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the data presented in the bar chart, highlighting the percentage of males and females consuming five or more portions of fruit and vegetables per day by age group in the UK in 2006. The overview is clear and covers the key trends observed.",
+    "coherence": "The report is well-structured with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas and facilitate understanding. There are minor instances where the transition could be smoother, but they do not significantly affect the overall coherence.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the data, such as 'adhere to,' 'prevalence,' 'consumption rates,' 'marginally,' 'steadily,' 'notably,' 'peak,' 'decline,' and 'exhibit.' The report demonstrates a good command of lexical resources, with some room for even more sophisticated vocabulary.",
+    "grammar": "A variety of grammatical structures are used appropriately throughout the report, showcasing a good range of sentence structures. The report is mostly free from grammatical errors, with accurate use of punctuation and sentence mechanics. Some minor errors are present, but they do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c0435285-a2fc-4fe2-a83a-cc4499103962",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The provided diagram illustrates the procedure for producing orange juice.\nOverall, it is evident that the process consists of around 13 steps, starting with collecting fresh oranges and culminating in launching to the market.\nAt the beginning of the process, raw oranges are gathered in trucks, then they are delivered to a manufacturing plant. Subsequently, those oranges are cleaned through washing machine systems before experiencing the extraction stage. In that stage, oranges are divided into two parts including waste solid and fresh orange juice. Regarding orange peels, they are used to feed animals. Turning to the remaining part, fresh juice continues to be packed before being transported to shops.\nOn the other hand, a portion of juice is processed in a different way. After being delivered by refrigerator truck, orange juice undergoes the evaporation phase to detach water from the mixture. In the following step, condensed juice is formed, at which point it is filled into metal cans. Afterward, those cans continue to be transported by truck to a depot, then they are sent to factory for additional water. Finally, packaging process is carried out before they are sold in stores.",
+  "word_count": 191,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more concise and focus on the key stages and comparisons.",
+    "coherence": "The report is generally well-organized, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.",
+    "grammar": "The report contains a few grammatical errors, which could be improved with more careful proofreading."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

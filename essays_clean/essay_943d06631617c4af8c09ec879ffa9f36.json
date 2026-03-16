@@ -1,0 +1,21 @@
+{
+  "id": "21df6b98-8906-4938-aebf-ae9bf271fb70",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the percentage of time working adults spent on different activities in a particular country in 1958 and 2008. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The provided pie charts illustrate the time distribution among employed individuals in a particular country in 1958 and 2008.\nOverall, the time spent on work increased significantly from 33% in 1958 to 42% in 2008, while the time allocated for sleeping decreased from 32% to 25%. Leisure activities like relaxing at home saw an increase from 8% to 13%, and travel to work rose notably from 2% to 8% over the same period.\nThe largest portion of time in both years was dedicated to work, with individuals spending 33% of their time on employment in 1958, which then surged to 42% in 2008. Furthermore, the time spent on sleeping reduced from 32% in 1958 to 25% in 2008.\nIn terms of leisure activities, the time individuals spent on relaxing at home increased from 8% in 1958 to 13% in 2008. Additionally, the time allocated for travel to work remarkably increased from 2% to 8% over the same period. On the other hand, time spent on going out with friends/family decreased from 19% in 1958 to 6% in 2008",
+  "word_count": 178,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features and comparisons are well-covered, but there are some minor inaccuracies and omissions.",
+    "coherence": "The report is well-structured and coherent, with good paragraphing. Some improvements can be made in linking ideas more smoothly.",
+    "lexical": "A good range of vocabulary is used accurately. Some more sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used accurately. Some minor errors in punctuation and grammar are present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

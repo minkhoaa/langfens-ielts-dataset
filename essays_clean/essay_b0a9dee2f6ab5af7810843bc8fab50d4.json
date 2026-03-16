@@ -1,0 +1,21 @@
+{
+  "id": "12826fb3-0fd9-4026-964c-e636117a628f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7503 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the number of trips made by children under the age of 12 in a specific country in both 1990 and 2010, traveling to and from school using different modes of transport.\nOverall, the bar chart clearly shows that in 2010, the majority of children used cars for transportation, while in 1990, young kids mostly walked. Cycling was the least preferred mode of transport in 2010, whereas cars were less commonly used in 1990.\nIn 1990, cars were the least popular mode of transport with just over 4 million trips, while walking was the most favored mode with over 12 million trips. Cycling, walking, and buses each accounted for less than 8 million trips that year.\nIn 2010, the highest number of children traveled by car, around 13 million, while the lowest number cycled, which was exactly 2 million. Additionally, about 6 million children under 12 walked, around 3 million used the walking and bus modes, and approximately 5 million traveled by bus.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the chart, comparing the modes of transportation used by children in 1990 and 2010. However, there are some inaccuracies in the specific numbers mentioned.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs describing the data for each year, and a conclusion. The ideas are logically presented, but there could be smoother transitions between some sentences.",
+    "lexical": "There is a good range of vocabulary used to describe the data, and the report demonstrates a solid command of language. However, there is room for improvement in using more varied and precise vocabulary.",
+    "grammar": "The report showcases a variety of grammatical structures with mostly accurate and appropriate use of grammar. Some minor errors are present, but they do not impede overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

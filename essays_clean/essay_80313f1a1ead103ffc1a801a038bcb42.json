@@ -1,0 +1,21 @@
+{
+  "id": "be3f75f1-8c8c-42e5-8ec3-f5ba223e71e3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10733 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how how the number of birth and death changed in New Zealand from 1901 and 2101.\nOverall,altough the figures for birth rises swiftly with widespread fluctuations,it is outraced by death rate which mainly grow steadily throughout the period.\nIn the first year,birth ranked first with 20000and it increased to around half as high as its initial level over the next 40-year period.This was followed by another surge,although much sleeper,in 1961when it reached its peak with more than 4 times birth.In contrast,it had violent fluctuations between over 60000 and 50000in the years 1981and 2021,after which this figure will undergo a gradual decrease of 7000 towards the end of the survey.\nThe figure for death initially stood at approximately 10000.Then,about 35000 people will reported to have born which is more than 3 times of its original level in 2021.There will be another precipitous rise and overtake the birth rate over the next 40 years and remained relatively unchanged.",
+  "word_count": 160,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the trends but misses some key details and misinterprets some data points. The report needs to be more accurate and specific in its description of the data.",
+    "coherence": "The report lacks clarity and logical flow due to grammatical errors and unclear sentence structure. The ideas are not always connected smoothly, making it difficult to follow the overall message.",
+    "lexical": "The report uses a limited range of vocabulary and some words are used inappropriately. The language is not always precise or sophisticated.",
+    "grammar": "The report contains numerous grammatical errors, including incorrect verb tenses, articles, and prepositions. These errors significantly affect the clarity and coherence of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

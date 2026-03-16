@@ -1,0 +1,21 @@
+{
+  "id": "6475a5a7-4a64-4746-8eed-9be407b3f3ba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1918 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following line graph depicts the energy usage from 1980 to the predictions for 2030.\nOverall, the consumption of non-renewable sources has been steadily increasing since 1980 and is projected to continue on this upward trend. In comparison, the utilization of renewable energy sources remains minimal, with a forecast for continued limited usage in the future.\nBetween 1980 and 1995, the consumption of petrol and oil fluctuated between 30-35 quadrillion units, followed by a sharp increase over the next decade. Although the rate of increase slowed down, it is expected to accelerate in the upcoming years. A similar pattern is seen with coal, experiencing minor fluctuations initially but showing a consistent rise since 2005, with a projected increase in the future. Natural gas has followed a similar pattern to coal but is expected to remain stagnant until 2030.\nNon-exhaustible resources like nuclear, solar, wind, and hydropower are not considered mainstream energy sources in this graph. This is due to the marginal growth observed in nuclear, solar, and wind power, while hydropower exhibits a declining trend with an uncertain future.",
+  "word_count": 179,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the rise and fall in the usage of various sources of energy as shown in the graph. However, there are some inaccuracies and omissions in the description of the trends, especially regarding nuclear, solar, wind, and hydropower.",
+    "coherence": "The report is well-organized with clear paragraphs discussing different energy sources. The ideas are logically presented, and transitions between them are smooth. However, some minor improvements can be made for even better cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in energy consumption. The report demonstrates a strong command of language, but some inaccuracies and repetitions are present.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly accurate, but there are a few errors in sentence structures and word forms."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

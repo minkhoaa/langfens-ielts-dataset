@@ -1,0 +1,21 @@
+{
+  "id": "8ffb8186-a530-41fd-b79a-73ffe3ed2459",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8678 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided graph illustrates the annual GDP growth rates of Tunisia, Japan, and Ecuador over the period from 2007 to 2010.\nOverall, Tunisia exhibited the highest GDP growth at the beginning of the period, while Japan’s GDP growth displayed a notable recovery by 2010. Ecuador, conversely, experienced considerable volatility in its economic growth rates throughout these years.\nIn detail, Tunisia commenced with a robust GDP growth of nearly 6% in 2007; however, this figure steadily declined over the subsequent years, reaching approximately 3% by 2009. The GDP growth rate slightly rebounded to around 3.5% in 2010, but it remained significantly lower than its initial value. This downward trajectory reflects a gradual weakening of Tunisia’s economic performance across the four years assessed.\nIn contrast, Japan’s GDP growth witnessed a stark decline in 2009, plunging to approximately -6%. Nonetheless, it demonstrated a remarkable recovery, recovering to nearly 4% by 2010, reflecting an overall upward trend after 2008’s near-zero growth. Meanwhile, Ecuador’s GDP growth displayed a somewhat erratic pattern, starting at approximately 2% in 2007, rising to about 6.5% in 2008, before experiencing a downturn to around 0% in 2009. By 2010, Ecuador’s GDP growth stabilized at roughly 2.5%, indicating a partial recovery but still reflecting economic instability compared to the other two nations.",
+  "word_count": 211,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive summary of the main features of the graph and makes relevant comparisons between the three countries. All aspects of the task are addressed fully and accurately.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. The use of cohesive devices is seamless and sophisticated.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately throughout the report. The lexical choices are precise and enhance the overall clarity and impact of the writing.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The writing is error-free and displays a high level of grammatical sophistication."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

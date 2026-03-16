@@ -1,0 +1,21 @@
+{
+  "id": "cc73ebba-e84a-4e2a-b3a5-917f49020a99",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think that the main purpose of school is to turn children into good citizens and workers, rather than to benefit them as individuals. To what extent do you agree or disagree?",
+  "essay_text": "Few individuals believe that, first and foremost idea of educational institute is to transform students into ideal countrymen and workforce, rather than to contribute on childs growth as an invidual. In this eassy I complete opine to idea of converting youngsters into able citizen and employees is role of institute.\n\nFirstly, school's are designed to train students. Furthermore, it is the place to bring change in tought processing of childerens.",
+  "word_count": 70,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The prompt asks \"To what extent do you agree or disagree?\". The essay is severely under-length. It barely introduces the topic and starts a body paragraph. It does not develop arguments, provide examples, or conclude. It fails to address the task adequately.",
+    "lexical": "\"ideal countrymen\" (awkward), \"childs\" (wrong possessive), \"invidual\" (spelling), \"eassy\" (spelling), \"opine\" (misused - \"complete opine\" is not standard English), \"tought processing\" (awkward), \"childerens\" (spelling/grammar)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A very short essay (2 sentences + intro) on the topic of school's purpose (citizens/workers vs. individual benefit).\n    *   **Scoring Rules:** 0.5 increments, strict criteria, average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, C",
+  "_original_topic": "Some people think that the main purpose of school is to turn children into good citizens and workers, rather than to benefit them as individuals. To what extent do you agree or disagree?\n\nFew individuals believe that, first and foremost idea of educational institute is to transform students into ideal countrymen and workforce, rather than to contribute on childs growth as an invidual. In this eassy I complete opine to idea of converting youngsters into able citizen and employees is role of institute.\n\nFirstly, school's are designed to train students. Furthermore, it is the place to bring change in tought processing of childerens."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3c7402f7-aea6-425d-a2f5-5f833f2e421b",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some people think that instead of preventing climate change, we need to find a\nway to live with it. To what extent do you agree or disagree?",
+  "essay_text": "It is the thought of some people that instead of prevention of climate change, we ought to learn how to live with it.  I agree it a high extent, due to various compelling reasons (easier than prevention, better to learn how to live with it instead wasting resources while trying to prevent it.)",
+  "word_count": 53,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 5.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The prompt asks \"To what extent...\". The intro states a position, but there is no development. The essay is far too short. Score: <4.5 (Severely underlength, fails to address the task).",
+    "lexical": "\"compelling reasons\" is okay. \"prevention of climate change\" is okay. \"wasting resources\" is okay. Errors: \"agree it a high extent\". Score: 5.5 (Adequate range, but errors are present)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think that instead of preventing climate change, we need to find a way to live with it. To what extent do you agree or disagree?\"\n    *   **Essay:** The user has provided only the introduction paragraph (and a very short one at that). It is not a full essay.\n    *   **Content:**\n        *   Sentence 1: Paraphrases the prompt (clunky).\n        *   Sentence 2: States position (\"I agree it a high extent\" - grammar error).\n  ",
+  "_original_topic": "Some people think that instead of preventing climate change, we need to find a\nway to live with it. To what extent do you agree or disagree?\n\nIt is the thought of some people that instead of prevention of climate change, we ought to learn how to live with it.  I agree it a high extent, due to various compelling reasons (easier than prevention, better to learn how to live with it instead wasting resources while trying to prevent it.)"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c50d5362-5c62-42b1-ae06-ca602cb78172",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram shows the reproduction process of frogs.\nOverall, there are various stages in the life of a common frog, from mature frogs mating to produce frog spawn, to the growth of the immature form, known as tadpoles, to mature frogs developing some time later.\nAt the beginning of the process, the mating of two adult frogs takes place on the bank of a river or pond, after which frogspawn or eggs are laid in the water by the female. This is followed by the frogspawn developing into tiny tadpoles, at which point they gradually develop their limbs, and organs and change their body shape while living in the water.\nThe process continues with the tadpoles growing into young frogs, which still display the tail section. However, the tail is shorter than that of a tadpole. These young frogs, continue to inhabit in the water before they develop into mature ones and are able to live outside the water. It is important to note that they lose their tails at this stage. Finally, the cycle begins again when two fully-grown frogs, which a capable of reproducing, mate.",
+  "word_count": 187,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the frog life cycle, but could be more concise and focus on the key stages and comparisons.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some words could be more precise and sophisticated.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

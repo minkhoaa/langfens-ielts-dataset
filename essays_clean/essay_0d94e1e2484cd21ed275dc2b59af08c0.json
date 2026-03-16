@@ -1,0 +1,21 @@
+{
+  "id": "4aad05d5-05ac-4086-b3a9-75676234f85d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10242 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows information about how many international visitors came to the UK for a variety of reasons over a period of two decades, from 1989 to 2009.\nOverall, it is clear that while the purpose of visiting for business and visiting friends or relatives declined over the given time, that of holiday saw an increase towards the end of the period. The most common reason for overseas visits to the UK was for a holiday.\nAt the start of the period, coming for business purposes stood at close to 6.5 million, making it the highest output in this category. Although the figure saw a sharp decrease between 1999 and 2004, it then dramatically rose to peak at almost 9.5 million over the following decades.\nTravel for business started at around 5.5 million in 1989. During the initial few years, this number considerably increased, reaching its highest level of 8 million in 2007, but then it saw a negligible decline towards the end of the period. The figure for visiting friends and relatives also increased, peaking at around 7 million by 2004, before falling by 1 million in 2009.",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the graph about the number of overseas visitors to the UK for different purposes between 1989 and 2009. However, there are minor inaccuracies in the years mentioned, as the actual period in the description is from 1989 to 2004, not 2009.",
+    "coherence": "The report demonstrates good coherence and cohesion overall. The information is presented logically with clear paragraphing. However, there are some issues with the sequencing of events, such as the mention of figures for business visitors before providing the context of holiday visitors.",
+    "lexical": "The report shows a good range of vocabulary and attempts to use a variety of terms. However, there are instances where more precise vocabulary could have been used to describe the trends in the graph.",
+    "grammar": "There is a wide range of grammatical structures used throughout the report, showcasing good control. Some minor errors in subject-verb agreement and prepositions are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

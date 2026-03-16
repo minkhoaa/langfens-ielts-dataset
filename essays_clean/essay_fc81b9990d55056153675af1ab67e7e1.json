@@ -1,0 +1,21 @@
+{
+  "id": "871035a7-9213-4ae8-8c02-2fa7aea6c151",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram illustrates the process of chocolate production in the following countries; south America, Africa and Indonesia.\nOverall, there are 10 steps in chocolate making, starting from the growth of the cocoa seeds to the pressing of them to generate liquid chocolate.\nThe process starts with harvesting the cocoa pods that are grown on cacao trees, taking out the white cocoa beans which are fermented and spread out in the sun to dry. After that these sundried seeds are put into large sacks and transported to the factory either by train or lorry.\nAt the factory, the coco beans are then roasted at a temperature of 350 degree celsius. After roasting, the next step is to put them in the crusher where the outer shell of the beans are removed separating the inner part. Finally, the inner part is then pressed in a presser machine that produces chocolate in the liquid form.",
+  "word_count": 152,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the chocolate production process are adequately covered, but there are some inaccuracies and omissions in the report. The report should focus more on the comparison of the steps and the countries involved.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear progression of ideas. However, there are some minor issues with paragraphing and the flow of information.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report would benefit from more varied and precise word choices.",
+    "grammar": "A variety of sentence structures are used, but there are some grammatical errors and awkward phrasings throughout the report. More attention to grammar and sentence construction is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

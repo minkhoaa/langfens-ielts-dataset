@@ -1,0 +1,21 @@
+{
+  "id": "322727a3-04c0-4696-a78b-44e9676f9d31",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The two pie charts illustrate the distribution of energy usage, varied across six different activities in an Australian household, and the greenhouse gas emissions this generates.\nOverall, there is not a consistent relationship between energy consumption and emissions. Although heating consumes the most energy, water heating is responsible for the highest percentage of greenhouse gas emissions.\nRegarding energy consumption, heating and water heating take the lead, at 42% and 30%, respectively. In contrast, activities such as refrigeration, lighting and cooling report considerably lower energy consumption, ranging from 2% to 7%. Other household appliances contribute 15% to the overall energy usage.\nIn terms of emmisions, water heating stands out as the primary source, contributing to 32% of greenhouse gas emissions. Following closely, other appliances and heating are responsible for 28% and 15% of emissions. Standing at 14% and 8%, refrigeration and lightning generate a relatively high number of emissions, despite their lower energy consumption. Cooling homes registers the lowest emissions at 3%.",
+  "word_count": 161,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the information presented in the charts. It effectively addresses all aspects of the task.",
+    "coherence": "The report is well-structured and logically organized. The ideas flow smoothly, and the use of cohesive devices is seamless.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and appropriately. The language is sophisticated and natural.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with precision and control. There are no grammatical errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "03dba1c4-4f77-4548-a215-7f0165957bf9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2215 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart indicates the ten countries with the highest electric production and consumption in the world in 2014.\nChina was at the top of the list, with 5,398 billion kWh of electricity generation and 5,322 billion kWh of consumption, and the United States, at second place, produced 4,099 billion kWh of electricity and consumed 3,866 billion kWh of this amount. It is noticeable that these two countries had the most generation and consumption of power among these countries.\nIt is noteworthy that Russia, at third place, had a slight difference between generation and usage, by 19 billion kWh. After that, it was followed by these countries respectively: Japan, India, Canada, France, and Brazil, which had more generation of power than consumption.\nIn contrast, Germany had more consumption of power, with 582.5 billion kWh of consumption and 526.6 billion kWh of production. It was the only country that had negative growth of energy. After that, the Republic of Korea, with the lowest amount of both production and consumption, was at the end of the chart.\nOverall, in 2014, China and the United States, with the most difference from others, were at the top of the list, and the Republic of Korea was at the end of it. Germany, unlike others, had consumed more electricity than it produced.",
+  "word_count": 218,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. It could be improved by including more specific data points to support the general observations.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

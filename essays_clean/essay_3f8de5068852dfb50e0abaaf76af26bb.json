@@ -1,0 +1,21 @@
+{
+  "id": "7ef4d7af-770b-4a27-ba5e-0cf5cd5710b5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3340 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart shows the percentage of households owning and renting accommodation in two countries from 1918 to 2011.\nOverall, although households in owned accommodation could leapfrog the number of households in rented accommodation, it did not surpass the highest point.\nIn terms of rented accommodation, it was dominated with about two-quarters initially, which was more than three times of owned. However, by 1961 the number had fallen under 60% and continued to decline. Over two decades, from 1991 to 2001, the percentage of households renting accommodation remained stable at the point of slightly over 30%. By the final year, it increased to around 35%, which was more than two times less its initial numbers.\nIn contrast, households in owned accommodation started with the lowest point (just over 20%) and had a tendency to gradual growth. In 1961, the numbers doubled and by 1971 house ownership reached parity with renting (50%). Households owning accommodation kept going up until it hit its peak in 2001 at the level of 70%, though it dropped by 5% by the 2011.",
+  "word_count": 177,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate overview of the information presented in the bar chart. It effectively summarizes the key trends and makes relevant comparisons between the two types of accommodation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly from one sentence to the next.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends in the data. The language is natural and appropriate for the task.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is also correct and contributes to the clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

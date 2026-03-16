@@ -1,0 +1,21 @@
+{
+  "id": "60347be6-7be6-48bc-bcd5-f040c4dac061",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7776 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph compares the production rate (in Million Tonnes) of three products (timber, pulp, and paper) from the forestery sector in a European country between 1980 and 2000.\nOverall, it can be inferred that there was a dramatic increase in the manufacturing of paper, while the production of timber and pulp fluctuated alot over two decades.\nInitially, in 1980, over 2 Million Tonnes of paper was being produced which quadrupled (8 Million Tonnes) by 1995, continuing a slower upward trend in 2000, peaking to nearly 10 Million Tonnes.\nComparing to timber and pulp manufacturing in 1990, which started with a little over 6 and 4 Million Tonnes respectively, sky-rocketed to 9 and 5 Million Tonnes respectively in 1995 but then they plummeted.\nTimber production hit rock bottom ( nearly 6 Million Tonnes) in 1995, after which it improved, touching 8 Million Tonnes in 2000. When comparing this to pulp, the lowest produce (4.5 Million Tonnes) was in 1990, after that it Million Tonnes surged to 5.5 Million Tonnes in1995 and then continuing the upward tendenacy in 2000.",
+  "word_count": 179,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the changes in production of timber, pulp, and paper over the specified time periods. However, there are some inaccuracies in the data presented, such as the quantities of production mentioned. Additionally, the comparison between the products could be more detailed and precise.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with paragraphing and the flow of information, which can make it slightly challenging to follow in some parts.",
+    "lexical": "There is a good range of vocabulary used throughout the report, but some inaccuracies and repetitions are present. More precise and varied word choices could enhance the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are some grammatical errors, especially in subject-verb agreement and word form. Proofreading for such errors would improve the grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

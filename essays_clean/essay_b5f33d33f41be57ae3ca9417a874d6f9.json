@@ -1,0 +1,21 @@
+{
+  "id": "179221ff-4c58-4bb8-8b92-67e5c18c42f3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13177 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the quantity of tourists who visited to three London museums (British, Science, and Natural History) from June to September in 2013. The units are measured in thousand.\nOverall, all the figures experienced an increase with the exception of Natural History Museum. Moreover, the trend for British Museum was the leader throughout the period, whereas the reverse was true for Science Museum.\nTurning to the details, the number of visitors who visited to British Museum was 600,000 in June. However, although this figure reached approximately 750,000 in July, this rate considerably decreased to 500,000 in August. By contrast, at the end of the period, this trend witnessed a moderate rise to about 650,000 in September. As for that of Science Museum, its rate was around 400,000 in the initial months. Despite a slight decline in August, this figure saw a marked growth to roughly 450,000 in September.\nRegarding that of Natural History Museum, its rate was 550,000 in June. Although this trend stagnated at just below 400,000 in the middle of the period, this figure reached nearly 450,000 in September.",
+  "word_count": 183,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the key trends and data points. However, there are some minor inaccuracies in the data, which could be improved with more careful reading of the graph.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "69eb4344-2357-4533-8b89-50725df72e37",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5600 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates how expenses were divided into 5 fields by the US government from 1980 to 2008. In general, it is obvious that the Health sector received the most funding over the 28-year period, while the least amount was allocated to General Science. Furthermore, the figure for Healthcare also witnessed the most notable fluctuation among its counterparts.\nStarting at about $7 billion, the funding for Health slightly dropped to $6 billion in 1984 but then increased significantly. Reaching a peak of about $22 billion, the figure experienced a moderate reduction and remained at $18 billion in the final year. Expenditure for other sectors began at about $7 billion, almost identical to Health’s statistics. This then fluctuated between $7 billion and $5 billion before settling at $5 billion in the last year.\nThe funding for Energy hovered at $5 billion until it peaked at $7.5 billion in 1996, then moderately decreased to its initial value. This value was the same amount allocated to research in General Science, which steadily increased from $2.5 billion. Energy’s funding gradually rose to its peak in 2008, surpassing financial support to other sectors. Meanwhile, Space’s funding also increased annually from approximately $6 billion to the second-highest place in 2008.",
+  "word_count": 205,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the graph. It accurately identifies the key trends and provides specific details to support its analysis. However, there are some minor inaccuracies in the data, such as the starting point for Health expenditure and the peak value for Energy expenditure. These inaccuracies do not significantly detract from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and the transitions between them are smooth. The use of cohesive devices, such as 'furthermore', 'meanwhile', and 'however', helps to connect the ideas and create a coherent flow.",
+    "lexical": "The report demonstrates a good range of vocabulary, using words such as 'fluctuate', 'allocate', and 'peak' appropriately. The language is generally accurate and precise, although there are a few instances where more sophisticated vocabulary could have been used.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. The punctuation is correct and the language is clear and concise."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

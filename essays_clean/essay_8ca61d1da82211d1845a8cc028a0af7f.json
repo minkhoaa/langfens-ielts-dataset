@@ -1,0 +1,21 @@
+{
+  "id": "1d88c50d-58c3-4e5a-945f-4ada67548b55",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show the changes in ownership of electrical appliances and amount of time doing housework and households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graphs show changes in (1) the proportion of the population in a specific country that owned three types of domestic electrical appliances, and (2) the number of hours spent on housework (meal preparation, laundry, and cleaning) weekly, from 1920 to 2019.\nOverall, it is clear that the popularity of these domestic appliances surged, particularly refrigerators and vacuum cleaners. Also, the total time spent on housework decreased dramatically over the same period.\nThe most significant change, initially, was in the ownership of refrigerators. Ownership rose from 0% in 1920 to more than 50% by 1950 before leveling off at 100% around 1980. The popularity of vacuum cleaners increased steadily from 1920 until 2000, by which time every home had one. In contrast, the number of people that owned a washing machine rose gradually from 1920 onwards, but almost 25% of homes were still without one in 2019.\nThe most significant reduction (from 50 to 20) in the number of hours spent on housework occurred between 1920 and 1960, reflecting the rapid rise in ownership of domestic appliances over the same period. From 1960 onward, there was a significantly smaller but steady reduction in the hours spent on the three housework tasks mentioned.",
+  "word_count": 203,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features presented in the visual information. The trends in ownership of electrical appliances and the amount of time spent doing housework are appropriately addressed. The report meets the word count requirement and effectively makes comparisons where relevant. However, there are a few minor lapses in content, such as the specific mention of washing machines, which were not included in the task description.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and comparisons are made effectively. Paragraphing is skillfully managed, contributing to the overall coherence. However, there are a few instances where the use of cohesive devices could be improved for even smoother transitions.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is precise and accurate. There is evidence of flexibility in vocabulary use, and the control of lexical features is natural and sophisticated. However, there is room for even more varied and nuanced vocabulary to further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally used correctly and appropriately throughout the report. However, there are a few minor errors in sentence structure and tense consistency that slightly affect the overall accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

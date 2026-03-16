@@ -1,0 +1,21 @@
+{
+  "id": "e8b8e4ad-4352-4499-9891-47bf9e4d20d2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The chart illustrates the average energy consumption by Australian households. Also, the second chart explains greenhouse gas emissions produced by this energy use.\nThe most energy consumed by Australians is related to heating, which is about 42%, and emission less greenhouse gas than other energies around 15%. On the other hand, water heating emissions more greenhouse gas than other energies. The energy use is around 30% and the emission of greenhouse gas is 32%. While, other energies like refrigeration and lighting emissions half the energy they use. (refrigeration 14% energy use to 7% greenhouse gas emission, lighting 8% to 4%). But cooling gas emissions are a little more like 3%, while energy use is around 2%.\nOverall, the highest energy consumption is in heating and the least in cooling. Moreover, the highest amount of greenhouse gas is emitted as a result of using water heating and the lowest amount is because of cooling.",
+  "word_count": 153,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features of the two pie charts, addressing both energy use and greenhouse gas emissions in Australian households. The comparisons made are relevant and contribute to the overall understanding of the data. However, there are a few minor inaccuracies and omissions in the report.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, and the information is presented in a structured manner. However, there are some instances where the cohesion could be improved for smoother transitions between ideas.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some attempts at using precise terminology related to energy consumption and greenhouse gas emissions. However, there are a few inaccuracies and repetitions that slightly affect the lexical resource score.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility in grammar. However, there are instances of grammatical errors and awkward phrasing that impact the overall accuracy and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

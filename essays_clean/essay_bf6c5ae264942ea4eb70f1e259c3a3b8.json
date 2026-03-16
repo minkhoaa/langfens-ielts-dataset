@@ -1,0 +1,21 @@
+{
+  "id": "ce71213e-7066-47ac-8247-679601fb5f0a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The line graph illustrates how people buy music in three different ways such as Streams, Downloads and CDs purchased between 2011 and 2018.\nOverall,the music sales by Streams a steady but significant raise over the period, while the percentage of music sales by the Download and CDs purchased experienced a downward trend.\nIn 2011 the music sales by the Streams was nearly 5% respectively. Streams rates increased sharply, throughout the period exceeding CDs purchased in 2016 and reaching almost 42% in the end of the period.\nIn early 2011 the music sales by the CDs purchased(60%) were the highest among these three methods. However, it dramatically declined to 25% in 2018 and it was the lowest statistics at the end of the period. In the meantime the percentage of music sales by the Downloads grew to 41% in 2013 and then remained steady until 2014. During 2009-2011 it experienced a downward trend to more than 30%",
+  "word_count": 156,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in music sales. However, there are some minor inaccuracies in the data, and the report could be more detailed in its analysis.",
+    "coherence": "The report is generally well-organized, but there are some issues with sentence structure and flow. The use of commas and conjunctions could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and imprecise language.",
+    "grammar": "The report contains a number of grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

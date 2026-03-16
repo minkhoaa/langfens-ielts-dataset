@@ -1,0 +1,21 @@
+{
+  "id": "5f18095c-9233-40ac-a677-83bcf5ec5b2e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #217 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the number of margarine,low fat and reduced spreads and butter consumed between 1981 and 2007.\nOverall, the consumption of these spreads decreased over the period given. The highest figure can be seen in 1986,which was 160 grams of butter.\nAt the beginning of the period, 1981, the number of margarine assumed declined slightly, before increasing to reach its peak of 100 grams in 1991. From 1991 the figure remained stable. And between 1996 and 2007 there was a considerable dicrease.\nIn 1981 the number of butter consumed reached the peak of approximately 160 grams,which shows the highest result comparing to others. After 5 years a gradual decline can be seen. If in 1991 butter consumption was 100 grams, in 2007, after 16 years, it bottomed out to below 60 grams.\nUnlike other 2 spreads, the consumption of low fats began and hit a little more than 80 grams in 1996. The number dropped slightle since that year, and in the final year it became approximately 70 grams",
+  "word_count": 171,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the consumption trends of margarine, low fat and reduced spreads, and butter from 1981 to 2007. However, there are some inaccuracies and omissions in the specific data mentioned, such as incorrect quantities and years. More precise details could have been included.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure of introduction, body paragraphs for each spread, and a conclusion. However, there are some issues with paragraphing and linking ideas between sentences, leading to occasional choppiness in the flow of information.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in word choice. More varied and precise vocabulary could have been employed to enhance the description of the data.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. While there are some grammatical errors and awkward phrasings, overall, the grammar is mostly accurate. More attention to verb tense consistency and sentence structures could further improve the quality of writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "90ed340d-9fe9-49e4-aa02-92520ed8bb16",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10753 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph shows the historical and predicted trends for the rate of birth and mortality in New Zealand for the period from 1901 through to 2101.\nAt the start of the review period, the birth rate surpasses the mortality rate. The forecasted data shows that the mortality rate is likely to exceed the birth rate by 2041, at which point, the large gap between the two will level off.\nAt the beginning of the period, the birth rate started at 20,000, peaking at around 66,000 in 1961, before fluctuating between 50,000 and 65,000 until 2021. It is anticipated to decline to around 45,000 births by 2101 slowly.\nIn contrast, the mortality rate started at just below 10,000 in 1901 and steadily rose throughout, reaching around 30,000 in 2021. This increase is expected to accelerate between 2021 and 2041 when the number of deaths will surpass the number of births. By 2051 the death rate will stabilize at around 60,000 and decline marginally until the end of the period.",
+  "word_count": 169,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, including historical and predicted trends for birth and death rates in New Zealand. However, there are some inaccuracies in the specific data reported, such as the starting point of the birth rate and the peak in 1961. Additionally, the comparison between birth and death rates could be more detailed.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices. However, there are a few instances where the comparison between birth and death rates could be more seamlessly integrated.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is evidence of precise word choice and natural language use. The student effectively conveys the information using a variety of lexical resources, contributing to the overall clarity of the report.",
+    "grammar": "The student exhibits a good command of grammatical structures and accurately uses a variety of sentence structures. There are only minor errors, and the overall use of punctuation and grammar is appropriate for the task."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

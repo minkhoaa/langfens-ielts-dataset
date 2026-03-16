@@ -1,0 +1,21 @@
+{
+  "id": "37eaf658-61e9-4f91-b5ed-bbdf88755fdc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2819 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given table provides key information about underground railway networks in six major cities, consisting of the opening date, distance operated and the number of users every year.\nOverall, it is clear that the three oldest underground systems are larger and serve significantly more passengers than the newer systems. As is observed, London railway system is the oldest among six cities and has the longest rail route and Los Angeles’ formations was operated last, which show mere customers.\nInitially, despite the fact that underground railway systems possessed by the London government opened in 1863 and operated around 394 kilometres, attracting only 775 million users – less than 416 million users of Paris, which was opened in 1900 and ran 199 kilometres. It can be seen that the most noticeable features appeared in Tokyo’s tramway, which ran 27 years earlier than Paris and operated only 155 kilometers, attracting up to 1928 million customers.\nOf the three newer networks, the Washington DC underground is the most extensive, with 126 kilometres of route, compared to only 11 kilometres and 28 kilometres for the Kyoto and Los Angeles systems. The Los Angeles network is the newest, having opened in 2001, while the Kyoto network is the smallest and serves only 45 million passengers per year.",
+  "word_count": 211,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details and comparisons.",
+    "coherence": "The report is generally well-organized, but some paragraphs lack a clear focus.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or precise.",
+    "grammar": "The report contains several grammatical errors, which detract from the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

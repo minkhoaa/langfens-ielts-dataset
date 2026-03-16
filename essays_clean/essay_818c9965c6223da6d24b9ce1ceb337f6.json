@@ -1,0 +1,21 @@
+{
+  "id": "a811c18a-82f8-4258-b365-2534f7549866",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10633 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph given compares the unemployment rate of 15-to-24-year-olds with the overall unemployment, measured by percentage in five European countries, namely Poland, Italy, Hungary, Germany, and Denmark in the year 2005.\nOverall, the percentage of people without a job in the 15-to-24 age group and the general population in Poland were always highest, while the opposite was true for Denmark. Additionally, the proportion of out-of-work individuals aged 15 to 24 was higher than the overall jobless rate in the five surveyed countries.\nIn terms of the percentage of non-employment in the 15 to 24 age bracket, Poland had the highest proportion in this category, accounting for more than 35 percent. In contrast, this figure was the smallest in Denmark, with a rate five times lower than Poland’s. In addition, there were around 24 percent of jobless people in Italy, nearly double that of Germany. In Hungary, the amount of unemployment made up around 16 percent in the year 2005.\nMoving to overall unemployment, Poland also had the highest amount of this figure, at 15 percent, which was five times higher than Denmark’s rate of around 3 percent. Additionally, the rates of non-employment of Italy and Hungary were similar, taking up around 8 percent and 6 percent respectively. In Germany, the overall unemployment rate stood at 10%.",
+  "word_count": 216,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the figures. The report also could have been more concise and focused on the key trends.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are a few instances where more precise language could have been used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

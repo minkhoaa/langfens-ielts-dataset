@@ -1,0 +1,21 @@
+{
+  "id": "62a5b303-d66a-44a2-970f-26a1980750d5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram illustrates the detail breakdown of process involved in producing recycled paper.\nOverall, the making process consists four key steps starting from creating pulp of used paper to producing recycled paper out of it.\nThe process begin with putting used paper, which is carried in boxes using conveyor belt into the water chemical container where pulp is made. After that, the unfiltered pulp then passes through filtering process where pulp is allowed to filtered through bowl shape sieve and collect the filtered material in underneath container.\nNext, the filtered pulp then goes through container of water and shop, where air is pumped into it and extra remaining ink is sucked up from there. For further cleaning, pulp goes through water and chemicals container. Moreover, the cleaned pulp of paper then spread in another conveyor belt where heated roller is rolled to make the pulp into flat sheet by pressing and drying the pulp, the remaining water in pulp is also removed here. At last the recycled paper is produced and placed them in cylindrical rolled",
+  "word_count": 176,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of making recycled paper with the four main steps mentioned in the description. However, there are some inaccuracies and omissions in the report, such as missing details about the ink removal process and inaccuracies in describing the steps. More precise and detailed information could have been included.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some issues with paragraphing and some repetitive language use that could be improved. Additionally, the flow of the report could be enhanced by better linking words and transitions.",
+    "lexical": "There is a good range of vocabulary used to describe the process of making recycled paper. However, there are some inaccuracies and awkward phrasings that affect the overall lexical resource score. More varied and precise vocabulary choices could have been used to enhance the report.",
+    "grammar": "The report demonstrates a reasonable range of grammatical structures, but there are some errors in sentence structure, verb tense consistency, and word form. More attention to grammatical accuracy and sentence complexity would improve the overall score in this criterion."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

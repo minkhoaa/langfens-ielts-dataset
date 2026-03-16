@@ -1,0 +1,21 @@
+{
+  "id": "059bde76-2ccc-4ba4-8c60-074819d9a166",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4961 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the daily consumption of five servings of fruits and vegetables by people residing in the UK, with the data categorized into men, women and children between 2001 and 2008.\nFrom an overall perspective, it is clear that there was an increase in the number of people who ate fruits and vegetables five times a day over the duration of 7 years. Furthermore, the proportion of women was the most dominant category, whereas children showed the lowest figure throughout the given period.\nTurning to the details, starting at approximately 22%, the amount of fruits and vegetables consumed by females rose to above 25% in 2003. Meanwhile, children and men remained stable for the same years as women, with presumed percentages of 17% and 15%, respectively.\nAs for the rest of the period provided, the percentage of fruits and vegetables consumed by individuals in the United Kingdom demonstrated an almost consistent pattern of change. For instance, children’s, men’s, and women’s intake experienced a similar increase of roughly 10% from 2003 to 2006. However, in the remaining 2 years, there was a sharp decline of about 5% in women’s consumption, while men’s percentage stood unchanged at under 29%. Meanwhile, children’s figure of over 25% was similar to men’s, despite a brief resurgence that followed in 2007.",
+  "word_count": 217,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately describes the trends. However, it could be improved by providing more specific details about the changes in each category over time.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but could be improved by using more precise and varied language.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "581b83c3-a6bf-49f6-9442-610491508ecc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process diagram provided illustrates how instant noodles are produced. Looking from an overall perspective, it is readily apparent that the manufacturing process encompasses 8 distinct stages. It commences with keeping flour in the silos and culminating in sealing after labeling.\nA deep analysis of the figure provided reveals in the initial stage, the flour saved is transferred for dough preparation. The raw flour is combined with other substances, water, and oil, to produce manageable dough. The primarly dough prepared is turned into sheets, and in the following stage, it becomes dough strips, subsequently, they are put in the special discs to be cooked and dried, in order.\nIn the next stages, the noodles are enriched with some ingredients like vegetables and spices to enhance flavor. The final stage is reached when the product is ready to be dispatched to the market to be sold to consumers around the city.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some key details and comparisons. For example, it doesn't mention the specific types of vegetables and spices used, or how the noodles are cooked and dried.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of some phrases could be improved for better clarity and cohesion.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used as accurately or appropriately as they could be. There are also some instances of repetition.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency. Some sentences are not grammatically correct, and there are some issues with punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

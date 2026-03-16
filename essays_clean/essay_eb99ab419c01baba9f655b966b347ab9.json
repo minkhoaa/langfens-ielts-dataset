@@ -1,0 +1,21 @@
+{
+  "id": "c732d287-accc-4983-9365-01e543e36e61",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The picture illustrates the typical stages of how to make soft drinks.\nIt can be seen that the progress to manufacture soft drinks is quite complex with five steps. It can be separated into two main types which are producing and packaging.\nIn the beginning, the first step is purifying water from the factory by leading it through a water membrane. Then cleaned water is mixed with water softener and other chemicals in the next tank. Secondly, water which was handled is pumped into the electric machine to boil, and raised steam is guided via frozen pipe to the carbon dioxide bin. Thence, vapour and carbon dioxide condense into carbonated water which is going to be mixed with colouring, syrup and flavour to create the soft drinks.\nIn terms of packaging, there are two types of containers which are the bottles and cans. In the next steps, the finished products flow through the filter and full-fill two types previously mentioned. Finally, the bottles and cans of carbonated drinks are boxed and transferred to the supermarket to be consumed.",
+  "word_count": 178,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the specific chemicals used in water purification or the role of the cooling pipe in the carbonation process. The report also doesn't compare the two types of packaging in terms of their advantages or disadvantages.",
+    "coherence": "The report is generally well-organized, but the flow of information is sometimes disrupted by awkward phrasing and unclear connections between sentences. The use of transition words could be improved to enhance the overall coherence.",
+    "lexical": "The report uses a range of vocabulary, but some words are not used accurately or appropriately. The vocabulary is generally adequate, but could be more precise and sophisticated.",
+    "grammar": "The report contains several grammatical errors that affect the clarity and fluency of the writing. The use of tenses and articles is inconsistent, and there are some errors in sentence structure."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

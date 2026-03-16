@@ -1,0 +1,21 @@
+{
+  "id": "3d2629d8-8e40-4ade-a430-06f82f52aa65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The provided pie charts delineate the distribution of energy consumption within the average Australian household, alongside the corresponding greenhouse gas emissions generated from such energy use.\nIt is evident that heating and water heating are predominant in both energy usage and greenhouse gas emissions. In particular, while the two categories significantly contribute to both metrics, discrepancies arise in the contributions from other appliances and cooling.\nIn terms of energy consumption, heating constitutes 42% of the total usage in an average Australian household, followed closely by water heating, which comprises another 30%. Together, these two facets account for 72% of the entire energy consumption. Notably, refrigeration and lighting represent smaller proportions at 7% and 4%, respectively, while cooling is the least utilized, comprising only 2% of total energy consumption. This stark contrast highlights the primary focus on heating and water heating in Australian households.\nWhen examining greenhouse gas emissions, water heating emerges as the most significant contributor, accounting for 32% of emissions. Other appliances follow as the second biggest source, responsible for 28% of the total emissions, despite using merely 15% of the household energy. Conversely, heating and refrigeration account for smaller emission percentages of 15% and 14%, respectively. Interestingly, both lighting and cooling produce more greenhouse emissions than their energy usage would suggest, with lighting contributing 8% of emissions and cooling 3%, thereby underscoring the complex relationship between energy consumption and environmental impact.",
+  "word_count": 233,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate analysis of the data presented in the charts. All key features are identified and discussed in detail.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly and seamlessly, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including sophisticated and precise language. The use of vocabulary is accurate and appropriate throughout.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used with accuracy and fluency. The grammar and punctuation are flawless."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

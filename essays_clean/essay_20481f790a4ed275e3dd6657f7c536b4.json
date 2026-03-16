@@ -1,0 +1,21 @@
+{
+  "id": "dda29772-bd1a-4051-9e66-f2d94f6ef631",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10574 from hai2131/IELTS-essays-task-1",
+  "essay_text": "In the graph, changes in Manchester city centre from 2003-2012 are shown in three different areas.\nStarting with 2003, burglary has the highest rate. In second place, there is car theft, and robbery takes the last place.\nBetween the years 2003-2006, robbery and car theft have a rather stable line, with robbery’s line being between 500-1000 and car theft 2000-2500. Meanwhile, burglary has an increase of about 500 from 2003 to 2004. After 2004, burglary dramatically decreases until 2008 to around 1000. Robbery, on the other hand, throughout the years between 2004-2012, doesn’t have a big change and has its line between 500-1000 in those years. Between 2006-2007, car theft takes burglary’s place and becomes the highest among the three of them.\nThe highest rate in all three categories and all the years shown belongs to burglary in 2004 with a rate of about 3750. Opposite to that, the lowest one is held by robbery in 2008 with a 500.",
+  "word_count": 160,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the changes in Manchester city centre from 2003-2012 in three different areas: burglary, car theft, and robbery. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances where the information could be better connected for smoother flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions that slightly affect the lexical resource score.",
+    "grammar": "A variety of grammatical structures are used, but there are some errors in sentence structure and verb tense consistency that impact the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

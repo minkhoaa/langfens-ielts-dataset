@@ -1,0 +1,21 @@
+{
+  "id": "2ab2b576-d6f7-49d4-ae91-c52035e18479",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The presented pie chart delineates the generation of all types of electricity in two European countries (Germany and France) in 2009 by 560 Billion kWh.\nOverall, it’s depicted how the pie charts exemplify the types of energies that are mainly categorized by conventional thermal, nuclear, and renewable which itself also contains myriad types such as biomass, hydroelectric, solar, geothermal and wind. it’s evident how germany is dominated by conventional thermal energy, as for france upholds the nuclear one. Whereas the former relying heavily on biomass and wind for the renewables, and the latter counting on hydroelectric.\nIt is illustrated how germany has three fifths of its produced energy on the conventional thermal one, while renewables sitting at 17 % and the nuclear, higher than it by 6 points. Nevertheless, france relies heavily on nuclear electricity being three fourths it’s total, then leaving the rest which is around 14% to be shared among the others. Moreover, when it comes to renewables, hydroelectric energy overwhelms the other categories leaving solar and geothermal negligible while wind and biomass both being at around ten percent. However, there is a more stable diversity for renewables in german since wind and biomass share the same proportions that is one third of the total for each, hydroelectric only one fifth and solar around only 6 % leaving solar negligible.",
+  "word_count": 222,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the electricity generation in Germany and France in 2009. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report has some coherence and cohesion issues. While the overall structure is clear, there are instances of repetition and some ideas are not logically connected.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings affect the overall lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, prepositions, and word choice."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

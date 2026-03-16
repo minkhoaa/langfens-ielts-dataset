@@ -1,0 +1,21 @@
+{
+  "id": "57f9b558-88d7-4bbc-8475-605c5b765b44",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The picture describes how a simple water filtration system tranforms dirty water into potable drinking water.\nOverall, the process comprises a number of steps, beginning with the input of water, through some gravity-fed filtering stages, and ending with the dispensation of clean drinking water.\nAt the beginning of the process, unclean water is poured into the elevated plastic barrel, which features a removable lid for easy access. This water then percolates downwards through three distinct filtering layers. First, a layer of sand removes larger impurities, after which a charcoal layer absorbs organic contaminants in the water, before a gravel layer provides further filtration to support for the sand and charcoal above.\nThe process continues with the filtered water being bumped by a pipe at the base of the barrel into the lower storage drum, which has a sealed lid in order to ensure cleanliness. Once the purified water is collected, a tap fitted to the bottom of this drum allows the drinkable water to pour out for convenient dispensing.",
+  "word_count": 169,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent summary of the water filtration system. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information is seamless.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally. The lexical choices enhance the clarity and precision of the description.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

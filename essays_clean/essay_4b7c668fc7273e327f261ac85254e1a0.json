@@ -1,0 +1,21 @@
+{
+  "id": "d84f0331-1e6c-4001-8fa0-7239b2f62b22",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below give information about two road tunnels in two Australian cities. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The maps depict differences of the underground car road tunnel systems in two different cities in Australia.\nOverall, the system of the tunnel was built by different types and also in different year and different amount of how much it cost.\nThe first tunnel system erected under-water for 2,2 Km and 1,5 M below from the surface. Meanwhile, the under-ground tunnel built for 3,6 Km which have different length about 1,4 Km. The tunnel system also had different structure above it, the under-water tunnel structure contains of sand that layered above the tunnel and the under-ground layered with other materials that contain stone and clay.\nThe under-water tunnel was constructed for 12 years from 1986 to 1998. Meanwhile the under-ground tunnel was built shorter for only 4 years from 2002 to 2006. The under-water tunnel was designed for total 2 cars in every tunnel system, meanwhile the under-ground system built for 3 cars in a single row of tunnel.",
+  "word_count": 159,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 5.0,
+  "band_grammar": 3.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the two tunnel systems. However, some details are inaccurate or omitted, and the comparison is not fully developed.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing. Paragraphing could be improved.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not precise or appropriate. There are also some repetitions.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

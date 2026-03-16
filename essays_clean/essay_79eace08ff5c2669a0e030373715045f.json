@@ -1,0 +1,21 @@
+{
+  "id": "c95f1d53-a35c-43dc-bb0f-db7edbc986d4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The data displays the proportion of degree holders that acquired full-time work after qualifying from an Australian University, along with the overall average income of the two different types of graduates, between 2004 and 2012.\nOverall, people holding a math degree have relatively steady amount of jobs throughout the years, whilst other graduates viewed a steep growth and then ended with the same number by the end of the years. Both these degree holders started off with the same average salary, but math grads had slightly more income by the end in comparison to other degree holders.\nPeople with math degrees had the highest percentage and started off with around 75 percent of full-time jobs in 2004. They saw a mild increase to around 85 percentage in 2008, but this increase dropped to nearly the old percentage of 75 at the end of 2012. Other graduates had only about 65 percentage in 2004, by 2006 this averaged to around 90 percentage, holding the highest percent record for both these grads. After this, these degree holders saw a steady drop and reached the starting percentage by 2012.\nSalaries averaged to $41,000 in 2004 for both the types of graduates. This remained relatively similar until 2008. In 2012, the average salaries were $56,000 and $51,000 for math degree holders and other graduates respectively.",
+  "word_count": 221,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-organized and addresses all parts of the task. Minor inaccuracies in data presentation do not detract significantly from the overall quality.",
+    "coherence": "The report flows logically, with clear transitions between paragraphs and ideas. Minor improvements in paragraph structure could enhance clarity.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately. The language is mostly precise and sophisticated.",
+    "grammar": "While the report demonstrates a good range of grammatical structures, a few errors are present. Improving grammatical accuracy will enhance the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "30269c20-cdd6-4cce-87dd-fc16d494e4ab",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process diagram details the steps by which liquid chocolcate is produced from cocoa beans.",
+  "essay_text": "The following process diagram illustrates the process of producing chocolate. The process consists of ten steps in total starting with cultivation of cocoa trees and ending with the production of liquid chocolate.\nThe process begins with cultivation of cocoa trees which are grown in tropical regions such as South America, Africa, and Indonesia. Once the pods ripen and turn red, they are harvested, and white cocoa beans are extracted from them. The cocoa beans are then fermented. After fermentation, they are spread out on large trays for drying under the sun.\nSubsequently, the dried beans are placed into large sacks and transported carefully to the factory by train or lorry. At the factory, the beans undergo roasting at a temperature of around 350 degrees Celsius. They are then crushed to remove the outer shells. In the final stage, the inner part of the beans is pressed to produce rich liquid chocolate.",
+  "word_count": 151,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of chocolate production. Minor details are omitted, but this does not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of ideas is clear and natural.",
+    "lexical": "The report uses a wide range of vocabulary accurately and appropriately. There is evidence of sophisticated control of lexical features.",
+    "grammar": "While the grammar is mostly accurate, minor errors are present. The range of grammatical structures is good, but could be further expanded."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

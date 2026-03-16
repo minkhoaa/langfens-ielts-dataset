@@ -1,0 +1,21 @@
+{
+  "id": "84ec38f2-580d-49cb-8ead-7d5e3f8e0e0a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The diagram depicts the process of producing bricks for building manufacturing. Overall, the procedure can be divided into two distinct stages: making bricks and heating. Some special equipment needs to be produced; bricks, clay, water, and soil are used as raw materials.\nIn the first stage, clay is turned into bricks with the help of devices. First, the digger selects clay on the ground. Then the clay and crushed mixture are clarified through a metal grid to ensure that only high-quality clay remains. Once rolled out, the clay is then combined with water and sand. Next, a wire cutter slices the mixture perfectly into bricks, or molds are utilized to create the shape of the bricks.\nTurning to the second stage, the bricks are placed in a drying oven for approximately 24–48 hours. To begin, the bricks are organized in a kiln at a moderate temperature (200°C–980°C). Moreover, the temperature rises to higher levels, from 870 °C to 1300 °C. And lastly, the bricks are transferred to a cooling chamber and maintained there for 48–72 hours. Finally, the bricks are packaged and delivered to the customers in a container .",
+  "word_count": 190,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task appropriately, covering the stages of brick production and heating. However, there are some minor inaccuracies and omissions in the content.",
+    "coherence": "The report is generally easy to follow, but there are some issues with cohesion and coherence. The organization of ideas and paragraphing could be improved for better coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are instances of inaccurate word choices and some repetition. More precise and varied vocabulary could be used.",
+    "grammar": "There is a wide range of grammatical structures used with generally good control. However, there are some errors in sentence structure and word form that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

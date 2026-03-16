@@ -1,0 +1,21 @@
+{
+  "id": "2b863974-d205-4634-87a6-a7d3d8cf5d19",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11104 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph represents the recycling rate of four distinct materials [paper and cardboard, glass containers, aluminum cans, and plastics] between 1982 and 2010 in a certain nation.\nOverall, as it can be clearly seen, paper and cardboard were the greatest recycling materials; following that, glass containers were the second most reproduced item. Plastics are the very least reproduced material.\nGetting into the details, paper and cardboard started around 50 percent at the beginning of the year. It oscillated before reaching a peak of 80 percent in 1994 and then collapsed to 70 at the end of the year, 2010. Next, glass containers commenced at 50 percent; although it dropped 10% in the quarter of the graph, it continued to rise to 60.\nLately, aluminum cans were started only after a year at a rate of 5%, yet surprisingly, it subsequentially surged to 45% by 2010. Plastic recycling was very few among all materials; it began in the year 1990 with 2% and was fractionally growing to reach 10%.",
+  "word_count": 169,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but there are some inaccuracies in the data. The report could be improved by focusing on the key trends and making more precise comparisons.",
+    "coherence": "The report is generally well-organized, but the flow could be smoother. Some sentences are a bit awkward and could be rephrased for better clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains a few grammatical errors, which affect the overall clarity and fluency. The report could be improved by paying more attention to grammar and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

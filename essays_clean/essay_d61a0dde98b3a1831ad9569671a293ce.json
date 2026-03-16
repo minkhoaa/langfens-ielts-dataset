@@ -1,0 +1,21 @@
+{
+  "id": "3487b7b2-ef48-4403-9478-fced088deff2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4537 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph depicts how the average amounts of TV spectators and radio listeners in the UK varied throughout a day in the period between October and December of 1992, presented in percentages. Overall, it is obvious from the chart that the radio listeners were more numerous in the early morning hours, while the number of people who watched TV was considerably higher in the evening hours.\nThe number of people listening to the radio would start off at a low point, roughly 6 per cent at 6 a.m. and grow rapidly in the following couple of hours, reaching its peak of almost 30 per cent at 8 a.m. Then it would experience a slow decrease, showing just above 10 per cent at lunchtime, and after a slight recovery up to 14 per cent at around 4 p.m., it would reduce further until late at night, hitting the lowest point of 1-2 per cent between 2 and 4 a.m.\nConversely, the amount of TV viewers would grow steadily during the day, constituting about 20 per cent at 4 p.m. and then rocketing to nearly 50 percent at 8 p.m. to remain relatively stable until 10 p.m. , and then plummeting to roughly 2 per cent within the following two hours.",
+  "word_count": 211,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the main features of the graph, highlighting the peak times for radio and television audiences. The comparisons between the two mediums are well-presented. However, there could have been a more direct comparison between the peaks of radio and TV audiences.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made in transitioning between the analysis of radio and TV audiences.",
+    "lexical": "A wide range of vocabulary is used appropriately to describe the trends in radio and television audiences. The report demonstrates a good command of vocabulary and precise language. Some more varied vocabulary could enhance the lexical resource further.",
+    "grammar": "The report showcases a variety of grammatical structures with accuracy. Complex sentences are used effectively to convey the information. Minor errors in punctuation and sentence structure are present but do not hinder overall understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

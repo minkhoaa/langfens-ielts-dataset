@@ -1,0 +1,21 @@
+{
+  "id": "6371f800-f321-4fa0-a717-dbe542058731",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "The illustration below compares several energy sources in France using two pie charts in 1995 and 2005.\nOverall, gas and coal were the dominant type of electricity generation during the decade. Whereas oil production has fallen sharply while demand for nuclear and other forms of energy has doubled over the same period.\nIn particular, energy manufacturing from gas increased slightly – from 29.63% to 30.31% over 10 years. Similarly, coal producing rise by 1% during the same period. Furthermore , these natural resources remain leaders in this industry in two periods.\nOn the other hand, nuclear energy output grew shockingly by 5%. By 2005, the figure of atomic energy was a mere one tenth of the graph. The remaining 10% was allocated to the other variety of items.Moreover, they had a steep soar of 5%.\nHowever, sole source Petro saw a sharp decline of 10%. Petro products accounted for a third of the schedule, but a decade later they accounted for one-fifth.",
+  "word_count": 162,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the information presented in the charts. However, there are some inaccuracies in the data interpretation, particularly regarding the percentage changes for nuclear and other energy sources. The report also misses the opportunity to provide a more detailed analysis of the trends observed.",
+    "coherence": "The report is generally well-organized, but there are some issues with the flow of ideas and the use of cohesive devices. The paragraph about nuclear energy is particularly disjointed and difficult to follow.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice. The use of 'shockingly' and 'mere' is somewhat informal and not entirely accurate in this context.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, misplaced modifiers, and incorrect use of articles. These errors affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

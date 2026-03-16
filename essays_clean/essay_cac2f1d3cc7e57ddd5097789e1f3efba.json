@@ -1,0 +1,21 @@
+{
+  "id": "c253ea36-bfd3-455d-bc2c-15c2815c9114",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #269 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph provides information on the proportion of various male and female age groups who performed daily physical exercises in Australia in 2010.\nOverall, the males belonging to the age group of 15-24 performed more regular physical activities during the given period, while for women, the age groups of 45-54 and 55-64 outperformed others.\nMen in the 15-24 age group performed better than all other age groups with 52.8%, followed by those 65 years old or more (46.7%). The males belonging to the age groups of 25-34, 45-54, and 55-64 participated somewhat equally in physical exercises, accounting for 42.2%, 43.1%, and 45.1%, respectively. The 35-44 age group, however, showed lesser participation in physical activities, standing at only 39.5%.\nOn the other hand, women’s participation was more than that of men, with the highest figures of 53.3% and 53% for the 45-54 and 55-64 age groups, respectively. Additionally, the 25-34 and 35-44 female age groups also performed considerably well, recorded at 48.9% and 52.5% in the same order. However, the youngest and the most elderly females performed less exercise, with both around 47%.",
+  "word_count": 183,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the data presented in the bar chart. However, there are some inaccuracies in reporting the specific percentages for certain age groups, and the comparison between male and female participation could be more detailed.",
+    "coherence": "The report is generally well-organized and coherent. The information is presented in a logical sequence with clear paragraphing. Some improvements could be made in linking ideas more effectively for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances where more precise and accurate vocabulary could have been employed to describe the data more effectively.",
+    "grammar": "The report demonstrates a wide range of grammatical structures used accurately. There are only minor errors in grammar and punctuation, showcasing a strong command of language."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

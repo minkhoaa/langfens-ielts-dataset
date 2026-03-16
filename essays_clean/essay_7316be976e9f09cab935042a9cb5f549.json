@@ -1,0 +1,21 @@
+{
+  "id": "77d48961-d694-452e-a8ba-e37b95491057",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the water cycle in both forested and urban areas. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "Two graphics show the circulation of moisture on a forested hill compared with a city environment on the other hill. On the left you see rain falling and and running down the hill.\nA similar amount of rain falls on the city as well, but it’s noticeable that city areas show significant less water re-entering the atmosphere and filtering the ground compared to areas of countryside.\nIn more detail, it can be seen that a greater proportion of the water evaporates from the ground and from the tree leaves in the woods than it does in cities. And, a lot more water runs along the hard surfaced streets in urban side, sucking up pollution when it downs through the buildings.\nThere are more erotion on the city than on the forest. The reason is obvious.\nBecause under forests, water comes easy through the soil, whereas less water filtrates the subsoil in populated regions and results a reduction in the baseflow. The higher water table is noticeable beneath forested areas than it is beneath cities.",
+  "word_count": 174,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 6.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the water cycle in both forested and urban areas. However, it could be more concise and focused on the key comparisons.",
+    "coherence": "The report is generally coherent, but there are some issues with sentence structure and flow. The use of conjunctions could be improved to create smoother transitions between ideas.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of imprecise or inappropriate word choice.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

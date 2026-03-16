@@ -1,0 +1,21 @@
+{
+  "id": "b405da19-73df-48c8-aa61-c0d644c250a8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the comparison of different kinds of energy production of France in two years.",
+  "essay_text": "The provided pie charts illustrate the comparison of various types of energy production in France in the years 1995 and 2005.\nOverall, the predominant sources of energy production in France were gas, coal, and petroleum, with a significant decrease in petroleum production observed in 2005. Nuclear and other sources had a comparatively lower contribution in both years.\nIn 1995, coal, gas, and petroleum were the top three energy producers, accounting for 20.89%, 26.93%, and 29.27% respectively. Coal and gas production slightly increased in 2005 to 30.39% and 30.31% respectively. Conversely, petroleum production notably decreased to 19.55% in 2005.\nNuclear energy constituted 6.40% of the energy production in 1995, which rose to 10.10% in 2005, marking a substantial increase. Other sources of energy had a share of 4.90% in 1995, which inecreased to 9.10% in 2005. This indicates a slight decline in the contribution of other energy sources over the given period.",
+  "word_count": 151,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate analysis of the data presented in the pie charts. It effectively addresses all aspects of the task, demonstrating a clear understanding of the information.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly, with clear transitions between paragraphs and sentences. The use of cohesive devices enhances the overall clarity and readability.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The use of synonyms and varied sentence structures adds to the sophistication of the writing.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The use of complex sentences and varied punctuation contributes to the overall fluency and clarity of the writing."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b7cb2ace-c95a-4ada-a994-6542d12ce7b2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The diagram illustrates the process of manufacturing instant noodles.\nOverall, it is clear that the production process of instant noodles involves multiple stages, utilizing various apparatus to transform raw materials into the final packaged product.\nFirst of all, flour is stored in storage silos before being transferred to a mixer, where it is combined with water and oil to create a cohesive dough. The dough is then rolled into thin sheets using rollers. These sheets are subsequently cut into narrow strips to form the base of the noodles.\nNext, the dough strips are shaped into circular noodle discs, which are then moved to the cooking stage. During the cooking stage, the noodle discs are cooked in oil to achieve the desired texture and are then dried to remove any excess moisture. Following this, vegetables and spices are added to the noodles to enhance flavor and taste.\nIn the final stages, the seasoned noodles are packed into suitable plastic cups. The cups are then sealed tightly to maintain product quality and labeled with necessary information such as ingredients and nutritional details. This completes the production process, making the instant noodles ready for distribution and consumption.",
+  "word_count": 194,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the process, highlighting the key stages and equipment involved. It also makes some relevant comparisons, such as the different stages of processing and the final packaging.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly from one to the next. The use of cohesive devices is effective and natural.",
+    "lexical": "The report demonstrates a good range of vocabulary, using precise and appropriate terms to describe the process. There is some evidence of sophisticated language use, but there is room for further development in this area.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. There are no significant errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

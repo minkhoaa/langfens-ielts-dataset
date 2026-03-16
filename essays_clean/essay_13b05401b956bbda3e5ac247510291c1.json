@@ -1,0 +1,21 @@
+{
+  "id": "03bd9c8d-165d-48ba-8507-2e04104cf27e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1115 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates the number of radio and television audiences in the United Kingdom and their distribution throughout the day. The x-axis of the graph shows the time of day, whereas the y-axis shows the percentage of audiences above the age of four years old. Overall, the television watchers continue to increase from day to night while radio listeners constantly decrease.\nInitially, radio exhibits a higher listenership, with almost 30% of the UK population. Television, in comparison, begins at only under 10%. However, the graph reveals a convergence around 1:00 p.m., with both audiences reaching almost 20% of the citizenry.\nFollowing this point of intersection, their trajectories diverge. Television experiences a sustained growth pattern, culminating in a peak of roughly 50% by 8:00 p.m. Conversely, radio listeners undergo a gradual decline after only 4:00 p.m., with projections indicating an audience under 20% at the same time as television’s peak hour.\nIn the end, they both reach nearly 0% of the audience after 10 p.m., reflecting their resting schedule.",
+  "word_count": 169,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are well summarized, but there are some inaccuracies in the details such as the specific percentages and the comparison between radio and television audiences. The overall trends are captured, but some key points are missing.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Cohesive devices are used effectively to connect ideas. Some minor improvements can be made to enhance coherence further.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the data. The report demonstrates a strong command of lexical resources, but some more sophisticated vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly error-free, showcasing a good level of grammatical control. Some minor errors are present."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

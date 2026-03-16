@@ -1,0 +1,21 @@
+{
+  "id": "4fa1d147-a507-41eb-8e04-6b0da9710562",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11345 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph compares and contrasts data on the differences in the percentage of prices of three different elements, such as copper, nickel and zinc, during annual cycle.\nWhat stands out from the graph is that the price of nickel decreased sharply whereas copper and zinc’s worth experienced fluctuations during the given period.\nMoving onto the details, copper cost declined slightly from 2 % in January to about 0.5 % in April while nickel rate dropped significantly from 6 percent to nearly 1 percent at the same time. However, zinc price increased completely to 3 % in February and fell slowly to about 1.5 % in April. In June all of the metals decreased to the lowest level, copper and zinc were about -1 % as well as nickel was nearly -3 %.\nAdditionally, from June to November, there was instability in the metal prices and reached the same point nearly 1 percentage. Finally, at the end of the given period, in December, their costs increased slightly to about 1.5 percent.",
+  "word_count": 172,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the main features of the graph, mentioning the fluctuations in prices of copper, nickel, and zinc. However, there are some inaccuracies and omissions in the specific details of the data presented.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some abrupt transitions between points. The overall flow could be improved for better clarity.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and accurate word choices would enhance the lexical resource.",
+    "grammar": "While a range of grammatical structures is attempted, there are several errors in sentence structure, verb tense consistency, and preposition usage. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

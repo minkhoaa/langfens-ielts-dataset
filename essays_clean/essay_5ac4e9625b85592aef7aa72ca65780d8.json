@@ -1,0 +1,21 @@
+{
+  "id": "0b71a1d1-06b2-4dbb-98ef-b3e8e66892d7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6269 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given bar chart visualize information about the different ages of people living in Iceland during over 30 years period.\nIt is immediately clear that while the ages from 25- 54 had a increase in the period, the size of the 15-20 age group decreased a little bit. Moreover the number in the two older age group stayed the same.\nThe 25-45 age groups rose from approximately a third of the population in 1990 to nearly a half of the population in 2020. The older two age groups did not grow and fall much. The size of 65 and over age groups remained about 13%, whilemean the size of 55-64 witness a decrease trend during same period.\nBy contract, the size of 0-14 age group fell from just over 25% in 1990 t just under 20% in 2020. Likewise, the size of 15-24 age group was the highest about 23% of the population in 1990. The next 30 years, the size of 15-24 age group dramatically decline under 10% in 2020",
+  "word_count": 171,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the age distribution in Iceland from 1990 to 2020, but there are some inaccuracies and omissions in the data presented. The trends are not consistently described, and some key details are missing.",
+    "coherence": "The report has some coherence and cohesion issues. The organization of ideas is somewhat unclear, and there are problems with paragraphing. Additionally, there are some inaccuracies in the use of linking words and expressions.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitions. Some terms are not used appropriately, affecting the overall lexical resource score.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are several grammatical errors throughout the report. Punctuation issues and inaccuracies in verb tenses also impact the overall score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

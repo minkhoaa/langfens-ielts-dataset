@@ -1,0 +1,21 @@
+{
+  "id": "545c288b-1a69-40cb-92a0-0a4685e8d23e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram demonstrates the process of making carbonated drinks. The process includes 5 stages, which are water cleaning, heating evaporation and carbonation, mixing, filtering and filling, and lastly packaging.\nFirstly, in stage 1, raw water is taken into a filter to remove impurity. Then, the water will be soften and chemicals will be added into the water through a waer softener.\nThen, in stage 2, the water will be pumped into an electric heaters where it will be heated to remove microorganisms. After the heating phase, the water will go through a cooling pipe into a tank to mix with carbon dioxide producing carbonated water.\nAfter water is disinfected and mix with carbon dioxide, in stage 3, carbonated water will be mixed with colouring, syrup and flavour in a mixing tank.\nThe processed carbonated water is then be filtered into bottles and cans in stage 4. Bottles and Cans will be packaged and sent to supermarket.",
+  "word_count": 156,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the process of making carbonated drinks with a clear description of the stages involved. However, some key details are missing, such as the mention of heating in stage 2 and the specific components added in stage 3. The word count is also slightly below the recommended minimum.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas from one stage to the next. However, there are some issues with cohesion, such as the abrupt transition between stages and the repetition of certain phrases.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, such as 'waer' instead of 'water' and 'mix with carbon dioxide' being repeated. More varied and precise vocabulary could enhance the lexical resource score.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some grammatical errors, such as 'water will be soften' instead of 'softened' and 'mix with colouring' instead of 'mixed with coloring'. More attention to grammatical accuracy and sentence structures could improve the score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

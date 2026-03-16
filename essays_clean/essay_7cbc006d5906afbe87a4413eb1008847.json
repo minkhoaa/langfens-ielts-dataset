@@ -1,0 +1,21 @@
+{
+  "id": "7bf7f0ef-598e-448f-ba78-31eef1c0b946",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram elucidates the multifaceted recycling process of aluminum cans, highlighting the systematic steps involved from initial collection to final reuse.\nOverall, the recycling process comprises six sequential stages that intricately reflect a cyclical nature aimed at maximizing efficiency in aluminum recovery.\nInitially, the process commences with the collection of used aluminum cans, which subsequently undergo a thorough cleaning phase. Following the cleaning, the cans are sorted to eliminate any non-aluminum materials, ensuring a higher quality of recycable material. The sorted cans are then shredded into smaller pieces, facilitating easier handling and processing. The shredded aluminum is compressed into bales, setting the stage for the next crucial steps. These are essential to prepare the material for melting, ensuring that impurities are minimized before the subsequent heating phase.\nIn the latter stages of the processing, the compressed aluminum is subjected to high temperatures that melt it down into a molten form. Thereafter, the molten aluminum is rolled out into sheets ranging from 2mm to 6mm in thickness. These sheets are pivotal for the recycling phase, where they bear the aluminum recycle symbol (alu 41), indicating their readiness for reformation. Notably, the entire process culminates with the reuse of the recycled aluminum, with a significant statistic revealing that 74% of aluminum cans are recycled in the UK, underscoring the effectiveness of this cyclical endeavor.",
+  "word_count": 222,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the recycling process, highlighting all key features and making relevant comparisons.",
+    "coherence": "The report is well-structured and flows smoothly, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the recycling process.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures, demonstrating a high level of proficiency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

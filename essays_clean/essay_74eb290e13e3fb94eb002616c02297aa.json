@@ -1,0 +1,21 @@
+{
+  "id": "859f3d61-b9eb-4e9f-b5eb-95e2a66223ac",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11343 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart illustrates a monthly price change of three different metals in 2014. Overall, the nickel price rapidly declined over the first six months of the period. Although in the end of four months showed a moderately steadiness of three metals.\nAccording to the data, Nickel reaching to the peak in January where around 6% and rapidly decrease to 1% within two months and it hit the rock bottom to approximately -3% in the following four months. Although, Zinc gradually increased in January to February by 2% and dramatically declined to -1% in the middle of the year. Particularly, all three has showed a gradual decline within first 06 months.\nAnother notable change was the steadiness of Nickel, Copper and Zinc price during July to September where around 1%, -0.5% and -1% respectively. Finally, after October, the prices of metals have been expressed a gradual increase till November, there after maintained a slight consistent until December.",
+  "word_count": 157,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some lapses in content. The writer identifies the main features of the graph, but some details are inaccurate or missing, such as the peak of copper prices in May.",
+    "coherence": "The report is mostly coherent, but there are some issues with cohesion. The writer uses transitional phrases, but the connections between sentences are not always logical. The paragraphing is not well-managed, and some sentences are unclear.",
+    "lexical": "The writer uses a range of vocabulary, but there are some inaccuracies and imprecise uses. The language is not sophisticated, and there is a lack of nuance in the description of the graph.",
+    "grammar": "The writer uses a range of sentence structures, but there are some grammatical errors, such as subject-verb agreement errors and incorrect use of prepositions. Punctuation is mostly correct, but there are some minor errors."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

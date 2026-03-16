@@ -1,0 +1,21 @@
+{
+  "id": "4d91d3f7-4bbc-4258-bf10-883a5525d4f9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4524 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of the UK population (aged over 4 years) that tuned into the radio and television throughout a typical day between October and December 1992.\nOverall, the graph shows that radio listening peaked in the morning, while television viewership reached its highest levels in the evening. Both media experienced their lowest audience levels in the early morning hours.\nAt 6:00 a.m., radio audiences began at around 8% and rose steadily, reaching their peak at 28% around 8:00 a.m. This figure then declined gradually for the rest of the day, dipping to approximately 10% by 4:00 p.m. and continuing to fall until reaching a low of just 2% at around 2:00 a.m.\nIn contrast, television viewership started much lower, at about 5% at 6:00 a.m., and remained below 10% until midday. The percentage of viewers then began to climb sharply from around 4:00 p.m., peaking at 46% at around 8:00 p.m. After reaching this peak, viewership declined rapidly to approximately 15% by 10:00 p.m., before dropping more gradually to 5% at 2:00 a.m. and remaining low for the rest of the night.\nOverall, radio had a strong morning audience, whereas television viewing was more popular in the evening, with each medium showing distinct patterns of usage throughout the day.",
+  "word_count": 213,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the graph, highlighting key trends and making relevant comparisons. All aspects of the task are addressed effectively.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and sentences. The information flows smoothly and effortlessly, making it easy for the reader to follow the main points.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and appropriate language to describe the data. The language is sophisticated and natural, with no signs of repetition or redundancy.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and flexibly. The grammar is flawless, with no errors in punctuation or sentence construction."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

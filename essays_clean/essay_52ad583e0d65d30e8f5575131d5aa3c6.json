@@ -1,0 +1,21 @@
+{
+  "id": "721fd4e5-0606-48cb-aa54-afb8780ea5e5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of a frog. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the different stages of the development of a frog during its life cycle.\nOverall, it is clear that there are seven stages shown in the whole process, beginning with mating and ending with the development of an adult frog.\nTo begin with, a male and female grown-up frog mate. The female frog then lays a large number of eggs in the water, shown as frogspawn. In the third stage, frogspawn hatches and small tadpoles emerge. Over a period, these little tadpoles grow bigger, and their limbs begin to form.\nBy the fifth stage, these tadpoles start to increase into young frogs. Although they still live in the water, their tails are shorter than before, and their climbs develop significantly. When this young frog becomes mature, it has no tail, and its four limbs are completely formed. It is then ready to leave the water, and it continues to grow in size. In the final state, the frog is fully adult and is ready to mate. The cycle will then continue again.",
+  "word_count": 174,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the life cycle, but could be improved by explicitly comparing the different stages.",
+    "coherence": "The report is well-organized and easy to follow. The use of cohesive devices is effective.",
+    "lexical": "The report uses a good range of vocabulary, but could be enhanced by using more specific and precise terms.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

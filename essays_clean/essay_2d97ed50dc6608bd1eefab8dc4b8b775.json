@@ -1,0 +1,21 @@
+{
+  "id": "2507bba7-4c99-45df-9330-0593cb2dd827",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The diagram illustrates the process of manufacturing bricks for the building industry.\nOverall, it is clear that there are two main stages in this process. Beginning with the clay, it is collected by a digger machine, then the clay is put into the metal grid, and the final stage is the delivery of the bricks to the building.\nAt the first stage, the clay is dug up by a digger machine, then it is put into the metal grid to grind it. Next, the clay is mixed with sand and water to proceed with the molding process. There are two ways to shape the bricks, using a wire cutter or a mold shaper. After this stage is finished, the clay is moved to the drying oven for 24-48 hours before being heated inside a kiln at a temperature of approximately 200 to 1,300 degrees Celsius. After this stage is finished, the bricks are allowed to cool down by placing them inside a cooling chamber for around 48 to 72 hours. The final stage is packing the bricks and delivering the final product by truck.",
+  "word_count": 184,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the process of manufacturing bricks for the building industry. There are minor inaccuracies and omissions, such as not mentioning the mixing of clay with sand and water on a metal grid using a roller. However, the overall process is well explained.",
+    "coherence": "The report is well-organized and coherent, with clear progression from one stage of the process to the next. Paragraphing is effectively used to separate different stages. Some minor improvements could be made in linking devices to enhance cohesion further.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the brick manufacturing process. However, there is room for improvement in using more precise and varied vocabulary. Some terms could be more accurately used, such as 'grind' instead of 'mix' when referring to the clay on the metal grid.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. There are minor errors in sentence structures and word choices, but they do not impede understanding. Punctuation and grammar are generally used correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "40f186fa-1e53-4c45-8452-c67fc025012a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #750 from hai2131/IELTS-essays-task-1",
+  "essay_text": "Shown in the table is how many millions of hectares of forested land in six different continents of the world between 1990 and 2005.\nOverall, it is clear that most forested land in millions of hectares on all continents decreased during the time period, and the opposite was true for Europe and Asia.\nTo begin with, the number of millions hectares of forested land witnessed an slight increase at the first decade of the period, from 989 to 998 millions hectares of forested land. However, in Asia, there were 6 million hectares that was reduced (from 576 to 570) in 2000 whereas this figure then climbed up to 584 millions hectares of forested land at the end of the time period.\nMeanwhile, South America, where the amount of forested land was high at the beginning, was decreased significantly from 946 to 882 millions hectares of forested land in 2005. It was followed by Africa, which declined from 749 to 691 millions hectares. On the other hand, North America and Oceania saw the smallest change, each of them decreasing less than 4 millions of hectares.",
+  "word_count": 184,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but it could be more detailed in its analysis and comparisons. For example, it could mention the specific changes in forested land for each continent and compare the rates of change between them.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with sentence structure and flow. The use of commas and conjunctions could be improved to create a smoother reading experience.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. These errors should be addressed to improve the overall quality of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c4aefdd5-eca5-402d-a4f4-5f09222740a0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7086 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the trends in the consumption of three types of spreads, namely Margarine, Low Fat & Reduced Spreads, and Butter, from 1981 to 2007.\nOverall, while Butter and Margarine exhibited a steady decline in consumption throughout the period, Low Fat & Reduced Spreads experienced a notable increase, eventually surpassing the other two spreads.\nIn 1981, the consumption of Margarine and Butter was recorded at 140 grams, whereas Low Fat & Reduced Spreads began at a modest 20 grams. By 1986, Margarine consumption had risen to 160 grams, while Butter consumption decreased significantly to 100 grams. However, by 1991, the trend reversed, with Margarine dropping to 100 grams, Butter declining further to 50 grams, and Low Fat & Reduced Spreads increasing to 80 grams. The trend for Margarine continued a downward trajectory to 80 grams in 1996, while Low Fat & Reduced Spreads reached its peak of 80 grams at the same time, indicating a significant shift in consumer preference.\nIn the following years, Margarine consumption declined steadily to 60 grams by 2001, with a subsequent sharp decrease to 40 grams by 2007. Conversely, Butter consumption showed some fluctuations, beginning at 140 grams in 1981, peaking just below 160 grams in 1986, before dropping to approximately 70 grams in 1996 and further down to 50 grams by 2007. Meanwhile, Low Fat & Reduced Spreads, which began at only 20 grams, escalated to 70 grams in 2001, ultimately stabilizing at 40 grams in 2007. This late surge allowed Low Fat & Reduced Spreads to surpass Butter in consumption by the end of the period, highlighting a significant shift in health-conscious consumer behavior.",
+  "word_count": 273,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends in the graph.",
+    "grammar": "The report is grammatically accurate and uses a variety of complex sentence structures effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

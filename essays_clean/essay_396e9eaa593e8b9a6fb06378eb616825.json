@@ -1,0 +1,21 @@
+{
+  "id": "febb3fa9-2e60-49d7-bc73-17ba8ef0ff66",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11016 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart demonstrates the percentage difference between international graduates from multiple Canadian universities from 2001 to 2006.\nOverall, New Brunswick has the highest percentage of international graduates in both years followed by Nova Scotia and British Columbia. However, Ontario and Manitoba have the lowest percentage in both years, despite experiencing an increase in international graduates in 2006.\nNew Brunswick had the highest percentage of around 7% in international graduates in 2001 while Nova Scotia was the second highest with around 6% in international graduates from the same year. In 2006, New Brunswick still had the highest percentage with around 12% of international graduates, followed by British Columbia with about 11% of international graduates.\nOntario has the lowest percentage of international graduates with only around 3% in 2001 and around 6% in 2006. Manitoba follows behind Ontario with its percentage of international graduates being only around 4% in 2001 and 7% in 2006",
+  "word_count": 152,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. The student provides a general overview, but fails to mention Quebec and Alberta, which had significant increases.",
+    "coherence": "The report is easy to follow, but the cohesion is not always logical. The student jumps between different provinces and years, making it hard to follow at times. Paragraphing could be improved.",
+    "lexical": "The vocabulary is limited, and the student repeats the phrase 'percentage of international graduates' multiple times. There is a lack of precise vocabulary, and the language is not sophisticated.",
+    "grammar": "The grammar is mostly accurate, but there are some minor errors. The student uses simple sentence structures, and there is a lack of complex sentences. Punctuation is mostly correct."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

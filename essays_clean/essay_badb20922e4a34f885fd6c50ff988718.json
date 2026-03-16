@@ -1,0 +1,21 @@
+{
+  "id": "9fbf8a24-b626-4826-a572-6d31fde97f43",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #787 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This graph shows about the average emissions of carbon dioxide of all people from 1967 to 2007, which is listed from 4 European countries.\nIn this graph, they listed countries like united kingdom, Sweden, Italy and Portugal. on the left side, co2 emission units mentioned from 0 to 12 in metric tonnes. Down they gave years from 1967 to 2007.\nPortugal had a huge increase from 1967 to 1997 and stabilized till 2007. Italy starts from 4 units and it has slightly increased to 6 units in 1997 and finally it came nearby 8 units. Sweden begins with 8 units, it had a huge breakthrough around 10 units and it faced a terrible downfall after 1977 and it has less than 6 units in 2007. United kingdom starts from 10 units and it decreased for around 8 units.\nPortugal and Italy has a parallel trends just different in units. Sweden has some fluctuations and it had a downfall till the last and united kingdom had records of downward percentage.",
+  "word_count": 169,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are identified, but there are some inaccuracies and omissions in the report. The comparisons between the countries are somewhat unclear.",
+    "coherence": "The report is somewhat coherent but lacks overall cohesion. The organization of ideas could be improved for better clarity and flow.",
+    "lexical": "There is an attempt at using a range of vocabulary, but there are inaccuracies and repetitions. More precise and varied vocabulary could enhance the report.",
+    "grammar": "There is a mix of simple and complex sentence structures, but there are errors in sentence construction and tense consistency. More attention to grammar accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

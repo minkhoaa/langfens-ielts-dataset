@@ -1,0 +1,21 @@
+{
+  "id": "c61a20d1-6b10-45da-8a0b-1e42d7936e67",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The graphs illustrate the number of graduates who succeeded in securing full-time employment after graduating from an Australian university, as well as the average salary of both math graduates and graduates from other fields. The data covers the period from 2004 to 2012.\nStarting with the percentage of students who found work immediately after graduating, in 2004, math graduates were more successful in securing jobs, with over 75% employed. This percentage remained consistent in the following years until 2007, when it began to slowly increase. In contrast, graduates from other disciplines faced more challenges in finding full-time positions, with only 60% employed in 2004. However, this trend changed in 2006 when employment opportunities for these students surpassed those for math graduates, peaking at approximately 90%. Despite this impressive rise, the percentage of employed graduates from other disciplines began to decline in the following years. By 2008, employment opportunities stabilized for all graduates, with around 85% of new workers. Ultimately, in 2012, 80% of math graduates had secured jobs, while employment among other graduates fell below 60%, returning to levels seen in 2004.\nIn terms of salary, both groups of graduates started with the same initial salary of $41,000 in 2004. By 2006, this amount increased to $43,000 for both categories. Unfortunately, while the salaries for graduates from other fields steadily increased over the years, the growth was not as significant as that of math graduates. By 2012, math graduates received a salary of $56,000, compared to $51,000 for their counterparts from other disciplines.\nOverall, it can be observed that job opportunities fluctuated for both types of graduates throughout the years, with math graduates emerging as the most successful. Furthermore, the salaries for new math graduates surpassed those of graduates from other fields as time progressed.",
+  "word_count": 295,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses all parts of the task. Minor inaccuracies in data are present but do not detract from the overall quality.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of vocabulary is used effectively. Minor improvements in word choice could enhance precision in a few instances.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While the grammar is largely accurate, minor errors are present. Improved grammatical accuracy would elevate the report to a higher band score."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

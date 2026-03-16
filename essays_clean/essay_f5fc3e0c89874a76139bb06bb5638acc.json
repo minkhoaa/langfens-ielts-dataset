@@ -1,0 +1,21 @@
+{
+  "id": "e8f13d19-028a-4ae4-b80b-8d6d7219948c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1854 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph delineates how many individuals were engaged in various social activities in a particular city in Australia between 2000 and 2020.\nLooking from an overall perspective, it is readily apparent that there were increases in the participation data for those engaging in musical performances and table tennis, a decline in amateur dramatics, and negligible alterations in film club and martial arts from 2000 to 2020. Film club was by far the most popular activity over the period in question.\nIn 2000, the number for total participants in film club dominated other categories by a wide margin (around 64 attendees), with martial arts trailing significantly at 36. The former figure then fell slightly to hit a trough of 61 in 2010, before recovering to end at 66 in 2020, while the latter fluctuated from a low of 31 to a high of 39 prior to finishing at roughly 35.\nIn contrast, the statistics for amateur actors and table tennis players were less pronounced, representing about 26 and 17 participants, respectively. Over the following years, there was generally less interest in amateur dramatics, with its figure reaching a peak of 29 and thereafter plummeting to 7 in 2020, whereas table tennis grew in popularity, with its data rising marginally to 20 in 2010, followed by a surge to surpass both amateur dramatics and martial arts and reach 54 in 2020. Musical performances only started to gain members consistently in 2005 and continued this trend until 2020, plateauing near 20 attendees.",
+  "word_count": 249,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the graph, making relevant comparisons between the activities.",
+    "coherence": "The report is well-structured and easy to follow. The information is presented logically and coherently, with smooth transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and comparisons.",
+    "grammar": "The report displays a wide range of grammatical structures, used accurately and appropriately throughout. The punctuation is also accurate and contributes to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3ccebeba-3aa0-4d56-ba23-1b78a2e707e8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9447 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the number of views for four genres of films, including action, romance, comedy, and horror, in four different countries (India, Ireland, New Zealand, and Japan). Units are measured in millions.\nOverall, India has the highest figure in total of 24.5 million views, whereas Japan has the lowest number of views at 17.8 million. Action movies are the most popular category, with 29.9 million views, while the least watched category is horror films.\nFirst of all, India is ranked first in action movies with views of 8 million, similar to romance films with 7.5 million (7.5 m) views, which is notably lower than those of other countries. Furthermore, the highest figure in comedy genre is also from India (6.5 million views) since the country has the most views out of all mentioned countries. Surprisingly, Ireland has the most views in horror movies with 6.4 m views.\nOn the other hand, the lowest number of views in action films is Japan, which is 7.1 million, however, there is a minimal difference in other countries’ figures. Next, India has doubled the size of popularity in the romance genre compared to that of Ireland. Moreover, the country that watches comedy movies the least is New Zealand whose figure is 3.9, a narrow margin to that of Japan’s figure. Interestingly, horror films have the least popularity among Japanese people (2.2 million views), which is thrice less than views in Ireland (6.4m).",
+  "word_count": 239,
+  "band_overall": 6.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately identifies the key trends. There is a minor omission in the analysis of the data for Ireland, which is not fully explored.",
+    "coherence": "The report is generally well-structured and easy to follow. However, there are some minor issues with the flow of ideas and the use of cohesive devices.",
+    "lexical": "The report uses a wide range of vocabulary, which is generally accurate and appropriate. There are a few instances where more precise language could be used.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency. These errors are mainly related to sentence structure and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

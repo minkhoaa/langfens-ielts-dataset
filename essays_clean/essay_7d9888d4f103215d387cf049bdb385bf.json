@@ -1,0 +1,21 @@
+{
+  "id": "f21eda43-76d9-4e2e-b632-305a2e1f77f2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5064 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph represents how five european nations divide household income among food, housing, clothing and entertainment categories.\nOverall, housing, and food and drink cost the most of household income in all five countries, while clothing is the least spent category.\nTurkey stands out as the country that spends the most on food and drink at 36%. Meanwhile UK stands out as the nation that spends the highest percentage on housing at 37%, which is the highest percentage spent on any category, by any country. However, Germany pays the least on food and drink in comparison to other countries at 22%, while Spain expends the least percentage on housing at 18%.\nBoth Germany and Spain spend the same amount for clothing and entertainment respectively at 15%. Similarly, UK spends 11% of household income on both clothing entertainment. France expends only 7% on clothing, which is the lowest percentage in any category, for any nation. And Germany noticeably spends the most on entertainment.",
+  "word_count": 161,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear summary of the main features of the table, highlighting the key points and making relevant comparisons. However, there are a few minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized and coherent, with a clear introduction and conclusion. There is good use of cohesive devices to link ideas. However, some repetition and awkward phrasing slightly affect the overall coherence.",
+    "lexical": "The vocabulary used is varied and mostly accurate, demonstrating a good range of lexical resources. Some minor errors and inaccuracies are present, but they do not impede understanding.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. There are only a few minor errors in grammar and punctuation, but they do not hinder overall comprehension."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

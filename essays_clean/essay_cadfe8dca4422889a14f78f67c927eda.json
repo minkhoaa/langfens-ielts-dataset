@@ -1,0 +1,21 @@
+{
+  "id": "17ac3c02-fead-4896-822f-ee363f9a0f79",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts show world pineapple exports by the top three pineapple-producing countries in 2009 and 2019, and a breakdown of the cost to the consumer of each pineapple in 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should spend about 20 minutes on this task.",
+  "essay_text": "The charts provide an insight into the world pineapple exports of the top three producing countries in 2009 and 2019, as well as the cost distribution of a pineapple to the consumer in 2019.\nOverall, the data highlights the changes in pineapple exports between 2009 and 2019, and the proportional costs incurred by the consumer.\nIn 2009, Country B was the leading pineapple exporter, accounting for 10 million metric tons, followed by Country A with 2 million metric tons, and Country C with 1 million metric tons. However, by 2019, Country A had significantly increased its exports, reaching approximately 3.5 million metric tons, surpassing Country B, which decreased its exports to around 6 million metric tons. Country C maintained its steady exports of around 1 million metric tons in both years.\nRegarding the breakdown of the cost to the consumer in 2019, the producer accounts for the largest share, at 35% of the cost. The second largest share, at 18%, is attributed to export costs, followed by international transport costs at 16%. The remaining costs are distributed among import licenses, profit, taxes, and distribution and retail, accounting for 10%, 12%, 4%, and 5%, respectively. Notably, the producer’s share is nearly double that of the export costs, indicating the significant role of production in the overall cost of a pineapple to the consumer.",
+  "word_count": 222,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the charts, making relevant comparisons between the data. However, the writer could have provided more detailed comparisons between the two years and explored the implications of the cost breakdown.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs. However, some sentences could be more concise, and the writer could have used more cohesive devices to link ideas.",
+    "lexical": "The writer demonstrates a good range of vocabulary, using precise terms such as 'proportional costs' and 'breakdown of the cost'. However, there is room for more sophisticated vocabulary and idiomatic expressions.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors in punctuation and verb tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

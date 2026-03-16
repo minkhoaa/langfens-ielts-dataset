@@ -1,0 +1,21 @@
+{
+  "id": "1adcb551-0a23-42b2-8ee6-b4cc9733929f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The given diagram delineates the process involved in the production of bricks for the construction industry.\nOverall, the brick manufacturing process comprises clay extraction using machinery, mixing with sand and water, shaping into bricks through a mold or cutter, drying in an oven for 24-48 hours, firing in kilns at temperatures ranging from 870°C to 1300°C with gradual cooling, further cooling in a chamber for 48-72 hours, and lastly, packaging for transportation.\nInitially, the clay is excavated using heavy machinery. Subsequently, it is mixed with sand and water, molded into brick shapes, and then placed in a specialized oven for drying for a period of 2 to 3 days.\nFollowing the initial stages, the bricks undergo further processing in kilns, starting with a moderate heating range of 200°C to 980°C, progressing to higher temperatures between 870°C and 1300°C, and ultimately being cooled in a dedicated chamber for 2-3 days. The final output is packaged and loaded onto delivery trucks for transport.\nWord Count: 161",
+  "word_count": 164,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by providing a detailed overview of the brick manufacturing process as described in the diagram.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Transition words are effectively used to connect ideas, ensuring coherence and cohesion throughout.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the manufacturing process, with precise and accurate use of terminology. The language used is natural and sophisticated, enhancing the overall quality of the report.",
+    "grammar": "A variety of grammatical structures are used accurately, showcasing full control and flexibility. Punctuation and grammar are consistently correct, contributing to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

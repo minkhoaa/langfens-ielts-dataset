@@ -1,0 +1,21 @@
+{
+  "id": "2332e8de-a4f9-415e-8cd4-7165133fa671",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "This diagram shows that there are a number of processes involved in the commercial production of frozen fish pies.\nThe main ingredients consist of fresh salmon, peas and sauce, with sliced potatoes, and they are prepared separately. The potatoes, which may have been delivered up to a month in advance, are cleaned, peeled and cut into slices. The slices are boiled and then chilled before being stored until needed. The preparation of the fish is more labor intensive than the preparation of the potatoes. Within twelve hours of being delivered to the factory, the fresh fish is cooked by being steamed with lemon juice and salt. Then the skin and bones are removed by hand and disposed of, before a visual inspection takes place.\nAfter this, the pies are assembled in microwaveable containers. Peas and sauce, which have also been prepared, are added to the fish and then the pie is covered with a layer of cooked potato slices. The pies are then wrapped and frozen. At this point, they are ready for dispatch, or they may be stored at the factory before being dispatched.",
+  "word_count": 185,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features of the fish pie production process, including the delivery of ingredients, the preparation of potatoes and salmon, and the assembly and freezing of the pies. However, there could have been a more explicit comparison between the processes for preparing the potatoes and the salmon.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing and a logical progression of ideas. Cohesive devices are used effectively to link the different stages of the production process. However, there are a few instances where the use of cohesive devices could be more sophisticated to enhance the overall coherence.",
+    "lexical": "The report demonstrates a wide range of vocabulary related to the fish pie production process. The language used is generally precise and accurate, with some sophisticated expressions. However, there is room for even more varied and nuanced vocabulary to further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with a good level of flexibility and accuracy. The report is generally free from grammatical errors, and punctuation is used appropriately. However, there are a few instances where more complex structures could be incorporated to demonstrate an even higher level of grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

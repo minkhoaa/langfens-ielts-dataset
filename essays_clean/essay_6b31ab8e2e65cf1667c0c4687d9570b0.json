@@ -1,0 +1,21 @@
+{
+  "id": "fc41e381-e6fb-4e59-8c89-f7fbdc5c766e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5535 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The pie charts give information about the changes in five sources of energy (oil, natural gas, coal, hydroelectric power, and nuclear power) for the USA in the years 1980 and 1990.\nOverall, the USA used oil as a main source in both years, while hydroelectric power produced the least energy. The energy produced from oil and natural gas showed a downward trend, whereas an increase can be seen in the figures for coal and nuclear power.\nThe amount of energy produced by oil was 42% in 1980, then the proportion decreased to 33% in 1990. Hydroelectric power, which was the lowest energy source, produced 5% of energy and remained unchanged during the period given.\nThere was a decrease in the two biggest proportions, oil and natural gas, in 1980 and 1990. The energy produced from oil slightly declined by 9% in 1990, while natural gas went down by just 1%. In contrast, the figures showed an incline in coal at 27% and nuclear power by half at 10%.",
+  "word_count": 168,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately presents the main features and trends in the data. Minor details could be more precise.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "A wide range of vocabulary is used effectively. Minor improvements in word choice could enhance precision and sophistication.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "While the grammar is mostly accurate, minor errors are present. Improving grammatical accuracy will enhance the overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

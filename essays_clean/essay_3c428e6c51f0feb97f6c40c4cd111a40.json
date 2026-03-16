@@ -1,0 +1,21 @@
+{
+  "id": "dd33f9ac-1d47-4301-b15a-56da91e9de79",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram displays how a geothermal power station generates electricity .",
+  "essay_text": "The figure illustrates how the process in which electricity is produced from geothermal energy.\nFirst of all, it starts from cold water where it is pumped down for about 4.5 kilometers deep into the injection well. The depth of it consists of hot rocks, called the geothermal zone, where the water’s temperature turns hot. Then, it is transferred into the production well and pumped back up for about the same distance.\nAfter it reaches the top, it goes to the condenser area where it is transformed into steam due to its heat. It is then used to power the turbine to spin where the turbine powers the generator–which is the most important part as it produces the electricity. Lastly, the energy is transferred into the power plant to be carried along lines of cables.\nIn summary, producing electricity consists of five steps which includes the use of cool liquid, the injection and production well, condenser, and turbine alongside a generator.",
+  "word_count": 160,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of producing electricity from geothermal energy. However, there are some inaccuracies and omissions in the description, such as not mentioning the specific components of the geothermal power plant as shown in the diagram.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some ideas could be more logically connected for better flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and more precise terminology related to geothermal energy and power plants could be included.",
+    "grammar": "A variety of grammatical structures are attempted, but there are some errors in sentence structure, tense usage, and word choice. Punctuation and grammar need improvement for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

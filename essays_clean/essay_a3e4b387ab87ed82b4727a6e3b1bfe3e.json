@@ -1,0 +1,21 @@
+{
+  "id": "1cb3dfd0-8679-4ef5-8a66-65ecb361a414",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show how geothermal energy is used to produce electricity.",
+  "essay_text": "The provided diagrams illustrate the process of utilizing geothermal energy for the generation of electricity.\nOverall, the process involves the extraction of hot water and steam from deep within the earth’s surface to drive a turbine connected to a generator, resulting in the production of electricity.\nInitially, cold water is injected through the injection well and travels to a depth of 4.5 km into the geothermal zone with hot rocks. The water then heats up and transforms into hot water, which is subsequently pumped up through the production well. This hot water is converted into steam, which is utilized to power a turbine that, in turn, drives a generator to produce electricity.\nFollowing the electricity generation process, the steam produced in the turbine moves towards a condenser where it undergoes cooling and condensation back into cold water. This treated water is then circulated back to the injection well to complete the closed-loop system of the geothermal power plant, ensuring a sustainable and renewable energy generation process.",
+  "word_count": 166,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed and accurate overview of how geothermal energy is used to produce electricity, addressing all key components and stages depicted in the diagrams.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Transition words are effectively used to connect sentences and ideas, enhancing the overall coherence.",
+    "lexical": "The vocabulary used is precise and demonstrates a wide range of terms related to geothermal energy production. The language is sophisticated and effectively conveys the information.",
+    "grammar": "The report showcases a variety of grammatical structures used accurately. There are no errors in punctuation or grammar, contributing to the overall clarity of the response."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

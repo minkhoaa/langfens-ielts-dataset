@@ -1,0 +1,21 @@
+{
+  "id": "305f3a61-18da-4de7-b5c1-52a8e5a3faad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The illustration illustrates the how the sugar made from sugar cans along with process of production of sugar from sugar canes.\nOverall, it is the man-made, 7 different stages which include growing, harvesting, crushing, purifying, evaporator, centrifuge process and drying. It is linear process which starts from cultivation of canes and ends with drying and colling of production sugar.\nThe process begins with agricultural of sugar canes which take about 12-18 months. After that, havesting beings which include two different ways, one by humans and other though machinery . After collection of canes than the crushing process occurs which make the juice of sugars canes.\nAfter the crushing canes for juice than it go for purification process with limestone filter and than purifying juice is heated which converts into syrup. After that that material go though centrifuge where the sugars crystles seperates from syrup and finally after the cooling or drying the sugar produce.",
+  "word_count": 154,
+  "band_overall": 4.5,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 3.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the manufacturing process of sugar from sugar cane. However, there are some inaccuracies and omissions in the report, such as missing details on some steps like the evaporator and incorrect information about the centrifuge process.",
+    "coherence": "The report is somewhat coherent and cohesive, but there are issues with paragraphing and some repetitive phrases. The overall flow could be improved for better clarity and organization.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and accurate word choices would enhance the lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors present, such as subject-verb agreement issues, tense inconsistencies, and punctuation errors. More attention to grammar accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

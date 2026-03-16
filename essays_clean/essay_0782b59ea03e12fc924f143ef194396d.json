@@ -1,0 +1,21 @@
+{
+  "id": "9cd2d7b4-0fc8-46c7-808d-364618258955",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram depicts the process by which the recycled paper is manufactured.\nOverall, the whole process includes four main stages: making pulp, filtering, cleaning, and subsequently making paper.\nTo begin with, the used paper goes from conveyor belt to the water tank with various chemicals. In the water tank, paper turns to unfiltered pulp. It is when the filtering stage begins: the pulp with chemicals goes through the special filter and is filtered from any inpurities.\nWhen the pulp is ready and clean, the special container gets filled with ink – which comes from the another tube -water, soap, and the pulp itself. Afterward, this mixture goes through the special water with chemicals that cleans it completely. Once the mixture does not have any inpurities, it is spilled from the container to the conveyor belt. In the conveyor belt, the whole substance is heated by the use of special rollers. Finally, after completing all aformentioned stages, the recycled paper is rolled and ready to use.",
+  "word_count": 165,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the process of how recycled paper is made. The key stages are covered, but there are some minor inaccuracies and omissions.",
+    "coherence": "The report is generally coherent and cohesive, with a logical progression of ideas. Paragraphing is mostly well-managed. Some minor lapses in cohesion and coherence are present.",
+    "lexical": "There is a good range of vocabulary used to describe the process of making recycled paper. Some inaccuracies and repetitions are noted. More varied and precise vocabulary could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used with mostly accurate grammar and punctuation. Some errors in articles, prepositions, and word choice are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a76795d0-02bc-4d79-afec-9e0c60a1d75a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The figure elucidates the production of current using geothermal power.\nOverall, it is apparent from the diagram that, the production of current is linear process, which consists of five major steps from cold water pumped down to geothermal area to the generation of electricity.\nGetting into details, the process begins with the pumping down of cold water to the injection well through 4.5 km long pipe. After that, water is supplied through the geothermal zone which consists of hot rocks to boil the water. In the next stage is the production well from which the hot water is pumped up to the condenser stage.\nAt condenser, hot water is boiled to produce steam. Subsequently, the produced steam is supplied to the next stage through pipe to rotate the turbine. From this, electricity is generated with the help of generator. Finally, the produced current is connected to the transmission line to supply for the general public to their household use.",
+  "word_count": 159,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response appropriately summarizes the main features of the process of using geothermal energy to produce electricity. However, there are some minor inaccuracies and omissions in the report, such as not mentioning the condenser pumping the water back down to complete the cycle.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some instances of repetition and awkward phrasing that slightly affect the flow of the report.",
+    "lexical": "The report demonstrates an attempt at using a range of vocabulary, but there are some inaccuracies and awkward word choices. Additionally, there is a need for more precise and varied vocabulary to describe the process in a more sophisticated manner.",
+    "grammar": "There is evidence of a variety of sentence structures, but there are also noticeable grammatical errors and awkward phrasing throughout the report. Punctuation and word form also need improvement for a more accurate and fluent expression."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

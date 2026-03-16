@@ -1,0 +1,21 @@
+{
+  "id": "805f9d9c-cf0d-4f33-8eaf-79cd333a4963",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1103 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This graph shows the percentage of the UK population over four years who watched television and listened to the radio at various times of the day during the period October to December 1992. The data clearly shows a general trend of use of media during the day, recording ups and downs showing when either the TV or the radio was more popular.\nObviously, the viewing of television peaks during the evening hours. From a minimal set of viewers in the very early hours of the morning, there was a gradual increase from 4:00 PM to its peak at around 8:00 PM, where almost 45% of the population were viewing television. What this means is that most people tend to favor television during prime time, likely because favorite programs are shown and people have spare time on their hands. The viewership for television, however, drops drastically from 10:00 PM, reaching around 5% by 2:00 AM. The viewership remains low up to 6:00 AM.\nIn contrast, radio listening follows a different pattern, peaking in the morning. At about 8:00 AM, slightly more than a quarter of all persons are listening, no doubt connected to getting news, weather, and entertainment as part of morning routines.\nIt decreases linearly for most of the day, to about 5% by 6:00 PM. There is a slight bump at around 10:00 PM, but at no time after the morning peak does it rise above 10%, indicating that radio just isn’t preferred later on in the day.\nComparing the two media, it clearly indicates that the radio leads during morning hours, mainly from approximately 8:00 AM with a larger percent of listeners as compared to viewers on television. At 1:00 PM, though, television starts pulling ahead, with huge peaks in the late afternoon and evening. By 8:00 PM, television views are far greater than radio listeners, establishing that it is very clear how time is king for TV primetime. Both radio and television tailed off dramatically after midnight, but again, the television had slightly higher usage than the radio. These data clearly show, however, the peaks of use: radio in the early morning and television during the evening. Generally speaking, there were more viewers for television, especially during prime time, but in the morning hours, it was dominated by radio. This is indicative of differing everyday roles both media appear to play for the population of the UK in the given time period.",
+  "word_count": 405,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate summary of the main features of the graph, highlighting key trends and making relevant comparisons between radio and television audiences.",
+    "coherence": "The report is well-structured and logically organized, with clear transitions between paragraphs and ideas. The flow of information is smooth and easy to follow.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data and make comparisons. The language is natural and appropriate for the academic context.",
+    "grammar": "The report exhibits a wide range of grammatical structures, used accurately and with fluency. The grammar and punctuation are flawless, contributing to the clarity and readability of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "95eb0827-ccae-413e-b038-60744b1b1781",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry",
+  "essay_text": "The picture represents how bricks are produced for the construction industry.\nOverall, it is apparent that this is a linear process, starting with digging clay in the ground and finishing with bricks transported to the building company.\nAs can be seen from the diagram, initially, clay in the ground is dug before being distinguished by a metal grid and transferred to the next stage by a roller. During the transporting interval, clay is mixed with sand and water. After that, this mixture is divided into two directions in order to form two different shapes.\nSubsequently, shaped bricks are dried in a drying oven for 24 to 48 hours. Following that, they are calcined at a moderate temperature of around 200 degrees to 980 degrees and a high temperature of around 870 degrees to 1300 degrees, before cooling in a cooling chamber for 48 to 72 hours. Eventually, they are packed and conveyed to the construction company by trucks.",
+  "word_count": 158,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the brick manufacturing process as shown in the diagram. The comparisons between the two temperature ranges for firing are appropriately made. However, there could have been a more detailed comparison of the two different shapes the bricks are molded into.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Some minor improvements could be made in transitioning between the stages of the process for even smoother coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a precise choice of words. Some technical terms related to brick manufacturing are accurately used. To enhance lexical resource further, more varied synonyms could be incorporated.",
+    "grammar": "A wide range of grammatical structures is employed with accuracy. The report showcases complex sentences and appropriate use of punctuation. To reach a higher score, a more diverse range of sentence structures could be utilized."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

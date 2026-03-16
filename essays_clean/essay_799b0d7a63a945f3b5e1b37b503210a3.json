@@ -1,0 +1,21 @@
+{
+  "id": "77e2bd7e-f11c-4418-9690-0df016b6df8c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The information regarding generation of electricity in a hydroelectric power station is depicted by the process chart.\nOverall, it is clear from the data that for production of electric current various steps are followed which starts from storage of water in high level Reservoir and ended at low level Reservoir after rotating a turbine.\nHaving a first glance, it is clear from the diagram that the water is comes to high level Reservoir from river and stored there with the help of dam. Moreover, this time has intake in which flows of water passes during a day to produce electricity however intake remain closed at night and water is pumped back to the high-level reservoir.\nFurthermore, water from high level Reservoir strikes on the Blades of generator shaft and rotate it. Which helps in generation of electricity. Waste water Store at low level Reservoir which store again with the assistance of reversible turbine to high level reserve.",
+  "word_count": 157,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.0,
+  "band_lexical": 3.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a basic overview of the process of electricity generation in a hydroelectric power station. However, there are several inaccuracies and omissions in the report, such as the lack of comparison between relevant features and the incorrect description of the turbines as reversible. Additionally, the report lacks specific details about the intake and the flow of water during the day and night.",
+    "coherence": "The report is somewhat coherent, but there are issues with paragraphing and the overall organization of ideas. The progression of information is not always clear, and there are some repetitive expressions that affect the overall cohesion.",
+    "lexical": "The vocabulary used is quite basic and lacks precision. There is a limited range of vocabulary, and some inaccuracies and awkward phrasings are present throughout the report.",
+    "grammar": "While there is an attempt to use a variety of sentence structures, there are numerous grammatical errors and awkward constructions present in the report. Additionally, there are issues with subject-verb agreement and tense consistency."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

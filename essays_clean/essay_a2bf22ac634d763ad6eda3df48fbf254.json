@@ -1,0 +1,21 @@
+{
+  "id": "2d12bcf7-47f9-4377-83e5-f178fa9a8c23",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8711 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart represents information on people having issues living in UK cities in year 2008.\nOverall, majority have concerns related to 3 departments. If we were to speak about the lowest percentage of problem being faced by the UK citizens. It will be air pollution regardless of the city. While Newcastle with least amount of worry regarding Air pollution. . On the other hand, Manchester toping in this matter.\nIn terms of Health services and Education and training. People residing in Belfast, Birmingham, Cardiff and London are certainly facing extreme difficulties. Nevertheless, authorities of Belfast and Cardiff needs to rule out the suspects of the issues in hand as fast as possile. Although New castle, Manchester and Glasgow are not much behind but still better off than the rest.\nAlso Manchester and London, is showing an increasing spurge in regards to Air pollution. Where as, Cardiff is slowing catching up as well.",
+  "word_count": 153,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The main features are identified, but the report lacks specific data comparisons between cities. Some information is inaccurately presented, such as stating Newcastle has the least worry about air pollution, which is not true according to the data provided.",
+    "coherence": "The report lacks clear paragraphing and has some issues with coherence and cohesion. The flow of ideas is somewhat disrupted, making it challenging to follow the message.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but there are inaccuracies and awkward phrasings throughout the report. More precise and accurate word choices could enhance the lexical resource.",
+    "grammar": "While a range of grammatical structures is attempted, there are several errors in sentence structure, verb tense, and agreement. Punctuation errors also affect the overall clarity of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

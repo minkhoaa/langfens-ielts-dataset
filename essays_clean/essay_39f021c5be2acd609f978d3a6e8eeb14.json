@@ -1,0 +1,21 @@
+{
+  "id": "f9ee634d-6072-4541-b90d-073b0b021962",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11002 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart compares the proportions of international students who graduated from different universities in Canada over a five-year period between 2001 and 2006.\nOverall, it can be seen that the number of overseas graduated students significantly increased in the 5-year period, with all universities experiencing growth, especially British Columbia, which showed a doubled increase from 5% in 2001 to over 11% in 2006. However, Alberta experienced a decrease in the proportion of international students.\nTo begin with an upward trend, the top three universities with increased student numbers from 2001 to 2006 were British Columbia, New Brunswick, and Nova Scotia, which went up by 7, 5, and 5 percentage points respectively. The other universities, including Quebec, Manitoba, Newfoundland & Labrador, and Ontario, experienced a smaller growth of between 3% and 4% over the five-year period.\nIn contrast, Alberta was the only university facing a downward trend, dropping from nearly 6% in 2001 to approximately 4% at the end of the period.",
+  "word_count": 162,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately addresses the task by summarizing the main features of the chart and making relevant comparisons. While the information is largely correct, there are some minor inaccuracies and omissions that prevent a higher score. The description of the overall trend is good, but some details could be more precise.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs. However, the paragraphing could be slightly improved for better flow and impact.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. While the language is generally accurate, some more precise and sophisticated vocabulary could enhance the overall quality. The use of 'universities' instead of 'provinces' is a significant inaccuracy.",
+    "grammar": "The grammar is mostly accurate, but there are some minor errors that detract from the overall fluency. The minor grammatical errors noted by the grammar checker prevent a higher score in this category."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

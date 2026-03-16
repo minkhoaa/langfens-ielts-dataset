@@ -1,0 +1,21 @@
+{
+  "id": "7ce346fd-f278-4d3b-b0b9-f8b8b09a66cd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates how the rain is conserved and converted to drinking water in American town. Overall, the rain water is collected, filtered and treated with chemicals to process the water into pure drinking water.\nInitially, the rain water which falls in the top of the roof in a house is collected and passed along the pipe to the drain which is at the bottom. This has been done in all the houses and the send along the drain in the underground. This passes in the the water filter to clean the water from obstacles. This liquid is stored in the storage tank.\nThis is send to water treatment in which the chemicals is added to process the water clean and safe to drink. Finally the water gets processed and it is send along the pipe to the houses in the top. This water can now be used for consuming",
+  "word_count": 150,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task to some extent, but there are significant inaccuracies and omissions in the content. The overall process is described, but there are several errors in the details, such as the location (American instead of Australian) and some inaccuracies in the description of the process.",
+    "coherence": "There is an attempt to organize the information into paragraphs, but the overall coherence and cohesion are affected by the lack of clarity and the presence of repetitive and unclear sentences. Some linking words are used, but they do not consistently contribute to the coherence of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is often inaccurate or inappropriate. The report lacks precision and control in the use of vocabulary, and there are instances of unclear and awkward phrasing.",
+    "grammar": "The report demonstrates an attempt to use a variety of sentence structures, but there are numerous grammatical errors throughout. The errors include subject-verb agreement, tense consistency, and word choice, which significantly affect the overall accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

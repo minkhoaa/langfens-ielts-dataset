@@ -1,0 +1,21 @@
+{
+  "id": "e427af07-09f5-40d0-a506-59b9c9ac99ee",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "The diagram details how recycled paper is made. Looking from an overall perspective, it is readily apparent that the process involves three main stages beginning with initial collection and transportation, followed by cleaning and processing, and lastly the rolling of the final product. The process is entirely man-made.\nIn order to produce recycled paper, used paper is first sourced and transported by conveyer belt to a processing plant. The used paper is then made into unfiltered pulp by using water and various chemicals. The pulp must then be filtered with water being removed.\nAfter filtering is complete, the filtered paper pulp is sent by a tube to a container with water and soap to be further cleaned. Air is pumped into the container and ink is removed. There is then additional cleaning with water and chemicals before the final rolling stages commence. To create useable recycled paper rolls, the cleaned and filtered pulp is placed on a conveyor belt where heated rollers flatten the paper and remove excess water.",
+  "word_count": 169,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the process of how recycled paper is made. The overview provided at the beginning gives a clear indication of the main stages involved. However, there could have been more specific details about each step in the process to enhance the response further.",
+    "coherence": "The report is generally coherent and cohesive, with a logical flow of information. Paragraphing is well-managed, and the ideas are connected effectively. However, some minor improvements could be made in transitioning between the stages of the process for smoother coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a precise choice of words. The terminology related to the process of making recycled paper is accurately used. To enhance lexical resource further, more varied vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used appropriately, showcasing control and flexibility. The report is mostly free from grammatical errors, with accurate punctuation and sentence structures. To improve further, more complex sentence structures could be included."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

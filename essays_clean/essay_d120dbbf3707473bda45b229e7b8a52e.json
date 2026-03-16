@@ -1,0 +1,21 @@
+{
+  "id": "960f7510-6093-4421-80b5-7d23bef0f636",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10737 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart provides information (data) about the demographic situation in New Zealand over the period of 200 years.\nOverall, it can be seen from the graph that there are significant fluctuations for the birth rate and rapid growth for the death rate throughout the two centuries. By the end of the period the number of people who passed away will surpass the one related to newborn.\nIn 1901, the relative value of New Zelanders born was twice the number of those who died, at around 20,000. During the next 60 years, the rate of birth increased sharply and reached its peak of 65,000 in 1961. Since then, the figures fluctuated between 60,000 and 50,000 during the period of 50 years. From 2021, the number of births is predicted to continue falling steadily and reach 43,000 by 2101.\nDuring the period of next 80 years, it is forecasted that the rate of death in New Zealand will continue its upward trend, and reached its peak at almost 60,000 people in 2051. The figures will oscillate from 55,000 to 60,000 and stand at 58,000 by the end of 2101. In comparison to the death rate, the number of births is predicted to decline gradually between approximately 53,000 to 42,000 people by the end of the period.",
+  "word_count": 215,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but misses some key details.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be more concise and flow better.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

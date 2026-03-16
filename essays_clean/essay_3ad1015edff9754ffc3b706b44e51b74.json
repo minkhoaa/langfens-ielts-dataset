@@ -1,0 +1,21 @@
+{
+  "id": "2a265c8a-2ae9-4a1a-b18e-3c55957e681f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates how rainwater is collected for use as drinking water in an Australian town. Overall, rainwater does not go directly to the residents but undergoes multiple step-by-step processes to make it suitable for consumption.\nFirst, freshwater falling on the roof of a house is directed into the drainage system. The home drains channel the water through a filter that is connected to a storage tank, where it is held for further treatment. Finally, the processed rainwater is made available to residents in the form of drinking water.\nThe initial step is crucial because all properties are connected to an underground drainage system, which is essential for collecting the water efficiently. The final step involves adding chemicals to the processed water to ensure its safety.\nIn conclusion, rainwater is recycled as safe drinking water that is consumed daily. Through filtering, storing, and chemical treatment processes, the residents of the Australian town utilize rainwater as a primary source of their drinking water.",
+  "word_count": 162,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the rainwater collection system. It accurately describes the key stages of the process and highlights the importance of filtering, storage, and chemical treatment.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow logically, and the use of cohesive devices is effective.",
+    "lexical": "The report demonstrates a good range of vocabulary, using words like 'channel', 'storage', and 'processed' appropriately. The language is clear and concise.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures effectively. There are no noticeable errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

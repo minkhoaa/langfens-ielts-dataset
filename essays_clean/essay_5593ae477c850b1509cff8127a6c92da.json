@@ -1,0 +1,21 @@
+{
+  "id": "54c9e81e-646e-4cf3-9839-8d1b72ede8bd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #491 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart depicts the overall figure for minutes of three different types of telephones, namely local, national and international and mobiles over a period of seven years, from 1995 to 2002, measured in billions.\nOverall, it is evident that there was an upward trend in two out of three categories in the period shown. Additionally, it is also visible that the local- fixed line was attributed for by far the most dominant category among all.\nLooking at the information in more detail, in 1995, there were over 70 billion minutes of local calls, which was nearly double that of national and international telephones, with approximately 38 billion minutes of calls. The total minutes of calls of mobiles in the same year was the least favored in the UK with merely around 3 million minutes. In the following four years, the calling minutes of local telephones had risen significantly and reached 90 billion minutes in 1999. The figures for national and international and mobiles telephones witnessed a similarly increasing trend, which were at 50 and about 24 billions of calls respectively.\nIn the following three years, while local telephones went down dramatically by about 17 billion in terms of calling minutes, by contrast, figures for that of mobile phones rose strikingly and reached around 46 billion minutes of calls in 2002. In addition, there was a slight increase by over 10 minutes of call in the same period.",
+  "word_count": 238,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the main features of the chart, including the trends in the different types of telephone calls over the specified period. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. However, there are some issues with cohesion and coherence, such as repetitive use of certain phrases and slightly awkward transitions between sentences.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating a variety of terms related to telephone calls and trends. Some minor inaccuracies and awkward phrasing are present, but overall, the vocabulary is varied and mostly appropriate.",
+    "grammar": "The report showcases a mix of complex and simple sentence structures, contributing to a relatively wide range of grammatical structures. There are some errors in subject-verb agreement and preposition usage that slightly affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

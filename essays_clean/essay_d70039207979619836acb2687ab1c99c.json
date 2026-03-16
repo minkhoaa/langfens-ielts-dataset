@@ -1,0 +1,21 @@
+{
+  "id": "f497745d-6080-487b-b5b1-7de5edd398c2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram illustrates a simple process of filtering dirty water into drinking water.\nOverall, this linear process consists of 2 stages, commencing with pouring polluted water into a filtering barrel and ending with the storing of clean water in a storage drum.\nThe system consists of two main parts made of plastic, namely the above storage drum, which is for filtering, and the storage drum. Regarding the upper part, this plastic drum is where contaminated water is processed. It is a barrel with a plastic lid that contains three layers of sand, charcoal, and gravel, respectively. By going through these substances, dirty water is filtered and the contaminations inside are kept within these layers.\nAll of the water after this process is then stored in a storage drum below. The drum has the same size as the one above, with a tap near the bottom. Drinking water is finally available through that tap.",
+  "word_count": 153,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate summary of the main features of the water filtration system. It effectively describes the two stages of the process and highlights the key components, including the filtering barrel and the storage drum. The report also makes relevant comparisons between the two drums, noting their size and materials.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, with clear transitions between paragraphs and sentences. The use of cohesive devices, such as 'namely', 'regarding', and 'by going through', enhances the flow and clarity of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, using words like 'polluted', 'contaminations', and 'tap' appropriately. The language is precise and accurate, conveying the information effectively.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures. The punctuation is correct and contributes to the clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

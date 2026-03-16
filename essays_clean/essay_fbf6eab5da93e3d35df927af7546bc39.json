@@ -1,0 +1,21 @@
+{
+  "id": "f74917a7-7819-45d0-a983-a77922ad24b3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7088 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the consumption trends of three spreads, namely margarine, low-fat and reduced-fat spreads, and butter, in grams per person per week.\nOverall, the consumption of margarine witnessed a significant decline over the period presented, while butter consumption demonstrated a steady rise from its initial low point. On the other hand, low-fat and reduced-fat spreads enjoyed a surge in popularity, though this trend began to reverse towards the end of the period.\nMargarine consumption began at 140 grams per person per week in 1981, and generally declined over the subsequent 26 years. After peaking at 160 grams in 1986, it decreased to 100 grams in 1991 and continued to fall to 80 grams in 1996. The consumption of margarine continued to decrease to 60 grams in 2001 and fell further to 40 grams in 2007.\nLow-fat and reduced-fat spreads experienced a notable increase in popularity, rising from a mere 20 grams per person per week in 1981 to 60 grams in 1986 and 80 grams in 1991. This growth continued until 1996, when consumption peaked at 80 grams. Subsequently, the consumption of reduced-fat spreads experienced a slight decline to 70 grams in 2001 and fell dramatically to 40 grams in 2007. In contrast, butter consumption, which began at 140 grams in 1981, fell steadily to 100 grams in 1986 and to 50 grams in 1991. After reaching its lowest point in 1996 at 80 grams, butter consumption gradually rose to 90 grams in 2001 and then surged to 140 grams in 2007.",
+  "word_count": 254,
+  "band_overall": 8.0,
+  "band_task_response": 8.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the graph. All key trends and significant changes are clearly identified and explained.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly and effortlessly, with clear transitions between paragraphs and sentences.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the trends and changes in consumption. The language is natural and appropriate for the academic context.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A wide range of grammatical structures is used correctly and effectively, contributing to the overall clarity and coherence of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

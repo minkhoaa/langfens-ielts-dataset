@@ -1,0 +1,21 @@
+{
+  "id": "7a83026d-6d6b-4484-8076-84abecde0253",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show information about energy production in a country in two separate years.",
+  "essay_text": "The two pie charts provide information about the proportion of energy generation by five sources in France in 1995 and 2005.\nIn 1995, the three biggest energy suppliers were coal, gas, and petroleum, which collectively made up almost 90% of total production. The contributions of coal and gas were substantially higher after a decade, rising to greater than 30% each. Nevertheless, petroleum showed a notable decline, dropping to just under one-fifth in 2005.\nThe remaining suppliers, nuclear and other unmentioned sources, contributed the least in the early period, representing only around 6% and 5% of all production, respectively. However, their contributions nearly doubled in 2005, with nuclear improving to slightly more than a tenth and the others improving to almost 10%.\nIn summary, coal and gas constituted the largest portion of energy production in both years. Their dominance was even stronger by the end of the decade, while nuclear and other unmentioned sources also saw an increase.",
+  "word_count": 157,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed comparison of energy production in France in 1995 and 2005, addressing the main sources of energy. However, there are minor inaccuracies in mentioning the country as France instead of a country in the task description.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. Minor improvements can be made to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the data, and the report demonstrates a strong command of lexical resources. Some minor improvements can be made by using more specific terminology related to energy production.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are only minor errors in sentence structure and grammar. Punctuation is used correctly, contributing to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

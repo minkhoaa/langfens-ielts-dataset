@@ -1,0 +1,21 @@
+{
+  "id": "f1a51029-fb6c-4ea1-8b4a-6d11aae0fe44",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9640 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the variations in the number of inquiries received by the Tourist Information Office in a particular city over a six-month duration in 2011.\nOverall, the data indicates a substantial increase in inquiries made through face-to-face visits and telephone calls, with the former being the most preferred method. Conversely, the number of inquiries via letters or emails declined noticeably during the period.\nCommencing slightly above 400 in January, the quantity of face-to-face inquiries gradually surged to exactly 800 by March, followed by a remarkable escalation, peaking at approximately 1900. Meanwhile, the phone inquiry method experienced fluctuations initially, stabilizing at precisely 1000 by April, and then rising to 1600 subsequenIn contrast, the number of inquiries received through letters and emails at the Tourist Information Office exhibited a slight decrease from nearly 800 to around 700 by March. Subsequently, the figures declined further, dropping to about 400 by June.\nWord Count: 152tly.",
+  "word_count": 154,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the variations in the number of inquiries received by the Tourist Information Office over a six-month period in 2011. However, there are some inaccuracies and omissions in the data presented, such as incorrect numbers and missing details for some months.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and logical progression of ideas. However, there are some minor issues with paragraphing and a few instances where the flow of information could be improved.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of language. There is a good variety of vocabulary used to describe the trends in the graph, enhancing the overall quality of the report.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly well-structured, with minor errors that do not impede overall understanding. Punctuation and grammar are generally used correctly."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

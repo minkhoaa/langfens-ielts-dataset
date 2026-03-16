@@ -1,0 +1,21 @@
+{
+  "id": "70f01ee6-a5f4-4504-ad9d-db2415764285",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #719 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the amount of items which transported by four different modes of transportation in the UK from 1974 to 2002.\nOverall, road transportation and water transportation carried more quantity of items than the amount carried by pipelines and rails.\nAt the beginning of the given period, road transportation carried over 60 million tonnes items in the UK. However, the amount of items carried by this mode of transport increased gradually to just under 80 million tonnes in 1990 and then it continued its upward trend in the next four years to reach a peak at under 100 million tonnes in 2002. The number of goods which transported by water increased during the given period, except in 1998; however, it reached a peak at over 60 million tonnes.\nThere were a mild fluctuation in the number of the transported goods from 1974 to 2002, almost the same with the beginning.The amount of items which transported by pipeline increased gradually from 1974 to 1994 with over 20 million tonnes. But at the end of the period , this quantity was around 2 times lower than rail transportation.",
+  "word_count": 188,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the quantities of goods transported in the UK between 1974 and 2002 by four different modes of transport. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with ideas logically organized. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More attention to accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

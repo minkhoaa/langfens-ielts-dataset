@@ -1,0 +1,21 @@
+{
+  "id": "6f66b830-af2e-4aa7-a4e1-a4c0dffdb2b1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the process of how to pu’erh tea is made. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram demonstrates the production of Pu-erh raw tea and ripe tea, by comparing each process with another.\nOverall, it is prominent that both tea productions are man-made and linear processes. Another notable point is that while Pu-erh ripe tea is manufactured by using fermentation, aging is used to produce Pu-erh raw tea.\nLooking at the details regarding the Pu-erh ripe tea, first and foremost, tea leaves are fried in a pan for inactivation of enzyme purposes, after which, these fried leaves are rolled and put under the sun to dry, resulting in loose raw tea. In subsequent stages, these raw teas undergo a fermentation process by mold and yield loose ripe tea. After that, the products of fermentation are compressed to produce the final product— Pu-erh ripe tea.\nIn contrast, in terms of vintage Pu-erh raw tea, the loose raw tea that undergo drying phase is go through the compression process to make Pu-erh raw tea. Following that the final product, vintage Pu-erh raw tea, is manufactured by aging the raw tea in the storage.",
+  "word_count": 177,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main features of Pu-erh tea production. Minor improvements in the comparison of the two processes could elevate the response.",
+    "coherence": "The report is well-organized and easy to follow. The transitions between stages could be slightly smoother.",
+    "lexical": "The vocabulary is adequate and mostly accurate. More sophisticated vocabulary could enhance the response.",
+    "grammar": "While the grammar is largely correct, a few errors detract from the overall fluency. Improving grammatical accuracy will significantly improve the score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

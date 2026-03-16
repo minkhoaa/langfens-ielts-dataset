@@ -1,0 +1,21 @@
+{
+  "id": "d10d9465-1e3f-4292-a1aa-ee3a8433eef5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5554 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the different energy sources like oil, natural gas, coal, and hydroelectric power, nuclear power, for the USA in two different years, 1980 and 1990.\nOverall, the main source remained to be oil in both years, though the production reduced in 1990 along with natural gas, while the source contributing the least was hydroelectric power, whose production remained the same. The remaining two sources (coal and nuclear power) had an incline in the production.\nIt is noticeable that the source producing the most for the USA was oil at 42% in 1980 and 33% in 1990, while at the same time the production by hydroelectric power remained a stagnant low of 5% in both years.\nThe other source that underwent a drop in production was natural gas (26% to 25%), while on the other hand, coal and nuclear power experienced an incline of 22% and 5% in 1980 to 27% and 10% in 1990 respectively.",
+  "word_count": 157,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by comparing the main sources of energy for the USA in 1980 and 1990. Minor inaccuracies in data are present, such as the mention of coal increasing from 22% to 27% (actual increase from 22% to 25%).",
+    "coherence": "The report is well-organized and easy to follow. Paragraphing is effectively used. Some minor improvements could be made in linking words to enhance cohesion.",
+    "lexical": "There is a good range of vocabulary used to describe the energy sources and their production changes. Some more sophisticated vocabulary could be incorporated for a higher score.",
+    "grammar": "A wide range of grammatical structures is used accurately. Minor errors in punctuation and grammar are present, but they do not hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

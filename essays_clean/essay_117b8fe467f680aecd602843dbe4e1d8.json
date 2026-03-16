@@ -1,0 +1,16 @@
+{
+  "id": "ee3b831f-5f93-4ae5-98d4-002da60d90ae",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the annual pay (thousands of US dollars) for doctors and other workers in seven countries in 2004. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The bar chart compares annual salaries for doctors and other workers in seven different countries in 2004.\nOverall, it is clear that in all countries, doctors earned significantly more than other workers. The United States had the highest salaries for doctors by a substantial margin, while Finland and the Czech Republic offered the lowest pay for both groups.\nIn detail, doctors in the US earned around $120,000 per year, which was by far the highest figure among the seven countries. The second-highest salary for doctors was in Switzerland, at about $70,000, followed closely by France and Germany, both at approximately $60,000. Doctors in Italy earned slightly lower at just under $60,000, while those in the Czech Republic and Finland received the least, at around $50,000 and $45,000 respectively.\nRegarding other workers, the differences between countries were less dramatic. In all seven countries, other workers earned between $20,000 and $40,000. The US again ranked highest, with salaries for other workers at roughly $40,000. Other countries such as Switzerland, France, and Germany reported similar figures, around $30,000. Meanwhile, Finland and the Czech Republic had the lowest salaries for other workers, at about $20,000.\nIn summary, the chart shows a consistent pattern in which doctors earn far more than other workers across all seven countries, with the US offering the highest earnings overall.",
+  "word_count": 220,
+  "band_overall": 6.0,
+  "band_task_response": 5.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

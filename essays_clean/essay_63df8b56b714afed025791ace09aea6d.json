@@ -1,0 +1,21 @@
+{
+  "id": "95233abc-76b7-4a23-b3f7-1873f3dfc0fd",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The image illustrates the steps involved in making ketchup. Overall, there are 15 steps, most of which take place in a farm and factory. It is also noticeable that the process is mainly done manually.\nThe process commences when ripe tomatoes are picked and put in baskets. Next, they are sorted to know whether they are usable or not, after which good ones can be delivered to a factory. Next, the skin, stalk, and seeds of tomatoes are removed before being put in a container.\nThe next stage involves cooking process, where tomatoes are first crushed to extract tomato juice. After that, additives, such as sugar, vinegar, and slat are added into juice to improve the flavour. Subsequently, the boiling process begins to make ketchup from the liquid, after which it is left in open air for two hours to cool down.\nThe following stage is packaging, where cool ketchup is poured into bottles, which are then labelled. Subsequent to this, bottled ketchup goes through quality control to check impurities. Once checked, ketchup bottles are put in boxes to be delivered into supermarkets, where they are purchased and used with hamburgers and frees.",
+  "word_count": 193,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, highlighting the main features. There is a minor omission in the report, as it does not mention the use of machinery in the process.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of information could be improved.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some sophisticated choices. There are a few instances where more precise language could be used.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

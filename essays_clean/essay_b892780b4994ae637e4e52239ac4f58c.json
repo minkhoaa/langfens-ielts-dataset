@@ -1,0 +1,21 @@
+{
+  "id": "d0c6aa14-57a6-4100-ac84-c2091a7a5101",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram illustrates how cacao beans are processed to produce liquid chocolate.\nOverall, this linear process consists of ten steps, the first half of which being labor-intensive, whereas the second half mechanical.\nTo begin with, cacao trees grow mainly in the southern part of the globe, such as in S. America, Africa and Indonesia. Once they are ripe, the red cacao pods are harvested and cracked open using a blade or a similar tool. Afterwards, the fermentation process takes place, in which white cocoa beans, taken out of the pods, are spread on leaves to be dried under the sun until they darken in color. The fermented cocoa beans are then manually packed into large bags, which are loaded onto trucks that deliver the contents to the factory.\nHaving been delivered to the factory setting, the mechanical process starts: the beans are roasted in an oven under 350 degrees Celsius. Subsequently, the roasted beans are put into a circular crusher, which also removes the unwanted outer shells. Finally, a couple of rollers press the inner parts and produces ready-to-use liquid chocolate.",
+  "word_count": 181,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the process, demonstrating a good understanding of the visual information.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between steps.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms, to describe the process.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

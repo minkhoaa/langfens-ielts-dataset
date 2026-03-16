@@ -1,0 +1,21 @@
+{
+  "id": "d414b04e-b42f-4495-96a7-d2a43635bba1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_2",
+  "topic": "Essay #10388 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The illustration represents the frequency of the number of information requests at a UK tourist office from January to June.In general ,there are two trends : upward and downward.\nIn accordance with the amount of information requests by letter/email stood at around 780 in June and gradually decreased to May and maintained the same level at June.\nSecondly, telephone requests fluctuated between 800 and 1000 from January to the beginning of April and went up to June.\nLastly ,the number of the in-person information requests increased sequentially from June to March and climbed approximately 1900 and overtook the telephone requests by the end of the time given.\nTo summarize ,it is clearly seen that in-person requests improved from the least to most common over the period, exceeding telephone and letter/email requests which fell marginally until March (to 700), before a steep drop, and a leveling off at 400 from May to June.",
+  "word_count": 152,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the overall trends in the graph, but there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d8e427d2-32ef-4149-afdc-c8f785b85d35",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13173 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph delineates the monthly visitor statistics for three prominent London museums—namely the British Museum, the Science Museum, and the Natural History Museum—during the summer months of June to September in 2013, with figures expressed in thousands.\nOverall, the British Museum consistently attracted the largest number of visitors, whereas the Science Museum exhibited the least engagement among the trio throughout the observed period.\nIn June 2013, the British Museum commenced with approximately 600,000 visitors, subsequently experiencing a significant surge to a peak of around 750,000 in July. However, visitor numbers subsequently dipped to about 500,000 in August before rebounding to approximately 650,000 in September. In comparison, the Natural History Museum started at just under 600,000 visitors in June, which then considerably decreased to roughly 400,000 in July. This figure remained relatively stable until August, after which there was a slight increase to over 450,000 visitors in September, indicating a modest recovery.\nConversely, the Science Museum consistently registered the fewest visitors, initiating the summer season with around 450,000 in June. Following this, there was a notable decline in attendance to approximately 300,000 by August. Nevertheless, the museum experienced a slight upswing in September, reaching just over 450,000 visitors. This museum’s attendance pattern was characterized by relative stability, displaying less fluctuation compared to both the British Museum and the Natural History Museum, thus illustrating a more consistent, albeit lower, level of engagement.",
+  "word_count": 231,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the numbers. The report also could have been more concise.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but some of the word choices are not entirely natural.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bd3d98a3-1156-49a6-b111-dc8c33672636",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The process diagram illustrates how sugar is made from sugar cane. There are seven stages, with only two variables. The action begins with sugar cane and ends with plain sugar.\nFirst of all, The sugar-making method started from growing sugar cranes which is needed 12 to 18 months for it fully grew. This plants then harvested in two ways, either it is mechanically collected by a tractor or traditionally done by hand.\nContinued to the next step, the gathered sugar cane is fed through a crushing machine in order to extract the juice. After that, it will be purified first using limestone filter before then evaporated the juice for turning it into a syrup. Next, after the sugar had succesfully becomes syrup, it will processed into centrifuge step, where sugar crystals have to be separated from the syrup itself. Finally in the last stage, the sugar should be cooled and dried properly in some kind of container.",
+  "word_count": 157,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the sugar making process and makes some relevant comparisons. However, there are some inaccuracies and omissions in the description of the stages, and the information could be presented in a more organized manner.",
+    "coherence": "The report is generally coherent and the message is understandable. However, there are some issues with paragraphing and the overall organization of the information. Additionally, there are some cohesion and coherence lapses, such as the inconsistent use of tenses and the lack of clear connections between some sentences.",
+    "lexical": "There is an attempt to use a range of vocabulary, but it is not always accurate or precise. Some inaccuracies and awkward word choices are present, and the language could be more varied and sophisticated to better describe the process.",
+    "grammar": "The report demonstrates an attempt to use a mix of simple and complex sentence structures. However, there are several grammatical errors, including tense inconsistencies, subject-verb agreement issues, and awkward phrasing. Punctuation and sentence structure also need improvement for a higher score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

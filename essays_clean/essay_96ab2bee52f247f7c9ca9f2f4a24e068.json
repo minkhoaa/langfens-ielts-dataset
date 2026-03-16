@@ -1,0 +1,21 @@
+{
+  "id": "76949d12-971c-4dd5-ae6c-8853e2d390ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11103 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the recycling rate for selected materials, including paper and cardboard, glass containers, aluminum cans, and plastics between 1982 and 2010 in a particular nation.\nOverall, it is clear that there was a marked increase in the proportion of four different materials that were recycled, with the exception of paper and cardboard, which declined.\nIt is evident that the recycling rate of paper and cardboard was 60% at the beginning of the given period, and this rose to 70% in 1986. Then there was a fall in the recycling rate, at about 68% in 1990. This reached its peak at 80% in 1994, and gradually decreased to 70% in 2010. However, glass containers declined to 40% from 50% in 1986. Followed by that, there was a significant growth in the recycling rates of glass containers , at about 60% in 2010. Aluminum cans’ recycling rates began at nearly 1% and this soared to approximately 46% over the given period. Finally, the recycling rates of plastics ranged between 0 and 10%.",
+  "word_count": 173,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it misses some key details and makes a few inaccuracies. The report should focus on the main trends and comparisons, rather than providing specific data points.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that affect the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

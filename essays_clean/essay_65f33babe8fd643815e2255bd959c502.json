@@ -1,0 +1,21 @@
+{
+  "id": "999bd78a-1594-4b55-ab33-39cce7adcd14",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10662 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart shows the proportion of adults using the internet from 2003 to 2006, categorized into five major age groups.\nTo begin with, the age group of 16 to 24 years old dominates the internet usage, with the lowest being 80% and a peak of 100% in 2003, 2004, and 2005, respectively. This is closely followed by the groups 25 to 44 and 45 to 54. The former experiences slightly lower usage between 2003 and 2005 compared to the latter, while peaking at 80% in 2006 for both age groups. For the older generation, the utilization of the internet only accumulates less than 50% for any given year, with a peak in 2006 that is on par with the lowest internet usage in 2003 for the 25 to 44 years old group.\nIt is important to note that there is no clear trend in the given information; however, when looking at the business markets, they should prioritize the younger generation of 16 to 24 and the middle-age group of 45 to 54 years old. Looking to the future, the internet user grew as the years passed, as can be seen from the working-age class (25 to 54 years old).",
+  "word_count": 200,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the percentage of adults using the internet from 2003 to 2006 across different age groups. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency in presenting the data.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report could benefit from more precise and varied word choices.",
+    "grammar": "A variety of sentence structures are used, and the report demonstrates good control of grammar. However, there are some errors in sentence construction and tense consistency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "15fdc31d-e628-446e-b8fa-2acc451de608",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11687 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph given depicts the average number of British passengers transported everyday by three different means of transportation from 1970 to 2030.\nIt can be noticeable that both car and train usage tend to increase day by day. On the other hand, the number of people traveling by bus has decreased gradually.\nFrom 1970 to 2000, cars were chosen as the most popular transportation, with approximately 5 million passengers, and continually increased to about 7 million after 3 decades. They were followed by buses, which were used by about 4 million people. However, the figure for bus users witnessed a slight drop of 0.5 million in 2030. Finally, Trains were the least popular choice, with 2 million people, but this number had a slow growth to 3 million.\nIn 2030, the number of people using cars can be predicted to remain the most popular transportation, with a considerable increase to 9 million. The figure of bus users is said to end at nearly 5 million in 2030. Compared to those two, buses will not be widely used in the future with an estimated number of 3 million people.",
+  "word_count": 189,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the trends of car, bus, and train commuters from 1970 to 2030. However, there are some inaccuracies in the data provided, such as the initial number of car commuters in 1970 and the decrease in bus commuters from 2000 to 2030.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure of introduction, body paragraphs, and conclusion. There is a good use of linking words and transition signals. However, some improvements can be made in maintaining consistency in data interpretation.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with some sophisticated word choices. The language used is mostly accurate and appropriate, contributing to the overall clarity of the report. Some minor errors are present, but they do not impede understanding.",
+    "grammar": "A variety of grammatical structures are used throughout the report, showcasing a good level of flexibility. The majority of sentences are grammatically correct, with only a few minor errors in punctuation and sentence structure."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

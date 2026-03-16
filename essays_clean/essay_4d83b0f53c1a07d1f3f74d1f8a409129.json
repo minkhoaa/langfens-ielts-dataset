@@ -1,0 +1,21 @@
+{
+  "id": "235223e4-daaa-4a10-9529-8687cb296618",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts below show the different types of courses, which were followed by the students during the years of 1984, 1994 and 2004. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given task entails analyzing and summarizing the information presented in three pie charts highlighting the types of courses pursued by students in 1984, 1994, and 2004.\nOverall, the data illustrates shifts in the percentage distribution of face to face courses, correspondence courses, mixed media courses, and online courses over the three different years.\nIn 1984, face to face courses were predominant at 67%, with correspondence courses at 20% and mixed media courses at 13%. The proportion of face to face courses decreased in 1994 to 54%, while online courses were introduced at 11%. However, mixed media courses increased to 15%, and correspondence courses remained steady at 20%. Moving to 2004, face to face courses dwindled to 40%, mixed media courses surged to 35%, correspondence courses dropped to 15%, and online courses maintained at 10%.\nComparing the three years, face to face courses experienced a decline from 67% in 1984 to 40% in 2004, while mixed media courses saw a significant rise from 13% to 35%. Correspondence courses fluctuated, starting at 20% in 1984, peaking at 20% again in 1994, and then declining to 15% in 2004. Online courses were introduced in 1994 at 11% and sustained at 10% in 2004. It is evident that face to face courses were consistently the most popular choice among students across the years.",
+  "word_count": 220,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the pie charts and making relevant comparisons between the different years.",
+    "coherence": "The report is well-structured with clear paragraphing. Ideas are logically presented, and there is a smooth flow of information throughout the response.",
+    "lexical": "The vocabulary used is varied and precise, demonstrating a wide range of vocabulary. The language is sophisticated and natural, enhancing the overall quality of the report.",
+    "grammar": "A wide range of grammatical structures is used accurately. There are no errors in punctuation or grammar, contributing to the clarity and coherence of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

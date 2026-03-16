@@ -1,0 +1,21 @@
+{
+  "id": "ab6a30f7-6d34-45fa-9390-255cc703748c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7382 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates information about how elderly people in the United States spent their leisure time between 1980 and 2010.\nOverall, the percentage of all the free time activities increased, except going to the theater. The percentage of elderly people who spent their free time watching TV had the highest percentage until the activity of going hiking exceeded it in the later years.\nThe number of individuals who preferred going hiking rose dramatically from around 20% in 1980 to approximately 80% in 2010. The number of people who spent their free time watching TV climbed from nearly 60% in 1980 to around 70% in 2000; however, it declined to just under 70% in 2010. The number of elderly people who spent their leisure time reading nearly doubled, with some fluctuations, from around 30% in 1980 to approximately 60% in 2010.\nThe number of elderly people who allocated their leisure time to surfing the Internet increased steadily from nearly 10% in 1980 to just over 10% in 2000, and it increased dramatically to around 50% in 2010. The number of people who spent their free time going to the theater reduced from around 50% in 1980 to nearly 40% in 2010.",
+  "word_count": 201,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph and makes relevant comparisons. However, there are some inaccuracies in the data presented, such as the percentage of elderly people engaging in different activities. The overall trends are captured well, but some specific details are not entirely accurate.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect information. However, there are a few instances where the information could be more precise and accurate, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, and some attempts at less common vocabulary are made. However, there are inaccuracies in the use of vocabulary and some repetition of words/phrases. More varied and precise word choices could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are used, and the report demonstrates a good command of grammar overall. However, there are some errors in sentence construction and tense usage that slightly affect the accuracy. More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

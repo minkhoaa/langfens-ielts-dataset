@@ -1,0 +1,21 @@
+{
+  "id": "ecb88007-7fba-4baa-8d13-1e8d195f4ab7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram shows the water cycle, which is the continuous movement of water on, above, and below the surface of the Earth. Summaries the information by selecting and reporting the main features, and make comparisons where revelant.",
+  "essay_text": "The diagram illustrates the continuous movement of water through the natural process known as the water cycle, depicting how water transitions between the ocean, the atmosphere, and land.\nOverall, the cycle comprises three main stages: evaporation, precipitation, and the movement of water back to the oceans.\nInitially, solar heat causes ocean water to evaporate, contributing to approximately 80% of atmospheric water vapour. This vapour then cools and condenses, forming clouds.\nIn the next stage, known as precipitation, condensed water falls to the Earth’s surface in the form of rain or snow. From this point, water follows different pathways. Some of it collects in lakes, while the remainder either flows back into the ocean as surface runoff or infiltrates the soil, reaching an impermeable layer. Before re-entering the ocean, groundwater movement can be influenced by saltwater intrusion in coastal areas.\nThis continuous cycle ensures the distribution and recycling of water across the Earth’s systems.",
+  "word_count": 153,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the water cycle, accurately reflecting all key features and processes.",
+    "coherence": "The report is exceptionally well-structured and easy to follow, with smooth transitions between paragraphs and ideas.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally throughout the report.",
+    "grammar": "The grammar and punctuation are flawless, demonstrating a high level of accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

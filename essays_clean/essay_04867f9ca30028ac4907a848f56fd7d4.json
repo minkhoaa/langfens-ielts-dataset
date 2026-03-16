@@ -1,0 +1,21 @@
+{
+  "id": "9b9cd9fe-0458-4093-b52c-5bd3414ac777",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8689 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the amount of annual GDP boosting in three areas, namely, Tunisia, Japan, and Ecuador, from 2007 to 2010. The unit is measured in percentages.\nOverall, it is evident that Japan experienced the highest rate of GDP in 2010 compared to other countries throughout the whole time frame.\nTo begin, Japan showed a consistent increase in GDP growth between 2007 and 2010. Starting with 2% in 2007, it reached a peak of approximately 6.5% in 2010, which was comparable to Tunisia’s peak in 2007. As for Tunisia, its growth decreased after 2007, dropping to 3% in 2010, which was just under its result in 2009. It had nearly 4.5% in2008, which was close to Ecuador’s indicator for the same year.\nAs regards Ecuador, it fluctuated in the entire time period, starting at 2% in 2007 and ending at just over 2% in 2010. Its growth was maximum, showing just under 5% in 2008, while its lowest point was slightly over 1% in 2009.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it could be improved by making more specific comparisons between the countries.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the language is a bit repetitive.",
+    "grammar": "The report is grammatically accurate and uses a variety of sentence structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

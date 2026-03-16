@@ -1,0 +1,21 @@
+{
+  "id": "f4d095fb-fd50-43ea-917a-353380a43432",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9899 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the proportion of people who went to cinemas in one European country of different days in three years (2003, 2005, and 2007)\nOverall, there was an increase in the rate of cinema-goers on Monday, Thursday, Saturday, and Sunday, while the rest of the week showed a decrease, except on Friday with the remaining figure in three years surveyed. In addition, the number of people going to the cinemas was always the highest at weekend.\nIn terms of Saturday, there was the largest figure with 40% in 2003, after which it saw a fluctuation to 43% in 2007. In 2003, the figure for Sunday was 30%, three times more than that of Monday and after four years, the movie-goers slightly grew to 33%, 13% on Sunday and Monday respectively.\nRegarding Wednesday, it started at around 17%, and then it continuously decreased to under 10%, whereas the figure for Friday remained unchanged in three years at 30%. On Tuesday, the percentage of movie-goers was around 18% in three years, the figure for Thursday was 12% in 2003, followed by a slight decline, before rising to 14% in 2007.",
+  "word_count": 189,
+  "band_overall": 7.0,
+  "band_task_response": 6.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it misses some key details and makes some inaccuracies. The report should focus on the trends across the years, not just specific years.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the word choices are not entirely accurate or appropriate.",
+    "grammar": "The report contains a few grammatical errors, but the overall grammar is generally accurate."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

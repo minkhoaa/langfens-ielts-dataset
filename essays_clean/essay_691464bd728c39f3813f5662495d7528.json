@@ -1,0 +1,21 @@
+{
+  "id": "ec18d63f-2709-4467-99de-711b8a33c568",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7137 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph compares the proportion of computer ownership among five different education levels in 2002 and 2010.\nOverall, it is evident that computer ownership increased across all educational levels during the given period. People with postgraduate qualifications had the highest rates of ownership in both years, while those with no high school diploma had the lowest.\nSpecifically, the majority of computer owners were people with higher education. In 2002, over half of the college students owned computers, and this rate rose to approximately 80% by 2010. The ownership rates for bachelor’s degree holders and postgraduate students were similar in 2002, both exceeding 70%. By 2010, 90% of bachelor’s degree holders owned computers, while nearly 100% of postgraduate students did, marking the highest ownership rate over the period.\nRegarding individuals with no high school diploma and high school graduates, there was a notable increase in computer ownership. Initially, 10% of those with no high school diploma owned computers, but this rate grew to 40% by 2010, remaining the lowest among all groups. For high school graduates, the ownership rate was around 30% in 2002 and doubled by 2010.",
+  "word_count": 188,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but it could be improved by including more specific details about the changes in computer ownership for each education level.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but it could be enhanced by using more precise and sophisticated language.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

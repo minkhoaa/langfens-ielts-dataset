@@ -1,0 +1,21 @@
+{
+  "id": "f55f47d2-6d33-4da9-8a99-1a4e9a513a6d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6465 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables present data regarding the number of people globally and the percentage of their distribution among six key regions in 1950 and 2000, with predictions for the year 2050.\nOverall, it can be seen that the population in Asia, Africa, and Latin America is set to grow, while Europe and North America will witness a drop in the population. A striking feature is that Oceania is likely to remain stable throughout the term in the question.\nThe world population is estimated to rocket to 9.0 billion in 2050 since it was only 2.5 and 5.0 billion in 1950 and 2000 respectively. Making up over a half of global population, 56% then to nearly 60% in the predicted future, Asia remains highest among other regions. Similarly, the African figure will have nearly doubled by 2050 from 9% to 20% while Europe recorded a sharp drop in the population to 12% in 2000, which is forecasted to be only 7% in 2050. Although, the Latin America figure grew to 9% from 6% in 1950, it is expected to stay uniform in 2050.\nOn the other hand, the population was merely 7% and 5% in 1950 and 2000 correspondingly for North America and is going to shrink marginally to 4% over the following fifty years. Moreover, the North American population was only 7% and 5% in the first two years and is going to continue to fall to 4% at the end. Additionally, Oceania’s population appeared not to have any fluctuations and will remain at 1% throughout this period.",
+  "word_count": 257,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, presenting the main features of the data and making relevant comparisons. However, some minor lapses in content are noticeable, such as the repetition of information about North America.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report demonstrates a good range of vocabulary, with accurate and appropriate use of words such as 'rocket', 'striking', and 'uniform'. However, some expressions are a bit repetitive, and more nuanced vocabulary could be used to describe the data.",
+    "grammar": "The report exhibits a good range of sentence structures, and grammar and punctuation are generally accurate. However, there are some minor errors, such as the use of 'correspondingly' in the last paragraph, which disrupts the sentence flow."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

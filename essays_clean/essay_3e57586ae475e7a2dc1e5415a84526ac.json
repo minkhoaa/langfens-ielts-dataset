@@ -1,0 +1,21 @@
+{
+  "id": "447a1c76-1890-4df8-94af-89fed89e7be7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The given diagram illustrates the process of making carbonated drinks.\nFrom the chart, it can be clearly seen that there are five distinct stages in this process, commencing with cleaning the water and culminating with packing and distributing the products to supermarkets.\nFirstly, the raw water goes through pipes to a machine where it is filtered and softened by using the chemical. Following this, the clean water is pumped to the electric heaters, then through a cooling pipe in order to enter another machine where the carbon dioxide is added to the water.\nThe carbonated water is then sent to the empty tank, where the mixing process takes place. In this process, color, syrup, and flavor are added from different pipes before being mixed with the carbonated water. Following this, the resulting mixture is filtered before being filled into bottles and cans. Finally, those products are packaged, distributed, and sold to the retailers.",
+  "word_count": 153,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the five-stage process of making carbonated drinks. The key stages are covered, but there are some minor omissions in the details.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas, but there are a few instances where smoother transitions could enhance coherence.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the process of making carbonated drinks. Some more varied and sophisticated vocabulary could further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. There are minor errors in sentence structures and word choices that slightly affect the overall accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

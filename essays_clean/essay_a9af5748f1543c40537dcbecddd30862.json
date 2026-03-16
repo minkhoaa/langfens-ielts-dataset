@@ -1,0 +1,21 @@
+{
+  "id": "b015d494-c0cb-4974-bd01-c785b7061e7b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9906 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided column chart illustrates the percentage of individuals attending cinemas in a European country across different days of the week over three years.\nOverall, the data reveals a pattern where weekends, specifically Saturday, were preferred for watching movies compared to weekdays. Notably, Saturday exhibited the highest proportion consistently, indicating a strong inclination towards cinema-going on weekends.\nFocusing on Saturday, the percentage began at 40% in 2003, peaked at 45% in 2005, and then slightly decreased to 43% by 2007. In contrast, Friday saw a stable trend across the period, remaining at 30% throughout. However, there was a notable increase from 30% to 34% between 2003 and 2005, followed by a minor decline to 32% by 2007. Moving to Monday, the percentage started at 10% in 2003, increased to 14% in 2005, and settled at 13% by 2007. Similarly, Tuesday began at 20%, dropped to 17% in 2005, and rose back to 19% by 2007.\nAn evident declining trend was observed in the percentage for Wednesday, falling steadily from 20% in 2003 to 9% in 2007. Thursday showed fluctuations, starting at 13% in 2003, decreasing to 9% in 2005, and then increasing to 14% by 2007.",
+  "word_count": 196,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed analysis of the data presented in the bar chart, addressing the percentage of people going to cinemas on different days over three years in a European country. However, there are some inaccuracies in the specific values mentioned, and the report could benefit from a more accurate description of the data.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Transition words are used effectively to connect sentences and ideas. However, there are a few instances where the coherence could be improved by ensuring a closer alignment with the data presented in the chart.",
+    "lexical": "The report demonstrates a good range of vocabulary and uses a variety of terms to describe trends and patterns in the data. However, there is room for improvement in terms of accuracy and precision in the use of specific data points and descriptions.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly accurate and well-structured, contributing to the overall clarity of the response. However, there are a few minor errors in grammar and punctuation that could be addressed for further improvement."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

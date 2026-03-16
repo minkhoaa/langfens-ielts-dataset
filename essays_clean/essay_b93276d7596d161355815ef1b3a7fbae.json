@@ -1,0 +1,21 @@
+{
+  "id": "d9a7c1c2-a36b-4bb9-b7c2-bb306af12b5c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10644 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph demonstrates the unemployment rate of people aged 15-24 and the overall share of jobless people in five nations in Europe in 2005. In general, it is obvious that the rate of unemployed workers of young people is higher than the general percentage in these countries during the surveyed period.\nAs can be seen from the table, the figure for people in the 15-24 age group in Poland (roughly 36%) was nearly twice as high as that in Hungary, which accounted for about 18%, making it rank the first in the levels of jobless population. Ranked the second among these five nations, Italy witnessed just under 24% of young people without work. Besides, while approximately 14% of Germans falling into the 15-24 age group are jobless, the unemployment rate of Denmark in this age group only occupied nearly a half of this data.\nTurning to the general unemployment levels, Poland also ranked first with about 15% of its population having no job; meanwhile, the lowest unemployment rate belonged to Denmark, which represented just over 3%. The level of joblessness in Germany was relatively high with roughly 10%, ranking this country the second in the overall unemployment rate. The proportion of unemployed people in Italy (about 8%) was slightly higher than that in Hungary (roughly 6%), which made these countries have the third and fourth most unemployed population respectively.",
+  "word_count": 230,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but there are some minor inaccuracies and omissions. For example, the report states that the unemployment rate in Poland was nearly twice as high as that in Hungary, but the data shows that it was actually more than twice as high. The report also omits to mention that the unemployment rate in Italy was more than three times higher than the overall unemployment rate in the country.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are some minor issues with coherence and cohesion. For example, the report jumps back and forth between discussing youth unemployment and overall unemployment, which makes it slightly difficult to follow the main points. The report also uses some awkward phrasing, such as 'ranked the second among these five nations' and 'occupied nearly a half of this data'.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of less precise or appropriate word choice. For example, the report uses the phrase 'nearly twice as high' when it could have used a more precise phrase like 'almost double'. The report also uses the phrase 'occupied nearly a half of this data' which is not a natural or idiomatic expression.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and fluency of the writing. The errors are mainly related to subject-verb agreement, tense consistency, and article usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

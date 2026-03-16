@@ -1,0 +1,21 @@
+{
+  "id": "84376ac4-f31c-4317-8240-3f73bb13411a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The illustration depicts how sugar is made from its raw plant which is sugar cane.\nThe 7 steps cycle begins with certain period of time required for sugar canes growth, and ends with the dried and cooled product.This is achieved by harvesting plants into tractor that can be turned into a consumption that contain glucose.\nThe process starts with the plant that grows within 12-18 months, which are then collected by agricultural workers, and placed into tractor storage,where they undergo the process of harvesting. When sugar canes been correctly crushed into machine, it produces juice.\nAt step 4, the liquid is filtered with tool to take pure and clean juice,and the resulting juice pour into an evaporator, so that they can be heated and turn into a syrup. The substance is then placed into centrifuge separating sugar crystals from syrup. The next stage involves drying and cooling processes, which can then be manufactured into various goods that contain sugar, and the process commences again.",
+  "word_count": 164,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is generally coherent, but there are some grammatical errors that make it difficult to follow in places.",
+    "lexical": "The report uses a good range of vocabulary, but there are some errors in word choice and collocation.",
+    "grammar": "The report contains a number of grammatical errors, including incorrect verb tenses, articles, and prepositions."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

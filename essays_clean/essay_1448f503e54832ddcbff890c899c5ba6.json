@@ -1,0 +1,21 @@
+{
+  "id": "c7deb02a-4ef3-4c05-a922-ef4f5231acf8",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Children find it difficult to concentrate on or pay attention to school.\nWhat are the reasons? How can we solve this problem?",
+  "essay_text": "Youngsters find it hard to focus on or put their minds to learning. The main reason for this is that they engaged in extra curricula events that draw away their attention from participating in school and a viable solution is to promote actions and also engage their parents to involved and participate in their children  learning.\n\nA large number of kids partake in events that is not contributing to their formal education and thereby diverting their attention from learning. This is despite the fact that they are expected to balance the actions they find themselves. In Nigeria today, it is  becoming a norm for every child to undergo vocational training. Most of these children have to report to the training centre after school, They stand to face loads of assignments given to them at the end of the day. In the process of solving the works given to them, they are deprive sleep and they end up getting troubled when they are unable to meet up with projects appointed to thereby making them pay less attention during teaching or other actions  in college.",
+  "word_count": 183,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks for *reasons* and *solutions*.\n        *   The essay identifies a reason (extracurricular/vocational training causing fatigue).\n        *   The intro mentions a solution (promote actions, engage parents), but the body paragraph *only* discusses the reason. There is no development of the solution.\n        *   Under-length means ideas are underdeveloped.",
+    "lexical": "*   \"Youngsters,\" \"extra curricula,\" \"vocational training,\" \"diverting.\"\n        *   Errors: \"extra curricula\" (should be extracurricular), \"partake in events that is\" (subject-verb agreement), \"deprive sleep\" (passive voice missing 'of'), \"college\" (used for school children).\n        *   Range is limited due to the short length."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria.\n    *   **Input Essay:** A short essay (approx. 140 words) about children's difficulty concentrating in school.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synonym Replacement, Next Steps).\n    *   **T",
+  "_original_topic": "Children find it difficult to concentrate on or pay attention to school.\nWhat are the reasons? How can we solve this problem?\n\nYoungsters find it hard to focus on or put their minds to learning. The main reason for this is that they engaged in extra curricula events that draw away their attention from participating in school and a viable solution is to promote actions and also engage their parents to involved and participate in their children  learning.\n\nA large number of kids partake in events that is not contributing to their formal education and thereby diverting their attention from learning. This is despite the fact that they are expected to balance the actions they find themselves. In Nigeria today, it is  becoming a norm for every child to undergo vocational training. Most of these children have to report to the training centre after school, They stand to face loads of assignments given to them at the end of the day. In the process of solving the works given to them, they are deprive sleep and they end up getting troubled when they are unable to meet up with projects appointed to thereby making them pay less attention during teaching or other actions  in college."
+}

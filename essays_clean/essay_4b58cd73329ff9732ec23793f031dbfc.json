@@ -1,0 +1,21 @@
+{
+  "id": "b3ac2548-f02d-4e66-aaf7-ccee719815ba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The given pictures explains the production process of biofuel, which is called ethanol.\nOverall, the process is cyclic and takes place in the industry. It consists of six main stages, beginning with using sunlight and carbon dioxide to generate power, which serve as the raw materials, and ending up with the production of ethanol.\nIn the first stage, energy is made from two resources, including sunlight and carbon dioxide and then, the plants and tree grow by energy consumption. In the following stage, the plants are harvested by special trunk and subjected to milling machine in the pre-processing phase to yield cellulose.\nIn the next step, cellulose is processed in the laboratory by utilizing some chemical compounds and sugars is generated. Subsequently, microbes are added to sugars and ethanol is produced. Finally, ethanol is consumed by transportation and carbon dioxide is generated again to be used as the raw material for biofuel substance generation.",
+  "word_count": 154,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and comparisons. For example, it doesn't mention the release of carbon dioxide during pre-processing or the transportation of ethanol.",
+    "coherence": "The report is generally coherent, but the flow is sometimes disrupted by awkward phrasing and sentence structure. The use of paragraphs could be improved.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not entirely accurate or appropriate. There is room for improvement in the use of more precise and sophisticated language.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and fluency of the writing. There is a need for more careful attention to grammar and punctuation."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

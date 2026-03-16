@@ -1,0 +1,21 @@
+{
+  "id": "13541133-7eb2-4342-86b3-154e4033377f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7714 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the amount of three varieties of fast food consumed in the United Kingdom from 1970 to 1990 with the survey spread at intervals of 5 years.\nOverall, it is evident that while the consumption of pizza experienced a decline, hamburger and fish and chips saw a rise over the timeframe.\nTo begin with, in 1990, pizza was by far, the most popular fast food with just over 300 grams consumed. Next to it, is fish and chips (80 grams), and lastly hamburger (30 grams). In the course of the following years, the orderings of these delicacies were modified. Notedly, the consumption of pizza, the predominant option in 1970, took a modest decline to about 210 grams, fluctuated through the next decade, remaining 210 grams in 1990.\nIn contrast, the consumption of the other two fast food types increased over the next two decades, particularly that of fish and chips. Hamburger’s consumption stood at 30 in 1970 and rose slowly until 1985 when it surged upwards, surpassing that of pizza before 1990. It ended the survey with almost 300 grams in order. Finally, fish and chips followed almost a similar trend with hamburgers. However, its consumption overtook that of pizza earlier, after 1980. Also, its precipitous growth was established in 1980, and by 1990, became the most popular choice at 500 grams consumed.",
+  "word_count": 227,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. The student provides a general overview of the graph, but misinterprets some data, such as the consumption of pizza in 1990 and the ranking of the three fast food types in 1970.",
+    "coherence": "The report is mostly coherent, but there are some issues with cohesion. The student uses transitional phrases, but the connections between sentences are not always logical. The paragraphing is not well-managed, and some sentences are unclear or wordy.",
+    "lexical": "The student uses a range of vocabulary, but there are some inaccuracies and overuse of certain words. The language is not always precise, and there are some awkward expressions, such as 'the survey spread at intervals of 5 years' and 'the orderings of these delicacies were modified'.",
+    "grammar": "The student uses a range of sentence structures, but there are some grammatical errors, such as subject-verb agreement errors and incorrect use of tenses. The punctuation is mostly correct, but there are some issues with comma usage."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "35a05bda-541c-48ff-9c5d-a50b9d7b3b24",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7782 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart elucidates the participation levels of boys and girls in six distinct sports within an English town during the year 2012.\nA notable observation from the data is the prevalence of male participation in sports compared to their female counterparts, with football emerging as the sport with the most significant gender disparity.\nInitially, football predominated among boys, with a remarkable participation figure of 60. Following closely were tennis and swimming, which registered 50 and just over 40 boys, respectively. Conversely, cycling and badminton exhibited lower engagement, recording approximately 40 and 30 boys participating. This indicates a clear hierarchy in sports popularity, with football clearly leading the boys’ participation statistics.\nIn contrast, girls’ preferences skewed towards swimming, which attracted about 30 participants, slightly surpassing badminton by approximately 10 participants. A similar pattern emerged in the categories of cycling and football, both of which garnered around 20 participants among girls. Ultimately, hockey was notably the least favored sport among both genders, with participation figures of 15 for boys and 9 for girls, underscoring its lack of appeal during the specified timeframe.",
+  "word_count": 181,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the numbers. The report also misses the fact that cycling has equal participation for boys and girls.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but some of the word choices are not entirely accurate or natural.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

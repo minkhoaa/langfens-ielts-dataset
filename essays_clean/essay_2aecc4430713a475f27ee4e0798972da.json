@@ -1,0 +1,21 @@
+{
+  "id": "7b895519-56ed-4b77-b5cb-8e9240e87107",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1177 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides information about problems faced by children of two primary schools in 2005 and 2015.\nIt describes about different problems areas such as reading ability, handwriting, spelling , listening skills, verbal expression, concentration and following instructions.\nIn 2005 school A suffer more from following instructions that is 42 and it has less problem of reading ability which was 22 . School B face more problem of concentration in lesions which was 15 and just 7 of them are facing problems in handwriting.\nIn 2015 school C had a problem areas in handwriting which was 28 and had less problem in concentration in lesions and following instructions which was just 18. Same as, school D also suffer more from verbal expression of ideas and concentration in lesions which was 15 and just 7 of them have problems in handwriting.\nOverall, school A is facing more problems in comparison to other school section.",
+  "word_count": 153,
+  "band_overall": 4.5,
+  "band_task_response": 5.5,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some lapses in content. The writer provides some general information about the table, but fails to provide a clear overview of the main trends and comparisons between the two schools.",
+    "coherence": "The report is divided into paragraphs, but the cohesion is not well-managed. The writer jumps abruptly from one idea to another, and the linking between sentences is not smooth.",
+    "lexical": "The vocabulary is limited and not accurately used. There are some errors in word choice, such as 'lesions' instead of 'lessons', and 'suffer' instead of 'face'.",
+    "grammar": "The grammar is not accurate, with many errors in verb tenses, subject-verb agreement, and sentence structure. The writer also uses simple sentences and lacks variety in sentence structure."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

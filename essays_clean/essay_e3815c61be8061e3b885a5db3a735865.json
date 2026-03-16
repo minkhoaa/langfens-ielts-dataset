@@ -1,0 +1,21 @@
+{
+  "id": "215b06d0-4835-434c-a9ef-5cd8c8335742",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The depicted diagram illustrates the stages of the production of instant noodles.\nOverall, there are eight steps in the process, commencing with providing storages with flour and ending with labelling and sealing. Interestingly, only the first stage requires human intervention, and other processes are handled by machinery.\nInitially, a truck fills storage silos with flour, and after that, this flour is mixed with water and oil together. In the third step, this mixture is turned into dough sheets by rollers, before being cut into strips in the subsequent stage. Next, these dough strips become noodles discs by a special machine, with cooking in oil and drying in the sixth section. Subsequently, cooked noodles are put into cups with mixture of vegetables and spices, and then, these cups are labelled and sealed in order to inform customers about a manufacturer and ingredients. After that process, instant noodles are ready for consumption purposes and shipping to distribution centers.",
+  "word_count": 156,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but could be more concise and focus on the key features and comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow, but some sentences could be structured more effectively for better flow.",
+    "lexical": "The report uses a good range of vocabulary, but could benefit from more precise and sophisticated language choices.",
+    "grammar": "The report contains some grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

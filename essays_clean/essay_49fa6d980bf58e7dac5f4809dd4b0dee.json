@@ -1,0 +1,21 @@
+{
+  "id": "ef86960f-ca72-404e-9316-165a850e288b",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The charts below show agricultural production in two different regions of the country",
+  "essay_text": "The supplied graphs delineate the percental data on vegetables, meat, grain and dairy production in country’s Western and Eastern regions.\nOverall, it is worth mentioning that grain is a leading product in Western area, despite the fact that it is a minor producing group in the Eastern region. The figure of meat production in both regions states a significant part of agricultural production, and the East produces dairy as twice as the West.\nNow, turning to the details, Eastern region’s main agricultural product is meat, which makes up a 35% of the graph. The next biggest group are dairy products that account for 30%. Production of vegetables and grain is relatively low with proportions of 20% and 15% respectively.\nIn Western area, however, the production of grain alone constitutes almost a half of all agricultural products — 45%. The figure of meat products is 35% — exactly the same amount as in the other region. The proportion of Western dairy production makes up only a half of East’s proportion — 15%. West’s least produced products are vegetables that account for 5% of all graph.",
+  "word_count": 184,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately presents the data from both charts. Minor inaccuracies in the description of the data do not detract significantly from the overall response.",
+    "coherence": "The report is generally well-organized and easy to follow. However, some grammatical errors and awkward phrasing affect the overall flow and cohesion.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some word choices could be more precise and natural.",
+    "grammar": "The report demonstrates a range of grammatical structures, but several errors in grammar and punctuation affect the clarity and accuracy of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

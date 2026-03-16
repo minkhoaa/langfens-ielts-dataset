@@ -1,0 +1,21 @@
+{
+  "id": "f3d07e78-04fc-48ed-8904-0972e2797fa3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "This graph shows the process of how used paper is being recycled to make a recycled paper.\nIt is illustrated by pictures that there are various stages in processing, to be precise four in number, which are described in ensuing paragraphs. Along with steps, there are four key ingredients, which are essential to finish the making, which are as follow, first one is unfiltered pulp, following it there is filtered pulp, third one is ink and lastly it is cleaned pulp.\nAs being shown, primitive phase is making pulp, in which used papers are being taken to water chemicals, where unfiltered pulp is made, by conveyor belt. After that secondary juncture start named filtering, where previous product converted to filtered pulp. Then tertiary stage begins, in which ink is poured into a tub, filled with water, soap and air, subsequently it goes in chamber, full of water and chemicals. This whole third period is called cleaning. Final stage making paper starts with cleaned pulp spread onto belt with heated rollers, which transform it into recycled paper.\nIn a nutshell, this whole is necessary for human kinds due to global warming issue.",
+  "word_count": 191,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the process are identified and described, but there is some irrelevant information included, such as mentioning 'key ingredients' and 'four in number.' The comparison where relevant is missing. The conclusion about the importance of the process is not necessary.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure of introducing each stage of the process. However, there are some issues with paragraphing, as some information could be grouped together more effectively. Additionally, there are some awkward phrases that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetition are present. The report would benefit from more precise and varied word choices. Additionally, there are some grammatical errors that impact the lexical resource score.",
+    "grammar": "While a variety of sentence structures are attempted, there are noticeable grammatical errors throughout the report. Punctuation errors and awkward phrasing also affect the overall score. More attention to grammar and sentence structure is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

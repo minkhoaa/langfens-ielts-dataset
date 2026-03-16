@@ -1,0 +1,21 @@
+{
+  "id": "c830853b-c68a-46dd-9d56-a827276cfc64",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #5564 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart depicts the proportion of exports of Australia to Japan, the US, China and India between 1990 and 2012.\nOverall, there was an increase in the Australian export rates to China and India, while the reverse was true for the US and Japan. Notably, Japan consistently accounted for the highest percentage of Australian exports, except the period from 2008 onwards.\nRegarding the downward trend, Japan comprised around 25% of exports from Australia in 1990, after which this country witnessed a gradual decline to one-fifth of the exports in the next five years before concluding at roughly 16% in 2012. Similarly, 11% of exports to the US in the beginning, followed by a plummet to approximately 7% at the end of the period despite a slow rise to reach its peak of 13%.\nIt is also evident in the upward tendency that both China and India made up insignificant proportions of Australia exports at first, with 3% and 2% respectively. However, China experienced a dramatic rise in exports, surging to 28% in 2012 after surpassing those of Japan in 2008. Similar changes can be observed in the figure for India, which grew moderately to hit its peak of 8% in 2009 and concluded the period at around 5%.",
+  "word_count": 209,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. There are some minor inaccuracies in the data, but these do not detract significantly from the overall quality of the report.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a good command of grammar, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

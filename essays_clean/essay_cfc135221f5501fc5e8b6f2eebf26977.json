@@ -1,0 +1,21 @@
+{
+  "id": "093ef1c1-2c5f-4622-aaef-5fcb7100d876",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The diagrams provide a detailed overview of the manufacturing process of frozen fish pies. The process encompasses several stages, beginning with the preparation of the ingredients and culminating in the packaging of the finished product.\nIn the first stage, potatoes are delivered, cleaned, peeled, and sliced. These potato slices are then boiled and stored until needed. Concurrently, frozen fish is thawed and inspected for quality. The fish is then manually deboned and skinned.\nNext, the sauce is prepared by mixing various ingredients in large mixers. Once the fish, potatoes, and sauce are ready, the assembly stage begins. Fish fillets are placed into pie cases, followed by a layer of sauce, and topped with prepared potato slices.\nAfter the assembly, the pies are frozen quickly to ensure quality. Finally, the frozen pies are packaged, labeled, and dispatched to retailers and customers.\nThe process illustrates a well-organized method of producing frozen fish pies, highlighting the combination of manual and mechanical processes to ensure a high-quality end product.",
+  "word_count": 165,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the fish pie production process. However, some details from the diagram are missing, such as the specific steps for salmon preparation and the mention of peas. More precise language reflecting the diagram would improve the score.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs flow logically, and the transitions between stages are clear. Minor improvements in linking words could enhance the flow further.",
+    "lexical": "The report uses a range of appropriate vocabulary related to food production. More precise and specific vocabulary choices would elevate the lexical resource to a higher band.",
+    "grammar": "The grammar is accurate and sophisticated throughout the report. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d4aae18f-4b90-4ee3-b5da-8b3accc87b3e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph depicts the variation in the percentages of Australian exports to four specific countries over the period from 1990 to 2012.\nOverall, Australia’s export percentages to Japan started at the highest level among the four countries in 1990 but gradually decreased. The United States experienced fluctuations but declined overall. On the contrary, China showed a remarkable escalation surpassing the US by 2005. India witnessed moderate growth initially but a slight decline by 2012.\nAustralia’s major export destination in 1990 was Japan, accounting for over 25% of the exports. Subsequently, this percentage decreased steadily to below 20% by 2012, where it stabilized close to 23%. The United States was the second-largest importer in the early 1990s, receiving around 13% of Australian exports, which declined to 8% by 1995 and then rebounded to the initial level after five years. By 2010, exports to the US plummeted to almost 5%. On the contrary, China and India began as minor export partners for Australia. However, China’s imports rose significantly, reaching close to 27% by 2010 and surpassing both Japan and the US to reach nearly 30% by 2012.\nConversely, India exhibited more gradual growth, with export percentages rising from 2% in 1990 to 3% by 2000. The growth accelerated in the following decade, with a peak at 7% by 2010 but a slight decrease to 5% by 2012. In essence, while Japan, the US, and India showed diminishing interest in Australian exports over the years, China’s import share surged significantly, signifying a strong interest in Australian products and a willingness to further enhance this trend.",
+  "word_count": 264,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the trends in Australian exports to Japan, the US, China, and India from 1990 to 2012. However, there are some minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect sentences and ideas. Some minor lapses in coherence and cohesion are present.",
+    "lexical": "There is a wide range of vocabulary used accurately to describe the trends in the graph. The report demonstrates a good command of lexical resources with some sophisticated vocabulary choices.",
+    "grammar": "A variety of grammatical structures are used accurately throughout the report. There are only minor errors in grammar and punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

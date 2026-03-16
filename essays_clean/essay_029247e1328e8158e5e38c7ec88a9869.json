@@ -1,0 +1,16 @@
+{
+  "id": "cf6c877e-d062-48d9-bc8e-a690be041540",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "**IELTS Writing Task 1:** Below is a map of the city of Brandfield. City planners have decided to build a new shopping mall for the area, and two sites, S1 and S2 have been proposed. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The map compares two proposed sites, S1 and S2, for the construction of a new shopping mall in Brandfield city, showing their surrounding infrastructure and land use.\nOverall, both locations are well connected by major transport links, but S1 is closer to residential areas and recreational facilities, whereas S2 is near the industrial estate and situated further from the city center.\nS1 is located in the northern part of the city, within a triangular area formed by the railway line, main road, and river. It lies near the city center and is directly adjacent to a housing estate, with a park and a golf course situated to the west. This makes it highly accessible to local residents and potentially more attractive to casual shoppers.\nS2, by contrast, is situated in the southeast, between the railway and the main road. It is positioned close to the industrial estate, which may benefit supply and logistics. However, it is significantly farther from the residential zone, which may limit foot traffic from local shoppers.\nIn summary, while both locations are accessible by road and rail, S1 appears more suitable for attracting residents and city visitors, whereas S2 may be more practical for industrial accessibility.",
+  "word_count": 200,
+  "band_overall": 4.0,
+  "band_task_response": 4.0,
+  "band_coherence": 4.5,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": null,
+  "level": "B1",
+  "quality_tier": "scored"
+}

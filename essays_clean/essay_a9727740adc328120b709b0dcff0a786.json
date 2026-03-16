@@ -1,0 +1,21 @@
+{
+  "id": "59bd6cc1-5aa3-4b3b-825c-df56acb7a0a9",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8903 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph illustrates the yearly remuneration levels for doctors and other workers in seven nations in 2004.\nOverall, it can be seen that doctors and other workers in the US received the highest salary levels in a year, compared to other countries. Additionally, doctors across all nations surveyed were paid much higher than the other category.\nLooking closely at the chart, doctors in the US earned 120 thousand dollars per year, trumping that figure in France and Switzerland by a gap of 50 thousand dollars. A mean amount of $60k was given to doctors working in Italy, CR, and Germany, half the amount paid to doctors in the US. By contrast, the lowest statistics were presented in the annual salary for doctors in Finland, hovering around $50k.\nAs for the remaining category, around $45k was paid to other workers in the US, nearly doubling the figure for that in Finland. The yearly remuneration levels for non-doctors in three countries: Italy, CR, and Germany showed patterns of similarities, clustering around $20k. Additionally, Switzerland was ranked second in terms of annual payments for other workers, with an average of $40,000, while their French counterparts received $10,000 less, representing a significant disparity in favor of the former.",
+  "word_count": 204,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the chart, highlighting the differences in pay between doctors and other workers in different countries. However, there are some inaccuracies in the specific pay amounts mentioned, and the comparison between countries could be more precise.",
+    "coherence": "The report is generally well-organized with clear paragraphs discussing the pay levels for doctors and other workers in different countries. Transition words could be used more effectively to improve coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, and more varied sentence structures could enhance the lexical resource.",
+    "grammar": "The report demonstrates a variety of grammatical structures, but there are some errors in sentence construction and verb tense consistency that slightly affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

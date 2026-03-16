@@ -1,0 +1,16 @@
+{
+  "id": "3395ee82-a77e-458c-ac1f-8f8bb1f3ecba",
+  "source_url": "https://huggingface.co/datasets/Binhminh1210/ieltswriting_aiannotatedgradingtask",
+  "task_type": "TASK_1",
+  "topic": "The chart below shows the percentage of water in UK rivers that was classified as having good chemical quality between 1990 and 2002. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line chart illustrates the proportion of water in rivers with good chemical quality in the UK from 1990 to 2002.\nOverall, the percentage of good quality rivers in Wales experienced a downward trend, the opposite was true for Northern Ireland. Meanwhile, England and Scotland underwent substantial fluctuations throughout the period.\nIn 1990, over 90% of river water in Wales was of good quality, followed by approximately 82% in Northern Ireland. Water in rivers in England was in worse condition, with around 45% of water achieving the qualified standard, while the figure for Scotland was the lowest at about 20%. \nBy 1998, the proportions of water in Wales and Northern Ireland both increased slightly to nearly 100% and 90%, respectively. However, while the former witnessed a sharp decline to about 80%, the latter continued to rise, reaching a peak of roughly 100% before dropping marginally in 2002. Water quality in England and Scotland fluctuated during the whole period, ending with approximately 50% and 40%.",
+  "word_count": 164,
+  "band_overall": 6.0,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": null,
+  "level": "B2",
+  "quality_tier": "scored"
+}

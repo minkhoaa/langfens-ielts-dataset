@@ -1,0 +1,21 @@
+{
+  "id": "39f35ef6-15f8-4f61-bd41-ce014a76ee34",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10595 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides information on the proportion of books actually sold and expected to be sold in three different countries between 1988 and 2030.\nOverall, both Canada and Germany showed a significant growth in the sale of books in the past compared to the UK sales which rose just minimally. However, all three countries are predicted to show the same rate of increase in the sales by the year 2030.\nIn 1988, Germany sold the highest number of books at 20%. During this period, Canada and the UK’s rate of books sold was close to each other, accounting for 16% and 14%, respectively. After a 12-year period, the sales in both Canada and Germany rose at the same rate by 5%, while the UK depicted an insignificant growth of mere 1%.\nIn 2030, it is, however, assumed that the books sale by all the given three countries will be increased by 5% each, with Germany maintaining its previous highest position.",
+  "word_count": 160,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the information presented in the table, discussing the sales of books in three countries over the specified period. However, there are some inaccuracies in the data interpretation, such as mentioning a 5% increase for all countries by 2030, which is not entirely accurate based on the description provided.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs, and conclusion. The information is presented logically, and there is a good use of cohesive devices to connect ideas. However, there are a few instances where the information could be more precise and coherent, such as the inaccurate prediction for 2030.",
+    "lexical": "The vocabulary used in the report is varied and mostly accurate. There is a good range of vocabulary to describe trends in book sales, such as 'significant growth,' 'predicted,' 'depicted,' and 'insignificant growth.' However, there is room for improvement in using more specific and precise vocabulary related to data interpretation.",
+    "grammar": "The report demonstrates a good range of grammatical structures, including complex sentences and appropriate use of tenses. The majority of the sentences are grammatically correct, with only a few minor errors in punctuation and word choice. Overall, the report shows a strong command of grammar and sentence structure."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

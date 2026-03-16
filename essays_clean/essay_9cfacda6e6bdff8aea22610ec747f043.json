@@ -1,0 +1,21 @@
+{
+  "id": "60fd45ae-08f3-4a23-8e91-a33762bfbd99",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7493 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the number of trips made by children aged 5-12 in a particular country, comparing travel modes used in 1990 and 2010 to travel to and from school.\nIn 1990, walking was the most popular mode of transportation, with 12 million trips, whereas in 2010, being a car passenger was the most popular, with 11 million trips.\nInterestingly, in 1990, cycling, walking, and taking the bus were almost equally popular, with around 6 million trips each. In contrast, in 2010, bus, walking/bus, and cycling trips ranged from 5 million to 2 million.\nMoreover, it’s worth noting that in 1990, being a car passenger was the least popular mode of transportation, while in 2010, cycling was the least preferred.\nIn conclusion, there was a significant shift in the popularity of these transportation modes. Notably, the popularity of bus, walking/bus, and bus trips decreased in 2010, while car passenger trips gained popularity.",
+  "word_count": 152,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report accurately summarizes the main features of the chart, making relevant comparisons between 1990 and 2010. However, some minor details are not mentioned, such as the exact number of trips for 'walking and bus combined' in both years.",
+    "coherence": "The report is well-organized and easy to follow, with cohesive linking between sentences. However, some transitions between paragraphs could be smoother, and the conclusion could be more concise.",
+    "lexical": "The report uses a good range of vocabulary, including some precise and sophisticated terms like 'particular country' and 'notably'. However, there is some repetition of vocabulary, and more nuanced language could be used to describe the changes between 1990 and 2010.",
+    "grammar": "The report demonstrates a good range of sentence structures and grammatical accuracy, with only minor errors in punctuation. However, some sentences could be more concise and varied in terms of structure."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

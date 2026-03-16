@@ -1,0 +1,21 @@
+{
+  "id": "8f82beb6-3d5b-4e24-88ae-278d248aeb65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10356 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table below provides an abstract categorization of the poverty rate, median income, and population in three separate US states.\nOverall, it is evident that, when compared to California and Florida, Utah’s index appears to be favorable, with the exception of the average distribution of income per person.\nAccording to the table, of the three states, Utah has the youngest population (those under 18), making up little more than a quarter (28%) of the total population. In Florida and California, respectively, this population share barely amounts to 17 and 16 individuals.\nHowever, Florida has the highest proportion of senior citizens. When 23% of the population in California is over 60, the population declines by 10%. In Utah, it is only 8%, though.\nCalifornia is the state with the highest average yearly income ($23,000), followed by Florida ($1000 less). Though Utah ranks significantly lower in this category ($17,000), just 9% of its residents are impoverished, compared to 16% and 12% of those who live in other states.",
+  "word_count": 166,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear and detailed overview of the main features presented in the table. However, there are a few minor inaccuracies in the reporting of specific data points.",
+    "coherence": "The report is well-organized and coherent, with a clear progression of ideas. The use of cohesive devices helps to link information throughout the report. Paragraphing is effectively managed.",
+    "lexical": "The vocabulary used is varied and precise, contributing to a clear and sophisticated presentation of ideas. There is a wide range of vocabulary used accurately and appropriately.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. Punctuation and grammar are generally used correctly, contributing to the overall clarity of the report."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

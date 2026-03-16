@@ -1,0 +1,21 @@
+{
+  "id": "480c0e61-f312-4a2e-a253-1fd2cf053eca",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9853 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the frequency of fast food consumption in the USA over a decade, from 2003 to 2013.\nOverall, the data shows that most Americans consumed fast food either once a week or once or twice a month during this period. Notably, there was a decline in the proportion of people eating fast food daily and those who never ate it.\nIn detail, the percentage of Americans who ate fast food every day decreased from nearly 5% in 2003 to around 3% in 2013. Similarly, the proportion of people who never consumed fast food dropped slightly from 5% to 4% over the same period.\nConversely, the percentage of individuals who ate fast food once or twice a month increased significantly, rising from about 30% in 2003 to over 36% in 2013. Additionally, those who ate fast food a few times a year also showed an upward trend, growing from approximately 13% to 15%.\nThe frequency of eating fast food several times a week showed a decline from 20% in 2003 to about 15% in 2013. Meanwhile, the proportion of those who ate fast food once a week peaked in 2006 at around 33%, before dropping to about 27% by 2013.",
+  "word_count": 202,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, identifying the main features of the chart and making relevant comparisons. However, there are some minor inaccuracies and omissions, such as the incorrect percentage for 'once or twice a month' and the lack of mention of the 'several times a week' category's increase.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report demonstrates a good range of vocabulary, with some precise and sophisticated choices. However, there are some minor errors and repetitions, and the language could be more nuanced and flexible in places.",
+    "grammar": "The report exhibits a good range of sentence structures and grammatical forms, with accurate use of punctuation and grammar throughout. However, there are some minor errors, such as the incorrect use of 'peaked' in the last paragraph."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

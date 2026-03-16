@@ -1,0 +1,21 @@
+{
+  "id": "40094402-48b7-49e6-aba8-548f8237f93e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates how an Australian town collected rainwater to use as drinking water.\nOverall, the rainwater harvesting process includes several steps like rain drops collected from houses and then it passes through a water filter into a storage tank where it is treated with the chemicals to make fit for human use.\nInitially, rain which falls on the rooftop is collected by gutters, and then all water is passed through a drain pipe. Then all drain pipes are connected to a main pipe. Additionally, it goes to a water filter where dust and physical particles are separated from the water with the use of a filter. After that filtered water is stored into a storage tank. In the next stage, water is transferred into a water treatment tank.In this stage, chemicals are used for cleaning and purification of water. when the water is ready for drinking use it travels along pipes that lead back to houses in town where people can use the water for daily consumption. Now it is ready for human use.",
+  "word_count": 175,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is generally well-organized, but some sentences are not logically connected and the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some words are not used accurately or appropriately.",
+    "grammar": "The report contains some grammatical errors that affect the clarity and fluency of the writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "416fc4ba-6edc-448d-8e3d-59e0c54f242c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9489 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph compares the number of weekly hospital admissions for 5 hospitals in a European country between 2004 and 2018.\nOverall, each hospital experienced a slight increase and decrease throughout the period given. With Bardley Hospital being the most welcoming to people, they often experienced a number of 250 weekly admissions. Contrastingly, Stanton brought in much less individuals than Bardley Hospital; they dealt with 50 to 150 visitors over the years. Adlin Hospital recorded the most significant increase from 2004 to 2018, almost reaching the most admitting hospital, Bardley, at about 250 patients. Unlikewise, Fortsmith Hospital had subtle changes in admitting people into the Hospital across the years as they remained with around 200 patients across their 2 decades of operating in the health sector.\nAll hospitals, except Oxley, had a slight rise in the quantity of admissions after 2004, while Oxley dealt with major falls and ultimately reached just above 100 patients in 2018. However, in 2012, Oxley and Adlin, the hospital with the second highest rate of weekly cases, had the same number of casualties, which was 180.\nMeanwhile, as all hospitals lost admissions over the given period, no hospital decreased to 50 patients, avoiding losing a vast number of people to other Hospitals in the Country",
+  "word_count": 209,
+  "band_overall": 6.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some details are inaccurate or missing. The report should focus on the trends and patterns in the data, rather than making comparisons between hospitals.",
+    "coherence": "The report is generally well-organized, but some paragraphs lack a clear focus. The use of cohesive devices could be more sophisticated.",
+    "lexical": "The report uses a range of vocabulary, but some choices are not entirely appropriate. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

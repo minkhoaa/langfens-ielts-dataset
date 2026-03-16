@@ -1,0 +1,21 @@
+{
+  "id": "6ae0f56f-7e3b-4098-99e6-8060cce3ad0e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10832 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph illustrates the distribution of four income groups based on average yearly income in cities and regional centres of Australia.\nOverall, the majority of individuals across income groups are located in cities. However, regional centres have a higher proportion of individuals with lower income.\nIn cities, the middle-income group constitutes the largest share at 35%, which is 10% higher than regional centres. Conversely, the lower middle-income group shows a contrasting pattern, with 30% residing in regional centres compared to cities. Regarding the high-income group, there is a 5% difference between cities and regional centres, with cities having 20% representation.\nNotably, the low-income group exhibits a significant variation between cities and regional centres. Over 20% of the population in cities fall into this category, whereas in regional centres, this figure nearly doubles to approximately 27.5%. This disparity results in cities having the least proportion of individuals from the low-income group.",
+  "word_count": 151,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart, but it misses some key details and comparisons. For example, it doesn't mention the specific percentages for each income group in regional centres, and it doesn't fully compare the high-income group between cities and regional centres.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates good grammatical control, but there are a few minor errors that could be corrected."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bfe6443f-2ae9-4c8c-9de5-144f51a938fc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6451 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The tables provide information on the global population figures in 1950 and 2000, along with projected data for 2050. Additionally, they illustrate the regional distribution of the population across these years.\nOverall, the world’s population experienced substantial growth between 1950 and 2000 and is expected to continue rising. Asia consistently accounts for the largest share, while Oceania remains the least populated region with minimal fluctuations. Notably, Africa’s population share is projected to rise significantly, whereas Europe’s is set to decline.\nIn 1950, the global population stood at 2.5 billion, more than doubling to 6 billion by 2000. By 2050, it is forecast to reach 9 billion, marking a continued upward trend.\nIn terms of regional distribution, Asia has remained the dominant region, comprising 56% of the population in 1950, rising to 60% in 2000, and expected to decrease slightly to 59% by 2050. Africa’s share has already risen from 9% to 13% and is projected to reach 20%, indicating rapid population growth. Conversely, Europe’s proportion has dropped considerably from 22% to 12% and is forecast to decline further to 7%. Similarly, North America has seen a decrease from 7% to 5%, with a slight drop to 4% expected by 2050.\nMeanwhile, Latin America’s population share increased modestly from 6% to 9%, with no further change predicted. Oceania, having accounted for less than 1% in 1950, saw a negligible rise to 1% in 2000, a figure that is expected to remain unchanged in the future.",
+  "word_count": 244,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features of the tables are described accurately and completely.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and appropriately. The language is natural and fluent.",
+    "grammar": "The grammar is impeccable. A wide range of grammatical structures is used accurately and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

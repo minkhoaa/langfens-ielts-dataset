@@ -1,0 +1,21 @@
+{
+  "id": "9e5be736-8421-47e2-acaa-9133f6684a59",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the sugar making process from the sugar cane plants.\nOverall manufacturing the sugar has several different stages. Main steps are growing, harvesting, and putting into the machine process that will become sugar in the end.\nFirstly, sugar cane plant must be grown by 12 to 18 months to be harvested. This harvesting process can be done by machine or by also with human. After the harvesting, sugar canes go through in a machine where they get crashed. And juice comes in the other end.\nSecondly, sugar cane juice gets poured down into a filter with limestone, and the juice becomes purified. Afterwards of the filter step, purified juice putted into heat and turn to its syrup form. this process calls Evaporation. Then the centrifuge stage, syrup gets separated from sugar crystals. In the final phrase sugar crystals dried and cooled to be ready to use as sugar.",
+  "word_count": 150,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the different stages of the sugar production process. However, there are some inaccuracies and omissions in the report, such as not mentioning the centrifuge stage and inaccurately describing the evaporation process.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some awkward phrasing that affect the flow of the report.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions, and some terms could be more precisely used.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structure, verb tense, and word form. Punctuation and grammar need improvement for a higher score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

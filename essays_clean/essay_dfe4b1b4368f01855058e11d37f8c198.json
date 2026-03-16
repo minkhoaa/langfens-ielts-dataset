@@ -1,0 +1,21 @@
+{
+  "id": "7b708346-709c-4e3b-bb7e-4c772cf29d17",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #504 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following report analyzes the bar graph illustrating the distribution of US households according to their annual income in the years 2007, 2011, and 2015.\nOverall, the chart displays changes in household income brackets over the three mentioned years, categorizing households into five income groups. There is a noticeable increase in households earning over $100,000, while households with incomes below $25,000 experienced a slight decrease from 2011 to 2015.\nThe data reveals a significant rise in the number of households earning more than $100,000, surpassing 30 million in 2015. Conversely, households with incomes between $45,000 and $99,999 remained relatively stable over the period. Although there was an uptick in the number of households earning less than $25,000 in 2011, this figure slightly declined by 2015. The proportion of households earning between $50,000 and $74,999 also exhibited consistency throughout the years.\nThe substantial increase in households earning $100,000 or more, accompanied by a decrease in those earning less than $25,000, indicates a positive economic growth trajectory. This pattern suggests a shift towards higher-income brackets among US households during the years under consideration.",
+  "word_count": 181,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by summarizing the main features of the bar graph, making relevant comparisons, and providing a clear overview of the changes in household income distribution over the three years. The response meets the word count requirement and effectively analyzes the data presented.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. The information is presented in a cohesive manner, making it easy to follow the analysis of the data. Transition words are used effectively to connect ideas and comparisons are made seamlessly.",
+    "lexical": "The report demonstrates a wide range of vocabulary, used accurately and precisely throughout. The language is sophisticated and appropriate for an academic task, enhancing the overall quality of the response. Specialized terms related to income brackets and economic trends are effectively incorporated.",
+    "grammar": "There is a full range of grammatical structures used with precision and accuracy. The report is free from grammatical errors, and punctuation is correctly applied. The complexity of sentence structures adds to the overall coherence and clarity of the response."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

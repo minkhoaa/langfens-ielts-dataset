@@ -1,0 +1,21 @@
+{
+  "id": "57205790-dc6a-4440-88cc-85227f735b14",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11159 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the sales of four different categories of video games between 2002 to 2006. Overall, the sales of digital games had a substantial rise over the years except for the console games whose sales have declined over the given period. The handheld games had the highest sales while console games being the least sold category by the year 2006.\nIn 2000, there were only two categories of digital games, console games and handheld games with annual sales of $11 billion & $5 billion respectively. The sales of console games have been continuously declining over the years from $5 billion in 2000 to $3 billion in 2006. On the other hand, the sale of handheld games had increased year-on-year with annual sales of around $18 billion dollars by 2006.\nOnline games and mobile phone games were relatively newer categories which were launched in the year 2001 and 2002 respectively. In 2001, online games had a sale of $1 billion and has increased overtime to $9 billion in 2006 whereas, the sales of mobile phone games were $2 billion in 2002 and had reached a lifetime high of $7 billion in 2006.",
+  "word_count": 192,
+  "band_overall": 5.0,
+  "band_task_response": 4.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the sales of video games from 2002 to 2006, but it fails to include data from 2000 and 2001 as shown in the chart. The description of the console games sales declining is accurate, but the report should have covered all years as per the task.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with the accuracy of the data presented, and the report could benefit from better linking words to improve cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to describe the trends in the data. However, there are inaccuracies in the data presented, and some repetition of words could be avoided by using synonyms.",
+    "grammar": "There is a variety of sentence structures used in the report, showcasing some grammatical range. However, there are errors in subject-verb agreement and preposition usage that affect the overall accuracy of the report."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

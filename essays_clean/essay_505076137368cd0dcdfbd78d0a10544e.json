@@ -1,0 +1,21 @@
+{
+  "id": "014c9b73-6beb-4b85-b086-52012a88821d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph gives information tatal music sales by methods from 2011 to 2018.",
+  "essay_text": "The given line graph compares the proportion of total music income by three distinct ways (streaming, downloading and buying CDs) over a period of 8 years (2011 to 2018).\nOverall, it is clearly seen that there was a decline in total turnover from downloads and CDs purchased, while music revanue from steams saw a significant increase during the period shown.\nLooking at the data, in the initial year, sales from streams was the lowest, at around 5%, whereas the highest percentage was seen in music turnover from CDs purchased, about 56%.Nearly 35% was the proportion of music income from downloads.\nIn the following years, the percentage of music sales from streams witnessed a sharp growth, especially in 2016 and 2017, revanue from streams over took CDs purchased and downloads respectively as the most popular kind of music.In contrast, sales from CDs purchased gradually decreased to 25% in 2018, whilst there was a slight surge in income from downloads which reached the highest point of approximately 42% in 2014 and then it went down steadily to about 30% in the last year.",
+  "word_count": 181,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details about the trends. For example, it doesn't mention the specific years when streams overtook CDs and downloads.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the ideas flow logically.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "There are a few grammatical errors in the report, which detract from the overall clarity and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

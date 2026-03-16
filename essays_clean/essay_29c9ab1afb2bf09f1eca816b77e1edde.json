@@ -1,0 +1,21 @@
+{
+  "id": "544771f2-a06c-48e4-a588-5cd080eba957",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10464 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents food consumption per person in a European country for the years 1992, 2002, and 2012, measured on a weekly basis.\nOverall, it is evident that the types of food consumed by individuals varied significantly over the years, with changes in quantity over time.\nIn particular, beans and cheese were among the lowest in consumption during several years, especially when compared to meat and wheat. Conversely, vegetables and meat consistently had higher quantities than the overall average reported.\nAdditionally, cheese remained relatively stable across the years, a trend that was also observed with bean consumption.\nIn 1992, vegetable consumption peaked while cheese consumption was at its lowest. By 2002, both meat and vegetables increased in quantity, reflecting a similar trend with other food items. Lastly, in 2012, wheat consumption declined considerably, while cheese consumption maintained its consistency over the years. It is noteworthy that meat consumption significantly decreased from the beginning to the end of the observed period.",
+  "word_count": 160,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by summarizing the main trends in food consumption. However, a more precise numerical analysis would elevate the response.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured, and the information flows smoothly. Minor improvements in transition words could enhance the cohesion.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. More precise and specific vocabulary choices could showcase a wider range.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

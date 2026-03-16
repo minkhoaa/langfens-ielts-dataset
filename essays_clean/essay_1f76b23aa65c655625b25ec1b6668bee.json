@@ -1,0 +1,21 @@
+{
+  "id": "44cad820-4899-4aab-baf9-fa157e4a233d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #207 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided chart illustrates the change in average prices of three metals, which are copper, nickel and zinc, among each month in the year of 2014. Overall, nickel showed the highest price volatility, while the changes in prices of copper and zinc were relatively smooth.\nFrom January to April, both nickel and copper witnessed a pattern of declining in price fluctuation, followed by a period of stability in April. In May, nickel’s price showed a slower growth rate, while copper’s price started to decline. Regarding zinc, its price experienced a rapid increase from January to February, but this growth rate gradually slowed down until June when there was a price decline.\nFrom June to July, the price volatility of the three metals showed a similar pattern. Copper’s price began to rebound, while the price declines of zinc and nickel started to slow down. Between July and September, the percentage changes in their prices remained consistent, indicating that copper’s price kept boosting while nickel and zinc’s prices were decreasing.\nIn the following three months, the price of copper first experienced a slowdown in growth, then stabilized, and finally accelerated. Meanwhile, from September to November, both nickel and zinc experienced consistent price changes. They both underwent a decline, followed by a subsequent price rebound. However, in December, nickel’s growth rate stabilized at 1%, while zinc’s growth rate increased to 2%.",
+  "word_count": 228,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph and makes relevant comparisons. However, it could be improved by providing more specific details about the price changes, such as the exact percentage changes or the highest and lowest points.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are logically structured and the information flows smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. However, there are a few instances where the language could be more precise and varied.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are well-constructed and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

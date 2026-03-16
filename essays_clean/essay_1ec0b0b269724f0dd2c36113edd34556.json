@@ -1,0 +1,21 @@
+{
+  "id": "df729ec8-340a-48d8-86fd-66ba78644569",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram gives information about the process of making carbonated drinks. Summarise the information by selecting and report in the main features, and make comparisons where relevant.",
+  "essay_text": "The image illustrates the stage-wise manufacturing procedure of carbonated water. This production includes five steps: water cleaning, heating evaporation, carbonation, mixing, filtering, filling, and packaging.\nThe procedure of sparkling water production begins with the first stage, ‘water cleaning’. In this step, raw water is sent for filtration in the filter, and then this liquid flows to the attached water softener machine. The softened solution is then mixed with chemicals and pumped for the second stage.\nIn the second stage, the water from the previous stage is heated using electric heaters and then cooled with a cooling pipe before being combined with carbon dioxide in a large container. This completes the carbonation step. After the completion of this phase, sparkling water proceeds to the mixing step. In the third phase, the mixing tank is used to add color, syrup, and flavor compounds to carbonated beverages. After that, the end product is filtered in the fourth phase. Later, this drink is filled into bottles and cans.\nFinally, the fifth level is ‘Packaging’. Bottles and cans are packed into brown boxes and transported to supermarkets via trucks.",
+  "word_count": 184,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by describing the step-by-step process of carbonated drink production. Minor details could be added for a more comprehensive overview.",
+    "coherence": "The report is well-organized with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively, but some minor improvements can be made for smoother transitions.",
+    "lexical": "There is a good range of vocabulary used accurately to describe the production process. Some more varied and sophisticated vocabulary could enhance the lexical resource further.",
+    "grammar": "A wide range of grammatical structures is used accurately throughout the report. Minor errors in punctuation and sentence structure are present but do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

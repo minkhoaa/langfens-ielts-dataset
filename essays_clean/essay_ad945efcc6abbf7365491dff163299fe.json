@@ -1,0 +1,21 @@
+{
+  "id": "7859dbd1-253c-4998-97aa-c90e99b072f4",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8759 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two pie charts illustrate the primary energy sources utilized in the United States during the decades of the 1980s and 1990s.\nOverall, there was a notable shift in the energy landscape, characterized by a decrease in oil consumption and an increase in nuclear power.\nIn 1980, oil was the dominant energy source, comprising 42% of the total energy consumption. Natural gas followed, accounting for 26%, while coal represented 22%. Both hydroelectric and nuclear power contributed equally, each providing 5% of the country’s energy needs. This distribution reflects a heavy reliance on fossil fuels, particularly oil.\nBy 1990, the energy consumption profile had altered significantly. Oil’s share diminished to 33%, indicating a shift towards diversifying energy sources. Natural gas experienced a slight increase to 27%, while coal consumption rose marginally to 25%. Notably, nuclear power saw a significant uptick, rising to 10%, whereas hydroelectric power remained unchanged at 5%. This suggests a growing acceptance of nuclear energy as a viable alternative to traditional fossil fuels.",
+  "word_count": 165,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the data presented in the charts. It effectively highlights the key trends and changes in energy consumption patterns between the two decades.",
+    "coherence": "The report is well-structured and logically organized. The paragraphs flow smoothly, and the ideas are presented in a clear and coherent manner.",
+    "lexical": "The report demonstrates a wide range of vocabulary, using precise and sophisticated language to describe the data. The choice of words is appropriate and effective.",
+    "grammar": "The report exhibits excellent grammatical accuracy and a wide range of grammatical structures. The sentences are varied and complex, demonstrating a high level of grammatical control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

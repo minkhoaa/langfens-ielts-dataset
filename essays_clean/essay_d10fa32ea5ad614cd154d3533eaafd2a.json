@@ -1,0 +1,21 @@
+{
+  "id": "c84d3fd5-22c6-4e68-b0f1-cd4ccc9f5c3d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7011 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The chart illustrates the figure of net migration, immigration and emigration in the United Kingdom over a period of 9 years from 1999 to 2008.\nOn the whole, the proportion of immigration and emigration all increased but the figures for immigration were sharply higher. The rates of net migration reached the highest point in 2004.\nIn 1999. around 460,000 people came to U.K to live. Besides, only 300,000 person came out England to go to another countries. The figures of net migration was around 170,000 and it still remained at similar level until 2003. From 2000 to 2004, the sums of immigrants to England was twice as higher than its’ emigration, at about 550,000 and 350,000 respectively. Englands’ net migration peaked at 250,000 in 2004.\n4 years later, the rates of people come to United Kingdom remained high. On the contrary, these of emigration was fluctuated. It went down in 2007 before reaching at 440,000. As the result, the numbers of net migration was increased to 220,000 in 2007. After a year, it witnessed a slight decrease to 170,000.",
+  "word_count": 179,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, but there are some minor inaccuracies and omissions. For example, the report states that the figure of net migration was around 170,000 in 1999, but the graph shows it was around 100,000. Additionally, the report could have provided more detailed comparisons and trends.",
+    "coherence": "The report is generally easy to follow, but there are some cohesion issues. The transitions between sentences and paragraphs could be smoother, and some sentences are a bit unclear. For example, the sentence 'Besides, only 300,000 person came out England to go to another countries' is not very clear.",
+    "lexical": "The report uses a range of vocabulary, but there are some errors and inaccuracies. For example, 'sums of immigrants' should be 'number of immigrants', and 'these of emigration' should be 'the rates of emigration'. Additionally, some vocabulary is not very precise, such as using 'sharp' to describe an increase.",
+    "grammar": "The report uses a range of sentence structures, but there are some grammatical errors. For example, 'In 1999. around 460,000 people came to U.K to live' should be 'In 1999, around 460,000 people came to the UK to live'. Additionally, there are some subject-verb agreement errors and incorrect use of articles."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

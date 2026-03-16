@@ -1,0 +1,21 @@
+{
+  "id": "12984b57-8626-4112-8f52-63a5b93ee080",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagrams below show a structure that is used to generate electricity from wave power.",
+  "essay_text": "The images depict how electricity is generated using wave power from the sea. The structure shows that the wave which pushes the air in the column is a mechanic to activate the turbine; as a result, generating electricity.\nRegarding the figure A, the wave goes in the chamber which push some air in the column. The column has the turbine in the middle which is activated when the air goes in. Consequently, it generates electricity.\nIn regards to the figure B, a similar mechanic happen once an air goes back in the column again; as a result, it activates the turbine to spin in a same direction as the figure A to generate electricity. In addition, the wave is returned back to the ocean.\nTo conclude, the source of electricity power comes from the wave that goes in and out of the chamber in order to generate electricity. The mechanics in the figure A and B happen in a cycle infinitely.",
+  "word_count": 161,
+  "band_overall": 5.5,
+  "band_task_response": 5.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of generating electricity from wave power depicted in the diagrams. However, there are some inaccuracies and omissions in the description, such as not mentioning the specific use of air to drive turbines and missing details about the one-way air flow system in Diagram B.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is appropriately managed. Some minor issues with cohesion arise from inaccuracies and missing details.",
+    "lexical": "There is a good range of vocabulary used to describe the process of generating electricity from wave power. However, some inaccuracies and repetitions affect the overall lexical resource score. More precise and varied vocabulary could enhance the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. While there are some grammatical errors and awkward phrasings, overall, the grammar is mostly accurate. Punctuation is generally used correctly but could be improved for clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

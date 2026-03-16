@@ -1,0 +1,21 @@
+{
+  "id": "b7f30499-acc7-400b-920b-ca7d4147bbdf",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2313 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart provides information about the percentage of divorce in Finland and Sweden between 2011 and 2015.\nOverall, Sweden experienced a downward trend, while Finland showed an upward trend thoughout the period. Both countries’ divorce rate had some fluctuation. Although Finland had a lower percentage than Sweden in 2011, it outraced Sweden at the end of the period.\nSweden’s divorce rate was about 45% in 2011, being higher than Finland’s rate by approximately 8%. Then, it rose to almost 50% in the following year. However, the figure showed a gradual decrease to about 47% in 2013, and continued to decline steadily to the end of the period, reaching around 45% in 2014 and hitting a low-point of about 37% in 2025.\nAs for Finland, the rate of divorce was less than 40% in 2011, and it decreased to just above 30% in 2012. However, the figure experienced a steady growth during the next two years. It rose to nearly 40% in 2013, then increased by around 3% in 2014, and remained steady for the next year, outracing the rate of Sweden at the end of the period.",
+  "word_count": 188,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by discussing the divorce rates in Finland and Sweden from 2011 to 2015. There are some inaccuracies and omissions in the data presented, such as incorrect percentages and years mentioned.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with accuracy and consistency in presenting the data, which slightly affects the coherence. Additionally, there are some minor errors in paragraphing.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of words. However, there are inaccuracies in the use of vocabulary, and some terms could be more precisely chosen to describe the data.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are errors in verb tense consistency, prepositions, and word choice, which impact the overall accuracy of the grammar."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

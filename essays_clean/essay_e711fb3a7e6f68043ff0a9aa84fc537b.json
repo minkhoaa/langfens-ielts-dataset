@@ -1,0 +1,21 @@
+{
+  "id": "35c06f87-40bc-4310-89d7-2dc287c85019",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #499 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar graph shows the combined time spent in billions of minutes, on three different kinds of phone calls in the United Kingdom, from 1995-2002.\nOverall, local calls were the most popular over the whole period, with national and international calls and calls on mobiles second and third respectively. However, the number of minutes spent on international and national calls and mobiles both increased over the period, with mobile minutes increasing dramatically, thus narrowing the gap between the three categories by 2002.\nMinutes spent on local calls fluctuated over the period, with just over 70 billion minutes in 1995, peaking at approximately 90 billion in 1999 and then steadily decreasing to just over 70 billion minutes in 2002.\nNational and international calls increased steadily year on year, from just under 40 billion minutes in 1995 to a peak of just over 60 billion in 2002. Mobile minutes increased rapidly from approximately 3 billion in 1995 to around 45 billion in 2002. Mobile phone usage nearly doubled from approximately 22 billion minutes in 2000 to 40 billion in 2001.",
+  "word_count": 178,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview of the main features of the chart and makes relevant comparisons between the categories. However, there are a few minor lapses in accurately representing the data, such as stating that local calls were the most popular over the whole period, which is not entirely accurate as mobile calls surpassed local calls by 2002. Additionally, the report could have included a comparison of the trends between the categories over the entire period.",
+    "coherence": "The report is well-organized and coherent, with a clear introduction, body, and conclusion. The information is presented in a logical sequence, and there is effective use of cohesive devices to link ideas. However, there are a few instances where the progression of ideas could be smoother, and the report could benefit from more varied transition signals.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and there is a good attempt to use precise and varied lexical items. The language used is generally accurate and appropriate, contributing to a natural and sophisticated tone. However, there are a few instances of repetition and some inaccuracies in the use of vocabulary, which slightly affect the overall lexical resource.",
+    "grammar": "The report exhibits a wide range of grammatical structures, including complex sentences and varied verb tenses. The majority of the grammar is used accurately, with only a few minor errors in punctuation and sentence structure. Overall, the report demonstrates a good command of grammatical range and accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

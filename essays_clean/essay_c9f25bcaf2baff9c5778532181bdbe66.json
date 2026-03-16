@@ -1,0 +1,21 @@
+{
+  "id": "b2467d5c-8900-4730-bc7d-55fd18b070b0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below illustrate how recycled paper is made. Summarize the information by selecting and reporting the main features, and make comparison where relevant.",
+  "essay_text": "A quick glance at the diagram demonstrates how recycled paper is manufactured.\nIn overall, the process of manufacturing recycled paper consists of four main stages, from collecting the old papers, followed by filtering and cleansing the moisturized paper and finishing with a recycled paper.\nIn terms of taking a look at the diagram illustrates, the used papers are transported by the conveyor belt. After that, it is moisturized by pouring those papers into a container filled with water and chemicals to filtering them.\nWith regards to the remaining stages, the filtered pulps are poured in container that is filled with water and soap, then air sucked the inks that were on those filtered papers. After that, the cleaned papers are passed through water and chemicals. Furthermore, the wet papers are rolled by the conveyor belt and dried by heated rollers to get in shape. Lastly, the recycled paper is ready.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the process of how recycled paper is made, covering the four main steps. However, there are some inaccuracies and omissions in the content, such as missing details about filtering out impurities and the addition of chemicals to make pulp.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. Paragraphing is generally well-managed. Some minor issues with linking words and transitions could enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the process of making recycled paper. However, some inaccuracies and repetitions are present, and more sophisticated vocabulary could be utilized. Additionally, some awkward phrasings affect the overall lexical resource.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in sentence structures, verb tenses, and word forms. Punctuation and grammatical accuracy need improvement to enhance the overall quality of writing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

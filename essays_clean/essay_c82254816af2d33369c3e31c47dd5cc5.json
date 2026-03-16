@@ -1,0 +1,21 @@
+{
+  "id": "0d78605f-f46b-4447-b759-f5b25550c41d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3054 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given line graph illustrates the changes of population in India and China between 2000 and the current day, with the predictions to rise by 2050. The units are measured in billion.\nOverall, the data reveals China had the highest population in the beginning of the study while India had the least population. However, by 2030 the trend is forecasted to reversed in pattern until 2050. Additionally, it can also be seen that the total population of India and China was an increasing trajectory and it is predicted to grow by 2050.\nExamining the trend, the number of population in India was about 1000 billions in 2000, and continued to climb considerably by 200 millions every 10-year period until 2020. From 2030 to 2050, it is projected to soar further until to reach its peak of 1,600 billion.\nIn contrary, there was a gradual growth of China’s population from around over 1,200 in 2000 to just a little over 1,400 in 2020. By 2030, a minimal decline pattern is observed in the China’s population before it is expected to drop to 1,400 billions, which is the same figure in 2020.",
+  "word_count": 190,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the graph, highlighting the initial population comparison between India and China, the reversal in trend by 2030, and the projected growth until 2050. However, there are some inaccuracies in the data mentioned, such as the population units being measured in billions, not billions, and the misinterpretation of the population figures for India and China in certain years.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression in discussing the population trends of India and China over the years. However, there are some issues with cohesion, such as the abrupt shift in discussing India's population without a clear transition from China's data. Additionally, there are some repetitive phrases that could be improved for better cohesion.",
+    "lexical": "The report demonstrates a satisfactory range of vocabulary, with attempts at using varied terms to describe the population changes. However, there are instances of inaccuracies and awkward phrasing that affect the overall lexical resource score. Some terms could be more precisely chosen to convey the intended meaning more effectively.",
+    "grammar": "There is a mix of simple and complex sentence structures used in the report, showcasing some variety. However, there are noticeable grammatical errors throughout the response, such as subject-verb agreement issues, incorrect verb tenses, and preposition misuse. Proofreading for these errors would enhance the grammatical range and accuracy score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

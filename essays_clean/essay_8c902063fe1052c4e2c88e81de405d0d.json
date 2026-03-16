@@ -1,0 +1,21 @@
+{
+  "id": "1c748a7e-c302-4de1-986b-63329032d109",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the life cycle of the Monarch butterfly. Summarise the information by selecting and reporting the main features and make comparisons where relevant",
+  "essay_text": "The diagram shows the various stages in the life cycle of a dragonfly. It goes through several stages, from an egg in the water to a mature dragonfly in the air.\nFirst, in the summer, the dragonfly’s life begins as a tiny egg under the water. After one week later, each egg hatches, and an immature insect appears, which is called a nymph. This nymph stage occurs in the fall, when the young dragonfly continues its development. Throughout the winter months, the nymph remains underwater, diligently feeding and growing, preparing for the next phase of its life.\nAs spring arrives, a significant transformation takes place. The nymph makes its way out of the water, climbing up a plant, and at this point, a mature dragonfly emerges, ready to embrace its new life above the water’s surface.\nThe adult dragonfly’s activity is concentrated in the summer, with its most active behaviors being flying, hunting, and eating insects. During this time, reproduction also plays a crucial role in the dragonfly’s life cycle.\nReproduction involves laying eggs under the water and repeating the same life cycle. A dragonfly lives for only a few weeks or months.",
+  "word_count": 193,
+  "band_overall": 7.0,
+  "band_task_response": 5.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report does not accurately describe the life cycle of a Monarch butterfly. It describes the life cycle of a dragonfly instead. The report also lacks comparisons between the stages.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some of the words are not used accurately in the context of the diagram.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

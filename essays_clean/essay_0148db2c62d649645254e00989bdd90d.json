@@ -1,0 +1,21 @@
+{
+  "id": "c59d1e85-69d4-4e09-abb0-b7c5828ef3b3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #791 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph give average carbon dioxide emissions per person in the United Kingdom, Sweden, Italy and Portugal between 1967 and 2007.\nThe overall average carbon in the United Kingdom has shown a slow decline 1967-2007. The average carbon dioxide value was 10 in 1987. Value was 9.2 in 1997. Value was 8.6 in 2007.\nThe overall average carbon in the Sweden showed a rapid rise followed by a rapid decline. The average carbon dioxide walue was 10.3 in 1977, value was 7 in the 1987, value was 6 in the 1997, value was 5.6 in 2007.\nThe overall average carbon in the Italy showed a rapid rise, then a slow rise followed by a rapid decline. Average carbon dioxide value was 6.3 in 1977, value was 7 in 1987, value was 7.8 in 1997-2007.\nThe overall average carbon in the Portugal as a whole has shown a slow rise. Average carbon dioxide. Value was 2.3 in 1977, value was 3.17 in 1987, value was 5.3 in 1997, value was 5.6 in 2007.",
+  "word_count": 172,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 5.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the carbon dioxide emissions per person in the United Kingdom, Sweden, Italy, and Portugal between 1967 and 2007. However, the report lacks specific comparisons between the countries and does not fully summarize the main features of the graph.",
+    "coherence": "The overall structure of the report is clear, with separate paragraphs for each country. However, there are some issues with coherence and cohesion, as the information is not always presented logically, and there are some repetitive language and inaccuracies.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and repetitive use of certain words. The report lacks precision and sophistication in vocabulary.",
+    "grammar": "The report demonstrates an attempt to use a mix of simple and complex sentence structures. However, there are several grammatical errors, especially in subject-verb agreement, verb tense consistency, and word choice."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

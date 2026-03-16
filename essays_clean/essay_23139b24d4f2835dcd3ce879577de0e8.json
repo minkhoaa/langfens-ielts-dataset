@@ -1,0 +1,21 @@
+{
+  "id": "b41b1359-4ceb-487f-a96f-97e4c29bd934",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1722 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following line graph shows how four different objects were recycled from 1982 to 2010 in percentage in a certain country.\nOverall, recycling rate of paper and cardboard and glass containers were significantly flatulated from 1982 to 1994. After that year, paper and cardboard recycling percentage decline, however percentage of glass container recycling is increased. In contrast, the other two materials are relatively steady until 2002.\nIn 1982, the recycling rate of paper and cardboard and glass containers began at 50% and over 60% respectively. Paper and cardboard recycling percentage was unstable until 1994 and began drop steadily until it reached 70% in 2010. The percentage recycling of the second item dropped to 40% in 1990, but increased back to original value in 1994, and rose to 60% in 2010.\nAs for Alumininium cans and plastics, the recycling rate were below 10% in the year 1986 and 1990. However, the rate of recycling of Alumininium cans increased dramatically and reached above 40% in 2010. Unfortunately, percentage of recycling plastics still remained under 10% even in 2010.",
+  "word_count": 176,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the graph, but there are some inaccuracies and omissions in the reporting of specific data points. The comparisons between the materials are attempted, but the trends are not consistently described. The overall trends are mentioned, but the specific details are not always accurate.",
+    "coherence": "The report is generally coherent and the progression of ideas is mostly clear. However, there are some issues with cohesion, as the use of linking words and cohesive devices is inconsistent. Additionally, there are some noticeable errors in paragraphing, which affects the overall organization of the report.",
+    "lexical": "There is an attempt to use a range of vocabulary, but there are inaccuracies and some awkward word choices. The report would benefit from a wider range of vocabulary and more precise use of terminology related to recycling and percentages.",
+    "grammar": "The report demonstrates an attempt to use a mix of simple and complex structures. However, there are numerous grammatical errors, including tense inconsistencies, subject-verb agreement issues, and awkward phrasing. Punctuation errors are also noticeable throughout the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2f95a585-fbff-4eee-b9ca-b943546cdcf2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13172 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information on the number of tourists who visited three specific museums in London (namely the British Museum, the Science Museum, and the Natural History Museum) over the summer months of June to September in 2013,figures expressed in thousands.\nOverall, the British Museum attracted the highest number of visitors throughout the period. Both the Science Museum and the Natural History Museum had fewer visitors in comparison, with the Science Museum maintaing the lowest numbers. Despite fluctuations, all three museums showed notable changes in visitor numbers during the period of four months.\nIn June, the British Museum commenced with approximately 600,000. This number rose sharply to a peak of around 750 thousand in July. However, the number of visitors dropped significantly to about half a million(500,000) in August before rising again to around 650,000 in September. In comparison, the Natural Museum started at just under 600,000 visitors in June. The number of visitors fell substantially to around 400,000 in July and then remained at this level till August, before increasing to over 450,000 in September.\nOn the other hand, the Science Museum consistently had fewer visitors than the other two museums. It saw a notable decrease from around 450,000 visitors in June to about 300,000 in August. However, it slightly grew in September, reaching just over 450,000 visitors. This museum exhibited the most stable trend, with smaller oscillations compared to the British Museum and the Natural History Museum.",
+  "word_count": 240,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies in the data. The report is well-organized and easy to follow.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are well-organized and flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, but there are some minor repetitions. The vocabulary is generally accurate and appropriate.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

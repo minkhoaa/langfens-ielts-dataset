@@ -1,0 +1,129 @@
+{
+  "M1_writing_comparative": {
+    "essays_clean_band7_scored": 2935,
+    "essays_clean_band7_with_feedback": 2793,
+    "jhyeok_band7_essays": 3050,
+    "total_usable_pairs": 5843,
+    "target": 500,
+    "status": "READY",
+    "note": "essays_clean has text+band+feedback. j-hyeok has text+band (no structured feedback). Training approach: use high-band essays as 'model' output examples paired with lower-band as 'user' input. Or: use criteria_feedback as ground truth for comparative analysis.",
+    "sample_entries": [
+      {
+        "band": 7.5,
+        "task_type": "TASK_2",
+        "word_count": 274,
+        "feedback_keys": [
+          "task_response",
+          "coherence",
+          "lexical",
+          "grammar"
+        ]
+      },
+      {
+        "band": 8.0,
+        "task_type": "TASK_2",
+        "word_count": 257,
+        "feedback_keys": [
+          "task_response",
+          "coherence",
+          "lexical",
+          "grammar"
+        ]
+      },
+      {
+        "band": 7.5,
+        "task_type": "TASK_2",
+        "word_count": 318,
+        "feedback_keys": [
+          "task_response",
+          "coherence",
+          "lexical",
+          "grammar"
+        ]
+      }
+    ]
+  },
+  "M2_speaking_roleplay": {
+    "dataset_breakdown": {
+      "qwertyuiopasdfg__IELTs-Speaking-answer": {
+        "files": 216,
+        "qa_pairs": 216,
+        "negative_band_count": 0,
+        "exists": true
+      },
+      "Steven111223__IELTs-Speaking-answer": {
+        "files": 216,
+        "qa_pairs": 216,
+        "negative_band_count": 0,
+        "exists": true
+      },
+      "Steven111223__coherence-speaking-part2-ielts": {
+        "files": 1615,
+        "qa_pairs": 1615,
+        "negative_band_count": 738,
+        "exists": true
+      },
+      "felixnatanaelbutarbutar__coherence-ielts-part1-part2": {
+        "files": 932,
+        "qa_pairs": 932,
+        "negative_band_count": 0,
+        "exists": true
+      },
+      "felixnatanaelbutarbutar__part2-ielts-coherence": {
+        "files": 1615,
+        "qa_pairs": 1615,
+        "negative_band_count": 738,
+        "exists": true
+      }
+    },
+    "total_usable_pairs": 7510,
+    "total_qa_pairs": 4594,
+    "multi_turn_conversations": 2916,
+    "avg_turns_per_conversation": 6.0,
+    "multi_turn_datasets_found": 4,
+    "negative_band_scores": 1476,
+    "target": 500,
+    "status": "READY",
+    "note": "Single Q&A pairs: 4594. Multi-turn conversations (speaking_conversations/processed/): 2,916 (avg 6.0 turns each).  WARNING: 1476 entries have negative band scores (invalid).",
+    "sample_entries": [
+      {
+        "dataset": "qwertyuiopasdfg__IELTs-Speaking-answer",
+        "prompt": "What do you not share with others?",
+        "answer_length": 131,
+        "bandScore": null
+      },
+      {
+        "dataset": "qwertyuiopasdfg__IELTs-Speaking-answer",
+        "prompt": "Do you think it’s challenging to learn a foreign language?",
+        "answer_length": 177,
+        "bandScore": null
+      }
+    ],
+    "recommendation": "Use 216+216+1615 = ~2,047 single Q&A pairs as seed data. Generate synthetic multi-turn conversations using base Gemini 2.5 Flash Lite. Or use HuggingFace datasets with dialogue structure (check chillies__DPO_ielts_writing for pairs)."
+  },
+  "M3_grammar_explainer": {
+    "hf_datasets_with_grammar_fields": [],
+    "essays_clean_grammar_feedback_sampled": 2146,
+    "essays_clean_grammar_feedback_estimated_total": 17659,
+    "grammar_pairs_processed": 5659,
+    "total_usable_pairs": 5659,
+    "target": 300,
+    "status": "READY",
+    "sample_entries": [
+      {
+        "band_grammar": 9.0,
+        "grammar_feedback_snippet": "The report demonstrates a wide range of grammatical structures with full flexibility and control. There are no errors in"
+      },
+      {
+        "band_grammar": 5.0,
+        "grammar_feedback_snippet": "- The sentence structures are simple and lack variety.\n- There are several grammatical errors, such as \"I totally disagr"
+      },
+      {
+        "band_grammar": 6.0,
+        "grammar_feedback_snippet": "A variety of sentence structures are attempted, but there are some grammatical errors and awkward phrasings throughout t"
+      }
+    ],
+    "note": "No dedicated grammar error/correction dataset found in HF. essays_clean has grammar criteria feedback (~17,659 estimated). These are essay-level grammar comments, NOT sentence-level error/correction pairs. For M3 fine-tuning: need to extract sentence-level grammar errors from essays + explanations. Alternatively: Trong Khoi authors 200 grammar rules → these become the knowledge base (Qdrant retrieval), NOT direct fine-tuning data.",
+    "recommendation": "M3 uses RAG (retrieve grammar rule) + Gemini for explanation. Fine-tuning data: create synthetic pairs using base Gemini: input=grammar error sentence, output=rule citation + explanation. Target 300+ pairs should be achievable from Trong Khoi's 200 grammar rules."
+  }
+}

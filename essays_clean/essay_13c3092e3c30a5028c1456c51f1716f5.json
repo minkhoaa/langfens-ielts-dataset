@@ -1,0 +1,21 @@
+{
+  "id": "c75e2c59-3303-4591-be52-00751fe56594",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2079 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This graph details the percentage of the population in four Asian countries living in the cities including the Philippines, Malaysia, Thailand, and Indonesia from 1970 to 2020,with predictions for 2030 and 2040. Looking from an overall perspective, the country with the highest growing number of population living in the city is Malaysia. In contrast, the lowest percentage of population is from Thailand.\nMalaysia’s percentage of people living in the cities in 1970 was 30. It increased to 40 in 1980 and grew dramatically ever since. It is predicted to rise until 2040. The Philippines started slightly higher than 30 and rose until 1990 and fluctuated until 2040.\nThailand had almost 20 percent of the population living in the city in 1970. The number expanded to almost 30 in 1990 and increased slightly from 2000 to 2020. However, it is inclined to increase over the years. Indonesia’s percentage was slightly more than 10 in 1970 and increased every year.",
+  "word_count": 158,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 4.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the data presented in the graph but lacks specific details and accurate figures for each country over the specified time period. The predictions for 2030 and 2040 are not adequately addressed.",
+    "coherence": "The report has some coherence and cohesion issues as there are abrupt shifts between discussing different countries. The paragraphs could be better organized to improve the overall flow of information.",
+    "lexical": "While the report demonstrates an attempt at using a range of vocabulary, there are inaccuracies and repetitions present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "There are noticeable grammatical errors throughout the report, including tense inconsistencies and awkward phrasing. Improvements in sentence structure and accuracy would elevate the grammatical range and accuracy score."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

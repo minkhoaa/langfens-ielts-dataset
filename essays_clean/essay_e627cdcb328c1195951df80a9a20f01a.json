@@ -1,0 +1,21 @@
+{
+  "id": "ac6bc24f-21fd-4d54-b32e-d67237b9e1f3",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think that teenagers should be required to do unpaid work in their free time to help the local community. They believe this would benefit both the teenagers and society as a whole. Do you agree or disagree?",
+  "essay_text": "The three diagrams provided illustrate the infrastructural changes that have taken place at West Park Secondary School since its construction in 1950 at intervals of thirty years. So to say, it compares the school and its surroundings from 1950 to that in 1980 and 2010.\r\n\r\nIn 1950, there was a school building attached to a playground situated away from the main road. There were houses and a farmland adjacent to these structures.\r\n\r\nBy the year 1980, the area where the houses were situated was incorporated into the school campus and was divided equally to build a new science block alongside the main school building and car park. The preexisting farmland was also occupied and it was made into a sports field. \r\n\r\nTen years into the next millennium, by 2010, the car park was expanded by taking over the sports field while the original playground was split to include a sports field within its boundaries.",
+  "word_count": 154,
+  "band_overall": 5.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "The essay is completely off-topic. It describes maps/diagrams of a school, whereas the prompt asks for an argument about community service. This is a fundamental failure. Score: <4.5 (specifically, Band 2 or 3 because it is memorized/irrelevant material).",
+    "lexical": "The vocabulary is actually quite good for a Task 1 essay (\"infrastructural changes,\" \"incorporated,\" \"preexisting,\" \"adjacent\"). It's Band 7/8 level vocabulary. However, it's the wrong vocabulary for the prompt."
+  },
+  "level": "B2",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Input:**\n    *   **Prompt:** \"Some people think that teenagers should be required to do unpaid work in their free time to help the local community. They believe this would benefit both the teenagers and society as a whole. Do you agree or disagree?\"\n    *   **Essay Content:** The user has provided an essay describing *three diagrams* about \"West Park Secondary School\" infrastructure changes between 1950 and 2010.\n    *   **Mismatch:** The prompt asks for an opini",
+  "_original_topic": "Some people think that teenagers should be required to do unpaid work in their free time to help the local community. They believe this would benefit both the teenagers and society as a whole. Do you agree or disagree?\n\nThe three diagrams provided illustrate the infrastructural changes that have taken place at West Park Secondary School since its construction in 1950 at intervals of thirty years. So to say, it compares the school and its surroundings from 1950 to that in 1980 and 2010.\r\n\r\nIn 1950, there was a school building attached to a playground situated away from the main road. There were houses and a farmland adjacent to these structures.\r\n\r\nBy the year 1980, the area where the houses were situated was incorporated into the school campus and was divided equally to build a new science block alongside the main school building and car park. The preexisting farmland was also occupied and it was made into a sports field. \r\n\r\nTen years into the next millennium, by 2010, the car park was expanded by taking over the sports field while the original playground was split to include a sports field within its boundaries."
+}

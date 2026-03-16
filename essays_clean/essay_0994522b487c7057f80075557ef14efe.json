@@ -1,0 +1,21 @@
+{
+  "id": "de1d66a9-aa95-417d-a19f-3c967f3dd456",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the percentages of Australian exports to four countries – Japan, the US, China, and India – from 1990 to 2012.\nOverall, Japan started as the primary export destination but experienced a significant decline over the period. Meanwhile, China surpassed the US to become the top recipient by 2012, with India also showing a notable increase in export share.\nIn 1990, Australia exported the highest percentage of goods to Japan at approximately 26%, followed by the US at around 11%, and China and India at about 4% each. However, Australian exports to Japan dropped substantially to 16% by 2012. Conversely, exports to China surged from 6% in 1990 to nearly 28% in 2012.\nBoth the US and India experienced fluctuations in export percentages. Until 2000, the US maintained a steady share of about 11%, while India hovered around 4%. Post-2000, the US witnessed a decline in exports to 7% by 2012, whereas India saw a growth trend, reaching approximately 8% by 2010 before slightly decreasing to 5% in 2012",
+  "word_count": 172,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the graph are well summarized, and relevant comparisons are made. However, there are some minor inaccuracies and omissions in the data presented.",
+    "coherence": "The report is well-structured with clear paragraphs and logical progression of ideas. Cohesive devices are used effectively, but there are a few instances where the flow could be improved.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the trends in the graph. Some more sophisticated vocabulary could enhance the lexical resource.",
+    "grammar": "There is a good mix of sentence structures used throughout the report. Minor errors in grammar and punctuation are present but do not hinder overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

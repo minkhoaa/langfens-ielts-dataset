@@ -1,0 +1,21 @@
+{
+  "id": "d8addbcb-0b7b-4d16-9286-b2756d42989f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1922 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given graph compares how many units of fuel are consumed regarding 6 types of fuel over the period of 50 years starting from 1980.\nIt is clear that non-renewable energy are used significantly more than their renewable counterparts, with petrol and oil being consumed the most. In addition, all components is expected to have a rise in consumption in the future.\nIn 1980, there are 35 quadrillion units of petrol and oil being burned, which is about 8 times more that that of Nuclear, Solar/Wind and Hydropower energy. The figure for Natural Gas is listed at 20 quadrillion units and consumption number for coal was around 16 quadrillion units. From 1980 to present, all types of energy saw a rise in units consumed, with Petrol and oil experiencing the most dramatic rise of 10 quadrillion units\nIn 2030, more gasoline is expected to be burned, and consumption remains at the forefront at less than 50 million billion units. Although some variation over time is shown, the amount of coal used is predicted to be more than that of natural gas, with about 30 and 25 million units burned respectively. For renewable energy sources, it is predicted that its number will increase by a minimum of just under 5 million units and hydroelectricity will record the lowest energy consumption by 2030.",
+  "word_count": 221,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the information presented in the graph but lacks specific details and accurate comparisons. The report should focus more on the data provided and the trends shown over time.",
+    "coherence": "The report has some organization but lacks coherence in connecting ideas. There are some abrupt shifts between paragraphs, and the overall flow could be improved for better clarity.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetition are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While the report demonstrates an attempt at varied sentence structures, there are errors in grammar and punctuation that affect clarity. More attention to sentence structure and accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

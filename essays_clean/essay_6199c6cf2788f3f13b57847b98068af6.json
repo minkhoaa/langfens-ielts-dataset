@@ -1,0 +1,21 @@
+{
+  "id": "fc2962b9-da5b-466c-8ec5-329d39e9ffa0",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people think that all teenagers should be required to do unpaid work in their free time to help the local community. They believe this would be benefit both the individual teenager and society as a whole. Do you agree or disagree ?",
+  "essay_text": "Nowadays,in some ,countries some people hope teenagers can help the local community in their free time and unpaid it  because they believe this would benefit both the individual teenager and society.While in my opinion,I totally disagree with this opinion.\r\n\r\nThere are serval reasons I argue that teenagers should not help the local community without salary.\r\n\r\nFirstly,teenagers have a full-time occupation which is a student.They may have a busy timetable for school subjects,such as math or science or language.Teenagers want to do something they can relax their brain when they have free time instead of volunteer work.\r\n\r\nSecondly,if the volunteer work became mandatory ,secondary students will have no motivation to work in the local community.Teenagers always have a rebellious mentality.\r\n\r\nIn conclusion,",
+  "word_count": 121,
+  "band_overall": 4.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Address all parts?* The position is clear (disagree), but the development is extremely thin. It lists two reasons (busy schedule, lack of motivation) but doesn't develop them with examples or explanation.\n        *   *Word Count Penalty:* The essay is far below the 250-word limit (approx 117 words). This is a critical failure. The argument is underdeveloped.\n        *   *Score:* < 4.5 (Likely 3.0 or 3.5 due to severe under-length and lack of development).",
+    "lexical": "*   *Range?* Very limited. \"help\", \"busy timetable\", \"relax their brain\", \"rebellious mentality\".\n        *   *Errors?* \"unpaid it\" (awkward), \"serval\" (spelling error for several), \"salary\" (usually for jobs, not volunteering, though understandable).\n        *   *Score:* 4.0 or 4.5. Limited range, basic vocabulary, spelling errors."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** An essay on the topic of mandatory unpaid work for teenagers.\n    *   **Scoring:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed Scores, Checklist/Advice, Collocations, Synony",
+  "_original_topic": "Some people think that all teenagers should be required to do unpaid work in their free time to help the local community. They believe this would be benefit both the individual teenager and society as a whole. Do you agree or disagree ?\n\nNowadays,in some ,countries some people hope teenagers can help the local community in their free time and unpaid it  because they believe this would benefit both the individual teenager and society.While in my opinion,I totally disagree with this opinion.\r\n\r\nThere are serval reasons I argue that teenagers should not help the local community without salary.\r\n\r\nFirstly,teenagers have a full-time occupation which is a student.They may have a busy timetable for school subjects,such as math or science or language.Teenagers want to do something they can relax their brain when they have free time instead of volunteer work.\r\n\r\nSecondly,if the volunteer work became mandatory ,secondary students will have no motivation to work in the local community.Teenagers always have a rebellious mentality.\r\n\r\nIn conclusion,"
+}

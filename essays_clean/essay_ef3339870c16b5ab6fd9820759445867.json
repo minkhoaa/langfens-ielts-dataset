@@ -1,0 +1,21 @@
+{
+  "id": "a38f2170-cd06-44a3-8497-89b5494362aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9452 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar plot illustrates the emigration of British citizens to various countries from 2006 to 2009. Among the cohort of countries, British citizens prefer Australia the most, whereas Greece is the least favored destination.\nExamining the emigration data, an upward trend is evident in Australia. The total number of citizens choosing Australia increased from over 40,000 to more than 50,000, indicating a significant rise. Conversely, Canada exhibits a decline in British emigration year after year. In 2006, nearly 35,000 people opted for Canada, but by 2009, around 30,000 citizens selected it as their host country.\nGermany and the USA form a cohort where British emigrants show a year-on-year decline in Germany, while the USA experiences fluctuations. The average number of emigrants to these countries is approximately 20,000. Greece stands out in this data, with merely around 15,000 British citizens moving there; however, a sharp increase in emigrants was observed in 2007. In other years, reported emigrants range from 10,000 to 15,000.\nIn conclusion, the data demonstrates that Australia is the leading destination for British emigration, while Greece is the least preferred country.",
+  "word_count": 182,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by summarizing the main features of the chart and making relevant comparisons. However, some data points are inaccurate.",
+    "coherence": "The report is well-organized and easy to follow. The information flows logically, with clear transitions between paragraphs and ideas. Paragraphing is well-managed.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While mostly accurate, some word choices could be more precise and sophisticated.",
+    "grammar": "The report demonstrates a good range of grammatical structures. However, minor grammatical errors are present, as noted by the grammar checker."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

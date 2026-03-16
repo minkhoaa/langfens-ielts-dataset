@@ -1,0 +1,21 @@
+{
+  "id": "2ea7c11a-b5bf-4a96-afb3-24288abac719",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #938 from hai2131/IELTS-essays-task-1",
+  "essay_text": "A line graph delineates the produced amount of fuel in the UK divided into 3 kinds such as petroleum, coal and natural gas, from 1981 to 2000.\nOverall, there was an ascending trajectory in all datasets, with the most drastic increase witnessed in the figure for petroleum production, while the reverse was true for that of coal. In addition, the data for petroleum consistently had by far the highest throughout the period.\nThe amount of produced petroleum started at nearly 90 in 1981, after which it saw stability at just under 140 between 1983 to 1988, before decreasing dramatically to exactly 100 in the next three years. Subsequently, it is clear to note that there was a slight fluctuation and an excessive recovery to reach around 150 in the year-end examined. A similar change, but to a lesser extent, can be seen in the figure for natural gas, which witnessed an exponential and continuous hike from roughly 40 to correctly 80 in the 19-year period of time. Finally, around 80 of coal was produced, with a subsequent significant deterioration to under 40 in 1984 and a slight recovery to 60 after. Moreover, there was a steady decrease observed in this data from 1986 onwards.",
+  "word_count": 204,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the production levels of petroleum, coal, and natural gas in the UK from 1981 to 2000. However, there are some inaccuracies and omissions in the data presented.",
+    "coherence": "The report has some coherence and cohesion issues. While the overall structure is clear, there are some instances of unclear pronoun references and awkward phrasing that affect the flow of the report.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward word choices impact the overall lexical resource score. More precise and accurate vocabulary could be utilized.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in subject-verb agreement, verb tense consistency, and word form that affect the overall grammatical range and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "16b6e11d-766c-47e3-8923-1d6373b1f179",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The given picture outlines the principle steps involved in producing orange juice. Overall, it can be seen that a big process comprises more than 15 steps: delivering fresh oranges to the factory and processing these oranges, which it is used to make a juice.\nFirst of all, the fresh oranges are picked from the garden, and sent to the special factory by lorry. Afterward, the ripe fruits are washed to kill any bacteria. The next step involves both extracting the fruit and sending the peels to feed animals, while also beginning the juice-making process with the peeled fruits.\nAfter that, the prepared juice is passed through a refrigerated trunk, to keep it fresh. Soon after, fruits are delivered to the evaporation building to remove all water from the juice, then the refreshment is concentrated and canned, which allows it to deliver to the warehouse. They are then sent to another factory to be mixed with water, enhancing its flavor. Finally, the juice goes through packaging and is transported to supermarkets and shops for the public.",
+  "word_count": 175,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the process of orange juice production but lacks specific details and comparisons as requested in the task. Some inaccuracies and omissions are present.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some instances of unclear pronoun reference and awkward phrasing that slightly affect the overall coherence.",
+    "lexical": "There is an attempt to use a variety of vocabulary, but some inaccuracies and repetitions are noticeable. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "While a mix of simple and complex structures is attempted, there are errors in sentence structure, verb tense consistency, and preposition usage. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

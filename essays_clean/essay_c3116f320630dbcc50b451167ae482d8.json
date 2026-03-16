@@ -1,0 +1,21 @@
+{
+  "id": "f66646dc-5f13-4b80-a7bd-bef64a04ecf1",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summaries the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+  "essay_text": "The diagram illustrates the manufacturing process of instant noodles. Overall, the process consist of eight stages. It starts with storing the flour and it ends with the labelling and sealing the packaging of the final products.\nFirstly, the flour were being delivered to the storage silos where it stored until needed. The flour then transported to a mixer, where it is combined with water and oil to form dough. This dough then will be flattened into a thin sheets by a rollers. Following that, the dough is cut into strips, which are then molded to form noodle discs. The noodle disc are fried and then undergo a drying process.\nAfter drying, the noodles are moved to the packing stage. On this stage, they are placed into individual cups which they will filled the cups with vegetables and spices for a flavor. Finally, the cups are sealed with lids and labeled, ready to be distributed to the consumer.",
+  "word_count": 157,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the manufacturing process of instant noodles, covering the main stages. However, some key details are missing, such as the specific dates mentioned on the labels and the comparison of stages where relevant.",
+    "coherence": "The report is generally well-organized with a logical flow of information. Paragraphing is appropriately used to separate different stages of the process. Some minor coherence and cohesion issues are present, such as inconsistent use of verb tenses.",
+    "lexical": "There is a good range of vocabulary used to describe the manufacturing process. However, some inaccuracies and repetitions are noted. More precise vocabulary related to the stages of noodle production could enhance the lexical resource.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in subject-verb agreement, verb tense consistency, and word choice. More attention to grammatical accuracy would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

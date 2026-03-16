@@ -1,0 +1,21 @@
+{
+  "id": "55f39985-6143-49c3-bcd4-086e0a23d4ba",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Some people believe that climate has the greatest effect on people ‘s way of life. Others believe that the economy of the region has the greatest effect. Discuss both view and give you own opinion.",
+  "essay_text": "It is the theme of lots of discussions if climate or the economy has a crucial impact on people's lifestyles. I think both views are reasonable but I believe that economically strong countries have better living conditions despite the severe climate and in the following paragraphs I will further my point of view.",
+  "word_count": 53,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 3.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   The prompt asks to discuss both views and give an opinion.\n        *   The text only provides a thesis statement.\n        *   No main body paragraphs.\n        *   No development of ideas.\n        *   *Score:* This is a major failure. It's not just \"underdeveloped,\" it's \"non-existent\" regarding the body. However, as an examiner, I must grade what is there. If this were a real exam, the candidate would get a very low score because they didn't write enough. I will assign a score reflecting that the task is barely attempted. Let's go with **3.0** or **3.5**. It's not off-topic, but it's severely under-length and incomplete. Let's stick to **3.5** because the position is clear, just not developed.",
+    "lexical": "*   \"theme of lots of discussions\" (clunky, unnatural).\n        *   \"crucial impact\" (good).\n        *   \"economically strong\" (good).\n        *   \"severe climate\" (good).\n        *   \"further my point of view\" (slightly awkward usage of \"further\" as a verb here, though understandable).\n        *   Range is limited due to length.\n        *   *Score:* **5.0**. There are some attempts at less common vocabulary (\"crucial impact\"), but the phrasing is a bit repetitive and unnatural in places."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay (actually, it looks like just an introduction or a very short response) provided by the user.\n    *   **Scoring:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, Detailed ",
+  "_original_topic": "Some people believe that climate has the greatest effect on people ‘s way of life. Others believe that the economy of the region has the greatest effect. Discuss both view and give you own opinion.\n\nIt is the theme of lots of discussions if climate or the economy has a crucial impact on people's lifestyles. I think both views are reasonable but I believe that economically strong countries have better living conditions despite the severe climate and in the following paragraphs I will further my point of view."
+}

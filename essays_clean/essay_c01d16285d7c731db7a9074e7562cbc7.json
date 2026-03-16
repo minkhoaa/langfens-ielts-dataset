@@ -1,0 +1,21 @@
+{
+  "id": "742718f0-daed-4c77-8944-317396106392",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The diagram illustrates the manufacturing process of instant noodles in different stages. Overall, upon analyzing the given data, the first stage involves importing flour, while the final stage focuses on labeling the product for purchasing.\nIn the first step, flour is imported and stored in silos in preparation for mixing it with water and oil to gain dough. After obtaining the dough, it is then moved forward by rollers onto sheets, preparing it for the main processing stage. Next step of making noodles is striped the foodstuff to be obtain the discs of noodles. After a certain period of time, the noodles are cooked in oil and subsequently undergo a drying process, which concludes the final processing stage of making noodles.\nFollowing the manufacturing process, the subsequent stages involve the construction of packaging for purchasing. Once the discs have been dried, they are placed into cups along with various ingredients such as vegetables and spices. Another step is the labeling of the cup, which includes information on cooking instructions for instant preparation based on tests and guidelines.Finally, the noodles are ready to be distributed to various markets around the world for selling.",
+  "word_count": 192,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response adequately summarizes the main features of the manufacturing process of instant noodles. However, there are some inaccuracies and omissions in the report, such as not mentioning the mixer, the noodle strips, and the sealing process. More detailed comparisons could also be made between the stages.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with sentence structure and transitions that slightly affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are instances of inaccuracies and awkward phrasing that could be improved. More precise and varied vocabulary could enhance the overall quality of the report.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are grammatical errors, especially in verb tense consistency and word choice, that impact the clarity of the report. More attention to grammatical accuracy is needed."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

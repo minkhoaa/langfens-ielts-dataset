@@ -1,0 +1,21 @@
+{
+  "id": "68081606-5c9a-4be7-8620-719d77d9ba21",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11335 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph displays how the average prices of three metals (copper, nickel, and zinc) changed in every month in 2014.\nOverall, what can be clearly seen from this line graph is that these three metals experienced similar changes in 2014. And the price of the nickel experienced a significant fluctuation during this period.\nIn January, nickel was the largest change in these three metals, at 6% compared with its price last month, while copper was at 2% and zinc at 1% respectively. However, the change in nickel’s price dropped rapidly to 1% in March, then, it maintained this change in April until it declined again, at -3% in June. Before December, the nickel price change experienced a slight increase but never recovered at its previous level, just remaining at 1% in December.\nIn contrast, in January, the change in the price of copper was lower than that of nickel. Similar to nickel, it decreased steadily until June, and the next month, this trend changed to an increase, at 1%. In December, this trend remained at its previous level, at nearly 1.5%.\nHowever, although zinc was the smallest change in price in January, it became the highest of these three metals in December.",
+  "word_count": 203,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.5,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the graph, but it could be more detailed in its analysis of the trends for each metal.",
+    "coherence": "The report is well-organized and easy to follow, but some sentences could be more concise and flow more smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains a few grammatical errors, but these do not significantly hinder understanding."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

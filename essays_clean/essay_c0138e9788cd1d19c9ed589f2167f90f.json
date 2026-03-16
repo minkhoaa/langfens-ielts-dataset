@@ -1,0 +1,21 @@
+{
+  "id": "22d9c1df-ae8e-4839-a7e4-f7ecd879785d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the recycling process of aluminium cans. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram illustrates the sequential steps involved in the recycling process of aluminum cans.\nIt is clear that the recycling process for aluminum cans has seven key stages. It is also noticeable that, starting with the collected used cans from the waste bin and ending with the reusable cans,\nAt the beginning of the recycling process of aluminum cans, cans are gathered for the waste bin in the streets and transported to the recycling facility by using disposal trucks. Subsequently, in the recycling facility, the aluminum cans are cleaned, sorted, shreddered, and compressed to send them to the next process.\nFor the remaining stage of the recycling aluminum cans process, compressed aluminum is heated and melted to make a liquid. After that, the liquid aluminum is cooled to make a rolled sheet approximately 2.5 mm to 6 mm thick. After making the rolled sheet, it is sent to the factory to make recycling cans. Finally, the cans are reused for several purposes. In the UK, 74% of aluminum cans are recycled to be used again and again.",
+  "word_count": 178,
+  "band_overall": 7.0,
+  "band_task_response": 6.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The main features of the recycling process are adequately covered, but there are some inaccuracies and omissions in the report. The comparison of the steps could be more explicit.",
+    "coherence": "The report is mostly coherent and cohesive, with a logical progression of ideas. However, there are some minor issues with paragraphing and linking of information.",
+    "lexical": "There is a good range of vocabulary used, and the report demonstrates a decent level of lexical resource. Some inaccuracies and repetitions are present.",
+    "grammar": "A variety of grammatical structures are attempted, with mostly accurate use of grammar and punctuation. Some errors in sentence structure and tense consistency are noted."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

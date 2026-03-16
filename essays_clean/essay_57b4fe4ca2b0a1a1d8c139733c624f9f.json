@@ -1,0 +1,21 @@
+{
+  "id": "d8032160-6fa7-4dd3-8440-7ea6264eba08",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Newspapers have an enormous influence to people`s opinion and ideas.",
+  "essay_text": "Nowadays people`s opinion and ideas are influenced by newspapers. In my point of view, it is a negative development that provides several changes and consequences.\r\n\r\nFirstly, by reading a newspaper individuals take out useless or dangerous information. Today, some articles consist of huge amount of data and readers are certain that most of all are correct and useful. But information provoke them to different actions or thoughts. For instance, when people read an article where explained how was killed someone or published stories about stolen things, some individuals decide to be like them. Under this circumstances, we should avoid thought-provoking posts in order to be in safety.\r\n\r\nSecondly, there is probability of losing our personal ideas and creativity. Indeed, we are changing our minds, while we are reading a passage. After this we will forget what priorities we have had at the beginning. For example, the newspaper that encourages us to be more independent, made a lot of people act like they are queen or king",
+  "word_count": 166,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   Addresses the topic? Yes, somewhat.\n        *   Position? Yes (negative development).\n        *   Development? Very weak. The arguments are illogical or confusing (e.g., reading about murder makes people become murderers; reading about independence makes people act like queens/kings).\n        *   Word count penalty: Underlength usually caps TR at 5 or lower.",
+    "lexical": "*   Range? Limited. \"useless\", \"dangerous\", \"huge amount\", \"queen or king\".\n        *   Errors? \"influence to\" (should be on), \"take out\" (wrong context), \"most of all are correct\" (awkward), \"Under this circumstances\" (grammar error), \"thought-provoking\" (used incorrectly here, usually positive)."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay (approx. 140 words) on the topic: \"Newspapers have an enormous influence to people`s opinion and ideas.\" (Note: The prompt seems to be a statement, likely asking for an opinion on whether this is positive or negative, though the user only provided the statement. The essay assumes it's a \"posi",
+  "_original_topic": "Newspapers have an enormous influence to people`s opinion and ideas.\n\nNowadays people`s opinion and ideas are influenced by newspapers. In my point of view, it is a negative development that provides several changes and consequences.\r\n\r\nFirstly, by reading a newspaper individuals take out useless or dangerous information. Today, some articles consist of huge amount of data and readers are certain that most of all are correct and useful. But information provoke them to different actions or thoughts. For instance, when people read an article where explained how was killed someone or published stories about stolen things, some individuals decide to be like them. Under this circumstances, we should avoid thought-provoking posts in order to be in safety.\r\n\r\nSecondly, there is probability of losing our personal ideas and creativity. Indeed, we are changing our minds, while we are reading a passage. After this we will forget what priorities we have had at the beginning. For example, the newspaper that encourages us to be more independent, made a lot of people act like they are queen or king"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bde55e65-3e63-404c-860b-ff97182fdf36",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10016 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the enrollment of British males and females in part-time and full-time courses during three decades from 1971 to 1991.\nOverall, the figures for people studying part-time are always higher than those of compared to full-time. The year 1990 witnessed a peak in the number of females who pursued further education.\nIn 1970/71, approximately 1,000,000 male students were enrolled in higher education on a part-time basis, and 200,000 enrolled full-time. There was a decline in 1980/81 with nearly 850,000 men working part-time, while the number of men working full-time rose slightly to just over 100,000. Then, the proportion of students in both types of education gradually increased in 1990/91, by almost 100,000 compared to the preceding year.\nWhereas, females began with a slower start, with just under 800,000 students completing part-time courses as opposed to 50,000 full-time in 1970/71. From 1980/81 onwards, there was a steady increase, with around 800,000 women studying part-time and 200,000 full-time. By 1990/1991, the number of female part-time students continuously surged sharply to nearly 1,200,000, reaching the highest spot in the table, while roughly 250,000 were pursued full-time.",
+  "word_count": 186,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main features of the chart, including the comparison between men and women in further education over three periods. However, there are some inaccuracies in the data presented, such as incorrect numbers and misinterpretation of the trends.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and relevance, as the data provided deviates from the information in the chart.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and repetitions are present. More precise and appropriate word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in verb tense consistency and subject-verb agreement that affect the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

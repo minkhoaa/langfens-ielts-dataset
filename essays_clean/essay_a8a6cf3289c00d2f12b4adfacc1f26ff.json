@@ -1,0 +1,21 @@
+{
+  "id": "a3e59901-59c5-4743-b9f5-ac649f6807a6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram below explains the steps involved in the production of orange juice.\nOverall, it is clear that the process consists of 17 steps, which can be grouped into two main stages: production and transportation to the supermarket, and production for further access to the public.\nThe first phase commence with delivery fresh oranges to a factory, where oranges carefully washed and extracted. After that, the solid waste which generated in the process is utilized as animal feed since it increases environmental friendliness. Before being delivered to the supermarket, it is packaged or transported for further production.\nThis phase includes transportation to evaporation by refrigerated truck, where water extracted from the juice forming highly concentrated product. This concentrated juice is then canned and stored in a warehouse until it is delivered to a factory, where the concentrated juice is mixed with water. The resulting product is packaged and delivered to the supermarket, where it is made available for sale to customer",
+  "word_count": 161,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the process of orange juice production, mentioning the key stages involved. However, some important details are missing, such as the use of solid waste for animal feed and the further concentration of juice through evaporation. Additionally, the report could benefit from more specific data from the diagram.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. However, there are some instances of repetition and awkward phrasing that slightly affect coherence and cohesion. Transition words could also be used more effectively to improve the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the topic of orange juice production. However, there are some inaccuracies and awkward word choices that slightly impact the lexical resource. More precise and varied vocabulary could enhance the overall quality of the report.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some flexibility. However, there are several grammatical errors, especially in terms of verb tense consistency and subject-verb agreement. Punctuation is generally accurate, but there are instances of run-on sentences that could be improved."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

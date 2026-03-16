@@ -1,0 +1,21 @@
+{
+  "id": "aec3b6c7-b15c-4c02-8ef1-bff79eb54257",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8994 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the waste production of three companies (A, B, and C) over a 15-year period from 2000 to 2015.\nOverall, the waste output of the three companies varied significantly during the period, with Company A and B decreasing their waste production while Company C showed a substantial increase.\nIn 2000, Company A was the leading waste producer at 12 tonnes, followed by Companies B and C at approximately 8 and 4 tonnes respectively. By 2005, Companies B and C saw slight increases in their waste production, whereas Company A reduced its waste generation by approximately 1 tonne.\nFrom 2005 to 2015, Company A reduced its waste production by around 3 tonnes, while Company B managed to decrease theirs by about 7 tonnes. In contrast, Company C experienced a significant increase in waste production by 4 tonnes over the same period, reaching a peak of 10 tonnes in 2015, surpassing the waste output of both Company A and B, which had decreased to 8 and 3 tonnes respectively.",
+  "word_count": 170,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear overview and comparison of the waste production of the three companies over the 15-year period. However, there are some inaccuracies in the specific data mentioned, such as Company A being the leading waste producer in 2000 and the description of the trends over time.",
+    "coherence": "The report is well-structured with clear paragraphs that logically present the information. Transition words are used effectively to guide the reader through the comparisons. Some minor improvements could be made to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used to describe the trends in waste production. The report demonstrates a strong command of vocabulary related to waste management and production. To improve further, more varied and precise vocabulary could be incorporated.",
+    "grammar": "The report showcases a variety of sentence structures that enhance the overall quality of writing. The grammar and punctuation are used effectively, with only minor errors present. To aim for a higher score, more complex structures could be utilized."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

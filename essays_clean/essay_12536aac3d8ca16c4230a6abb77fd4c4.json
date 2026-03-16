@@ -1,0 +1,21 @@
+{
+  "id": "75c7e691-7360-43ae-9e92-2064f74614c7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10673 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates the proportion of British individuals who accessed the Internet daily according to different age groups between 2003 and 2006.\nOverall, it is evident that people from 16 to 24 years old had the highest rate of using the internet, while the over 65 years old group accessed the internet least. Moreover, the year 2006 was the period when citizens in the UK used the internet most.\nTo begin with, the young generation ranging from 16 to 24 years old had the largest percentage of accessing the internet and reached its peak at 100% in 2005, followed by the 25-44 and 45-54 aged groups, which both had the slight equivalent development. They experienced an upward trend in using the internet over a 4-year period from 2003 to 2006 and had the same proportion at 80% in 2006.\nThe two remaining categories which were the 55-64 and 65 and more aged groups had the lowest percentage shown on the chart. Additionally, the group 55-64 years old fluctuated and reached its peak at 50% in 2006. Finally, the similar tendency shown in the group 65 and over years old, peaked at 20% in 2006, with no data recorded in 2003.",
+  "word_count": 201,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task by describing the percentage of adults using the internet from 2003 to 2006 across different age groups. However, there are some inaccuracies in the data provided, such as stating that the percentages go over 100% for some age groups, which is not accurate.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with the flow of information and the organization of ideas, such as the comparison between age groups could be more systematic.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. The report could benefit from more varied and precise word choices.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in grammar and punctuation throughout the report. More attention to sentence structure and accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

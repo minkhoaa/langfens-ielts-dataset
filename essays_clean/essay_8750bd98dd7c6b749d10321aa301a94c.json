@@ -1,0 +1,21 @@
+{
+  "id": "c3747bc9-b4c2-4a1f-8b69-03b6fca90825",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrate how an Australian town collected rainwater to use as drinking water.\nOverall, rainwater harvesting process includes several steps like rain drops collected from houses and then it passes through water filter into storage tank where is treated with chemicals to make fit for human use.\nInitially, rain which falls on rooftop is collected by gutter, and then all water is passes through drain pipe. Then all drain pipes are connected to main pipe. Additionally, it goes to water filter where dust and physical particle are separated from water with the use of filter. After that filtered water stored into storage tank. In next stage, water is transferred into water treatment tank.In this stage chemicals are used for cleaning and purification of water. when water is ready for drinking use it travels along pipes that lead back to houses in town where people can use the water for daily consumption. Now it is ready for human use.",
+  "word_count": 159,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information difficult to follow.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains several grammatical errors, which affect the clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

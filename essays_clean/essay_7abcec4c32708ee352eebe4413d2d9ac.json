@@ -1,0 +1,21 @@
+{
+  "id": "21420f96-1393-430f-9fe3-50d26051c51f",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "In many countries today, parents are able to choose to send their children to single-sex schools or co-educational schools. Some people think that children going to single-sex schools have disadvantages later in life. To what extent do you agree?",
+  "essay_text": "A society is made up of both men and women and schools act as building blocks of any civililised society. Often what we learn at school conscioulsy and sub consciously goes with us long way . In many countries , parents have the choice to send their kids to same sex schools or co-educational schools.",
+  "word_count": 55,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "* <4.5 (or 4.0). Why? No position stated. No arguments developed. It's just a hook and a prompt paraphrase. The prompt asks \"To what extent...\", and there is no answer.\n        *",
+    "lexical": "* \"building blocks\", \"civilised\", \"consciously and sub consciously\". Some spelling errors (\"civililised\", \"conscioulsy\"). \"Kids\" is a bit informal.\n        *   *Grammar:* \"goes with us long way\" (missing \"a\"). \"In many countries , parents\" (space before comma). \"same sex schools\" (hyphenation needed).\n\n3.  **Drafting the Evaluation:**\n\n    *   **Introduction:** Acknowledge the input is just an introduction.\n    *   **Topic:** Single-sex vs. co-educational schools.\n    *   **Overall Band Score:** Since it's incomplete, I can't give a real \"Overall Band Score\" for a"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay (actually, it's just an introduction paragraph) about single-sex vs. co-educational schools.\n    *   **Scoring:** Strict adherence to official criteria (TR, CC, LR, GRA), 0.5 increments, average for overall score.\n    *   **Output Format:** Specific Markdown structure (Intro, Topic, Overall Score, D",
+  "_original_topic": "In many countries today, parents are able to choose to send their children to single-sex schools or co-educational schools. Some people think that children going to single-sex schools have disadvantages later in life. To what extent do you agree?\n\nA society is made up of both men and women and schools act as building blocks of any civililised society. Often what we learn at school conscioulsy and sub consciously goes with us long way . In many countries , parents have the choice to send their kids to same sex schools or co-educational schools."
+}

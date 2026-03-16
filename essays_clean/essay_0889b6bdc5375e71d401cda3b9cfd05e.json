@@ -1,0 +1,21 @@
+{
+  "id": "7fa1086e-59e9-41fd-9dee-73e26dc27806",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10858 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares three North American countries in terms of the amount of Internet usage from 1999 to 2009. Units are measured in percentages.\nOverall, the number of Internet users increased in all three countries. The most noticeable change was observed in Canada where all people used the internet at the end of the given period, being dominant.\nTo begin with, Mexico remained the lowest figure among all three countries throughout the shown time frame, although it increased about as much as 8 times during a decade, from approximately 5% to 40%. Interestingly, it had never surpassed any other countries in terms of users.\nWhen it comes to much higher figures, including Canada and the US, it is clear that their patterns have experienced a significant climb. While the USA was the highest figure in the initial year, standing at 20%, Canada overtook it in 2005, reaching just above 70%. In 2010, 100% of Canadians used the Internet, becoming predominant, while as much as a fourth of Americans accessed the Internet.",
+  "word_count": 172,
+  "band_overall": 4.5,
+  "band_task_response": 5.0,
+  "band_coherence": 4.0,
+  "band_lexical": 4.0,
+  "band_grammar": 4.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the graph but contains some inaccuracies and misinterpretations. The focus should be on the percentages of internet users in the population over time for the USA, Canada, and Mexico.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and relevance, affecting the overall coherence.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and awkward phrasings impact the overall lexical resource. More precise and accurate vocabulary could be employed.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. However, there are errors in grammar and punctuation that hinder clarity and accuracy."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "647de778-4625-46d5-9b3d-deed1e0e01aa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The first chart represents the relationship between age and crime in the UK for crimes happened last year. The second chart given breaks down these crimes to its types by percentages.\nInitially, it can be seen that most of the crimes are committed by younger people who aged between 16 to 24. A drastic drop happens in number of crimes as age goes to 28 from 24. After the 28 year old people; as age is getting bigger, amount of criminal cases of age groups decreases slightly according to the line graph given.\nWhen we examine the pie chart, violent crimes comes as the most dominant type of crimes as they cover almost half of the total crimes happened during the last year. Then the drug and property crimes follows, each representing nearly quarter of the criminal activities in the UK.\nOverall, there is a great variation between age groups and number of criminal incidents, and the type of crimes also vary dramatically.",
+  "word_count": 163,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The main features of the graphs are adequately summarized, but some key details could have been included, such as specific numbers or percentages. More comparisons between the two sets of data could also enhance the analysis.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some minor issues with transitions between paragraphs and sentence structures that could be improved.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More varied and precise vocabulary could enhance the overall quality of the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency and word choice. More attention to grammatical accuracy would improve the clarity of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

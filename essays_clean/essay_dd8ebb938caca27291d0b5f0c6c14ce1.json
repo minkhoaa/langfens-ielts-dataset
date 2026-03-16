@@ -1,0 +1,21 @@
+{
+  "id": "f044e952-9518-4cfe-9b50-7077e1005b98",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages involved in publishing a book.",
+  "essay_text": "The given figure depicts the sequential steps involved in the book publishing process. It consists of nine different stages, spanning over a period of approximately 18-24 months.\nOverall, the stages include writing a book, sending it to the publishing house, thorough study by editors, making a contract with the publishing house, layout designing, final decision on layout, printing, binding and the last step is distribution to bookshops.\nAt the initial stage, the writing part is produced by the author in which the script of the book is drafted, which is sent to the publishing house where the manuscript is evaluated by editors and a contract is negotiated with the publishing house. Moreover, the design of the layout is created and then it is concluded with the ultimate decision on the layout.\nThereafter, the finalized product is printed to produce a book. Those printed pages are bound into the final product, which is then distributed bookshops.",
+  "word_count": 155,
+  "band_overall": 7.5,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main stages involved in the book publishing process, but it misses the comparison aspect as required by the task. The overview is clear and covers all the stages mentioned in the description, but there are some inaccuracies in the reporting of the stages.",
+    "coherence": "The report is generally coherent and cohesive, with a clear overall structure and good paragraphing. However, there are some minor lapses in coherence and cohesion, and the use of linking words could be more varied to improve the overall cohesion.",
+    "lexical": "The report demonstrates a good range of vocabulary related to the book publishing process. However, there is room for improvement in the use of more precise and sophisticated vocabulary to enhance the lexical resource further.",
+    "grammar": "The report exhibits a wide range of grammatical structures with generally accurate and appropriate use of punctuation and grammar throughout. Some minor errors are present, but they do not impede communication."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7560b41f-cf83-422d-a69d-968c98972ce2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line chart displays the sum of crimes committed in correlation to specific age groups in the UK the year prior, while the pie graph illustrates the categories for those criminal offenses in percentages.\nOverall, there is an evident trend in teenagers along with young adults being the main perpetrators of illegal activities, and violence is the most prevalent form of law-breaking.\nIn the line graph, the quantity of committed felonies last year began to appear in adolescents, hovering at about five thousand crimes then undergoing a massive surge by over tenfold for high schoolers. This figure soon peaked in individuals aged 20 at eighty thousand committed crimes and slightly dipped for the 24-year-olds before witnessing a massive plummet to only 20 thousand crimes, with the subsequent age groups never exceeding this threshold again.\nAs for the pie chart, the represented data depicts a clear proclivity towards physically damaging offenses, which accounted for approximately half of all crimes in the UK one year ago. Proportions for other forms of committing unlawful wrongdoings such as property and drug-related charges were relatively similar, at 23 and 22 percent respectively, while less than a tenth of penalized actions involved public order issues.",
+  "word_count": 199,
+  "band_overall": 7.5,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report effectively summarizes the main features of the line graph and pie chart, highlighting the age-crime rate relationship and the distribution of crime types. The comparisons are made where relevant, such as the prevalence of violent crime. However, there are minor inaccuracies in the specific numbers mentioned.",
+    "coherence": "The report is well-structured with clear paragraphs discussing each graph separately. The information is logically presented, and there is a good use of cohesive devices to link ideas. Transition words could be used more consistently to enhance coherence further.",
+    "lexical": "There is a wide range of vocabulary used effectively throughout the report. The language is precise and demonstrates a good control of lexical resources. Some more varied vocabulary could be incorporated to elevate the score further.",
+    "grammar": "A variety of sentence structures are used appropriately, showcasing a good range of grammatical structures. The report is mostly free from grammatical errors, but a few minor errors in punctuation and sentence construction are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

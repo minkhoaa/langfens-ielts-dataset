@@ -1,0 +1,21 @@
+{
+  "id": "5ee40c89-e198-41da-baa1-0a63dc7afd8c",
+  "source_url": "https://huggingface.co/datasets/lijinyang0226/IELTS_dataset_5000_v2",
+  "task_type": "TASK_2",
+  "topic": "Based on the IELTS writing scoring criteria, please evaluate the following essay on four aspects:\n\n1. Task Achievement (scored on 9-point scale)\n- How well the essay addresses the task\n- Relevance and completeness of ideas\n\n2. Coherence and Cohesion (scored on 9-point scale)\n- Logical organization and flow\n- Use of linking words and transitions\n\n3. Lexical Resource (scored on 9-point scale)\n- Vocabulary range and accuracy\n- Word choice and expression\n\n4. Grammatical Range and Accuracy (scored on 9-point scale)\n- Grammar structure variety\n- Grammar accuracy and control\n\nPlease provide:\n- Detailed feedback for each criterion with specific deficiencies and suggestions\n- Individual scores for each criterion\n- Summary comments based on these four aspects of the scoring criteria\n- Calculate and display the Overall Band Score:\n* First calculate the average of the four scores\n* Then round the average to nearest 0.5\n* Display this final rounded score without showing calculation steps\n* The Overall Band Score must be in [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0]\n- Feedback and Additional Comments",
+  "essay_text": "### Task Achievement:\nThe essay adequately addresses the given task by discussing both views on government support for retired people. The candidate provides arguments and evidence to support both perspectives. However, the essay could have been more specific and provided more in-depth analysis of the topic.\n\nSuggested Band Score (Task Achievement): 6.0\n\n### Coherence and Cohesion:\nThe essay is generally coherent and cohesive, with clear transitions between sentences and paragraphs. However, some sentences could be rephrased to improve clarity and flow.\n\nSuggested Band Score (Coherence and Cohesion): 6.0\n\n### Lexical Resource (Vocabulary):\nThe essay demonstrates a limited range of vocabulary. The candidate uses some repetitive words and phrases, and there are occasional grammatical errors.\n\nSuggested Band Score (Lexical Resource): 5.5\n\n### Grammatical Range and Accuracy:\nThe essay exhibits a limited range of sentence structures and makes several grammatical errors. These errors include incorrect verb forms, sentence construction, and punctuation.\n\nSuggested Band Score (Grammatical Range and Accuracy): 5.0\n\n### Overall Band Score:\nConsidering the essay's performance across all criteria, the suggested overall band score is **5.5**.\n\n### Feedback and Additional Comments:\n\n- **Strengths**: The essay addresses the task and provides arguments for both sides of the discussion.\n- **Areas for improvement**: The essay could be more specific and in-depth in its analysis, and the vocabulary and grammar could be improved.\n- **Suggestions for enhancement**: The candidate should focus on expanding their vocabulary and improving their grammar. They should also practice writing essays that are more specific and provide more in-depth analysis of the topic.",
+  "word_count": 253,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 5.5,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The essay adequately addresses the given task by discussing both views on government support for retired people. The candidate provides arguments and evidence to support both perspectives. However, the essay could have been more specific and provided more in-depth analysis of the topic.",
+    "coherence": "The essay is generally coherent and cohesive, with clear transitions between sentences and paragraphs. However, some sentences could be rephrased to improve clarity and flow.",
+    "lexical": "The essay demonstrates a limited range of vocabulary. The candidate uses some repetitive words and phrases, and there are occasional",
+    "grammar": "The essay exhibits a limited range of sentence structures and makes several grammatical errors. These errors include incorrect verb forms, sentence construction, and punctuation."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

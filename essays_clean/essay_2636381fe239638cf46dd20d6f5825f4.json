@@ -1,0 +1,21 @@
+{
+  "id": "c21da64a-da74-4613-9acc-d01588dd894a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #34 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph given illustrates the percentages of goods exported from Australia to four nations from 1990 to 2012. Overall, there were fluctuations in export activities from Australia to Japan, US, China, and India.\nIn 1990, goods exported from Australia to Japan was the highest compared to other countries at around 28%, but it was experiencing downward trend in the following decades and reaching only below 20% in 2012. On the other hand, export activites to China has increased from 1990 to 2012, starting from just only around 2.5% and becoming the highest percentage at 30% in 2012.\nFor goods exported to US, it started at 12.5% in 1990 and experienced fluctuations. It reached its peak in 2000 at 13%, before it was decreasing to reach its bottom in 2010 at just above 5%. Export activities to India was mainly going with upward trend, starting at around 1% in 1990 and reaching its peak at around 8% in 2010, before it went down to 6% in 2012.",
+  "word_count": 167,
+  "band_overall": 6.5,
+  "band_task_response": 7.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the information presented in the line graph. However, there are some inaccuracies in the data presented, such as percentages and trends.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency in presenting the data.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, there are some inaccuracies and repetitions in the use of vocabulary.",
+    "grammar": "A variety of grammatical structures are used, but there are some errors in sentence structure and verb tense consistency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

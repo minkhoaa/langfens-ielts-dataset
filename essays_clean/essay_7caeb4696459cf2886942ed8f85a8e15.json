@@ -1,0 +1,21 @@
+{
+  "id": "6f2420ff-f310-4819-b615-14069c4dd4ec",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6314 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the variations in the number of international tourists who visited three distinct locations in a European country from 1987 to 2007.\nOverall, coastal areas experienced the highest influx of foreign visitors throughout the period, with a consistent upward trend in tourist numbers. In contrast, mountainous areas recorded the fewest tourists, while lakes saw a fluctuating pattern of visitation.\nInitially, in 1987, approximately 40,000 overseas tourists visited the coastal regions, which decreased to around 35,000 in 1992 before experiencing a substantial increase to about 75,000 visitors by 2007. Conversely, the mountainous areas witnessed fluctuating numbers, hovering between 20,000 and 30,000 in the first half of the period, eventually rising to nearly 35,000 tourists by the end of the timeline.\nThe lakes saw a continuous rise in foreign tourists over the first fifteen years, peaking at 75,000 visitors in 2002. However, the figures experienced a significant decline in the subsequent years, reaching approximately 50,000 visitors by 2007.",
+  "word_count": 159,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the figures. The report also misses some key trends, such as the steady increase in visitors to the mountains and lakes.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the ideas flow smoothly.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated words and phrases. The language is generally accurate and appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. There are no noticeable errors in grammar or punctuation."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "076b7944-a2af-4caf-96ce-60fcc12f35b2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The picture describes the process in which sugar is produced from sugar canes plants.\nIn general, the production of sugar from sugar canes has a total of seven steps, beginning with growing of sugarcane and ending with sugar ready for consumption.\nAt the first step, sugar cane is planted and nourished for 12 to 18 months, and stalks are harvested. The harvesting process is performed by either a traditional method which involves cutting by a sickle or using a specialized machine called a reaper. After that, they convert shredded stalks into sugar cane juice by a crusher which has a huge roller.\nFollowing that, juices are refined through a limestone filter. The next step is evaporation, which burns juice under heat to thicken until it becomes syrup. Then, they spin sugar crystals in a centrifuge to separate it from syrup. Finally, the sugar is dried and cooled, then packed and shipped to grocery stores.",
+  "word_count": 154,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the process, but there are some inaccuracies and omissions in the details. The comparison of the steps could be more explicit.",
+    "coherence": "The report is generally well-organized and coherent, with clear paragraphing. However, there are some minor issues with cohesion and coherence, and the use of linking devices could be more varied.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetition are present. The report would benefit from more precise and varied word choices to enhance lexical resource.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, and the majority of sentences are accurate. However, there are some errors in sentence structure and word form that affect the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

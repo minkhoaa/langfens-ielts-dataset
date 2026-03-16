@@ -1,0 +1,21 @@
+{
+  "id": "866e724d-e69a-4b56-9674-9cf7fcb80f45",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #12614 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates how many people from four different nations, namely China, Japan, the USA and Russia applied to universities in a European country in a 4- year period, starting from 2004.\nOverall, what stands out from the graph is that there were upward trends in the number of applicants from all countries, except for China. Another noticeable point is that initially, China had the highest number of applicants, however, at the end of the period, the figure for the USA was higher than other countries.\nTurning to the details, as regards Japan, starting from 7000 people, and then the number of people who applied to the universities of one European nation increased gradually to 10000 people in 2008. Similarly, there was a significant rose from 13,000 applicants to approximately 27,000 applicants in the figure for the USA.\nIf we look at the number of applicants from China, the trend went in the opposite direction. This figure started at 27,000 applicants in 2007, after which it experienced a dramatic decline to 18,000 applicants in 2006 and remained at this level until 2007, before decreasing and ending the period at about 15,000 applicants. The number of Russian people applied to these universities fluctuated around 2,000 and 3,000 people throughout the period.",
+  "word_count": 211,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart. However, there are some minor inaccuracies in the data.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with the flow of information.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances of repetition and less precise language.",
+    "grammar": "There are a few grammatical errors that affect the clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

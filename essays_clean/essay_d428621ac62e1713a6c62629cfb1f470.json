@@ -1,0 +1,21 @@
+{
+  "id": "15a443b6-ad30-464a-8f77-953d14351a65",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7152 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The two bar charts depict data regarding the percentage of computer ownership and the distribution of computer ownership by education level from 2002 to 2010.\nIt is evident that the rate of computer ownership steadily increased during the period from 2002 to 2010. Additionally, there was a corresponding increase observed across different levels of education.\nIn 2002, the percentage of computer ownership ranged from approximately 40% to 60%. The primary group of computer owners in terms of education attainment that year was individuals with postgraduate qualifications, constituting over 70% of ownership. Following this, individuals with bachelor’s degrees accounted for 60% to 70% of ownership, while those with college degrees represented 50% to 60%. High school graduates comprised 30% to 40% of ownership, and individuals without a high school diploma constituted 10% to 20%.\nBy 2010, the distribution of computer ownership by education level remained similar to that of 2002. However, there was an overall increase in ownership percentages across all levels of education, ranging from 20% to 30%.",
+  "word_count": 168,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features presented in the graphs, covering both the computer ownership trend over the years and the distribution by education level. However, some specific data points and comparisons are missing, such as the actual percentages mentioned in the description for each education level in 2002 and 2010.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical progression of ideas. There is a good use of cohesive devices to connect sentences and ideas. However, some transitions could be smoother to enhance overall coherence.",
+    "lexical": "The vocabulary used is varied and generally accurate. There is an attempt to use a range of vocabulary to describe the trends and comparisons. To improve, more precise and varied vocabulary could be used to better reflect the data presented in the graphs.",
+    "grammar": "A wide range of grammatical structures is attempted, and the majority of the sentences are grammatically correct. However, there are some minor errors in sentence structure and word choice that slightly affect clarity. To enhance accuracy, attention to sentence structure and word usage is recommended."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "3407007e-3f18-42d0-a192-b68629e29038",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "How electricity is generated in a hydroelectric power station",
+  "essay_text": "The given diagram demonstrates the process of producing electricity in a hydroelectric station.\nOverall, launching this process requires a huge amount of water which is stored behind the dam. Additionally, electricity production consists of several stages that some are done at days and the others at nights.\nFirstly, a high-level reservoir is stored behind the dam by a river. Secondly, the intake gate is opened at days, unlike nights. In the next stage, water flows through a pipe into the power station. Next, the turbine is cycled by the power of water to produce electricity.\nFurthermore, water is transferred to a low-level reservoir after electricity production at days. Then, the reverse gates at nights will be opened and those that are used in days will be closed. In this stage, the reversible turbine transfers water from the low-level reservoir into the pipe. Eventually, using the pipe, water returns in the high-level reservoir behind the dam at nights.",
+  "word_count": 157,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 6.0,
+  "band_lexical": 6.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the hydroelectric power station diagram and makes relevant comparisons. However, some key details are missing, such as the role of the generator and the national grid in electricity production.",
+    "coherence": "The report is generally well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas. However, there are a few instances where the progression of information could be smoother.",
+    "lexical": "There is a good range of vocabulary used to describe the process of electricity generation in a hydroelectric power station. Some technical terms related to the components of the power station are accurately used. However, more precise and varied vocabulary could enhance the description.",
+    "grammar": "A variety of sentence structures are used throughout the report, demonstrating a good level of grammatical range. The majority of the sentences are grammatically correct, but there are a few instances of awkward phrasing and minor errors that slightly affect clarity."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

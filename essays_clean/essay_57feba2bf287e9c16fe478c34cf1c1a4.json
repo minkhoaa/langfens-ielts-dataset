@@ -1,0 +1,21 @@
+{
+  "id": "d28341b2-a5b0-443a-abf0-09cb9e33a608",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The diagram illustrates how rainwater is collected for the use of drinking water in an Australian town. Overall, rainwaters don’t go straight into the usage of citizens but applying multiple process step by step to make drinking water.\nIt is seen that rainwater that falls on the roof of the house then goes through the drain. The drains of the houses passes the water filter which is connected to the storage where the waters are prepared to have the next treatment. Then rainwaters go back to the houses in a form of drinking water.\nFirst step is very crucial because all the houses has an interconnected drainage system underground which is essential for collecting all the water. Whereas the last step adds chemicals to the end processed water.\nTo conclude, rainwaters are reused as consumer safety water that is consumed in our daily basis. By applying filtering, storing and chemical treatment procedure the citizens in the Australian town uses the rainwater as a course of their drinking water.",
+  "word_count": 168,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but some details are missing or inaccurate. The report could be more precise in describing the steps involved in the water treatment process.",
+    "coherence": "The report is generally coherent, but the flow of ideas could be improved. Some sentences are grammatically incorrect, which affects the overall clarity and cohesion.",
+    "lexical": "The report uses a range of vocabulary, but some words are not used accurately or appropriately. The report could benefit from more precise and sophisticated language.",
+    "grammar": "The report contains several grammatical errors, which affect the overall clarity and accuracy. The report could benefit from more careful proofreading and editing."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

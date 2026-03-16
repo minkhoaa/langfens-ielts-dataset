@@ -1,0 +1,21 @@
+{
+  "id": "b47bf61d-a27e-4063-a0b7-cb2c05c2eff6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shiws how tomato ketchup is made. Summarize the informatsion bu selecting and reporting the mani features.",
+  "essay_text": "The diagram depicts how to produce tomato ketchup from fresh tomatoes.\nOverall, there are a total of fifteen distinct steps involved in the process of making tomato ketchup, beginning with harvesting tomatoes and ending with the introduction of ketchup into daily life. Additionally, this process requires both manpower and machines.\nIt can be witnessed that the first step of this procedure is the collecting and sorting of tomatoes into good or bad condition groups by the farmers. Those qualified are then transferred by a special truck to the factory.\nAt the factory, tomatoes’ stalks, skins, and seeds are removed before they are placed in a large container. Following this, tomatoes are crushed by a strong piston, and essential ingredients such as sugar, vinegar, and salt are added to increase the flavor. The mixture is then boiled and left to rest for two hours. The process is continued with the pouring of ketchup into glass bottles, followed by the labeling and examining the quality of bottles before they are packed in carton boxes and delivered to the supermarkets. Finally, the ketchup is ready for consumption and can be used with hamburgers and fries.",
+  "word_count": 192,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the process, capturing all the key stages and their order.",
+    "coherence": "The report flows smoothly and logically, with clear transitions between stages.",
+    "lexical": "A wide range of vocabulary is used accurately and appropriately, demonstrating a sophisticated command of language.",
+    "grammar": "The report is grammatically flawless, with a variety of sentence structures used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

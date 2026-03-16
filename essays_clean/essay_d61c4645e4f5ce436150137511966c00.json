@@ -1,0 +1,21 @@
+{
+  "id": "ae771c82-1e35-4514-bef9-6eeee7682f82",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6678 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph provides information on the percentage of GDP that the government allocated to health, education, and roads & railways from 2000 to 2025.\nOverall, government spending on health and education showed opposing trends, with health spending increasing while education spending decreased. Meanwhile, the percentage allocated to roads and railways fluctuated slightly but remained the least funded sector throughout the entire period.\nInitially, in 2000, health and road & railways each received 4% of the government spending, making them the lowest-funded sectors. However, the government’s expenditure on health increased steadily and is expected to reach just over 7% by 2025.\nEducation received the highest proportion of funds in 2000, starting at 5%. This figure grew to 7% by 2010 but then began to decline, reaching approximately 4% by the end of the period.\nAs for roads and railways, their funding initially stood at 4%. Despite a slight decrease in 2005, this category saw an increase to around 4.5% in 2015. However, it then experienced a steady decline, with the proportion expected to fall below 4% by 2025.",
+  "word_count": 178,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but some minor inaccuracies in the data interpretation could be improved.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but some phrases could be more precise and sophisticated.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates excellent grammatical accuracy and a wide range of grammatical structures."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

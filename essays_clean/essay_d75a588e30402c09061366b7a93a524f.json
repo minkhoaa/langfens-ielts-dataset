@@ -1,0 +1,21 @@
+{
+  "id": "0f21b72a-99e2-4c2c-b0a3-657ac077f651",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10558 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The graph shows the changes in burglary, car theft, and robbery cases in Manchester city center from 2003 to 2012.\nAt the beginning, car theft was the highest, with around 3,500 cases in 2003. It increased slightly in 2004 but then started to drop a lot until 2008, where it reached around 1,000 cases. After that, the number stayed quite stable, with small fluctuations.Burglary cases started at about 2,500 and had small ups and downs for some years. However, from 2008 onwards, the trend was mostly upwards, reaching around 2,750 in 2012.Robbery was the least common crime throughout the period. It remained below 1,000 cases all the time and had only small changes. There was a little increase around 2005, but after that, it stayed mostly stable with no big changes.\nOverall, car theft was the most serious problem at the beginning but decreased a lot, while burglary increased in the later years. Robbery did not change much during the whole time.",
+  "word_count": 162,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task by covering the trends in burglary, car theft, and robbery. Minor inaccuracies in data interpretation do not detract significantly from the overall response.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented logically, with clear transitions between paragraphs and ideas. Minor improvements in paragraph structure could enhance the flow.",
+    "lexical": "The report uses a range of vocabulary appropriate for the task. While the language is generally accurate, more precise and sophisticated vocabulary could be incorporated to enhance the overall impact.",
+    "grammar": "The grammar is mostly accurate, but there are a few errors that affect the overall fluency. Improving grammatical accuracy will enhance the overall quality of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

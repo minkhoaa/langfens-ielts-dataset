@@ -1,0 +1,21 @@
+{
+  "id": "56da3094-03a6-4fa0-bb0b-17d490b8278f",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The process diagram illustrates the steps involved in manufacturing bricks for the construction industry.\nThe brick manufacturing process consists of seven stages, from the extraction of clay to delivery.\nFirst, clay is dug up from the ground to manufacture the bricks. The extracted clay is then placed on a metal grid, where a roller breaks it down into smaller pieces. Next, sand and water are added to the clay, and the mixture is shaped into bricks using a mold or wire cutter.\nFollowing shaping, the bricks are placed in a drying oven for 1 to 2 days. They are then fired in a kiln at moderate temperatures (200°C to 980°C) and then at high temperatures (870°C to 1300°C). Afterwards, the bricks undergo a cooling process in a chamber, which takes 48-72 hours.\nOnce cooled, the bricks are packaged and delivered to construction sites, where they are used to build structures.",
+  "word_count": 150,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the process of brick manufacturing, addressing all the stages from clay extraction to delivery. However, some minor details, such as the exact duration of the drying process, are not mentioned.",
+    "coherence": "The report is well-organized and easy to follow, with each stage of the process logically leading to the next. However, some cohesion devices, such as transitional phrases, could be used more effectively to link the sentences and paragraphs.",
+    "lexical": "The report uses a range of vocabulary related to the process, such as 'extracted', 'mold', and 'kiln'. However, some words and phrases, such as 'breaks it down' and 'moderate temperatures', could be more precise and formal.",
+    "grammar": "The report demonstrates a good range of sentence structures, including simple, compound, and complex sentences. However, there are some minor errors in punctuation and verb tense consistency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

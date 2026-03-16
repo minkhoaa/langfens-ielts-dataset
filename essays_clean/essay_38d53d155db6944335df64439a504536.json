@@ -1,0 +1,21 @@
+{
+  "id": "e130a1fe-f5b8-4dbb-b8c2-ed89e378f419",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #2661 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table presents the quantity of employees and factories in two nations (England and Wales) between 1851 and 1901.\nAs we can see, there was a downward trend in the number of both male and female employees, contributing to the decrease of total employees. Meanwhile the reverse can be observed in the figure for factories. Furthermore, it was notable that the number of female workers was always higher than the male.\nThe volume of men working in factories started at 53.664, compared to over 76 thousand women in 1851. Over the following 50 years, the figure for male employees gradually fell to 13.375. During the same period, there was also a steady decrease in the number of female employees, reaching a low of only one third (25.567) in 1901. At the end of the examined period, the figure for females was twice higher than that of males.\nIn the beginning of the period, the total number of employees stood at 130.750 before fell to only one third in 1901. In contrast, the figure for factories experienced an upward trend. Despite a slight fluctuation, the number of factories rose from 272 in 1851 to 623 in the last studied year.",
+  "word_count": 199,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 6.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main trends in the data. However, it misses some key details and comparisons.",
+    "coherence": "The report is generally well-organized, but there are some minor issues with flow and clarity.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "There are a few grammatical errors that affect the overall clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

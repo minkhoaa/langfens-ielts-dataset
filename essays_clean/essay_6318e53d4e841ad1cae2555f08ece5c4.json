@@ -1,0 +1,21 @@
+{
+  "id": "30d6f65c-a30c-4b53-9aff-e06b2951b1c8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The two pie charts below show the marital status of the populations of Canada and Australia. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words.",
+  "essay_text": "The two pie charts illustrate the marital status of the populations of Canada and Australia, highlighting the proportions of various categories.\nOverall, the marital distribution indicates a higher percentage of married individuals in Canada compared to Australia, whereas those who have never married constitute a more significant portion in Australia. Additionally, the presence of same-sex marriage is evident only in Canada.\nIn Canada, the largest segment of the population is constituted by married individuals, accounting for 53%. This figure represents a notable contrast to Australia’s married demographic, which stands at 41%. Furthermore, 29% of Canadians are classified as never married, contrasting sharply with the more prominent single population in Australia at 46%. This suggests a divergence in marital trends between the two countries, indicating that Australians are more likely to remain single than their Canadian counterparts. The categories of divorced and widowed show minimal variance, with Canada reporting 7% for both categories, while Australia records slightly lower figures of 6% for divorced and 5% for widowed.\nIn addition, the percentage of individuals who are separated but not divorced is relatively minor, comprising 3% in Canada and a mere 2% in Australia. Notably, Canada is unique in its inclusion of same-sex marriages, representing 1% of the population, a category that is entirely absent from Australian statistics. This highlights a key difference in the recognition of diverse marital arrangements between the two countries. Therefore, while the overall marital status exhibits some similarities, significant disparities do exist in the proportions of married and single individuals.",
+  "word_count": 252,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent response to the task. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The flow of information is natural and logical.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately. The language is precise and effective.",
+    "grammar": "The grammar is flawless. A wide range of grammatical structures is used with complete accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c1a8373e-fdd6-4600-9b73-112fd9bc72f8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10353 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table provides the data of age, income and population of less privileged people in California, Utal and Florida. In each of these states, there is a significant difference in ages involved. There is also a significant difference in earnings and population of persons living below poverty line.\nIn analysis, California has the highest percentage of population living below poverty line with 16% and the highest average income of $23,000. Followed by California is Florida carrying the second highest percentage of 12% and an average income of $22,000 per person. The lowest in percentage of population is Utal with 9% and $17,000 as average income.\nIn Utal, a great deal of teenagers lives under the poverty line than the elderly with a representation of 28% and 8%, respectively. While in California, it also shows that there is a slight difference in the number of teenagers and adults living below poverty line. These respectively take 17% and 13%. However, in Florida, more adults are concerned, with 23% and the teenagers 16%.\nIn general, the state with the highest poverty line population is California, the second Florida while the lowest is Utal.",
+  "word_count": 190,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the table, highlighting the differences in age, income, and poverty rates among California, Utah, and Florida. However, there are some inaccuracies in the data interpretation, such as mentioning 'adults' instead of 'people over 60' in some instances. Additionally, the report could benefit from more specific comparisons between the states.",
+    "coherence": "The report is generally coherent and easy to follow. There is a logical progression of ideas, but some paragraphs could be more clearly structured. Additionally, more cohesive devices could be used to improve the overall flow of the report.",
+    "lexical": "The report demonstrates a good range of vocabulary, but there are instances of repetition ('population living below poverty line' is repeated multiple times). More varied and precise vocabulary could enhance the lexical resource score.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some grammatical range. However, there are some errors in sentence construction and word choice that slightly impact the overall accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

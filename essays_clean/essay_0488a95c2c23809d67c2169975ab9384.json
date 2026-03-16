@@ -1,0 +1,21 @@
+{
+  "id": "83d2264a-2c28-4bce-8265-8b63b465dec6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph and pie chart below show information on crime in the UK for the last year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the correlation between the age of criminals and the number of crimes committed, while the pie chart provides information on the categories of unlawful acts in the UK in the previous year.\nOverall, the highest average number of crimes was committed by individuals under the age of 20, with violent crime being the predominant type of offense.\nA closer look reveals that children aged 4-12 were associated with approximately 5,000 cases or fewer. This number sharply increased to 70,000 cases for adolescents aged 12-16 and peaked at 80,000 cases for individuals in their 20s. Subsequently, there was a decrease in cases from ages 21 to 28, although the numbers remained relatively high. The cases then showed a declining trend until the age of 60, with just under 10,000 cases.\nIt is noteworthy that violent crime constituted the majority of illegal activities. Additionally, property-related offenses and drug-related crimes accounted for 23% and 22% of the total, respectively. Notably, only 9% of cases involved public order crimes, indicating that they are considered relatively minor offenses.",
+  "word_count": 177,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by summarizing the information presented in the line graph and pie chart. The overview provided is clear and covers the main trends and key features of the visual data. However, there are a few minor inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is well-organized with a clear structure and logical progression of ideas. Paragraphing is effectively managed, aiding the overall coherence. Cohesive devices are used appropriately to link ideas. Some minor improvements could be made to enhance the overall cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report, demonstrating precision and flexibility. The candidate effectively conveys meaning and uses a variety of terms accurately. Some more sophisticated vocabulary could be incorporated to further enhance lexical resource.",
+    "grammar": "A wide range of grammatical structures is used accurately, contributing to the overall clarity of the report. The candidate demonstrates control over grammar and punctuation. Some minor errors are present but do not impede understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

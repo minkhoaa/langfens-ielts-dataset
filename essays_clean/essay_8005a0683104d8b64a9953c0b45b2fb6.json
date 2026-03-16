@@ -1,0 +1,21 @@
+{
+  "id": "66d2507c-e49d-4504-af63-b29657fcdb8c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The picture illustrates information about how fish pies are made on a large commercial scale in the firm.\nOverall, the process of producing fish pies appears to be (to not have errors in accuracy) composed of 19 main steps which can be divided into 3 distinct sets of processes. In the first part, potatoes are prepared, while in the second and last parts fish is cooked and the pies are packaged.\nFocusing on the first part, the first thing that needs to be done is the delivery of freshly harvested potatoes (they must be no more than a month old) to the factory. After being transported to the facility, the potatoes are washed before having their skin peeled off. The peeled potatoes are then sliced and boiled. Following the boiling stage, the cooked potatoes are left to cool down for some time and then packaged and stored for future use.\nTurning to the second part of the process, salmon fish (that’s been caught no more than 12 hours ago) is firstly transported to the factory where it is seasoned with appropriate amounts of lemon juice and salt. After seasoning, the fish is steam-cooked in oven till it is ready and after that the cooked fish is skinned and all the bones are pilled out by factory workers. In the following step, the cleaned fish passes through inspection to make sure the fish meets the set standards. Once the inspector has checked the fish, it then proceeds to be mixed with some pre-made peas as well as sauce. In the final step, the mixture is mixed with the previously cooked potatoes.\nIn the last stage of the process, factory workers wrap up the fish pies and pack them into boxes after which those boxed are sent into a freezer. After being frozen, the fish pies are either stored or delivered to customers.",
+  "word_count": 311,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately, providing a detailed overview of the fish pie production process. However, there are a few inaccuracies and omissions in the description of the process, such as the handling of the potatoes and the packaging of the fish pies.",
+    "coherence": "The message is generally easy to follow, and there is a clear overall structure to the report. However, there are some issues with paragraphing and a few instances of repetition that affect the overall cohesion.",
+    "lexical": "The report demonstrates a wide range of vocabulary, and the language used is generally precise and accurate. There is evidence of sophisticated control of lexical features, although some inaccuracies and repetition are present.",
+    "grammar": "A wide range of grammatical structures is used with flexibility and control. The majority of the punctuation and grammar is used correctly and appropriately, although there are a few errors and awkward phrasings."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

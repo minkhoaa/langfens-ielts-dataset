@@ -1,0 +1,21 @@
+{
+  "id": "23cf1caa-9c1e-42dc-9963-0bb69c6df7ad",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graphs below show the subscriptions to mobile and fixed phone lines in four different countries between 2005 and 2015. Summarise the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The graphs illustrate the figures of subscribers to two phone lines in Eritrea, India, UK and Uruguay from 2005 to 2015.\nOverall, the information presented in the first graph indicate that in both UK and India the mobile phone subscription numbers have not changed throughout the whole period, while in Uruguay and Eritrea these numbers rose steadily. The second graph shows that all of the 4 countries’ telephone subscription figures remained stable from the start until the end of the period.\nFrom 2005 to 2013, the trend for Uruguay’s mobile phone subscribers experienced a steady increase, rising from around 40% in 2005 to just above 150% in 2013. Similarly, India’s figures increased gradually by approximately 70 more mobile phone subscribers per 100 individuals in 2015 than in 2005.\nFrom 2005 to 2015, the amount of telephone subscribers remained steady in all countries. However, the two countries with the lowest trend were Eritrea and India, with India staying at almost 5% of telephone subscribers and Eritrea at around 1%. The country with the highest telephone subscription numbers was the UK at just under 60 subscribers per 100 people, while the second highest country is Uruguay remaining at just above 30 telephone subscribers per 100 individuals",
+  "word_count": 204,
+  "band_overall": 6.5,
+  "band_task_response": 7.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but misses some key details and makes a few inaccurate statements.",
+    "coherence": "The report is generally well-organized and easy to follow, but there are a few instances where the flow could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

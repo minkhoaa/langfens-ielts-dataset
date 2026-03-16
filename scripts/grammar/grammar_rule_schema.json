@@ -1,0 +1,138 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Langfens Grammar Rule",
+  "description": "Schema cho 1 grammar rule trong knowledge base. Được embed vào Qdrant collection 'grammar_knowledge'.",
+  "type": "object",
+  "required": ["id", "category", "error_type", "title", "explanation", "examples", "ielts_band_impact", "level"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "UUID unique. Dùng uuid4() khi tạo mới.",
+      "example": "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "TENSE",
+        "ASPECT",
+        "CLAUSE",
+        "PREPOSITION",
+        "ARTICLE",
+        "SUBJECT_VERB_AGREEMENT",
+        "PRONOUN",
+        "MODIFIER",
+        "PARALLEL_STRUCTURE",
+        "PUNCTUATION",
+        "SENTENCE_STRUCTURE",
+        "CONDITIONAL",
+        "PASSIVE_VOICE",
+        "REPORTED_SPEECH",
+        "QUANTIFIER",
+        "COMPARISON",
+        "COLLOCATION",
+        "WORD_FORM"
+      ],
+      "description": "Category chính của lỗi grammar."
+    },
+    "error_type": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 80,
+      "description": "Tên lỗi cụ thể. Ngắn gọn, rõ ràng.",
+      "example": "Present Perfect vs Simple Past confusion"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 100,
+      "description": "Tiêu đề hiển thị cho người học.",
+      "example": "Using Present Perfect Correctly"
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 50,
+      "maxLength": 800,
+      "description": "Giải thích lý thuyết. 2-5 đoạn ngắn, ngôn ngữ học thuật nhưng dễ hiểu. Markdown được hỗ trợ."
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 5,
+      "description": "Ít nhất 2 ví dụ sai/đúng với giải thích.",
+      "items": {
+        "type": "object",
+        "required": ["incorrect", "correct", "note"],
+        "properties": {
+          "incorrect": {
+            "type": "string",
+            "description": "Câu sai (như IELTS student thường viết)."
+          },
+          "correct": {
+            "type": "string",
+            "description": "Câu đúng sau khi sửa."
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "Giải thích ngắn tại sao sai và tại sao cách sửa đúng."
+          }
+        }
+      }
+    },
+    "ielts_band_impact": {
+      "type": "string",
+      "enum": ["HIGH", "MEDIUM", "LOW"],
+      "description": "Mức độ ảnh hưởng đến band score IELTS Grammar nếu mắc lỗi này."
+    },
+    "level": {
+      "type": "string",
+      "enum": ["B1", "B2", "C1"],
+      "description": "CEFR level của người học cần nắm rule này."
+    },
+    "source": {
+      "type": "string",
+      "description": "Nguồn tham khảo (URL hoặc tên tài liệu). Chỉ dùng nguồn miễn phí (Purdue OWL, British Council, Cambridge Grammar).",
+      "example": "https://owl.purdue.edu/owl/general_writing/grammar/index.html"
+    },
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Tags tìm kiếm bổ sung.",
+      "example": ["past_tense", "time_expressions", "for_since"]
+    }
+  },
+  "additionalProperties": false,
+
+  "_examples": {
+    "description": "Ví dụ về một grammar rule hoàn chỉnh (KHÔNG phải field thực, chỉ để tham khảo):",
+    "sample": {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "category": "TENSE",
+      "error_type": "Present Perfect vs Simple Past confusion",
+      "title": "When to Use Present Perfect vs Simple Past",
+      "explanation": "The **Present Perfect** (have/has + past participle) connects a past event to the present moment, especially when no specific time is mentioned or when the result still matters now.\n\nThe **Simple Past** is used for completed actions at a specific, definite time in the past.\n\n**Key rule:** If you can add a specific past time expression (yesterday, in 2020, last year), use Simple Past. If the sentence implies 'up to now' or the time is unknown/irrelevant, use Present Perfect.",
+      "examples": [
+        {
+          "incorrect": "I have visited Paris in 2019.",
+          "correct": "I visited Paris in 2019.",
+          "note": "'In 2019' is a specific past time → Simple Past required."
+        },
+        {
+          "incorrect": "She already finished the assignment.",
+          "correct": "She has already finished the assignment.",
+          "note": "'Already' with present relevance signals Present Perfect."
+        },
+        {
+          "incorrect": "The government made many improvements recently.",
+          "correct": "The government has made many improvements recently.",
+          "note": "'Recently' without a specific year implies ongoing up to now → Present Perfect."
+        }
+      ],
+      "ielts_band_impact": "HIGH",
+      "level": "B2",
+      "source": "https://owl.purdue.edu/owl/general_writing/grammar/verb_tenses/index.html",
+      "tags": ["present_perfect", "simple_past", "time_expressions", "tense_choice"]
+    }
+  }
+}

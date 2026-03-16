@@ -1,0 +1,21 @@
+{
+  "id": "14f312ea-36d6-469f-a483-def6818ba2b8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie chart shows the amount of money that a children's charity located in the USA spent and received in one year. Summarize the information by selecting and reporting the main features and make comparisons where relevant.",
+  "essay_text": "The pie charts reveal information on the percentage of revenue and expenditure in the year 2016 for a children’s charity in the United States of America.\nOverall, it can be interpreted that the donated food accounted for most of the income received by the charity, while the program services reported the most expenditures spent in the one-year period. The total incoming exceeded the total outgoings.\nIn detail, it can be seen that the donated food contributed the majority of incoming, at 86%. Similarly, with regard to the expenditure, one category, the program services provided the majority of outgoings, at 95. 8%.\nThe other categories made comparatively smaller revenue for the charity. Firstly, the community contributions, the second largest income source, brought in 10. 4% of the total income, and this was followed by program revenue, at 2. 2%. Investment income, government grants and other income accounted for only 0. 8% combined.\nThere were only two other expenditure sources, namely fundraising and management and general, at 2. 6% and 1. 6% respectively. The overall revenue was $53, 561, 580 which covered the overall expenditure of $53, 224, 896.",
+  "word_count": 187,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report appropriately addresses the task by providing an overview of the revenue and expenditure of a children's charity in the USA in 2016. However, there are minor inaccuracies in the specific percentages mentioned.",
+    "coherence": "The report is generally coherent and cohesive, with ideas logically organized and presented. However, there are some issues with punctuation and sentence structure that affect the overall flow.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use a variety of expressions. However, there are some inaccuracies and repetitions that slightly affect the lexical resource.",
+    "grammar": "There is evidence of a wide range of grammatical structures used, but there are also several grammatical errors and inaccuracies in punctuation that impact the overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "b19c0e92-7fc8-43f2-a540-8dc8398a75de",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10988 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided pie charts illustrate the percentage distribution of male and female workers across three sectors—Agriculture, Industry, and Services—in two different countries, A and B.\nOverall, it is evident that the Service sector has the largest share of workers in both countries, particularly in Country B, where it accounts for a significant majority of the workforce. Conversely, Agriculture shows a higher proportion in Country A, especially among female workers, while Industry has a more prominent role in Country B, particularly for male workers.\nIn Country A, the Service sector employs the largest percentage of both male and female workers. Specifically, 56% of men work in Services, compared to 49% of women. Agriculture holds a more substantial share for female workers, with 43% of women working in this sector, while only 29% of men are involved in Agriculture. The Industry sector has the smallest share in Country A, employing just 15% of men and 8% of women.\nIn Country B, the Service sector is also dominant, with a remarkable 89% of female workers and 65% of male workers employed in this field. The Industry sector comes in second, representing 32% of male workers and 11% of female workers. Agriculture, on the other hand, has the lowest proportion in Country B, with only 3% of men and a mere 1% of women working in this sector.",
+  "word_count": 224,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report fully addresses the task by accurately presenting the data from all four charts and providing insightful comparisons between the countries and genders.",
+    "coherence": "The report is exceptionally well-organized and easy to follow. The logical flow of information and the use of cohesive devices create a seamless reading experience.",
+    "lexical": "A wide range of sophisticated vocabulary is used accurately and appropriately, demonstrating excellent control of lexical features.",
+    "grammar": "The report demonstrates a wide range of grammatical structures with complete accuracy and fluency. The grammar is impeccable."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

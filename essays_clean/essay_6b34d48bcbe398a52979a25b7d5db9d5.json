@@ -1,0 +1,21 @@
+{
+  "id": "b82395cf-cbfa-47fd-a7b5-294607af5b28",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10835 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The given chart showcases the distribution of income groups in cities and regional centres of Australia. Income groups are categorized based on average yearly income, consisting of four groups: Low ($40,000 or less), lower middle ($40,000-$70,000), middle ($70,000-$120,000) and high ($120,000 or more). Furthermore, the chart is divided into two sections: cities and regional centres.\nIn cities, middle income group dominates the population, making up 35% of the population. It is followed by lower middle income with 30%. High income group contributes to 20% of the population. The least of the cities’ population is made up by low income group, with approximately 13%.\nAdditionally, regional centres are prevalent with lower middle income group. Its percentage almost reaching 35%. It is followed by middle income group that ranges from 26%-27%. Third overall highest with 21%-22% of contribution is low middle group. Lastly, high income group makes up 15% of regional centres.\nBoth cities and regional centres are predominated by two income groups: Lower middle and middle. Similarly, it is also less populated by high and low income groups.",
+  "word_count": 177,
+  "band_overall": 5.0,
+  "band_task_response": 6.0,
+  "band_coherence": 4.5,
+  "band_lexical": 5.5,
+  "band_grammar": 3.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some inaccuracies in the percentages. The report also lacks a clear comparison between the two categories.",
+    "coherence": "The report is generally coherent, but the flow is disrupted by grammatical errors and awkward phrasing.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains numerous grammatical errors, which significantly affect the clarity and fluency of the writing."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

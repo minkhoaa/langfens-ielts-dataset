@@ -1,0 +1,21 @@
+{
+  "id": "d930634e-6011-4a7d-b10d-9ff7352c02b8",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9572 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table depicts the distance traveled by the British using different means of transportation in 1985 and 2000.\nOverall, the average distance people travel using various modes is increased in the given period, except walking, bicycle and local bus. Transportation through cars dominates in both years; on the contrary, the opposite is true for taxis.\nIn 1985, most people preferred to use cars as their primary means of transportation (3199 miles per person), followed by other and local buses at 450 and 429 miles, respectively. In the case of train and walking distance the distance covered by people is nearly 500 miles combined. On the other hand, the least popular means of transport are long-distance buses, bicycles, and taxis with 54, 51, and 13, respectively.\nRegarding the data for 2000, cars remain at the top at 4806 miles. Likewise, most of the transport modes were increased, including long-distance buses, trains, taxis, and others; however, distance covered by local bus, walking, and bicycle declined with 234, 237, and 41, respectively.",
+  "word_count": 169,
+  "band_overall": 7.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report adequately addresses the task, providing a clear overview of the changes in modes of travel between 1985 and 2000. However, some minor inaccuracies and omissions are present, such as the incorrect statement that the average distance traveled by various modes increased, and the lack of mention of the total distance traveled in both years.",
+    "coherence": "The report is well-organized and easy to follow, with clear paragraphing and cohesive linking between sentences. However, some transitions between sentences could be smoother, and the use of cohesive devices could be more varied.",
+    "lexical": "The report uses a range of vocabulary, but some word choices are not precise (e.g., 'dominates' instead of 'accounted for the largest proportion'). Additionally, there is some repetition of vocabulary, and more nuanced language could be used to describe the data.",
+    "grammar": "The report demonstrates a good range of sentence structures, and grammar is generally accurate. However, there are some minor errors, such as the incorrect use of the phrase 'on the contrary' and some awkward sentence constructions."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

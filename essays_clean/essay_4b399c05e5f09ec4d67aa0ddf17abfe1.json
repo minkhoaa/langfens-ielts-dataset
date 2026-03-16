@@ -1,0 +1,21 @@
+{
+  "id": "2324333f-fdad-45e0-898c-b447d76bcfc2",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10888 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line chart illustrates the percentage of income share received by the top 1 percent, including 7 countries, over 40 years starting from 1975. Generally speaking, the initial rates of the countries were relatively similar to others, however, throughout the period, the data seemed to increase dispersedly, especially for the U.S., and the final rates of some countries remained comparably close, with the example of Canada, Germany, and the UK.\nThe percentage of the U.S.’s income share started at roughly 8%. Its growth rate was marginal in the first ten years, before having a sharp rise to 13% in 1985. Following the acceleration, the U.S. raised its level dramatically, peaking at 19% in 2012 before ending at 1% lower in 2015, being the highest among the 7 seven countries.\nExamining the beginning values of the remaining 6 countries in 1975, it can be readily noticed that the starting level of Germany was distinct from other countries’ figures, at a significant 10%, while the rest varies between 6% and 8%. The percentage of the UK had just been measured from 1990 at 9%. In 2008, the UK and Canada were at the same level of 14%, while Germany came to its maximum value at a stark 15%. 2 years later, These three countries seemingly arrived at approximately 13%.\nAmong the three remaining countries, France obviously had the best start at 8%, which is similar to Canada. These rates varied with inconsiderable fluctuations before Japan and Italy both ended their lines at 9% in 2010. This left France over 1% below before raising to the same level one year later.",
+  "word_count": 269,
+  "band_overall": 6.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides an overview of the main trends in the data and describes the income share of the top 1 percent in the seven countries over the 40-year period. However, there are some inaccuracies and omissions in the reporting of specific data points, and the trends are not consistently and accurately described.",
+    "coherence": "The report is mostly coherent and the information is presented in a logical order. However, there are some issues with cohesion, as the connections between sentences and ideas are not always clear. Additionally, the paragraphing could be improved for better organization of information.",
+    "lexical": "There is a good range of vocabulary used, and the language is generally precise. However, there are some inaccuracies and awkward phrasings that affect the overall clarity and precision of the report.",
+    "grammar": "The report demonstrates a wide range of grammatical structures, and the majority of the language used is accurate. However, there are some errors in sentence structure, tense usage, and word choice that impact the overall fluency and accuracy of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

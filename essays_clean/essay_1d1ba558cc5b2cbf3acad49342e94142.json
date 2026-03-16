@@ -1,0 +1,21 @@
+{
+  "id": "d41df753-8ea3-493f-9398-84870e10faf5",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram give information about the manufacture of frozen fish pies.",
+  "essay_text": "The process chart illustrates data about the production of frozen fish pies.\nOverall, there are various number of steps for the productivity of fish pies. All the steps are interlinked with each other and omission of any step may halt the whole process.\nTo begin, the main ingredients consists of fresh Salmon, sauce and peas, with sliced potatoes and they are prepared separately. After that, the potatoes, which may have been delivered in advance, are cleaned, peeled and cut into slices. Later that, the slices are boiled and then chilled before being stored. Moreover, the fresh Salmon is being steamed with lemon juice and salt. Then, skins and bones are removed by inspectors before the inspection.\nMoving ahead, the peas and sauce are prepared separately and added in microwaveable containers along with the stored slices of potatoes. After this, the pies are then wrapped and freezed with the help of worker. At last, it is ready to store or dispatch under 12 working hours with the help of truck.",
+  "word_count": 169,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but it misses some details and makes a few inaccuracies. For example, it doesn't mention the time limit for using the fresh salmon. It also incorrectly states that the pies are frozen with the help of a worker, when the diagram shows a freezer.",
+    "coherence": "The report is generally well-organized, but there are some instances of awkward phrasing and repetition. The use of paragraphs is appropriate, but the flow could be smoother.",
+    "lexical": "The report uses a range of vocabulary, but some words are not used accurately or appropriately. There are also some instances of repetition and redundancy.",
+    "grammar": "The report contains several grammatical errors, including incorrect verb tenses, articles, and prepositions. The sentence structure is sometimes awkward and difficult to follow."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

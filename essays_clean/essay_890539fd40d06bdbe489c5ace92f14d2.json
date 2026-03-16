@@ -1,0 +1,21 @@
+{
+  "id": "dd162988-6bd7-49c8-b7d6-19ed15df91fb",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The first pie chart demonstrates the power usage of a typical Australian household, while the second chart presents data on the percentages of greenhouse effects of the power-consuming equipment in this country.\nGenerally, the more energy a household appliance uses, the more greenhouse gas it emits.\nAs can be seen, the energy that was used for water heating and keeping the house warm is half of the energy required in an average family. Refrigeration, lighting, and cooling utilize around ten percent of energy, whereas all other appliances consume the rest of the almost one-quarter energy share in this state.\nAs the second pie chart suggests, water heating and other equipment contribute to the highest percentage of gas emission, which is respectively 32 and 28 percent. The lowest amount of gas emission belongs to cooling and lighting, that is nearly 10 percent, and this correlates with the amount of energy that these equipment use. Cooking, stand by and lighting combinedly contribute to 14% gas production which is almost the same as the amount produced by other appliances in a house.",
+  "word_count": 179,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the charts and makes relevant comparisons. There is a minor omission in the report, as it does not mention the specific percentage of energy used for heating and water heating, which are the two largest categories. However, the report does accurately describe the relative proportions of energy use and greenhouse gas emissions for the other categories.",
+    "coherence": "The report is well-organized and easy to follow. The information is presented in a logical order, and the use of cohesive devices is effective. The report could be improved by using more sophisticated linking words and phrases to create a smoother flow.",
+    "lexical": "The report uses a wide range of vocabulary, including some more sophisticated terms. The vocabulary is generally used accurately and appropriately. The report could be further enhanced by using more precise and varied vocabulary to describe the data.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses them accurately and appropriately. The grammar and punctuation are error-free."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

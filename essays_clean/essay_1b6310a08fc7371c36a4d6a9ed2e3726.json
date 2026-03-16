@@ -1,0 +1,21 @@
+{
+  "id": "f519c6fc-a517-41a1-9207-708bdbbbd7c6",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "Some experts suggest people a method to solve the environmental problem is to increase the cost of fuels and all vehicles.  \r\n\r\nTo what extent do you agree with this point? and make comparisons where relevant.",
+  "essay_text": "Environmental pollution has been a viral topic in contemporary society. One of the biggest contributors to air pollution goes to carbon dioxide emission. It is disagreed that the solution to solve this problem is to charge more for fuels and all vehicles. Finding substitutions for oil which is more environmentally friendly and issuing policies to impose high penalties on using extra cars  would be more effective measures.",
+  "word_count": 67,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.5,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Prompt:* To what extent do you agree? Make comparisons.\n        *   *Content:* The writer states a position (\"It is disagreed\"). They offer alternative solutions (\"Finding substitutions...\", \"issuing policies...\").\n        *   *Issues:* It is extremely short. There is no development, no explanation of *why* the price hike won't work, no explanation of *why* the alternatives work, and no comparisons (as requested in the prompt). It's just a thesis statement.\n        *   *Score:* Because it is so short and undeveloped, it fails to address the task requirements properly. It's not \"off-topic,\" but it's severely underdeveloped. A score of 4 or 5 seems appropriate. Let's go with 4.5 because there is a clear position, but it's barely an essay.",
+    "lexical": "*   *Vocab:* \"viral topic,\" \"contemporary society,\" \"carbon dioxide emission,\" \"substitutions,\" \"impose high penalties.\"\n        *   *Issues:* \"viral topic\" is a bit informal/colloquial for an academic essay (usually \"hot topic\" or \"pressing issue\"). \"goes to carbon dioxide emission\" is awkward phrasing.\n        *   *Score:* 6.0. There is an attempt at less common vocabulary (\"contemporary,\" \"substitutions,\" \"impose\"), but the range is limited by the length."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay.\n    *   **Input:** A short essay (actually, it looks like an introduction and a thesis statement, but it's very short - likely under-length).\n    *   **Prompt:** \"Some experts suggest people a method to solve the environmental problem is to increase the cost of fuels and all vehicles. To what extent do you agree with this po",
+  "_original_topic": "Some experts suggest people a method to solve the environmental problem is to increase the cost of fuels and all vehicles.  \r\n\r\nTo what extent do you agree with this point? and make comparisons where relevant.\n\nEnvironmental pollution has been a viral topic in contemporary society. One of the biggest contributors to air pollution goes to carbon dioxide emission. It is disagreed that the solution to solve this problem is to charge more for fuels and all vehicles. Finding substitutions for oil which is more environmentally friendly and issuing policies to impose high penalties on using extra cars  would be more effective measures."
+}

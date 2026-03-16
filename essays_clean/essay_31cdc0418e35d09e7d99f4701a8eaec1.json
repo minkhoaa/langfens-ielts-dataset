@@ -1,0 +1,21 @@
+{
+  "id": "35219a2b-d44f-4a3a-a366-5e97211c2182",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10879 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line chart provided illustrates the percentage of income share received by the top 1 percent in 7 countries over a 40-year period starting from 1975. Initially, the rates of these countries were relatively similar, but over time, the data showed dispersed increases, particularly notable for the U.S., while some countries like Canada, Germany, and the UK remained relatively close in their final rates.\nThe percentage of income share for the U.S. started at around 8%. There was marginal growth in the first decade, followed by a sharp rise to 13% in 1985. Subsequently, the U.S. saw a significant increase, reaching a peak of 19% in 2012 and ending slightly lower at 18% in 2015, the highest among the 7 countries.\nLooking at the initial values in 1975 for the other 6 countries, Germany stood out with a starting level of 10%, while the rest ranged between 6% and 8%. The UK’s percentage was only available from 1990, starting at 9%. In 2008, the UK and Canada were at the same level of 14%, while Germany reached a peak at 15%. Two years later, these three countries converged at around 13%.\nAmong the remaining three countries, France had the highest starting point at 8%, similar to Canada. These rates experienced minimal fluctuations until Japan and Italy both settled at 9% in 2010, lagging just over 1% behind France before catching up to the same level a year later.",
+  "word_count": 238,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed overview of the data presented in the line graph, covering the share of income earned by the top 1 percent in 7 countries from 1975 to 2015. The key trends and variations are accurately described, with some minor inaccuracies and omissions.",
+    "coherence": "The report is well-structured with clear paragraphing and logical progression of ideas. Cohesive devices are used effectively to connect information within and between sentences. However, there are a few instances where the flow could be improved for better coherence.",
+    "lexical": "There is a wide range of vocabulary used appropriately to describe the trends in the data. The report demonstrates a good command of lexical resources with precise and varied vocabulary choices. Some complex terms related to income distribution are effectively utilized.",
+    "grammar": "A variety of grammatical structures are employed throughout the report, showcasing flexibility and accuracy. The sentences are mostly error-free, with correct punctuation and grammar used consistently. Some minor errors are present but do not impede overall understanding."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "67789ea8-4e8d-448c-9a3f-dcf034a43a94",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows how a biofuel called ethanol is produced. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The provided diagram illustrates the process of producing the biofuel, ethanol.\nOverall, there are 7 stages in producing ethanol, beginning with harvesting the plants and crops, ending with adding microbes and using it for transportation. Sunlight and carbon dioxide are the main energy sources for the growth of plants and trees. Once the plants are fully grown, they are harvested using a special machine known as a pre-processor. The next stage involves putting to cellulose, so that they can be wrapped.\nHowever, after that, it undergoes processes such as chemical transformations. Subsequently, sugars and microbes are added, from which the ethanol is produced. These give special mixture for biofuel. Also, it is used for transportation which emitts carbon dioxide from plans, trucks, and cars, that relieves to air. Finally, the ethanol is used for transportation in vehicles such as planes, trucks, and cars, which emit carbon dioxide into the atmosphere.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some key details and has some inaccuracies.",
+    "coherence": "The report has some issues with flow and clarity, and the paragraphing could be improved.",
+    "lexical": "The report uses a good range of vocabulary, but some choices are not entirely accurate or appropriate.",
+    "grammar": "There are several grammatical errors that affect the clarity and fluency of the report."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

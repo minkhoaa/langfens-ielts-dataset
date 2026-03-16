@@ -1,0 +1,21 @@
+{
+  "id": "5835e48e-49df-4f25-be65-c17c3e44698a",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #3039 from hai2131/IELTS-essays-task-1",
+  "essay_text": "A glance at the provided pie-chart reveals the information on percentages of energy consumption in gigawatts in two mentioned years.\nExamining the data of the year 2015, fossil fuels had the greatest percentages (64%), and this trend was closely followed by other renewables with nearly 25% . In stark contrast , however , nuclear and wind consists a mere 6% and 5% respectively. while solar energy had the lowest popularity , which was only 2% .\nFor the data of the year 2040 , it is evident that the utility of fossil fuels will plunge and it will account for just over four in ten. Other renewables , meanwhile , will have the second with 21% . It is also interesting to note that solar will skyrocket from 2% to 18% . Wind on the other hand will soar more than double in the predicted year (2040). While nuclear energy will exhibit snow a negligible decline by a more 1% .\nOverall , it is evident that in the year 2015 total energy utilised was 6.688 GW which will double in the year 2040 with 11.678 GW. In the span of 25 years , the fossil fuels use as a major part of energy.",
+  "word_count": 204,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the information presented in the pie charts, comparing the proportions of energy capacity in 2015 and the predictions for 2040. However, there are some minor inaccuracies and omissions in the data interpretation. The report should focus more on the comparison of the data rather than individual percentages.",
+    "coherence": "The overall coherence and cohesion of the report are fairly good, with a clear structure and logical progression of ideas. However, there are some issues with sentence structure and word choice that affect the overall flow and coherence. Additionally, the report would benefit from more cohesive devices to link ideas more effectively.",
+    "lexical": "The report demonstrates a reasonably wide range of vocabulary, and some less common words and phrases are used. However, there are instances of inaccurate word choices and awkward phrasing that detract from the overall lexical resource. More precise and accurate vocabulary use would enhance the quality of the report.",
+    "grammar": "The report exhibits a mix of simple and complex sentence structures, showcasing some variety. However, there are several grammatical errors, including subject-verb agreement, tense consistency, and awkward phrasing, which impact the overall accuracy and fluency of the report. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

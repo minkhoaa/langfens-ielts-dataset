@@ -1,0 +1,21 @@
+{
+  "id": "e70e292d-a6d3-41c3-8022-2450ed6dca59",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The process diagram details the steps by which liquid chocolcate is produced from cocoa beans.",
+  "essay_text": "The following process diagram illustrates the process of producing chocolate. The process consists of ten steps, in total, starting with the cultivation of cocoa trees and ending with the production of liquid chocolate.\nThe process begins with the cultivation of cocoa trees, which are grown in regions such as South America, Africa, and Indonesia. Once the pods ripen and turn red, they are harvested, and white cocoa beans are extracted from them. The cocoa beans are then fermented. After fermentation, they are spread out on large trays for drying in the sun.\nSubsequently, the dried beans are placed into large sacks and transported carefully to the factory by train or lorry. At the factory, the beans undergo roasting at a temperature of around 350 degrees Celsius. They are then crushed to remove the outer shells. In the final stage, the inner part of the beans is pressed to produce rich liquid chocolate.",
+  "word_count": 152,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report accurately describes the main stages of chocolate production. Minor details are omitted, but the overall understanding is excellent.",
+    "coherence": "The report is well-organized and easy to follow. The logical flow of information is clear and well-structured.",
+    "lexical": "The vocabulary used is appropriate and accurate. While a wider range could be used, the current selection is sufficient and effective.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "204e812d-5a70-4028-b0f5-18afe4fc7347",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9099 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line graph illustrates the number of exported rubber ducks from the UK, EU, and USA between 2013 and 2017.\nOverall, it is evident that the figures for the UK and EU increased, whereas those for the USA decreased. Notably, the EU had the highest starting and ending points, while the USA had the lowest numbers of exported rubber ducks over the period.\nAs depicted in the graph, the EU’s rubber duck exports began at 30,000 in 2013, experienced a slight increase to around 32,000 in 2014, and then sharply declined to just over 20,000 in 2015. Subsequently, they steadily increased to 40,000 by 2017.\nIn contrast, the UK’s exports started at 20,000 rubber ducks in 2013, dipped to about 19,000 in 2014, and then saw significant growth to around 39,000 by 2017.\nRegarding USA exports, they commenced at 10,000 in 2013, peaked just above 15,000 in 2014, dipped slightly below 15,000 in 2015, and drastically declined to 1,000 by 2017.",
+  "word_count": 162,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task well by summarizing the trends in rubber duck exports for the UK, EU, and USA from 2013 to 2017. However, there are some inaccuracies in the data presented.",
+    "coherence": "The report is generally coherent and cohesive, with a clear structure and logical progression of ideas. However, there are some issues with accuracy and consistency in presenting the data.",
+    "lexical": "There is a good range of vocabulary used throughout the report. However, some inaccuracies and repetitions are present, affecting the overall lexical resource score.",
+    "grammar": "A variety of sentence structures are used, showcasing some flexibility. However, there are instances of grammatical errors and awkward phrasing that impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

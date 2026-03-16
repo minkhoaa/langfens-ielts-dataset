@@ -1,0 +1,21 @@
+{
+  "id": "ef72db27-54e1-4a5c-b8c8-8a5c4ce358d6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #13167 from hai2131/IELTS-essays-task-1",
+  "essay_text": "This report will describe a bar chart showing the averagerainfall for Australia last year by month and the average rainfall in Australia for the past forty years.\nOverall, it can be seen that the average rainfall for Australia last year was a little lower than average rainfall in Australia for the past forty years, but generally followed the same pattern.\nThe average rainfall of the last forty years in Australia decreased from a peak at the beginning of the year to lows in the months in the middle of the year. Towards the end of the year rainfall rose again. Rainfall data for last year generally followed the same trend as the last forty years’ average.\nAlthough the general pattern of the two sets of data is similar, there are some differences. The line representing the accumulation of the average rainfall from the past forty years begins at around eighty millimetres in January and then drops sharply to around thirty millimetres in April. Rainfall then drops slowly to around thirteen millimetres in September and then again rises steadily to just under sixty millimetres in December. Average rainfall for the last year was a little lower than the forty-year average for most months, excepting March, May, June and November when the rainfall was a little heavier. August and October were particularly dry when compared with the forty-year average, at around five millimetres each compared with about fifteen and twenty millimetres each respectively for the forty-year average.",
+  "word_count": 245,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a good overview of the main features of the data and makes relevant comparisons. However, there are some minor inaccuracies and omissions in the data summary.",
+    "coherence": "The report is generally well-organized and coherent. There is a logical progression of ideas and the use of cohesive devices is effective. Some minor improvements could be made to enhance cohesion.",
+    "lexical": "There is a good range of vocabulary used throughout the report. Some terms could be more precisely used, and a wider variety of vocabulary could further enhance the lexical resource.",
+    "grammar": "A wide range of grammatical structures is used with generally good control. Some errors in sentence structure and tense consistency are present, affecting overall accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

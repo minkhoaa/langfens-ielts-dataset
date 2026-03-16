@@ -1,0 +1,21 @@
+{
+  "id": "d085cabd-d8e8-4d20-8490-c5ff3dc08bf3",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows a simple system that turns dirty water into clean water.",
+  "essay_text": "The diagram illustrates the progress involved in the filteration of contaminated water into drinkable liquid.\nOverall, this purification system is relatively simple and effective for small-scale production. The enhancing water quality is performed through two main steps, including refining and storing.\nTo begin with, polluted water is initially treated in a storage drum with three types of mineral. The barrel is filled with sand, charcoal, and gravel. Water is poured into the first barrel and filtered completely as these materials are responsible for refining the untreated water, through which progress each layer effetively filters various dirt particles.\nAfter treated, cleaned water is kept in a separate barrel with a tap for water using purposes. The water flows into another barrel, which has its lid cover in case of vapouration, through a tube and is stored in it afterward. Ultimately, drinking water is now available after a series of purifying steps.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the water purification system, but could benefit from more specific details about the process and the role of each layer in the filtration process.",
+    "coherence": "The report is generally well-organized, but some sentences lack clarity and flow, making it slightly difficult to follow the process.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an awkward way.",
+    "grammar": "The report contains a few grammatical errors that affect the overall clarity and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

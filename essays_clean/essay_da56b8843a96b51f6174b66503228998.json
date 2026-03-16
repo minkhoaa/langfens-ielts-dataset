@@ -1,0 +1,21 @@
+{
+  "id": "d9aa5aa7-70ad-4797-9d99-889d01418651",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9851 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart shows how often people ate at fast food restaurants in the USA between 2003 and 2013, divided into six categories: “Every day”, “Several times a week”, “Once a week”, “twice a month”, “A few times a year” and “Never”.\nOverall, in all three years, the two largest groups were those eating in fast food restaurants once a week and those eating there once of twice a month. The smallest were those eating there daily and those never eating there. People eating in fast-food restaurants once a week presented highest percentage in both 2003 and 2006 in the USA at about 31 and 33 percent. But its dropped to roughly 30% in 2013. Those eating once or twice a month first decreased from 30% to 25% in 2003 and 2006 and then it went up to around 33% in 2013.\nPeople eating in fast-food restaurants several times a week varied from 15% to 20%, whereas the percentage eating there a few times a year showed an increase from 13% to 15% over the years. In 2003 about 4% of people ate fast food daily, while 5% never ate it, by 2013 daily eating dropped to 3%, while those who never ate it increased to 7%.",
+  "word_count": 207,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 6.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but misses some key details and trends.",
+    "coherence": "The report is generally well-organized, but some sentences are grammatically incorrect and make the flow of information difficult to follow.",
+    "lexical": "The report uses a good range of vocabulary, but some words are used incorrectly or in an unnatural way.",
+    "grammar": "The report contains a number of grammatical errors, which affect the overall clarity and accuracy of the message."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

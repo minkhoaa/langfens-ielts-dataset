@@ -1,0 +1,21 @@
+{
+  "id": "bb98d240-175a-4222-a425-85de4f179097",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #7023 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph compares the frequency of immigration and emigration in the territory of the United Kingdom between 1991 and 2008. The bar chart presents data on net migration throughout the same frame of time.\nOverall, both immigration and emigration witnessed an increase by 2008; While net migrations had its peak in 2004 and 2008, it decreased in total.\nIn 1999, almost 460,000 people immigrated to the UK; its features continued with fluctuations and periodic stabilities between numbers of 500,000 and 600,000. However, it ended up with a slight rise in 2008, at about 600,000. In comparison, emigration started at about 300,000 people, which also saw oscillations over the period, before dropping remarkably by nearly 50,000 in 2007. Furthermore, the trend recovered slightly after a year, to above 410,000.\nIn contrast, net migration’s features hovered between 150,000 and 200,000 for most of the given time, reaching a solid 200,000 in 2006. Except for 2004 and 2007, when its number exceeded and gained about 220,000.",
+  "word_count": 164,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed comparison of immigration, emigration, and net migration trends in the UK from 1999 to 2008. However, there are some inaccuracies in the years mentioned, as the graph actually covers the period from 1999 to 2008, not 1991. Additionally, the description of the net migration trend could be more precise.",
+    "coherence": "The report is well-organized with clear paragraphs discussing immigration, emigration, and net migration separately. Transition words could be used more effectively to improve the overall coherence.",
+    "lexical": "The report demonstrates a good range of vocabulary related to migration trends. To enhance lexical resource, more varied and sophisticated vocabulary could be used.",
+    "grammar": "There is a variety of sentence structures used throughout the report. Some minor grammatical errors are present, such as subject-verb agreement and preposition usage."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

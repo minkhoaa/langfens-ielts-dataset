@@ -1,0 +1,21 @@
+{
+  "id": "8ca424cd-8d56-4c2c-ace2-f163b8f682fa",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10643 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the unemployment rates among individuals aged 15-24 and the overall percentage of jobless individuals in five European nations in 2005. Overall, it is apparent that the rate of unemployed young workers is higher than the general percentage in these countries during the surveyed period.\nFrom the data presented, it is evident that the unemployment rate for individuals in the 15-24 age group in Poland (approximately 36%) was nearly double that in Hungary, which stood at about 18%, placing Poland at the top in terms of jobless population. Following Poland, Italy had almost 24% of young individuals unemployed. Moreover, while around 14% of young Germans were without work, Denmark’s unemployment rate in the same age group was nearly half of that figure.\nLooking at the overall unemployment rates, Poland also held the highest position with approximately 15% of its population being unemployed. In contrast, Denmark had the lowest unemployment rate at just over 3%. Germany had a relatively high unemployment rate of about 10%, placing it in second position for overall unemployment. Italy had around 8% of its population unemployed, slightly higher than Hungary, which had roughly 6% unemployed, ranking them third and fourth for the most unemployed population, respectively.",
+  "word_count": 203,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 7.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but there are some minor inaccuracies in the figures. The report also misses the opportunity to make some comparisons between the youth unemployment rates and the overall unemployment rates in each country.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and the information flows smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

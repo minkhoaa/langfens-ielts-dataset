@@ -1,0 +1,21 @@
+{
+  "id": "0260d221-b939-4cef-9b6c-1d2122c1be3c",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_1",
+  "topic": "Human activities have negative effects on plants and animals species. Some people think that is too late to do anything about effective measures can taken to improve this situation. Discuss both views and give your opinions.",
+  "essay_text": "It is widely acknowledged that natural life have been notably damaged from human civilization. Despite the optimistic believe, i do not agree that it is reversible damage for planet life. This essay aims to explore both views, which is sortable or not, and will provide supporting examples to arrive at  a reasoned conclusion.",
+  "word_count": 53,
+  "band_overall": 4.5,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": 4.0,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "*   *Issue:* The essay is only one paragraph long (approx. 50 words). The prompt asks to \"Discuss both views and give your opinions.\"\n        *   *Content:* It states a position (\"I do not agree that it is reversible\" - wait, \"reversible\" means it *can* be fixed. If they don't agree it's reversible, they think it's permanent. But the prompt says \"Some people think it is too late...\". If the writer thinks it's *not* reversible, they agree with the \"too late\" view. However, the phrasing \"Despite the optimistic believe\" suggests the other view is optimistic. This is confusing.\n        *   *Length:* It is severely under-length. IELTS requires at least 250 words. This is likely around 50 words.\n        *   *Score:* Because it is drastically under-length and fails to address the body of the prompt (no discussion of views, no examples), the score will be heavily penalized. It's essentially an introduction only.\n        *   *Band:* < 4.5 (likely 3 or 4). Let's go with 4.0 because it addresses the topic generally but fails to develop it.",
+    "lexical": "*   *Vocabulary:* \"natural life\", \"damaged\", \"human civilization\", \"optimistic believe\" (error), \"reversible damage\", \"planet life\".\n        *   *Errors:* \"natural life\" (awkward), \"believe\" (noun vs verb), \"sortable\" (wrong word choice - likely meant \"solvable\").\n        *   *Range:* Limited.\n        *   *Score:* 5.0. Some attempts at less common vocabulary (\"reversible\", \"civilization\"), but errors cause strain (\"sortable\")."
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate a specific IELTS Writing Task 2 essay.\n    *   **Input Essay:** A short paragraph (looks like an introduction only, or a very short essay). The prompt is about human activities affecting plants/animals and whether it's too late to act.\n    *   **Scoring:** 0.5 increments, strict adherence to criteria (TR, CC, LR, GRA), average for final score.\n    *   **Output F",
+  "_original_topic": "Human activities have negative effects on plants and animals species. Some people think that is too late to do anything about effective measures can taken to improve this situation. Discuss both views and give your opinions.\n\nIt is widely acknowledged that natural life have been notably damaged from human civilization. Despite the optimistic believe, i do not agree that it is reversible damage for planet life. This essay aims to explore both views, which is sortable or not, and will provide supporting examples to arrive at  a reasoned conclusion."
+}

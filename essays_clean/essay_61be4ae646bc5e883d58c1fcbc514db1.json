@@ -1,0 +1,21 @@
+{
+  "id": "c0b1465b-ed07-4279-8797-b02bd7e94b9d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #10008 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The bar chart illustrates information about the number of men and women in further education, whether part-time or full-time, in the UK, and how it changed over different three periods.\nIt is clear that the number of men and women in further education for full-time studies has steadily increased. The number of women in part-time education has significantly increased, whereas the number of men has fluctuated.\nIn 1970/71, the number of men in part-time education was approximately 1,000,000, and about 100,000 men were studying full-time, while there were approximately 50,000 women studying full-time, which was the lowest point on the graph. The number of men and women in part-time education was 1,000,000 and approximately 780,000, respectively.\nBy 1990/91, the number of women in part-time education had dramatically increased to approximately 1,100,000, which was the highest point on the graph, while there was a significant decrease in the number of men in part-time education, and the number of men and women who were studying full-time was the same, at 280,000.",
+  "word_count": 169,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.0,
+  "band_lexical": 6.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task, but there are some inaccuracies and omissions. The writer identifies the main trends, but some specific data is incorrect or missing.",
+    "coherence": "The report is generally easy to follow, but there are some cohesion issues. The writer uses transitional phrases, but the connections between sentences could be smoother.",
+    "lexical": "The writer uses a range of vocabulary, but there are some repetitive and simple word choices. More precise and sophisticated vocabulary could be used to describe the data.",
+    "grammar": "The writer demonstrates a good range of sentence structures, but there are some minor errors in grammar and punctuation. More attention to detail is needed to achieve accuracy."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

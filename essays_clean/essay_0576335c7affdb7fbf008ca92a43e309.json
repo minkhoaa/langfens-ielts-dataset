@@ -1,0 +1,21 @@
+{
+  "id": "81c3a47a-10f0-40b2-a6c6-26b36ee13d95",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9915 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar chart gives statistical analysis about the proportion of resident coming to movie theaters in one European nation on week days and weekend from 2003 to 2007.\nOverall, Saturday had the highest proportion of visitors while the percentage of visitors on Friday remained unchanged during the period shown. Additionally, the proportion of cinema tickets on Wednesday declined over four years mentioned.\nIn 2003, the percentage of resident going to cinemas was highgest and estimated around 40%. While the proportion of cinemas visitors on Friday and Sunday reached the equal point at 30%. Over the next following four years, the percentage of ticket sold in cinemas on Saturday reached a peak around 45% on 2005 and decreased slightly to around 43% in 2007. In similarity, that of ticket sold on Sunday went up and down around 33% in 2007. However, the figures for movie theaters visitors remained almost unchanged between 2003 and 2007 at 30% in 2003.\nTurning to the other days of the week in 2003. The proportion of resident going to cinemas was highgest on Tuesday, while that of cinemas visitors on Monday, Wednesday and Thursday were around 10%, 17%, 12% respectively. Over the next four years, the figures for cinemas tickets sold on Tuesday rose down and up around 18% and 14%. In contrast, that of cinemas visitors on Monday grew minimally to around 14% in 2005 and dropped slightly to 12% in 2007. In addition, the figures for resident coming to cinemas fell gradually to 9% from 2003 to 2007.",
+  "word_count": 255,
+  "band_overall": 5.0,
+  "band_task_response": 5.5,
+  "band_coherence": 5.5,
+  "band_lexical": 4.5,
+  "band_grammar": 4.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a general overview of the data presented in the bar chart, discussing the trends over the years and days of the week. However, there are some inaccuracies and omissions in the data interpretation, such as incorrectly stating that Friday's percentage remained unchanged and inaccurately describing the values for some days.",
+    "coherence": "The report is mostly coherent and organized, with a clear introduction, body, and conclusion. There is an attempt at paragraphing, but some paragraphs could be more logically divided to improve the overall structure.",
+    "lexical": "There is an adequate range of vocabulary used, but there are some inaccuracies and awkward phrasings throughout the report. More precise and varied word choices could enhance the overall lexical resource.",
+    "grammar": "While a variety of sentence structures are attempted, there are several grammatical errors present, including verb tense inconsistencies, subject-verb agreement issues, and word form errors. More attention to grammatical accuracy is needed."
+  },
+  "level": "B1",
+  "quality_tier": "complete"
+}

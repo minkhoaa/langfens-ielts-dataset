@@ -1,0 +1,21 @@
+{
+  "id": "3a7ddca4-d48d-43e9-8b93-570be730cefe",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram illustrates the process that is used to manufacture bricks for the building industry.",
+  "essay_text": "The flow chart shows how bricks are produced for, and delivered to the building industry.\nOverall, there are 7 stages in the whole brick producing process, beginning with clay excavation and ending with the delivery of the bricks to the customers.\nFirstly, clay is dug up by using a big digger. To get rid of the oversized pieces, clay is placed on a metal grid and small pieces drop onto a large roller. At the next stage, sand and water are added to the clay. After the bricks are shaped by using a wire cutter or a mould, they are moved to a drying oven for 24 to 48 hours.\nThose bricks are then fired in a special kiln at a moderate temperature (200c – 980c) at the fourth step. Afterwards, they continue to be heated for the second time at a higher temperature (870c – 1300c) in another kiln. Before being packaged at the sixth stage, the bricks are treated in a cooling chamber for 48 to 72 hours. The entire brick producing process concludes after the bricks are delivered to customers.",
+  "word_count": 183,
+  "band_overall": 7.0,
+  "band_task_response": 7.0,
+  "band_coherence": 7.0,
+  "band_lexical": 7.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a clear overview of the brick production process, covering the main stages as requested. However, there is a minor inaccuracy in the description of the cooling chamber as the final stage, which is not in line with the provided information.",
+    "coherence": "The report is generally well-organized with a clear introduction and overview. The use of cohesive devices helps to link the stages of the process. However, there are some minor issues with coherence, such as the inaccurate placement of the cooling chamber as the final stage.",
+    "lexical": "There is a good range of vocabulary used to describe the brick production process. The report demonstrates a varied use of lexical items related to manufacturing. However, there are some instances of repetition and a lack of more precise vocabulary.",
+    "grammar": "The report exhibits a wide range of grammatical structures, and the majority of the sentences are accurately constructed. However, there are a few instances of grammatical errors and awkward phrasing that slightly affect the overall fluency and coherence of the report."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "bf8fb546-26da-4f67-b9a9-bb167c18ecba",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the various stages involved in publishing a book.",
+  "essay_text": "The diagram illustrates the different stages through which a book should go through to be published.\nOverall, a book publishing process is a time-consuming and complex process that includes writing, detailed analyzes by a publishing house and subequent start of sales.\nThe process commences with a writing being written and then sent to the publishing houses. Once there, it should be analyzed by editors to ensure that the book alligns with all conventional rules and does not contain any mistakes. After the proper studying of the book, the contract is made between the author and the publishing house to get permission for further process with the book.\nAfterward, the layout is designed for the book content pages. In the following stages, the final decisions should be agreed upon for book to be printed. After being printed, the books are binded with a covering and then distributed to bookshops for sale.",
+  "word_count": 150,
+  "band_overall": 6.0,
+  "band_task_response": 7.0,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 5.5,
+  "criteria_feedback": {
+    "task_response": "The response addresses the task by describing the stages involved in publishing a book. However, there are some inaccuracies and omissions in the content, such as missing some key stages like 'Studying by Editors' and 'Contract Made With Publishing House'.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear overall structure. However, there are some issues with paragraphing and some ideas are not logically connected, affecting the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the quality of the report.",
+    "grammar": "A variety of sentence structures are attempted, but there are errors in verb tense consistency, subject-verb agreement, and word choice. More attention to grammatical accuracy is needed."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

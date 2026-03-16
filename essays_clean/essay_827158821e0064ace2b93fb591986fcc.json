@@ -1,0 +1,21 @@
+{
+  "id": "321d5ed1-7c04-4586-ac03-cb6264899bce",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6272 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided bar graph illustrates the age distribution of the population in Iceland over the period from 1990 to 2020.\nOverall, the most notable trend observed is the significant increase in the proportion of individuals in the 25-54 age category, while the younger age groups experienced slight declines. Conversely, the proportions of the two older age groups remained relatively stable.\nSpecifically, the age group spanning 25-54 years witnessed a substantial surge from around 33% in 1990 to nearly 50% in 2020. In contrast, the percentage of individuals in the 0-14 and 15-24 age brackets decreased marginally over the same period. The older age cohorts, comprising individuals aged 55-64 and 65 and above, demonstrated minimal changes. The 65 and over age group maintained a consistent share of approximately 13% throughout the years, while the 55-64 age group only experienced a slight decline from roughly 14% to 10% of the total population.\nIn sharp contrast to the aforementioned trends, the 0-14 age group declined from slightly over 25% in 1990 to just under 20% by 2020. A similar pattern was observed for the 15-24 age group, which decreased from slightly above 20% in 1990 to nearly 10% in 2020.",
+  "word_count": 197,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and detailed summary of the main features of the age distribution in Iceland between 1990 and 2020. It effectively compares the different age groups over the years, highlighting the significant increase in the 25-54 age category and the slight declines in the younger age groups. However, there could have been a more direct comparison between the older age groups in the report.",
+    "coherence": "The report is well-organized with a clear introduction, body paragraphs, and conclusion. The information is presented logically, and there is a good use of cohesive devices to connect ideas. The report could further improve coherence by ensuring smoother transitions between sentences and paragraphs.",
+    "lexical": "The report demonstrates a wide range of vocabulary, with precise and accurate use of words to describe the age distribution trends. There is a good variety of vocabulary related to percentages and age groups. To enhance the lexical resource further, more sophisticated vocabulary could be incorporated.",
+    "grammar": "A wide range of grammatical structures is used effectively throughout the report. The sentences are mostly error-free, and there is a good mix of simple and complex structures. To improve grammatical range and accuracy, more complex sentence structures could be utilized."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

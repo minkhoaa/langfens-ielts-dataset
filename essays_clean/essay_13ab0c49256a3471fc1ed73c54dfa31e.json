@@ -1,0 +1,21 @@
+{
+  "id": "f6dbe53d-75ed-464e-993e-716ace517905",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #1871 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided line chart illustrates the number of individuals participating in various activities at a social establishment in Melbourne, Australia over a span of 20 years, starting from 2000.\nOverall, the data highlights that Film Club had the highest attendance figures consistently. While Amateur Dramatics witnessed a decline, both Table Tennis and Musical Performances saw an increase in participants. Fluctuations were observed in attendance for Film Club and Martial Arts.\nInitially, Film Club had approximately 65 members in 2000, with a slight decrease to 60 participants by 2010, rebounding to 67 members by 2020, holding the top position. Conversely, Martial Arts maintained a consistent participation level with around 35 individuals in 2000 and 2020, securing the third position. In contrast, Amateur Dramatics experienced a substantial drop from 25 participants in 2000 to only 11 attendees in 2020, ranking lowest among the activities.\nRegarding Table Tennis, attendance started at around 27 members in 2000, increased slightly to 32 participants, and further surged to 46 attendees by 2020, reaching its peak. Lastly, Musical Performances had no participants in the initial years, but by 2010, it attracted its first 11 individuals. Thereafter, numbers grew significantly to about 21 participants in 2020.",
+  "word_count": 198,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 7.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data and accurately describes the trends for each activity. There is a minor omission in the description of Musical Performances, which did not have zero participants in the initial years, but rather a small number.",
+    "coherence": "The report is well-structured and easy to follow. The paragraphs are logically organized and flow smoothly. There is a minor issue with the use of conjunctions in one sentence, which could be improved for better clarity.",
+    "lexical": "The report uses a wide range of vocabulary, including some sophisticated terms. The language is generally accurate and appropriate, but there are a few instances where more precise vocabulary could be used.",
+    "grammar": "The report demonstrates a good command of grammar and punctuation. However, there are a few minor errors that could be corrected for greater accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

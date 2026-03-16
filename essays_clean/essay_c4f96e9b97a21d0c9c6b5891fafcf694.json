@@ -1,0 +1,21 @@
+{
+  "id": "53e4daf6-5ba2-40aa-a1c8-90440b9a3b52",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "WRITING TASK 1 You should spend about 20 minutes on this task. The bar and line chart below shows average monthly temperatures and bathing suit sales in New York for the first 6 months of 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words",
+  "essay_text": "The bar chart illustrates the monthly revenue from swimsuit sales in New York City between January and June of 2021, while the line chart complements this information by providing insight into the mean monthly temperature. Units are reported in hundreds of thousands of US dollars and degrees Fahrenheit, respectively.\nOverall, we saw a massive surge in bathing suit sales leading up to the summer months, after which it plummeted, as well as increasing temperatures likely driving those changes.\nThe sales started at around $100,000 in January, followed by a steady $25,000 increase per month for the next two months, while the temperature was measured at around 30 degrees for the first two months and rose by about 8 degrees in March to an average of just under 40 degrees. In April, the money spent by customers almost doubled, reaching $300,000 and recording an all-time high, while the temperature gain remained constant, at 10 degrees per month for the rest of the tracked period, reaching 65 degrees in July.\nSurprisingly, leading into the hotter months, the revenue showcased a massive drop of over two-thirds in May to $80,000. This downward trend persisted in June, with monthly sales hitting a historic low of a mere $20,000.",
+  "word_count": 204,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report is well-structured and mostly addresses the task. However, there are some inaccuracies in the data interpretation that prevent a higher score. The overall trend is described, but some specific data points are not entirely accurate when compared to the provided chart.",
+    "coherence": "The report is coherent and easy to follow. The information flows logically, and the paragraphs are well-structured. The use of cohesive devices is effective.",
+    "lexical": "The report uses a range of vocabulary appropriate to the task. While the language is mostly accurate, some more precise and sophisticated vocabulary could enhance the report.",
+    "grammar": "The grammar is accurate and error-free. A wide range of grammatical structures is used effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

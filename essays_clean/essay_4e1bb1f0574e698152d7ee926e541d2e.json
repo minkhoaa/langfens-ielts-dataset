@@ -1,0 +1,21 @@
+{
+  "id": "68d19ffb-8f85-4383-9e37-0002801c713c",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The flow chart illustrates the stages taken place in manufacturing sugar from sugar cane.\nOverall, the process essentially encompasses seven steps, starting with growing sugar canes and ending with drying and cooling processed sugar.\nInitially, sugar canes are grown on the ground for a period of 12 to 18 months. Once the sugar canes are ready for harvest, they will be collected by either a mechanical reaper or manually by farmers. The following stage involves crushing sugar canes via a specialized crusher to collect the its juice. This juice is then purified with a limestone filter in order to get rid of the unwanted fibers. Afterwards, the juice will be poured into a heated pot and. then evaporates into a thick syrup. Subsequently, sugar crystals are separated from the syrup, which is called the stage of centrifuging. Eventually, these sugar crystals are transferred into a metal container to dry out and release heat, ready for packaging and sale.",
+  "word_count": 158,
+  "band_overall": 6.5,
+  "band_task_response": 6.0,
+  "band_coherence": 6.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a general overview of the manufacturing process for making sugar from sugar cane, covering the key stages. However, the report mentions seven steps instead of the six steps shown in the diagram. The comparison of the steps and the main features could be more detailed.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear progression of ideas. Paragraphing is appropriately used to separate different stages of the process. Some minor issues with cohesion could be addressed by linking ideas more explicitly.",
+    "lexical": "There is a good range of vocabulary used to describe the manufacturing process. However, some inaccuracies and repetitions are present ('collect the its juice' should be 'collect its juice'). More varied and precise vocabulary could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. There are some grammatical errors and awkward phrasings that slightly affect clarity ('pouring into a heated pot and. then evaporates' should be 'poured into a heated pot and then evaporated'). More attention to grammatical accuracy and sentence structures would improve the overall score."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

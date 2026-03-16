@@ -1,0 +1,21 @@
+{
+  "id": "08fb047b-ed13-4da2-b8ee-7b9355a8010e",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The pie charts show the electricity generated in Germany and France from all sources and renewables in the year 2009.",
+  "essay_text": "The pie charts illustrate the sources of electricity generation in Germany and France in 2009, focusing on both total generation and renewable energy production.\nGermany generated 560 billion kWh of electricity, with conventional thermal power accounting for the largest share at 59.6%, followed by nuclear energy at 23%. Renewable sources contributed 17.4% of the total, with wind power (36.9%) and biomass (39.3%) being the leading renewable sources, alongside hydroelectric (17.7%) and solar power (6.1%).\nFrance, on the other hand, produced slightly less electricity, generating 510 billion kWh. Nuclear energy dominated the French energy mix, making up 76% of total electricity generation. Conventional thermal sources accounted for just 10.3%, and renewables contributed 13.7%. Among the renewable sources, hydroelectric power was by far the most significant at 80.5%, while wind and biomass accounted for 10.5% and 8.1%, respectively.\nOverall, while both countries utilized renewable energy, Germany had a more diversified renewable portfolio, whereas France relied heavily on nuclear power and hydroelectric energy for its electricity needs.",
+  "word_count": 164,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 8.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "Excellent overview of the data. All key features are accurately described and compared.",
+    "coherence": "The report is exceptionally well-structured and easy to follow. The information flows logically and smoothly.",
+    "lexical": "A wide range of sophisticated vocabulary is used precisely and naturally. The language is highly effective.",
+    "grammar": "The grammar is flawless. A wide range of structures is used accurately and appropriately."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

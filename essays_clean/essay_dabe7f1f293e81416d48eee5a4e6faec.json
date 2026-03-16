@@ -1,0 +1,21 @@
+{
+  "id": "96169a60-5683-427b-8d2d-134692f5c8f2",
+  "source_url": "https://huggingface.co/datasets/Jackrong/IELTS-writing-feedback-reasoning",
+  "task_type": "TASK_2",
+  "topic": "In some countries more and more people are becoming interested in finding out bout the history of the house or building they live in.\nWhat are the reasons for this?\nHow can people research this ?",
+  "essay_text": "Nowadays, myriads of people are keen on searching the background information of their houses. There are certain justifications for this trend such as style, safety, and superstition of the building. In order to find this people could rely on senior citizens nearby and in internet. \r\n\r\nFirstly, it is an undeniable fact that ensuring safety of the building is paramount at present. For instance,",
+  "word_count": 63,
+  "band_overall": 5.0,
+  "band_task_response": null,
+  "band_coherence": null,
+  "band_lexical": null,
+  "band_grammar": null,
+  "criteria_feedback": {
+    "task_response": "It addresses the prompt in the intro but fails to develop the arguments. It stops abruptly.",
+    "lexical": "** \"Myriads\" is a bit unnatural/awkward here (usually \"a myriad of\"). \"Justifications\" is okay. \"Senior citizens nearby\" is a bit clunky.\n        *   **Grammar:** \"In order to find this people...\" (missing comma or rephrasing needed). \"in internet\" (error).\n\n3.  **Determine Scoring Strategy for an Incomplete Essay:**\n    *   *Crucial Rule:* If the essay is significantly under length, the score is penalized. However, since I am acting as an examiner evaluating *what is there* to give feedback, I must note that the score is heavily impacted by the lack of development and length.\n    *"
+  },
+  "level": "B1",
+  "quality_tier": "scored",
+  "_original_essay_text": "<think>\n1.  **Analyze the User's Request:**\n    *   **Role:** Senior IELTS Writing Examiner (20+ years experience).\n    *   **Task:** Evaluate an IELTS Writing Task 2 essay based on official scoring criteria.\n    *   **Input:** An incomplete essay (it cuts off mid-sentence).\n    *   **Constraints:**\n        *   Use 0.5 increments.\n        *   Label criteria <4.5 if clearly below basic level.\n        *   Calculate overall score by averaging and rounding.\n        *   Follow specific Markdown struc",
+  "_original_topic": "In some countries more and more people are becoming interested in finding out bout the history of the house or building they live in.\nWhat are the reasons for this?\nHow can people research this ?\n\nNowadays, myriads of people are keen on searching the background information of their houses. There are certain justifications for this trend such as style, safety, and superstition of the building. In order to find this people could rely on senior citizens nearby and in internet. \r\n\r\nFirstly, it is an undeniable fact that ensuring safety of the building is paramount at present. For instance,"
+}

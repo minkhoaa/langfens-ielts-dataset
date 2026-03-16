@@ -1,0 +1,21 @@
+{
+  "id": "d2c8e92f-c285-43f7-b588-400e47c9af37",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #11576 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The provided chart illustrates the distribution of expenditure among UK residents of varying age groups in three categories in the year 2004.\nOverall, the data depicts a clear trend of increasing spending on food and drink as age advances, with the highest expenditure by the elderly group (76+). Entertainment spending remained relatively stable across age groups, while the 46-60 age group allocated the most funds towards restaurant and hotel expenses.\nThe expenditure on food and drink commenced at over 5% for individuals under 30, escalating consistently across age groups to peak at over 20% for those aged 76 and above. In contrast, spending on restaurant and hotel started below 15% for the under 30 age group, declined to around 2% for the 61-75 age group, before surging to over 5% for individuals aged 76 and above.\nEntertainment expenditure witnessed fluctuations in 2004, starting below 10% and reaching its pinnacle at over 20% for the age group 61-75, and then declining to below 15%. This category showed a consistent pattern across different age categories, with minor variations in spending percentages.",
+  "word_count": 179,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 8.0,
+  "criteria_feedback": {
+    "task_response": "The report addresses the task appropriately by summarizing the key information presented in the chart. Some minor inaccuracies and omissions are present, such as not mentioning the specific percentages for each age group in the different categories.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of ideas. Cohesive devices are used effectively to connect sentences and ideas. Some improvements could be made in maintaining consistency in referring to the age groups and categories.",
+    "lexical": "A wide range of vocabulary is used accurately to describe the data. The report demonstrates a good command of lexical resources with precise word choice. Some more varied vocabulary could enhance the overall lexical resource.",
+    "grammar": "The report showcases a variety of sentence structures that are used accurately. There are minor errors in grammar and punctuation, but they do not impede overall understanding. Paying attention to subject-verb agreement and tense consistency could further improve grammatical accuracy."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

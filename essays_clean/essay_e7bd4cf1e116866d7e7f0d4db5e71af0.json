@@ -1,0 +1,21 @@
+{
+  "id": "aaab35e2-8093-44ca-a320-88ca4607f447",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The line graph shows visits to and from the UK from 1979 to 1999, and the bar graph shows the most popular countries visited by UK residents in 1999.",
+  "essay_text": "The line chart depicts the number of UK residents, measured in millions, going abroad and visitors from overseas visiting the UK between 1979 and 1999, while the bar chart illustrates the five most popular countries visited by UK citizens in 1999. Overall, it is evident that there was an uptrend in visitors to and from the UK over the entire period, and UK residents visited France more frequently than any of the other four countries.\nAccording to the line graph, at the beginning of the period, overseas visitors traveling to the UK stood at 10 million, while UK residents visiting abroad were around 12 million. After this year, the number of visitors coming to the UK rose fairly insignificant at first before increasing gradually by the end of the period to just under 30 million, lower than the number of UK citizens going abroad. Whereas, the figure for UK residents traveling to other countries increased significantly over the following decade, peaking in 1999 at just above 50 million.\nConcerning the bar chart, in 1999, France was the most popular country visited by people from the UK, accounting for the biggest number at around 12 million. The second most popular country was Spain, followed by the USA. The former attracted approximately 9 million visitors, and the latter around 4 million. Additionally, Greece and Turkey represented the least popular countries, with just around 3 and 2 million visitors from the UK, respectively.",
+  "word_count": 240,
+  "band_overall": 7.5,
+  "band_task_response": 8.0,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 7.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a detailed summary of the main features of both the line graph and the bar chart, making comparisons where relevant. The word count meets the minimum requirement, and the key trends are accurately reported. However, there are a few minor inaccuracies in the data presented.",
+    "coherence": "The report is well-organized with clear paragraphing and a logical flow of information. Cohesive devices are used effectively to connect ideas within and between sentences. Some minor improvements could be made to enhance the overall coherence.",
+    "lexical": "There is a good range of vocabulary used throughout the report, and most words are used accurately. However, there is room for improvement in terms of more sophisticated vocabulary choices and expressions to enhance lexical resource.",
+    "grammar": "A wide range of grammatical structures is used effectively, demonstrating control and flexibility. The report is mostly free from grammatical errors, but a few minor mistakes are present."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

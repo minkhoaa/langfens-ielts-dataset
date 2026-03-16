@@ -1,0 +1,21 @@
+{
+  "id": "1b6ff3b1-0c9a-436e-b9f2-ce7e4e05bac6",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #9549 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The following bar chart illustrates the percentage of Australian males and females who obtained a post-school degree (skilled vocational diploma, undergraduate diploma, bachelor’s degree, postgraduate diploma, and master’s degree) in 1999.\nOverall, while the graduation rate was the highest for undergraduate diplomas among women, most male graduates held a skilled vocational diploma that year. Regarding the least gained degree, skilled vocational diplomas can be considered the least obtained for women, and undergraduate diplomas for men, respectively.\nAmong women, the second most obtained post-school qualification was the bachelor’s degree (about 55%) right after the undergraduate diploma, which just about 70% of women managed to achieve. It is also evident that only 10% of skilled vocational diplomas were awarded to female students. Furthermore, the proportion of females who received a postgraduate diploma was almost three-quarters of the proportion who held a master’s degree, 30% and 40%, respectively.\nMeanwhile, 90% of skilled vocational diplomas and 70% of postgraduate diplomas were gained by men, and approximately 35%, 45%, and 60% of bachelor’s degrees, postgraduate diplomas, and master’s degrees, respectively, were received by male students.",
+  "word_count": 180,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 6.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed summary of the information presented in the chart, highlighting the main features and making relevant comparisons. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is well-structured with clear paragraphs discussing each qualification category. There is good overall coherence and cohesion, but some sentences could be more concise for better clarity.",
+    "lexical": "The report demonstrates a good range of vocabulary and attempts to use varied expressions. However, there are instances of inaccuracies and awkward phrasing that slightly affect the lexical resource score.",
+    "grammar": "There is a variety of sentence structures used throughout the report, showcasing some complexity. However, there are grammatical errors and awkward phrasing that impact the overall score."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

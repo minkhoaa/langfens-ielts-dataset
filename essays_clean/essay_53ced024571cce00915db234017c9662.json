@@ -1,0 +1,21 @@
+{
+  "id": "4e1bef87-de3c-424f-9450-f844cb0e3090",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The illustrations below show how chocolate is produced. Summarise the information by selecting and reporting the main features.",
+  "essay_text": "The diagram explains how chocolate is made, starting from harvesting cacao pods to creating liquid chocolate. The process consists of several steps to transform raw cacao beans into the final product.\nFirst, cacao trees, which grow mainly in South America, Africa, and Indonesia, produce ripe red pods. These pods are harvested, and the cocoa beans inside are removed. The beans are then placed in specific conditions to ferment. Once fermentation is complete, the beans are dried naturally under sunlight.\nAfter drying, the beans are collected and stored in large sacks. These sacks are transported to factories using trains or trucks. At the factory, the beans are roasted at high temperatures to enhance their flavor. Next, they are crushed, and the shells are removed, leaving the inner parts. Finally, the inner portions are pressed, and liquid chocolate is extracted.\nThis process clearly shows how raw cacao is turned into liquid chocolate through a series of simple but essential steps.",
+  "word_count": 158,
+  "band_overall": 9.0,
+  "band_task_response": 9.0,
+  "band_coherence": 9.0,
+  "band_lexical": 9.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "All key stages are covered comprehensively and accurately.",
+    "coherence": "The report is well-structured and easy to follow, with seamless transitions between stages.",
+    "lexical": "Vocabulary is precise and varied, demonstrating excellent command of language related to the process.",
+    "grammar": "Grammar and punctuation are flawless, contributing to clarity and overall quality."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

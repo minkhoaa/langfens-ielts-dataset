@@ -1,0 +1,21 @@
+{
+  "id": "452a9961-8733-49c9-86c3-ef2cb34b88c0",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #4536 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph showed the amount of radio listeners and television viewers during the day in 1992.\nOverall, radio started with the highest number of audience but ended with the same result as the television. The television started with the lowest amount of viewers. Number of users for all of these mass media increased at 9 am and dipped at 2 pm.\nAt 6 am radio began with amount of 8% of listeners and it steeply increased to 27% of listeners at 9 am. From 9 am to 3 pm it reduced steadily and fell to 12 percent, but at 4 am the result slightly increased on 1 percent. The audience continued to declined slightly during next 4 hours and fell to 7% of listners. Between 10 pm and 4 am radio continued downward trend and finally reached 2 percent. Since 5 o’clock the radio started to go up slightly. TV estimated 0 percent at 6 am and increased step by step during next 2 hours to 5 percent. After that, the popularity of TV fell to 3 percent at 10 am and began upward trend which continued during next 10 hours and reached a peak of 45 percent of viewers. Between 10 pm and 4 am the result sharply decreased to 2% and grew up to 3% only in 2 hours.\nIn general, people preferred listening to radio since early morning till noon, while TV is more popular between noon and midnight.",
+  "word_count": 243,
+  "band_overall": 5.5,
+  "band_task_response": 6.5,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The report provides an overview of the radio and television audiences in 1992, mentioning the peaks and trends. However, there are some inaccuracies and omissions in the data interpretation.",
+    "coherence": "The report is mostly coherent and cohesive, with a clear structure. However, there are some issues with paragraphing and some awkward phrasing that affect the overall flow.",
+    "lexical": "There is a good range of vocabulary used, but some inaccuracies and repetitions are present. More precise and varied vocabulary could enhance the report.",
+    "grammar": "A variety of grammatical structures are attempted, but there are errors in verb tenses, prepositions, and sentence structures that impact clarity and accuracy."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

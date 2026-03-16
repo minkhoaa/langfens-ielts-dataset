@@ -1,0 +1,21 @@
+{
+  "id": "fc7ce312-144d-44d4-9b75-ca8a229447d7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The first chart below shows how energy is used in an average Australian household. The second chart shows the greenhouse gas emissions which result from this energy use.",
+  "essay_text": "The pie chart depicts various methods of consuming energy in Australian households whereas the table illustrates the amount of electricity used in a typical Australian home.\nOverall, a major fraction of the energy is used for heating and cooling and the amount of kWh per year has experienced a significant rise with the number of people in the house.\nAs it is presented in the graph, the maximum percentage of 38% is utilized for heating and cooling while the minimum of 3% stands for power. It is explicitly observed that equal percentages of 7% are used for cooking and lighting in Australian households. The pie chart reveals that clothes and dishwashers, entertainment and small applicants consume only 16% of the energy.\nIt is conspicuous that an ordinary person consumes the lowest of 5000 kWh in Australia. Moreover, it has experienced an upward trend with an increasing number of people in typical Australian houses.",
+  "word_count": 153,
+  "band_overall": 6.0,
+  "band_task_response": 6.5,
+  "band_coherence": 5.5,
+  "band_lexical": 5.5,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report addresses the main features of the charts but lacks accuracy in some areas. The description of the charts is somewhat confused, as the report mentions a table instead of a pie chart. Additionally, the report should focus more on the greenhouse gas emissions chart as well.",
+    "coherence": "The report has some coherence and cohesion issues. There are some abrupt shifts between ideas, and the organization of information could be improved for better clarity and flow.",
+    "lexical": "There is an attempt to use a range of vocabulary, but some inaccuracies and awkward phrasings are present. More precise and varied word choices could enhance the lexical resource.",
+    "grammar": "The report demonstrates a mix of simple and complex sentence structures. Some grammatical errors and awkward constructions are noticeable, affecting the overall accuracy and fluency."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

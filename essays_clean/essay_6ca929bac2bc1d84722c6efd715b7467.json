@@ -1,0 +1,21 @@
+{
+  "id": "066aedfb-9f8e-4c33-bd68-fc255759ca82",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6303 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph illustrates the proportion of population rate of four different age groups in New Zealand between 1950 and 2050.\nOverall, the population growth of age range 38-45 and over 65 was higher in the past and is expected to remain higher till 2050 when compared to other two age groups, where children’s population rate overtook the 25-34 age group after 2000.\nStarted in 1950, over 60 age group had the highest population size of approximately 60%, along with the age group of 38-45 being at the second position with about 25% population. Both age groups rose moderately to around 70% and 50%, respectively before witnessing a decline to 60% and 40% in the same order. The rate of both age ranges is expected to remain somewhat constant till 2050.\nOn the other hand, the age group of 0-14 and 25-34 showed a population rate of 5% and 25%, respectively in 1950 and reached a same rate of about 10% in 2000. After this period, the children’s age group overtook the 25-37 age group and is assumed to remain higher by reaching an estimated figure of 20% in 2050. Shockingly, the population rate of 25-37 age range is predicted to reach an all time low figure (close to 0%).",
+  "word_count": 210,
+  "band_overall": 5.5,
+  "band_task_response": 6.0,
+  "band_coherence": 5.0,
+  "band_lexical": 5.0,
+  "band_grammar": 5.0,
+  "criteria_feedback": {
+    "task_response": "The response provides a detailed overview of the data presented in the line graph, but there are some inaccuracies in the description of the age groups. The report focuses on the population growth of different age groups over time and makes comparisons, which is in line with the task. However, the report should have focused on the data provided in the description rather than creating its own interpretation.",
+    "coherence": "The report has some coherence and cohesion issues. There are abrupt shifts between discussing different age groups and time periods, making the flow of information slightly confusing. Additionally, the report lacks clear paragraphing, which affects the overall organization.",
+    "lexical": "The report demonstrates an attempt to use a variety of vocabulary, but there are inaccuracies and awkward phrasings present. More precise and accurate word choices could have been used to convey the information more effectively.",
+    "grammar": "There is a range of sentence structures attempted in the report, but there are grammatical errors and awkward constructions that hinder clarity. More attention to grammatical accuracy and sentence structure is needed for improvement."
+  },
+  "level": "B2",
+  "quality_tier": "complete"
+}

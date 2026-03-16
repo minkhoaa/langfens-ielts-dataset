@@ -1,0 +1,21 @@
+{
+  "id": "2691f48b-1e18-43ab-bc3d-3966e32b760d",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "The graphs below show the percentage of graduates that got full-time jobs after graduating from a university in Australia, and the average salary of both these types of graduates, from 2004 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "essay_text": "The line graph illustrates the proportion of Australia’s university math graduates getting full-time jobs compared to other graduates between 2004 and 2012. The table shows the average salary of these graduates during the same period. Units are measured in percentage of people who gained jobs.\nOverall, mathematics graduates had a stable record of having employment each year, while other graduates saw a rise. Conversely, a reverse trend was followed, and they settled at the same position in the final year. However, the average salary of all graduates is increased throughout the period.\nMathematics students had over 75 percent of jobs in 2004, and slightly fluctuated each year except a gradual rise in 2008, to approximately 80 percent. Graduates from other departments had an increase to around 30 percent from 2004 to 2006, followed by a drop to nearly 60% in 2012, which is similar to the first year.\nMoreover, the average salaries of graduates started at $41,000 initially, and saw a similar amount of rise in the next year. Since then, mathematics students got an increment of $5,000 compared to others in the remaining years.",
+  "word_count": 185,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 8.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the data, but could be more specific in its comparisons.",
+    "coherence": "The report is well-organized and easy to follow, with clear transitions between paragraphs and ideas.",
+    "lexical": "The report uses a good range of vocabulary, but could be more precise in its use of some terms.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and fluency."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

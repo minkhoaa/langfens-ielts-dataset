@@ -1,0 +1,21 @@
+{
+  "id": "28a8d17f-7360-42eb-9ff0-f1a725e46be7",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "This is an IELTS writing task 1 sample answer essay of a diagram/process showing how rainwater is collected and used for drinking water in an Australian town.",
+  "essay_text": "The cycle illustrates rainwater collection in an Australian town for drinking purposes.\nOverall, it can be seen that there are six main stages in rainwater collection for it to be completely purified and drinkable. To be specific, these are rainwater collection, transport to water filter, storage, chemical treatment, and final distribution.\nThe first stage in this process involves the collection of rain droplets from the sky which accumulate down to the drain. The next stage entails transporting the rainwater that is connected through a system of pipes to the water filter system. Once the water is passed through the filter system, it is then stored in a storage tank.\nSubsequently, the stored water is passed through the water treatment tank where chemicals are added to separate the harmful micro-organisms from the water and make it safe to drink for the residents. The final stage in this process involves distributing safe drinking water through connected pipes to the households of the Australian town.",
+  "word_count": 162,
+  "band_overall": 8.0,
+  "band_task_response": 8.0,
+  "band_coherence": 8.0,
+  "band_lexical": 6.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a clear and accurate description of the rainwater collection system. It accurately identifies all the key stages and provides a good overview of the process.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a high level of grammatical accuracy and control. The sentences are well-constructed and there are no significant errors."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e8ad4376-0627-4abb-9686-bd1f68fc3057",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #536 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The presented bar graph illustrates the comparison between male and female students in full-time and part-time further education in Britain over three different periods.\nOverall, both male and female students show an increasing trend in full-time education over the years. However, a larger proportion of students, regardless of gender, opt for part-time studies.\nIn detail, the number of male part-time students declined from 1 million in 1970 to approximately 830 thousand in 1981 before showing a slight recovery to about 850 thousand by 1990. On the other hand, male full-time students continuously rose from around 750 thousand in 1970 to over 800 thousand by 1981 and further increased thereafter. This suggests a consistent growth in full-time male students but a preference for part-time studies overall.\nThe female part-time student population surged significantly from around 750 thousand in 1970 to over 1 million in 1990. Similarly, female full-time students displayed growth, starting at about 200 thousand in 1970, peaking at 600 thousand in 1981, and further rising to 1. 1 million by 1990. Female students exhibited a larger increase in full-time education compared to males, especially from 1970 to 1981.",
+  "word_count": 189,
+  "band_overall": 8.5,
+  "band_task_response": 8.0,
+  "band_coherence": 9.0,
+  "band_lexical": 7.5,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the main features of the chart and makes relevant comparisons. However, there are some minor inaccuracies in the data interpretation.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly.",
+    "lexical": "The report uses a good range of vocabulary, but there are a few instances where more precise language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

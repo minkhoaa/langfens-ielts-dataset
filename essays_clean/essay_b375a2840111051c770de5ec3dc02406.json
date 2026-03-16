@@ -1,0 +1,21 @@
+{
+  "id": "27aef303-d606-467e-972a-29155c7ae124",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "the diagram below shows how orange juice is produced.summarize the important information and report the main features.",
+  "essay_text": "The diagram illustrates the process through which orange juice is made.\nOverall, it is clear that the process consists of 15 stages, commencing with transporting fresh oranges to the factory and culminating in consumption at the supermarket. It is also noteworthy that oranges juices could be used for both short-term purposes and long-term ones.\nThe process begins with oranges being sent to the factory and then being rinsed with water. At the following stage, oranges are subject to extraction in order to collect fresh juice and orange waste. While the latter is used as animal feed, the former is processed either fresh juice or canned beverage. Regarding fresh drinks, orange juice goes through packaging and after that is transported to the supermarket.\nThe process continues with orange juice being put into a refrigerated truck, followed by being subject to evaporation in order to remove water and gather concentrated juice. In the next step, concentrated juice is put into cannes which are sealed with orange images. Following that, they are stacked up in the warehouses. Consequently, oranges cannes are delivered to the facility and then poured water into. The final step is packaging and consumption at the supermarket.",
+  "word_count": 197,
+  "band_overall": 7.0,
+  "band_task_response": 7.5,
+  "band_coherence": 7.5,
+  "band_lexical": 7.0,
+  "band_grammar": 6.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the process, but misses some details and makes a few inaccuracies. The report could be improved by focusing on the key stages and making more precise comparisons.",
+    "coherence": "The report is generally well-organized and easy to follow. However, there are a few instances where the flow of information could be smoother.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise or sophisticated language could be used.\nPay attention to vocabulary repetition to improve the overall score.",
+    "grammar": "The report contains a few grammatical errors, which detract from the overall clarity and fluency."
+  },
+  "level": "C1",
+  "quality_tier": "complete"
+}

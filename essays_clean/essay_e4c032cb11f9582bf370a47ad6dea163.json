@@ -1,0 +1,21 @@
+{
+  "id": "f4bf50b4-27f5-486a-bfcd-b9d6fe383ecc",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #6406 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The table illustrates how many millions of dollars are spent on developing countries by USA, EU countries and other countries in five different years (2006, 2007, 2008, 2009, and 2010)\nOverall, the United States of America recorded the highest amount of cash given to developing nations in comparison to Europe and other countries. The total spending was increased gradually during the given period.\nAccording to the figure, the USA gave more money to developing countries than others; it started with 9.8 in 2006 and rose to 24.3 by 2010. On the other hand, EU countries and other countries are quite similar. The other countries donated the least quantity of money (2.8 in 2006), which then roughly amounted to 3.7 in 2010.\nThe total amount of money was substantially increased over the years; it began at 15.7 in 2006 and continued to elevate until it peaked at 28.1 in 2010, with an exception in 2009, which witnessed a slight reduction of almost 1 million.",
+  "word_count": 163,
+  "band_overall": 8.0,
+  "band_task_response": 7.0,
+  "band_coherence": 8.0,
+  "band_lexical": 7.0,
+  "band_grammar": 9.0,
+  "criteria_feedback": {
+    "task_response": "The report provides a good overview of the data, but there are some minor inaccuracies and omissions. For example, the report states that the USA gave 24.3 million dollars in 2010, but the table shows 20.3 million dollars. The report also does not mention the specific amounts given by the EU countries in each year.",
+    "coherence": "The report is well-organized and easy to follow. The paragraphs are well-structured and flow smoothly from one to the next.",
+    "lexical": "The report uses a good range of vocabulary, but there are some instances where more precise language could be used. For example, the report uses the word \"quantity\" to describe the amount of money donated, but \"amount\" would be more appropriate.",
+    "grammar": "The report demonstrates a wide range of grammatical structures and uses punctuation correctly throughout."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}

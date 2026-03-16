@@ -1,0 +1,21 @@
+{
+  "id": "e58e2238-5770-4354-afce-b4704521cc60",
+  "source_url": "https://huggingface.co/datasets/hai2131/IELTS-essays-task-1",
+  "task_type": "TASK_1",
+  "topic": "Essay #8937 from hai2131/IELTS-essays-task-1",
+  "essay_text": "The line graph depicts the variation in wheat exports across three distinct geographic regions, namely Australia, Canada, and the European Community, over a five-year period from 1985 to 1990.\nA cursory examination of the graph reveals divergent trends in wheat exports among the three regions, with Australia experiencing a decline, Canada experiencing fluctuations, and the European Community exhibiting a steady increase.\nAustralia’s wheat exports, which commenced at approximately 15 million tonnes in 1985, underwent a slight increase to around 16 million tonnes in 1986 before steadily declining to just over 10 million tonnes in 1990. In contrast, Canada’s wheat exports, which started at around 20 million tonnes in 1985, fluctuated over the period, with a notable increase to 25 million tonnes in 1988, followed by a decline to below 15 million tonnes in 1989, and finally, a rise to just under 20 million tonnes in 1990.\nIn stark contrast, the European Community’s wheat exports demonstrated a consistent upward trend, despite an initial decline from nearly 5 million tonnes in 1985 to around 4 million tonnes in 1986. Thereafter, the exports steadily increased to exactly 15 million tonnes in 1987 and 1988, followed by further growth to 19 million and 21 million tonnes in 1989 and 1990, respectively.",
+  "word_count": 207,
+  "band_overall": 8.5,
+  "band_task_response": 9.0,
+  "band_coherence": 8.5,
+  "band_lexical": 8.5,
+  "band_grammar": 8.5,
+  "criteria_feedback": {
+    "task_response": "The report provides a comprehensive and accurate overview of the information presented in the graph. All key trends and data points are clearly identified and explained.",
+    "coherence": "The report is well-structured and logically organized. The information flows smoothly from one paragraph to the next, with clear transitions and cohesive devices.",
+    "lexical": "The report demonstrates a wide range of vocabulary, including sophisticated and precise terms. The language is accurate and appropriate for the academic context.",
+    "grammar": "The report exhibits a high level of grammatical accuracy and fluency. A wide range of grammatical structures is used correctly and effectively."
+  },
+  "level": "C2",
+  "quality_tier": "complete"
+}
